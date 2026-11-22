@@ -7,7 +7,7 @@ const catalog = JSON.parse(await readFile(resolve(root, 'data/cameras.json'), 'u
 if (catalog.length < 6 || new Set(catalog.map(c => c.id)).size !== catalog.length) throw new Error('Invalid catalog');
 for (const cam of catalog) {
  if (!cam.sourceUrl.startsWith('https://') || !cam.rights.reviewedAt || !cam.credit) throw new Error(`Incomplete source: ${cam.id}`);
- if (cam.embedUrl && !/^https:\/\/(www\.youtube-nocookie\.com\/embed\/|www\.foto-webcam\.eu\/webcam\/iframe\/)/.test(cam.embedUrl)) throw new Error(`Unapproved embed host: ${cam.id}`);
+ if (cam.embedUrl && !/^https:\/\/(www\.youtube-nocookie\.com\/embed\/|www\.foto-webcam\.eu\/webcam\/[a-z0-9-]+\/\?frame=1$)/.test(cam.embedUrl)) throw new Error(`Unapproved embed host: ${cam.id}`);
 }
 await rm(dist, {recursive:true, force:true});
 await mkdir(dist, {recursive:true});

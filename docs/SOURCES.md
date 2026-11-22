@@ -26,7 +26,9 @@ Le [condizioni del fornitore](https://www.foto-webcam.eu/webcam/infos/) consento
 - [Rudolfshütte / Weißsee](https://www.foto-webcam.eu/webcam/rudolfshuette/): voce individuale verificata nella pagina delle condizioni.
 - [Zell am See](https://www.foto-webcam.eu/webcam/zellamsee/): webcam usata dallo stesso fornitore nell’esempio di iframe.
 
-Formato ufficiale: `https://www.foto-webcam.eu/webcam/iframe/?wc=ID`. Sono fotografie aggiornate periodicamente con archivio/animazione, non necessariamente un flusso video in tempo reale. Lo stato resta non verificabile.
+Formato ufficiale: `https://www.foto-webcam.eu/webcam/ID/?frame=1`, ricavato dallo snippet nella pagina `webcam/iframe/?wc=ID` (quest’ultima è una pagina di istruzioni, non il player). Sono fotografie aggiornate periodicamente con archivio/animazione, non necessariamente un flusso video in tempo reale. Lo stato resta non verificabile.
+
+Verifica finale: tutti e sei gli endpoint rispondono HTTP 200. Nel browser sono state visualizzate immagini effettive su Sassolungo e Renon. Il video Sassolungo mostrava un timestamp precedente alla data del controllo: è un contenuto disponibile, non una diretta certificata. Renon mostrava immagini datate 22 novembre 2026. Nessuno dei due controlli alimenta un semaforo verde persistente.
 
 ## Fonti valutate ma non attivate
 

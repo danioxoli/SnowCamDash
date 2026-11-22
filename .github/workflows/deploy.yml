@@ -12,6 +12,11 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pages: read
+    outputs:
+      pages_enabled: ${{ steps.pages.outputs.enabled }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -25,8 +30,23 @@ jobs:
         if: github.event_name != 'pull_request'
         with:
           path: dist
+      - name: Check Pages availability
+        id: pages
+        if: github.event_name != 'pull_request'
+        uses: actions/github-script@v7
+        with:
+          script: |
+            try {
+              await github.rest.repos.getPages(context.repo);
+              core.setOutput('enabled', 'true');
+            } catch (error) {
+              if (error.status !== 404 && error.status !== 403) throw error;
+              core.setOutput('enabled', 'false');
+              core.notice('Build ready. Enable GitHub Pages in repository settings when supported by the account plan, or deploy the artifact to another static host.');
+              await core.summary.addHeading('Demo ready, hosting not enabled').addRaw('Tests and build succeeded. GitHub Pages is not enabled or accessible for this repository. The static site is available in the github-pages artifact.').write();
+            }
   deploy:
-    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main' && needs.build.outputs.pages_enabled == 'true'
     needs: build
     runs-on: ubuntu-latest
     permissions:

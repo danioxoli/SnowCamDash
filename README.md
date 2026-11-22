@@ -45,7 +45,9 @@ Il workflow `.github/workflows/deploy.yml` esegue test e build, poi distribuisce
 
 URL previsto: `https://danioxoli.github.io/SnowCamDash/`. Tutti i percorsi sono relativi: il sito funziona sia in una sottocartella sia alla radice di un dominio.
 
-La repository può restare privata se il piano GitHub supporta Pages da repository private. Se non è disponibile, non è necessario rendere pubblico il codice: usare un hosting statico alternativo collegato alla repository privata.
+La repository può restare privata se il piano GitHub supporta Pages da repository private. Se non è disponibile, non è necessario rendere pubblico il codice: usare un hosting statico alternativo collegato alla repository privata. Il workflow rileva Pages non configurato e salta solo il deploy, mantenendo test, build e artifact scaricabile.
+
+**Stato del primo rilascio:** il 22 novembre 2026 l’API GitHub ha rifiutato l’attivazione Pages (HTTP 422: piano corrente non compatibile con questa repository privata). Il codice è pronto per Netlify o Cloudflare Pages; la pubblicazione richiede il collegamento di un hosting compatibile oppure un piano GitHub adeguato. La visibilità privata non viene modificata.
 
 ### Netlify / Cloudflare Pages / altro hosting statico
 
@@ -71,6 +73,8 @@ node tests/browser.mjs
 ```
 
 In alternativa impostare `PLAYWRIGHT_MODULE_PATH` al pacchetto Playwright già installato. Il test verifica la dashboard con player simulati, così i risultati non dipendono dalla disponibilità dei fornitori. Le prove reali delle fonti sono separate. Screenshot locali in `test-results/`, esclusi dal repository.
+
+`node scripts/check-sources.mjs` verifica in sola lettura i sei endpoint remoti. HTTP 200 non è una certificazione di diretta. La verifica manuale nel browser ha mostrato immagini reali per Sassolungo e Renon; il video YouTube di Sassolungo mostrava una data precedente, mentre Renon mostrava il timestamp del giorno. Per questo tutti gli stati restano grigi e non sono etichettati come “live”.
 
 ## Struttura
 
