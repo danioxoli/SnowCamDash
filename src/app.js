@@ -25,7 +25,7 @@ function statusMarkup(cam) {
   return `<span class="status ${status}" title="${esc(detail)}"><span class="status-dot"></span>${label}</span>`;
 }
 function placeholder(cam) {
-  return `<img class="landscape" src="./assets/${esc(cam.art)}" alt="" width="640" height="480"><span class="preview-label">ILLUSTRATED PREVIEW</span><div class="activation"><button class="play-button" data-action="activate">${play} Enable webcam</button><p>Load the ${esc(cam.provider)} player and share your IP address and browser data with the provider.<br><button class="text-button" data-info="privacy">About external players</button></p></div>`;
+  return `<img class="landscape" src="./assets/${esc(cam.art)}" alt="" width="640" height="480"><span class="preview-label">ILLUSTRATED PREVIEW</span><div class="activation"><button class="play-button" data-action="activate" aria-describedby="player-privacy">${play} Enable webcam</button></div>`;
 }
 function card(cam,index) {
   const article=document.createElement('article'); article.className='camera-card';article.dataset.slot=index;article.setAttribute('aria-labelledby',`camera-title-${index}`);
