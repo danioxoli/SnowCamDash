@@ -1,0 +1,15 @@
+{
+  "reviewedAt": "2026-11-22",
+  "opennessLevels": {
+    "green": "Documented reuse route; candidate status may still require provider setup.",
+    "yellow": "Conditional or unverified embedding rights; only reviewed individual embeds may load.",
+    "pending": "Discovery incomplete; excluded from the public selector.",
+    "red": "Reuse prohibited or consent required; excluded from the public selector."
+  },
+  "policies": [
+    {"provider":"Valtline","openness":"green","activation":"provider-setup-required","termsUrl":"https://webcam.valtline.it/embed/terms","requirements":["Obtain a camera-specific code for the exact SnowCamDash page.","Keep the provider-issued URL and key; do not copy a resort feed.","Provider branding, content and advertising may change."],"commercialUse":"Not separately established for SnowCamDash","repostAllowed":false},
+    {"provider":"Foto-Webcam.eu","openness":"green","activation":"available","termsUrl":"https://www.foto-webcam.eu/webcam/infos/","requirements":["Use the official embed.","Retain readable clickable attribution and original image proportions."],"commercialUse":"Not separately reviewed for advertising","repostAllowed":false},
+    {"provider":"YouTube","openness":"yellow","activation":"available","termsUrl":"https://support.google.com/youtube/answer/171780","requirements":["Only reviewed video IDs with embedding enabled.","Keep controls and attribution; no downloading or re-streaming."],"commercialUse":"Not reviewed for advertising","repostAllowed":false},
+    {"provider":"Other resort and discovery websites","openness":"yellow","activation":"permission-unverified","termsUrl":null,"requirements":["Link to the published source.","Verify individual owner, embed endpoint, terms and credits before adding an in-page view."],"commercialUse":"Unverified","repostAllowed":false}
+  ]
+}

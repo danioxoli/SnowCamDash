@@ -3,6 +3,7 @@ import { readFile } from 'node:fs/promises';
 const cameras=JSON.parse(await readFile(new URL('../data/cameras.json',import.meta.url),'utf8'));
 let failed=false;
 for(const cam of cameras){
+ if(!cam.embedUrl){console.log(`${cam.id}: source link only; embed not configured`);continue;}
  const url=cam.provider==='YouTube'?`https://www.youtube.com/oembed?url=${encodeURIComponent(cam.sourceUrl)}&format=json`:cam.embedUrl;
  try{
   const response=await fetch(url,{signal:AbortSignal.timeout(20000)});

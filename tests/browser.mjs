@@ -13,7 +13,7 @@ page.on('request', request => {
 });
 // Keep application checks independent of provider uptime.
 await page.route(/https:\/\/(www\.youtube-nocookie\.com|www\.foto-webcam\.eu)\//, route => route.fulfill({
-  contentType: 'text/html', body: '<!doctype html><title>Provider fixture</title><p>Test player</p>',
+  contentType: 'text/html', body: '<!doctype html><title>Provider fixture</title><p>Test provider</p>',
 }));
 await mkdir('test-results', { recursive: true });
 try {
@@ -48,7 +48,7 @@ try {
   assert.equal(await page.locator('.empty-card').count(), 5);
   assert.equal(await page.locator('iframe').count(), 1);
   await page.waitForTimeout(100);
-  assert.equal(external.length, requests, 'Layout changes must not reload existing players');
+  assert.equal(external.length, requests, 'Layout changes must not reload existing providers');
 
   await page.getByRole('button', { name: 'Select a webcam for panel 6', exact: true }).click();
   await page.getByRole('searchbox').fill('Saalbach');
@@ -56,11 +56,11 @@ try {
   await page.locator('[data-slot="5"] [data-action="activate"]').click();
   assert.equal(await page.locator('iframe').count(), 2);
   await page.getByRole('button', { name: '3 cams' }).click();
-  assert.equal(await page.locator('iframe').count(), 1, 'Hidden players must be removed');
+  assert.equal(await page.locator('iframe').count(), 1, 'Hidden providers must be removed');
   await page.getByRole('button', { name: '6 cams' }).click();
   assert.equal(await page.locator('#camera-title-5').innerText(), 'Saalbach');
   assert.equal(await page.locator('iframe').count(), 1);
-  await page.getByRole('button', { name: 'Stop all players', exact: true }).click();
+  await page.getByRole('button', { name: 'Stop all providers', exact: true }).click();
   assert.equal(await page.locator('iframe').count(), 0);
   await page.reload();
   await page.waitForSelector('.camera-card');
@@ -82,7 +82,7 @@ try {
     await page.setViewportSize({ width, height: 900 });
     assert.ok(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), `Overflow at ${width}px`);
   }
-  await page.getByRole('button', { name: 'Privacy & players', exact: true }).click();
+  await page.getByRole('button', { name: 'Privacy & providers', exact: true }).click();
   await page.getByRole('button', { name: 'Clear preferences and reset' }).click();
   assert.equal(await page.evaluate(() => localStorage.getItem('snowcamdash:v1')), null);
   assert.equal(await page.locator('.empty-card').count(), 3);
@@ -101,6 +101,24 @@ try {
   await page.keyboard.press('Escape');
   assert.deepEqual(errors, []);
 
+  await page.getByRole('button', { name: 'Select a webcam for panel 1', exact: true }).click();
+  await page.locator('#provider-filter').selectOption('Valtline');
+  assert.equal(await page.locator('.camera-option').count(), 15);
+  await page.getByRole('searchbox').fill('Livigno');
+  await page.locator('.camera-option').click();
+  assert.equal(await page.locator('[data-slot="0"] iframe, [data-slot="0"] img').count(), 0);
+  assert.equal(await page.locator('[data-slot="0"] [data-action="activate"]').count(), 0);
+  assert.equal(await page.locator('[data-slot="0"] .source-preview a').getAttribute('href'), 'https://www.livigno.eu/webcam');
+  await page.getByRole('button', { name: /Change webcam 1/ }).click();
+  await page.locator('#access-filter').selectOption('embed');
+  assert.equal(await page.locator('.camera-option').count(), 6);
+  await page.keyboard.press('Escape');
+  await page.screenshot({path:'test-results/catalog-desktop.png',fullPage:true});
+  await page.setViewportSize({width:390,height:844});
+  await page.screenshot({path:'test-results/catalog-mobile.png',fullPage:true});
+  assert.ok(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth));
+  assert.deepEqual(errors, []);
+
   const blocked = await browser.newContext();
   await blocked.addInitScript(() => Object.defineProperty(window, 'localStorage', { get() { throw new Error('Blocked'); } }));
   const other = await blocked.newPage();
@@ -109,7 +127,7 @@ try {
   assert.equal(await other.locator('.empty-card').count(), 3);
   assert.ok((await other.locator('.dashboard-note').innerText()).includes('unavailable'));
   await blocked.close();
-  console.log('PASS: English UI, empty first visit, selection before imagery, privacy gate, 3/6 layout, hidden player cleanup, search, saved choices, partial shared views, reset, clipboard fallback, blocked storage, keyboard controls, responsive widths and zero JS errors.');
+  console.log('PASS: English UI, empty first visit, selection before imagery, privacy gate, 3/6 layout, hidden provider cleanup, search, saved choices, partial shared views, reset, clipboard fallback, blocked storage, keyboard controls, responsive widths and zero JS errors.');
 } finally {
   await browser.close();
 }

@@ -20,26 +20,26 @@ Serve over HTTP: opening index.html directly with file:// is not supported becau
 
 ## Features
 
-- **Empty on first visit:** each panel says “Select a webcam”, with no image, player, camera status or source credit until a camera is chosen.
-- Selecting a camera reveals its details and a local illustrated preview. Its external player loads only after clicking **Enable webcam**.
+- **Empty on first visit:** each panel says “Select a webcam”, with no image, provider, camera status or source credit until a camera is chosen.
+- Selecting an in-page camera reveals its details and a local illustrated preview. Source-only entries show an external link and their activation limitation. Its external provider loads only after clicking **Enable webcam**.
 - Three desktop columns, two on tablet and one on phones. Six panels add space for three more independent choices.
-- Search by place, camera, region or country, with country filters.
+- Search by place, camera, region, country or provider, with country, provider and viewing-mode filters.
 - Layout and selections are saved locally. Returning visitors keep their choices, including hidden panels. Missing or removed IDs become empty panels.
 - Shared URLs preserve selected and empty panels in their original positions.
-- Stop individual players or all players, reload and expand. Reducing the layout stops hidden players without reloading visible ones.
+- Stop individual providers or all providers, reload and expand. Reducing the layout stops hidden providers without reloading visible ones.
 - Keyboard navigation, native dialogs, Escape and focus handling, reduced-motion support and a restrictive CSP.
 - “Clear preferences and reset” clears local preferences and empties every panel.
 - Original SVG previews, clearly labelled as illustrations. No copied webcam images or external thumbnails.
 
 ## Catalog and camera status
 
-The catalog in data/cameras.json contains six pilot sources: Sassolungo, Saalbach, La Plagne, Ritten / Renon, Weißsee and Zell am See. Each entry records its source, owner or channel, credit, terms, review date and verification method. Place and provider names retain their original spelling.
+The catalog in data/cameras.json contains 181 selectable sources: 175 resort/discovery links imported from the supplied census and six individual in-page views: Sassolungo, Saalbach, La Plagne, Ritten / Renon, Weißsee and Zell am See. Each entry records its source, owner or channel, credit, terms, review date and verification method. Place and provider names retain their original spelling.
 
-Three sources use official YouTube players in privacy-enhanced mode; three use official Foto-Webcam.eu players with periodic photographs and archives. Content rights remain with their owners. Original controls and attribution are preserved.
+Three sources use official YouTube providers in privacy-enhanced mode; three use official Foto-Webcam.eu providers with periodic photographs and archives. Content rights remain with their owners. Original controls and attribution are preserved.
 
-**Grey** means current camera status cannot be independently verified. An iframe load event, oEmbed response or HTTP response does not prove a live broadcast. The cameraStatus function accepts green/red only with provider API evidence no more than two minutes old. This demo has no active status API: “Player requested” never means “camera online”.
+**Grey** means current camera status cannot be independently verified. An iframe load event, oEmbed response or HTTP response does not prove a live broadcast. The cameraStatus function accepts green/red only with provider API evidence no more than two minutes old. This demo has no active status API: “Provider requested” never means “camera online”.
 
-See [the source register](docs/SOURCES.md) for checks and limitations. This is a non-commercial demo. Review permissions, privacy notices and hosting requirements before advertising. External players may use their own language; SnowCamDash does not modify their content.
+See [the census import and openness rules](docs/CENSUS_IMPORT.md) and [the source register](docs/SOURCES.md) for checks and limitations. This is a non-commercial demo. Review permissions, privacy notices and hosting requirements before advertising. External providers may use their own language; SnowCamDash does not modify their content.
 
 ## Deployment
 
@@ -84,7 +84,7 @@ Run node scripts/check-sources.mjs for read-only checks of the six remote endpoi
 
 ```text
 index.html                 Page, metadata and dialogs
-src/app.js                 Interactions and player lifecycle
+src/app.js                 Interactions and provider lifecycle
 src/state.js               Preferences, search, sharing and status
 src/styles.css             Responsive layout and empty panels
 src/theme.css              Colours

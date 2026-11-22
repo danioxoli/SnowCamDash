@@ -18,7 +18,7 @@ test('shared URLs preserve empty slots and camera positions',()=>{
   }
 });
 test('sharing round-trips all six selections, including hidden slots',()=>{
-  const state={layout:3,cameras:cameras.map(c=>c.id).reverse()};assert.deepEqual(stateFromHash('#'+shareHash(state),cameras),state);assert.equal(stateFromHash('#dashboard',cameras),null);
+  const state={layout:3,cameras:cameras.slice(0,6).map(c=>c.id).reverse()};assert.deepEqual(stateFromHash('#'+shareHash(state),cameras),state);assert.equal(stateFromHash('#dashboard',cameras),null);
 });
 test('malicious URL IDs cannot become executable content',()=>{
   const state=stateFromHash('#layout=6&cams=%3Cscript%3E,https://bad.example',cameras);assert.equal(state.layout,6);assert.deepEqual(state.cameras,Array(6).fill(null));
@@ -35,5 +35,5 @@ test('only recent provider API evidence produces green or red',()=>{
 });
 test('every camera has attribution, rights review, source and a restricted embed host',()=>{
   assert.ok(cameras.length>=6);assert.equal(new Set(cameras.map(c=>c.id)).size,cameras.length);
-  for(const cam of cameras){assert.ok(cam.credit&&cam.owner&&cam.rights.reviewedAt&&cam.rights.basis&&cam.rights.restrictions);assert.equal(new URL(cam.sourceUrl).protocol,'https:');assert.ok(['www.youtube-nocookie.com','www.foto-webcam.eu'].includes(new URL(cam.embedUrl).hostname));assert.equal(cam.health,null);}
+  for(const cam of cameras){assert.ok(cam.credit&&cam.owner&&cam.rights.reviewedAt&&cam.rights.basis&&cam.rights.restrictions);assert.equal(new URL(cam.sourceUrl).protocol,'https:');if(cam.embedUrl)assert.ok(['www.youtube-nocookie.com','www.foto-webcam.eu'].includes(new URL(cam.embedUrl).hostname));assert.equal(cam.health,null);}
 });

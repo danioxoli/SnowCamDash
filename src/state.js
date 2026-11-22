@@ -20,7 +20,7 @@ export function shareHash(state) {
 
 export function filterCameras(cameras, query, country = 'All') {
   const normalize = text => text.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
-  return cameras.filter(cam => (country === 'All' || cam.country === country) && normalize(`${cam.name} ${cam.location} ${cam.country} ${cam.region}`).includes(normalize(query.trim())));
+  return cameras.filter(cam => (country === 'All' || cam.country === country) && normalize(`${cam.name} ${cam.location} ${cam.country} ${cam.region} ${cam.provider}`).includes(normalize(query.trim())));
 }
 
 // An iframe load event is never proof that the camera is live.
