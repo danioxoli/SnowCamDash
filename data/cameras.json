@@ -1,26 +1,146 @@
 [
   {
-    "id": "sassolungo", "country": "Italia", "region": "Alto Adige", "location": "Sassolungo", "name": "Il panorama da Villa al Bosco", "type": "embed", "provider": "YouTube", "owner": "Villa al Bosco", "credit": "© Villa al Bosco · YouTube", "creditUrl": "https://www.youtube.com/@villaalbosco948", "sourceUrl": "https://www.youtube.com/watch?v=7NwoSzJZofg", "embedUrl": "https://www.youtube-nocookie.com/embed/7NwoSzJZofg?autoplay=1&mute=1", "art": "alpine-1.svg", "health": null,
-    "rights": { "basis": "Official YouTube oEmbed response; unmodified embedded player in privacy-enhanced mode", "termsUrl": "https://support.google.com/youtube/answer/171780", "reviewedAt": "2026-11-22", "verification": "oEmbed HTTP 200 and camera title/channel confirmed; current live status not verified", "commercialUse": "Not reviewed for advertising; non-commercial demo", "restrictions": "Keep player controls and attribution; no downloading or re-streaming" }
+    "id": "sassolungo",
+    "country": "Italy",
+    "region": "South Tyrol",
+    "location": "Sassolungo",
+    "name": "Mountain views from Villa al Bosco",
+    "type": "embed",
+    "provider": "YouTube",
+    "owner": "Villa al Bosco",
+    "credit": "© Villa al Bosco · YouTube",
+    "creditUrl": "https://www.youtube.com/@villaalbosco948",
+    "sourceUrl": "https://www.youtube.com/watch?v=7NwoSzJZofg",
+    "embedUrl": "https://www.youtube-nocookie.com/embed/7NwoSzJZofg?autoplay=1&mute=1",
+    "art": "alpine-1.svg",
+    "health": null,
+    "rights": {
+      "basis": "Official YouTube oEmbed response; unmodified embedded player in privacy-enhanced mode",
+      "termsUrl": "https://support.google.com/youtube/answer/171780",
+      "reviewedAt": "2026-11-22",
+      "verification": "oEmbed HTTP 200 and camera title/channel confirmed; current live status not verified",
+      "commercialUse": "Not reviewed for advertising; non-commercial demo",
+      "restrictions": "Keep player controls and attribution; no downloading or re-streaming"
+    }
   },
   {
-    "id": "saalbach", "country": "Austria", "region": "Salisburghese", "location": "Saalbach", "name": "Hinterglemm · Residenz Hochalm", "type": "embed", "provider": "YouTube", "owner": "WebCam NL / Residenz Hochalm", "credit": "© WebCam NL · Hochalm", "creditUrl": "https://www.youtube.com/@WebCamNL_LIVE2", "sourceUrl": "https://www.youtube.com/watch?v=7gikDXbCmVo", "embedUrl": "https://www.youtube-nocookie.com/embed/7gikDXbCmVo?autoplay=1&mute=1", "art": "alpine-2.svg", "health": null,
-    "rights": { "basis": "Official YouTube oEmbed response; unmodified embedded player in privacy-enhanced mode", "termsUrl": "https://support.google.com/youtube/answer/171780", "reviewedAt": "2026-11-22", "verification": "oEmbed HTTP 200 and camera title/channel confirmed; current live status not verified", "commercialUse": "Not reviewed for advertising; non-commercial demo", "restrictions": "Keep player controls and attribution; no downloading or re-streaming" }
+    "id": "saalbach",
+    "country": "Austria",
+    "region": "Salzburg",
+    "location": "Saalbach",
+    "name": "Hinterglemm · Residenz Hochalm",
+    "type": "embed",
+    "provider": "YouTube",
+    "owner": "WebCam NL / Residenz Hochalm",
+    "credit": "© WebCam NL · Hochalm",
+    "creditUrl": "https://www.youtube.com/@WebCamNL_LIVE2",
+    "sourceUrl": "https://www.youtube.com/watch?v=7gikDXbCmVo",
+    "embedUrl": "https://www.youtube-nocookie.com/embed/7gikDXbCmVo?autoplay=1&mute=1",
+    "art": "alpine-2.svg",
+    "health": null,
+    "rights": {
+      "basis": "Official YouTube oEmbed response; unmodified embedded player in privacy-enhanced mode",
+      "termsUrl": "https://support.google.com/youtube/answer/171780",
+      "reviewedAt": "2026-11-22",
+      "verification": "oEmbed HTTP 200 and camera title/channel confirmed; current live status not verified",
+      "commercialUse": "Not reviewed for advertising; non-commercial demo",
+      "restrictions": "Keep player controls and attribution; no downloading or re-streaming"
+    }
   },
   {
-    "id": "la-plagne", "country": "Francia", "region": "Savoia", "location": "La Plagne", "name": "Le piste della Bergerie", "type": "embed", "provider": "YouTube", "owner": "TRINUM SnapMyRide", "credit": "© TRINUM SnapMyRide", "creditUrl": "https://www.youtube.com/@snapmyridetrinum", "sourceUrl": "https://www.youtube.com/watch?v=8aT69PVOFWY", "embedUrl": "https://www.youtube-nocookie.com/embed/8aT69PVOFWY?autoplay=1&mute=1", "art": "alpine-3.svg", "health": null,
-    "rights": { "basis": "Official YouTube oEmbed response; unmodified embedded player in privacy-enhanced mode", "termsUrl": "https://support.google.com/youtube/answer/171780", "reviewedAt": "2026-11-22", "verification": "oEmbed HTTP 200 and camera title/channel confirmed; current live status not verified", "commercialUse": "Not reviewed for advertising; non-commercial demo", "restrictions": "Keep player controls and attribution; no downloading or re-streaming" }
+    "id": "la-plagne",
+    "country": "France",
+    "region": "Savoie",
+    "location": "La Plagne",
+    "name": "The slopes of Bergerie",
+    "type": "embed",
+    "provider": "YouTube",
+    "owner": "TRINUM SnapMyRide",
+    "credit": "© TRINUM SnapMyRide",
+    "creditUrl": "https://www.youtube.com/@snapmyridetrinum",
+    "sourceUrl": "https://www.youtube.com/watch?v=8aT69PVOFWY",
+    "embedUrl": "https://www.youtube-nocookie.com/embed/8aT69PVOFWY?autoplay=1&mute=1",
+    "art": "alpine-3.svg",
+    "health": null,
+    "rights": {
+      "basis": "Official YouTube oEmbed response; unmodified embedded player in privacy-enhanced mode",
+      "termsUrl": "https://support.google.com/youtube/answer/171780",
+      "reviewedAt": "2026-11-22",
+      "verification": "oEmbed HTTP 200 and camera title/channel confirmed; current live status not verified",
+      "commercialUse": "Not reviewed for advertising; non-commercial demo",
+      "restrictions": "Keep player controls and attribution; no downloading or re-streaming"
+    }
   },
   {
-    "id": "renon", "country": "Italia", "region": "Alto Adige", "location": "Renon", "name": "Berggasthof Plörr · verso lo Sciliar", "type": "embed", "provider": "Foto-Webcam.eu", "owner": "Berggasthof Plörr / Foto-Webcam.eu", "credit": "www.foto-webcam.eu", "creditUrl": "https://www.foto-webcam.eu/webcam/ritten/", "sourceUrl": "https://www.foto-webcam.eu/webcam/ritten/", "embedUrl": "https://www.foto-webcam.eu/webcam/ritten/?frame=1", "art": "alpine-4.svg", "health": null,
-    "rights": { "basis": "Publisher explicitly allows official iframe player, with visible clickable attribution", "termsUrl": "https://www.foto-webcam.eu/webcam/infos/", "reviewedAt": "2026-11-22", "verification": "Camera-specific entry and official iframe format checked; image freshness not verified", "commercialUse": "Not reviewed for advertising; non-commercial demo", "restrictions": "Preserve original image aspect ratio, controls and attribution; no cropping" }
+    "id": "renon",
+    "country": "Italy",
+    "region": "South Tyrol",
+    "location": "Ritten / Renon",
+    "name": "Berggasthof Plörr · towards the Sciliar",
+    "type": "embed",
+    "provider": "Foto-Webcam.eu",
+    "owner": "Berggasthof Plörr / Foto-Webcam.eu",
+    "credit": "www.foto-webcam.eu",
+    "creditUrl": "https://www.foto-webcam.eu/webcam/ritten/",
+    "sourceUrl": "https://www.foto-webcam.eu/webcam/ritten/",
+    "embedUrl": "https://www.foto-webcam.eu/webcam/ritten/?frame=1",
+    "art": "alpine-4.svg",
+    "health": null,
+    "rights": {
+      "basis": "Publisher explicitly allows official iframe player, with visible clickable attribution",
+      "termsUrl": "https://www.foto-webcam.eu/webcam/infos/",
+      "reviewedAt": "2026-11-22",
+      "verification": "Camera-specific entry and official iframe format checked; image freshness not verified",
+      "commercialUse": "Not reviewed for advertising; non-commercial demo",
+      "restrictions": "Preserve original image aspect ratio, controls and attribution; no cropping"
+    }
   },
   {
-    "id": "weisssee", "country": "Austria", "region": "Salisburghese", "location": "Weißsee", "name": "Rudolfshütte · il mondo dei ghiacciai", "type": "embed", "provider": "Foto-Webcam.eu", "owner": "Berghotel Rudolfshütte / Foto-Webcam.eu", "credit": "www.foto-webcam.eu", "creditUrl": "https://www.foto-webcam.eu/webcam/rudolfshuette/", "sourceUrl": "https://www.foto-webcam.eu/webcam/rudolfshuette/", "embedUrl": "https://www.foto-webcam.eu/webcam/rudolfshuette/?frame=1", "art": "alpine-5.svg", "health": null,
-    "rights": { "basis": "Publisher explicitly allows official iframe player, with visible clickable attribution", "termsUrl": "https://www.foto-webcam.eu/webcam/infos/", "reviewedAt": "2026-11-22", "verification": "Camera-specific entry and official iframe format checked; image freshness not verified", "commercialUse": "Not reviewed for advertising; non-commercial demo", "restrictions": "Preserve original image aspect ratio, controls and attribution; no cropping" }
+    "id": "weisssee",
+    "country": "Austria",
+    "region": "Salzburg",
+    "location": "Weißsee",
+    "name": "Rudolfshütte · glacier views",
+    "type": "embed",
+    "provider": "Foto-Webcam.eu",
+    "owner": "Berghotel Rudolfshütte / Foto-Webcam.eu",
+    "credit": "www.foto-webcam.eu",
+    "creditUrl": "https://www.foto-webcam.eu/webcam/rudolfshuette/",
+    "sourceUrl": "https://www.foto-webcam.eu/webcam/rudolfshuette/",
+    "embedUrl": "https://www.foto-webcam.eu/webcam/rudolfshuette/?frame=1",
+    "art": "alpine-5.svg",
+    "health": null,
+    "rights": {
+      "basis": "Publisher explicitly allows official iframe player, with visible clickable attribution",
+      "termsUrl": "https://www.foto-webcam.eu/webcam/infos/",
+      "reviewedAt": "2026-11-22",
+      "verification": "Camera-specific entry and official iframe format checked; image freshness not verified",
+      "commercialUse": "Not reviewed for advertising; non-commercial demo",
+      "restrictions": "Preserve original image aspect ratio, controls and attribution; no cropping"
+    }
   },
   {
-    "id": "zell-am-see", "country": "Austria", "region": "Salisburghese", "location": "Zell am See", "name": "Il lago e le Alpi", "type": "embed", "provider": "Foto-Webcam.eu", "owner": "Foto-Webcam.eu; camera operator credited in source", "credit": "www.foto-webcam.eu", "creditUrl": "https://www.foto-webcam.eu/webcam/zellamsee/", "sourceUrl": "https://www.foto-webcam.eu/webcam/zellamsee/", "embedUrl": "https://www.foto-webcam.eu/webcam/zellamsee/?frame=1", "art": "alpine-6.svg", "health": null,
-    "rights": { "basis": "Official iframe example linked directly by the publisher's embedding terms", "termsUrl": "https://www.foto-webcam.eu/webcam/infos/", "reviewedAt": "2026-11-22", "verification": "Official iframe example checked; image freshness not verified", "commercialUse": "Not reviewed for advertising; non-commercial demo", "restrictions": "Preserve original image aspect ratio, controls and attribution; no cropping" }
+    "id": "zell-am-see",
+    "country": "Austria",
+    "region": "Salzburg",
+    "location": "Zell am See",
+    "name": "The lake and the Alps",
+    "type": "embed",
+    "provider": "Foto-Webcam.eu",
+    "owner": "Foto-Webcam.eu; camera operator credited in source",
+    "credit": "www.foto-webcam.eu",
+    "creditUrl": "https://www.foto-webcam.eu/webcam/zellamsee/",
+    "sourceUrl": "https://www.foto-webcam.eu/webcam/zellamsee/",
+    "embedUrl": "https://www.foto-webcam.eu/webcam/zellamsee/?frame=1",
+    "art": "alpine-6.svg",
+    "health": null,
+    "rights": {
+      "basis": "Official iframe example linked directly by the publisher's embedding terms",
+      "termsUrl": "https://www.foto-webcam.eu/webcam/infos/",
+      "reviewedAt": "2026-11-22",
+      "verification": "Official iframe example checked; image freshness not verified",
+      "commercialUse": "Not reviewed for advertising; non-commercial demo",
+      "restrictions": "Preserve original image aspect ratio, controls and attribution; no cropping"
+    }
   }
 ]

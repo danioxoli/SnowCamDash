@@ -1,40 +1,115 @@
 import { createRequire } from 'node:module';
 import { mkdir } from 'node:fs/promises';
 import assert from 'node:assert/strict';
-const require=createRequire(import.meta.url);
-const { chromium }=require(process.env.PLAYWRIGHT_MODULE_PATH||'playwright');
-const browser=await chromium.launch({channel:'chrome',headless:true});
-const context=await browser.newContext({viewport:{width:1440,height:1120}});
-const page=await context.newPage();const errors=[];const external=[];
-page.on('pageerror',e=>errors.push(e.message));
-page.on('request',r=>{if(!r.url().startsWith('http://127.0.0.1:4173'))external.push(r.url());});
-// Isolate application behavior from third-party uptime; separately verify real sources.
-await page.route(/https:\/\/(www\.youtube-nocookie\.com|www\.foto-webcam\.eu)\//,route=>route.fulfill({contentType:'text/html',body:'<!doctype html><title>Provider fixture</title><p>Test player</p>'}));
-await mkdir('test-results',{recursive:true});
-try{
- await page.goto('http://127.0.0.1:4173/SnowCamDash/');
- await page.waitForSelector('.camera-card');
- assert.equal(await page.locator('.camera-card').count(),3);assert.equal(await page.locator('iframe').count(),0);assert.equal(external.length,0);
- assert.equal(await page.locator('.player-tools:visible').count(),0);
- await page.screenshot({path:'test-results/desktop.png',fullPage:true});
- await page.getByRole('button',{name:'Attiva webcam',exact:true}).first().click();await page.waitForSelector('iframe');
- assert.equal(await page.locator('.status.online').count(),0);
- assert.ok(external.length>0);const requests=external.length;
- await page.getByRole('button',{name:'6 cam',exact:false}).click();assert.equal(await page.locator('.camera-card').count(),6);
- assert.equal(await page.locator('iframe').count(),1);await page.waitForTimeout(100);assert.equal(external.length,requests,'layout must not reload existing players');
- await page.getByRole('button',{name:'Interrompi i player',exact:true}).click();assert.equal(await page.locator('iframe').count(),0);
- await page.getByRole('button',{name:/Cambia webcam 1/}).click();
- await page.getByRole('button',{name:'Italia',exact:true}).click();
- await page.getByRole('searchbox').fill('plorr');assert.equal(await page.locator('.camera-option').count(),1);
- await page.locator('.camera-option').click();assert.equal(await page.locator('#camera-title-0').innerText(),'Renon');
- await page.reload();await page.waitForSelector('.camera-card');assert.equal(await page.locator('.camera-card').count(),6);assert.equal(await page.locator('#camera-title-0').innerText(),'Renon');assert.equal(await page.locator('iframe').count(),0);
- await page.getByRole('button',{name:/Cambia webcam 1/}).click();await page.getByRole('searchbox').fill('xyz-no-place');assert.equal(await page.locator('.camera-option').count(),0);assert.ok(await page.locator('.empty-results').isVisible());await page.keyboard.press('Escape');assert.equal(await page.locator('#picker').evaluate(el=>el.open),false);
- await page.getByRole('button',{name:'3 cam',exact:false}).click();
- await page.setViewportSize({width:390,height:844});await page.screenshot({path:'test-results/mobile.png',fullPage:true});
- for(const width of [320,390,768,1024,1440]){await page.setViewportSize({width,height:900});assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),`Overflow at ${width}px`);}
- await page.getByRole('button',{name:'Privacy e player',exact:true}).click();await page.getByRole('button',{name:'Cancella preferenze e ripristina'}).click();assert.equal(await page.evaluate(()=>localStorage.getItem('snowcamdash:v1')),null);
- await page.goto('http://127.0.0.1:4173/SnowCamDash/#layout=6&cams=renon,saalbach,la-plagne,weisssee,sassolungo,zell-am-see');await page.waitForFunction(()=>document.querySelectorAll('.camera-card').length===6);assert.equal(await page.locator('#camera-title-0').innerText(),'Renon');
- assert.deepEqual(errors,[]);
- const blocked=await browser.newContext();await blocked.addInitScript(()=>{Object.defineProperty(window,'localStorage',{get(){throw new Error('blocked');}});});const other=await blocked.newPage();await other.goto('http://127.0.0.1:4173/');await other.waitForSelector('.camera-card');assert.ok((await other.locator('.dashboard-note').innerText()).includes('non disponibile'));await blocked.close();
- console.log('PASS: privacy gate, 3/6 layout, no player reload, stop, search, filters, persistence, shared URLs, reset, blocked storage, keyboard dismissal, responsive widths, zero JS errors.');
-}finally{await browser.close();}
+const require = createRequire(import.meta.url);
+const { chromium } = require(process.env.PLAYWRIGHT_MODULE_PATH || 'playwright');
+const browser = await chromium.launch({ channel: 'chrome', headless: true });
+const context = await browser.newContext({ viewport: { width: 1440, height: 1120 } });
+const page = await context.newPage();
+const errors = [], external = [];
+page.on('pageerror', error => errors.push(error.message));
+page.on('request', request => {
+  if (!request.url().startsWith('http://127.0.0.1:4173')) external.push(request.url());
+});
+// Keep application checks independent of provider uptime.
+await page.route(/https:\/\/(www\.youtube-nocookie\.com|www\.foto-webcam\.eu)\//, route => route.fulfill({
+  contentType: 'text/html', body: '<!doctype html><title>Provider fixture</title><p>Test player</p>',
+}));
+await mkdir('test-results', { recursive: true });
+try {
+  await page.goto('http://127.0.0.1:4173/SnowCamDash/');
+  await page.waitForSelector('.empty-card');
+  assert.equal(await page.locator('html').getAttribute('lang'), 'en');
+  assert.equal(await page.locator('.empty-card').count(), 3);
+  assert.equal(await page.locator('#camera-grid img, #camera-grid iframe, #camera-grid .status').count(), 0);
+  assert.equal(external.length, 0);
+  await page.screenshot({ path: 'test-results/desktop.png', fullPage: true });
+  await page.setViewportSize({ width: 390, height: 844 });
+  await page.screenshot({ path: 'test-results/mobile-empty.png', fullPage: true });
+  await page.setViewportSize({ width: 1440, height: 1120 });
+
+  await page.getByRole('button', { name: 'Select a webcam for panel 1', exact: true }).click();
+  await page.getByRole('button', { name: 'Italy', exact: true }).click();
+  await page.getByRole('searchbox').fill('plorr');
+  assert.equal(await page.locator('.camera-option').count(), 1);
+  await page.locator('.camera-option').click();
+  assert.equal(await page.locator('#camera-title-0').innerText(), 'Ritten / Renon');
+  assert.equal(await page.locator('.empty-card').count(), 2);
+  assert.equal(await page.locator('#camera-grid img').count(), 1);
+  assert.equal(await page.locator('iframe').count(), 0);
+  assert.equal(external.length, 0, 'Selecting a camera must not contact its provider');
+  await page.getByRole('button', { name: 'Enable webcam', exact: true }).click();
+  await page.waitForSelector('iframe');
+  assert.equal(await page.locator('.status.online').count(), 0);
+  assert.ok(external.length > 0);
+  const requests = external.length;
+  await page.getByRole('button', { name: '6 cams' }).click();
+  assert.equal(await page.locator('.camera-card').count(), 6);
+  assert.equal(await page.locator('.empty-card').count(), 5);
+  assert.equal(await page.locator('iframe').count(), 1);
+  await page.waitForTimeout(100);
+  assert.equal(external.length, requests, 'Layout changes must not reload existing players');
+
+  await page.getByRole('button', { name: 'Select a webcam for panel 6', exact: true }).click();
+  await page.getByRole('searchbox').fill('Saalbach');
+  await page.locator('.camera-option').click();
+  await page.locator('[data-slot="5"] [data-action="activate"]').click();
+  assert.equal(await page.locator('iframe').count(), 2);
+  await page.getByRole('button', { name: '3 cams' }).click();
+  assert.equal(await page.locator('iframe').count(), 1, 'Hidden players must be removed');
+  await page.getByRole('button', { name: '6 cams' }).click();
+  assert.equal(await page.locator('#camera-title-5').innerText(), 'Saalbach');
+  assert.equal(await page.locator('iframe').count(), 1);
+  await page.getByRole('button', { name: 'Stop all players', exact: true }).click();
+  assert.equal(await page.locator('iframe').count(), 0);
+  await page.reload();
+  await page.waitForSelector('.camera-card');
+  assert.equal(await page.locator('.empty-card').count(), 4);
+  assert.equal(await page.locator('#camera-title-0').innerText(), 'Ritten / Renon');
+  assert.equal(await page.locator('#camera-title-5').innerText(), 'Saalbach');
+  assert.equal(await page.locator('iframe').count(), 0);
+
+  await page.getByRole('button', { name: /Change webcam 1/ }).click();
+  await page.getByRole('searchbox').fill('xyz-no-place');
+  assert.equal(await page.locator('.camera-option').count(), 0);
+  assert.ok(await page.locator('.empty-results').isVisible());
+  await page.keyboard.press('Escape');
+  assert.equal(await page.locator('#picker').evaluate(element => element.open), false);
+  await page.getByRole('button', { name: '3 cams' }).click();
+  await page.setViewportSize({ width: 390, height: 844 });
+  await page.screenshot({ path: 'test-results/mobile.png', fullPage: true });
+  for (const width of [320, 390, 768, 1024, 1440]) {
+    await page.setViewportSize({ width, height: 900 });
+    assert.ok(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), `Overflow at ${width}px`);
+  }
+  await page.getByRole('button', { name: 'Privacy & players', exact: true }).click();
+  await page.getByRole('button', { name: 'Clear preferences and reset' }).click();
+  assert.equal(await page.evaluate(() => localStorage.getItem('snowcamdash:v1')), null);
+  assert.equal(await page.locator('.empty-card').count(), 3);
+  assert.equal(await page.locator('#camera-grid img, #camera-grid iframe').count(), 0);
+
+  await page.goto('http://127.0.0.1:4173/SnowCamDash/#layout=6&cams=,renon,,,saalbach,');
+  await page.waitForFunction(() => document.querySelectorAll('.camera-card').length === 6);
+  assert.equal(await page.locator('.empty-card').count(), 4);
+  assert.equal(await page.locator('#camera-title-1').innerText(), 'Ritten / Renon');
+  assert.equal(await page.locator('#camera-title-4').innerText(), 'Saalbach');
+  // Force the clipboard fallback so its link can be checked deterministically.
+  await page.evaluate(() => Object.defineProperty(navigator, 'clipboard', { value: { writeText: async () => { throw new Error('Unavailable'); } }, configurable: true }));
+  await page.getByRole('button', { name: 'Share this view', exact: true }).click();
+  const shared = new URL(await page.getByRole('textbox', { name: 'Shareable link' }).inputValue());
+  assert.equal(new URLSearchParams(shared.hash.slice(1)).get('cams'), ',renon,,,saalbach,');
+  await page.keyboard.press('Escape');
+  assert.deepEqual(errors, []);
+
+  const blocked = await browser.newContext();
+  await blocked.addInitScript(() => Object.defineProperty(window, 'localStorage', { get() { throw new Error('Blocked'); } }));
+  const other = await blocked.newPage();
+  await other.goto('http://127.0.0.1:4173/');
+  await other.waitForSelector('.empty-card');
+  assert.equal(await other.locator('.empty-card').count(), 3);
+  assert.ok((await other.locator('.dashboard-note').innerText()).includes('unavailable'));
+  await blocked.close();
+  console.log('PASS: English UI, empty first visit, selection before imagery, privacy gate, 3/6 layout, hidden player cleanup, search, saved choices, partial shared views, reset, clipboard fallback, blocked storage, keyboard controls, responsive widths and zero JS errors.');
+} finally {
+  await browser.close();
+}

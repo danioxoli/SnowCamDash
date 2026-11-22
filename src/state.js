@@ -1,11 +1,10 @@
 export const STORAGE_KEY = 'snowcamdash:v1';
 
 export function normalizeState(value, cameras) {
-  const defaults = cameras.slice(0, 6).map(cam => cam.id);
   const valid = new Set(cameras.map(cam => cam.id));
   return {
     layout: value?.layout === 6 ? 6 : 3,
-    cameras: defaults.map((fallback, index) => valid.has(value?.cameras?.[index]) ? value.cameras[index] : fallback),
+    cameras: Array.from({ length: 6 }, (_, index) => valid.has(value?.cameras?.[index]) ? value.cameras[index] : null),
   };
 }
 
@@ -19,9 +18,9 @@ export function shareHash(state) {
   return new URLSearchParams({ layout: String(state.layout), cams: state.cameras.join(',') }).toString();
 }
 
-export function filterCameras(cameras, query, country = 'Tutti') {
+export function filterCameras(cameras, query, country = 'All') {
   const normalize = text => text.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
-  return cameras.filter(cam => (country === 'Tutti' || cam.country === country) && normalize(`${cam.name} ${cam.location} ${cam.country} ${cam.region}`).includes(normalize(query.trim())));
+  return cameras.filter(cam => (country === 'All' || cam.country === country) && normalize(`${cam.name} ${cam.location} ${cam.country} ${cam.region}`).includes(normalize(query.trim())));
 }
 
 // An iframe load event is never proof that the camera is live.

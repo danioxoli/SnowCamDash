@@ -1,100 +1,104 @@
 # SnowCamDash
 
-Una dashboard minimale per guardare le montagne: layout a **3 o 6 webcam**, catalogo filtrabile, preferenze locali e link condivisibili. Prima release demo, in italiano, senza backend, account, analytics o dipendenze applicative.
+**Less scrolling. More mountain time.**
 
-## Avvio
+Compare your favourite mountain webcams on one page and choose where to ski. An English-language static demo with three or six panels, a searchable catalog, local preferences and shareable views. No backend, account, analytics or runtime dependencies.
 
-Richiede Node.js 22 o successivo. Non serve `npm install` per avvio, test unitari o build.
+## Getting started
+
+Requires Node.js 22 or later. No dependency installation is needed for development, unit tests or builds.
 
 ```sh
 npm run dev
 # http://127.0.0.1:4173/SnowCamDash/
 npm test
 npm run build
-# output: dist/
+# Output: dist/
 ```
 
-Aprire il sito tramite HTTP: il catalogo usa `fetch`, quindi il doppio clic su `index.html` (`file://`) non è supportato.
+Serve over HTTP: opening index.html directly with file:// is not supported because the catalog loads with fetch.
 
-## Funzionalità
+## Features
 
-- Tre colonne desktop; due su tablet; una su telefono. Sei webcam aggiungono una seconda riga desktop.
-- Ricerca per località, nome, regione o paese; filtro paese e scelta indipendente per ogni riquadro.
-- Layout e sei selezioni in `localStorage`, con recupero da dati corrotti o ID rimossi. Le webcam nascoste vengono ricordate.
-- Condivisione tramite URL: il frammento contiene layout e selezioni, mai credenziali.
-- I player esterni si caricano **solo al clic**. L’autorizzazione al caricamento non viene persistita. Nessuna richiesta a terzi all’apertura della dashboard.
-- Interruzione singola/totale, ricarica e schermo intero. Passare a tre riquadri rimuove i player nascosti senza ricaricare quelli rimasti.
-- Navigazione da tastiera, dialog nativi, gestione Escape e focus, reduced motion, CSP restrittiva.
-- Anteprime SVG originali, esplicitamente indicate come illustrazioni, senza immagini copiate dalle webcam.
+- **Empty on first visit:** each panel says “Select a webcam”, with no image, player, camera status or source credit until a camera is chosen.
+- Selecting a camera reveals its details and a local illustrated preview. Its external player loads only after clicking **Enable webcam**.
+- Three desktop columns, two on tablet and one on phones. Six panels add space for three more independent choices.
+- Search by place, camera, region or country, with country filters.
+- Layout and selections are saved locally. Returning visitors keep their choices, including hidden panels. Missing or removed IDs become empty panels.
+- Shared URLs preserve selected and empty panels in their original positions.
+- Stop individual players or all players, reload and expand. Reducing the layout stops hidden players without reloading visible ones.
+- Keyboard navigation, native dialogs, Escape and focus handling, reduced-motion support and a restrictive CSP.
+- “Clear preferences and reset” clears local preferences and empties every panel.
+- Original SVG previews, clearly labelled as illustrations. No copied webcam images or external thumbnails.
 
-## Catalogo e significato degli stati
+## Catalog and camera status
 
-`data/cameras.json` contiene sei fonti pilota: Sassolungo, Saalbach, La Plagne, Renon, Weißsee e Zell am See. Ogni voce registra fonte, proprietario/canale, credito, condizioni, data e tipo della verifica.
+The catalog in data/cameras.json contains six pilot sources: Sassolungo, Saalbach, La Plagne, Ritten / Renon, Weißsee and Zell am See. Each entry records its source, owner or channel, credit, terms, review date and verification method. Place and provider names retain their original spelling.
 
-Tre sorgenti usano il player ufficiale YouTube in modalità privacy avanzata; tre il player ufficiale Foto-Webcam.eu (immagini periodiche e archivio, non video continuo). I diritti restano ai titolari. Il player originale non viene ricoperto, ritagliato o sostituito da un flusso estratto.
+Three sources use official YouTube players in privacy-enhanced mode; three use official Foto-Webcam.eu players with periodic photographs and archives. Content rights remain with their owners. Original controls and attribution are preserved.
 
-**Grigio** significa che non esiste un controllo affidabile dello stato della webcam. Un evento `iframe.load`, la disponibilità oEmbed o una risposta HTTP non dimostrano che il video sia in diretta. La funzione `cameraStatus` accetta verde/rosso solo con evidenza API recente (massimo due minuti); nessuna API è attiva in questa demo. “Player richiesto” non significa “webcam online”.
+**Grey** means current camera status cannot be independently verified. An iframe load event, oEmbed response or HTTP response does not prove a live broadcast. The cameraStatus function accepts green/red only with provider API evidence no more than two minutes old. This demo has no active status API: “Player requested” never means “camera online”.
 
-Verifiche e limiti sono documentati in [docs/SOURCES.md](docs/SOURCES.md). La demo è non commerciale. Prima di introdurre annunci serve un’ulteriore verifica di diritti, informative e requisiti dell’hosting.
+See [the source register](docs/SOURCES.md) for checks and limitations. This is a non-commercial demo. Review permissions, privacy notices and hosting requirements before advertising. External players may use their own language; SnowCamDash does not modify their content.
 
-## Pubblicazione
+## Deployment
 
 ### GitHub Pages
 
-Il workflow `.github/workflows/deploy.yml` esegue test e build, poi distribuisce **solo `dist/`** sui push a `main`. Le pull request eseguono solo test e build. In **Settings → Pages → Build and deployment**, selezionare **GitHub Actions**.
+The workflow in .github/workflows/deploy.yml tests and builds, then deploys only dist/ on pushes to main when Pages is available. Pull requests only test and build. Select **GitHub Actions** in **Settings → Pages → Build and deployment**.
 
-URL previsto: `https://danioxoli.github.io/SnowCamDash/`. Tutti i percorsi sono relativi: il sito funziona sia in una sottocartella sia alla radice di un dominio.
+Expected URL: https://danioxoli.github.io/SnowCamDash/. Relative paths work at both a repository subpath and a domain root.
 
-La repository può restare privata se il piano GitHub supporta Pages da repository private. Se non è disponibile, non è necessario rendere pubblico il codice: usare un hosting statico alternativo collegato alla repository privata. Il workflow rileva Pages non configurato e salta solo il deploy, mantenendo test, build e artifact scaricabile.
+The repository can remain private if the GitHub plan supports Pages for private repositories. Otherwise the workflow skips deployment while retaining tests, the build and a downloadable artifact.
 
-**Stato del primo rilascio:** il 22 novembre 2026 l’API GitHub ha rifiutato l’attivazione Pages (HTTP 422: piano corrente non compatibile con questa repository privata). Il codice è pronto per Netlify o Cloudflare Pages; la pubblicazione richiede il collegamento di un hosting compatibile oppure un piano GitHub adeguato. La visibilità privata non viene modificata.
+**Initial hosting check, 22 November 2026:** GitHub rejected Pages activation with HTTP 422 because the account plan did not support this private repository. Publishing requires a compatible host or GitHub plan. Repository visibility remains private.
 
-### Netlify / Cloudflare Pages / altro hosting statico
+### Netlify, Cloudflare Pages or another static host
 
-- Comando build: `npm run build`
-- Cartella pubblicata: `dist`
-- Node: 22 o successivo
-- Nessuna variabile segreta o API key
-- Netlify: configurazione già inclusa in `netlify.toml`.
-- È possibile caricare direttamente `dist/` su un hosting statico.
+- Build command: npm run build
+- Publish directory: dist
+- Node.js: 22 or later
+- No secrets or API keys required
+- Netlify configuration is included in netlify.toml.
+- Alternatively, upload the contents of dist/ directly to a static host.
 
-## Test
+## Testing
 
-`npm test` verifica normalizzazione delle preferenze, recupero da dati corrotti, round-trip degli URL condivisi, validazione degli ID, ricerca e filtri, scadenza delle evidenze e completezza del catalogo. `npm run build` valida nuovamente le sorgenti.
+Unit tests cover empty defaults, corrupted preferences, preserved selections, removed IDs, shared URLs with empty slots, search, filters, evidence expiry and catalog metadata. The build validates the catalog again.
 
-La prova browser riproducibile usa Playwright e Chrome:
+Browser tests require Playwright and Chrome:
 
 ```sh
 npm install --no-save --package-lock=false playwright
-# Terminale 1
+# Terminal 1, after npm run build
 node scripts/serve.mjs --dist
-# Terminale 2
+# Terminal 2
 node tests/browser.mjs
 ```
 
-In alternativa impostare `PLAYWRIGHT_MODULE_PATH` al pacchetto Playwright già installato. Il test verifica la dashboard con player simulati, così i risultati non dipendono dalla disponibilità dei fornitori. Le prove reali delle fonti sono separate. Screenshot locali in `test-results/`, esclusi dal repository.
+Alternatively set PLAYWRIGHT_MODULE_PATH to an existing Playwright installation. Browser tests simulate provider frames to isolate application behaviour from external uptime. They check empty panels, selection, privacy gating, layouts, persistence, sharing, reset, keyboard interaction and responsive widths. Screenshots are written to the ignored test-results/ directory.
 
-`node scripts/check-sources.mjs` verifica in sola lettura i sei endpoint remoti. HTTP 200 non è una certificazione di diretta. La verifica manuale nel browser ha mostrato immagini reali per Sassolungo e Renon; il video YouTube di Sassolungo mostrava una data precedente, mentre Renon mostrava il timestamp del giorno. Per questo tutti gli stati restano grigi e non sono etichettati come “live”.
+Run node scripts/check-sources.mjs for read-only checks of the six remote endpoints. HTTP 200 does not certify a live stream. In the initial manual browser check, Sassolungo displayed an older timestamp while Ritten / Renon displayed the date of the check. All indicators remain grey.
 
-## Struttura
+## Project structure
 
 ```text
-index.html                 pagina, metadati e dialog
-src/app.js                 interazioni e ciclo di vita dei player
-src/state.js               stato, filtri, condivisione e semaforo
-src/styles.css             layout responsive
-src/theme.css              colori
-data/cameras.json          catalogo e verifica delle fonti
-assets/                    favicon e illustrazioni SVG originali
-scripts/                   build, server locale e generatore illustrazioni
-tests/                     test unitari e prova browser
-docs/SOURCES.md             fonti, verifiche e limiti del catalogo
+index.html                 Page, metadata and dialogs
+src/app.js                 Interactions and player lifecycle
+src/state.js               Preferences, search, sharing and status
+src/styles.css             Responsive layout and empty panels
+src/theme.css              Colours
+data/cameras.json          Catalog and source reviews
+assets/                    Favicon and original SVG illustrations
+scripts/                   Build, server, source checks and art generator
+tests/                     Unit and browser tests
+docs/SOURCES.md             Source verification and limitations
 ```
 
-## Aggiungere una webcam
+## Adding a webcam
 
-Inserire una voce con ID stabile, località e regione corrette, URL HTTPS del player ufficiale, fonte, credito cliccabile e diritti documentati. Aggiornare la allowlist nella build, nei test e nella CSP se cambia il fornitore. Non aggiungere URL arbitrari forniti dai visitatori. Mantenere almeno sei voci per i valori iniziali. Eseguire test, build e una verifica nel browser prima del push.
+Add a stable ID, accurate place and region, official HTTPS embed URL, source, clickable credit and documented permissions. Update the build allowlist, tests and CSP when adding a provider. Do not accept arbitrary visitor-supplied URLs. The current build requires at least six catalog entries; it does not preselect them. Run tests, build and browser checks before pushing.
 
-## Contatti e passaggio a produzione
+## Before a wider public launch
 
-La repository è privata: il link alle issue è accessibile solo ai collaboratori. Prima di un lancio pubblico oltre la demo, aggiungere un recapito pubblico del gestore per assistenza, privacy e rimozioni. Il codice non inventa un indirizzo email. Completare inoltre l’informativa del titolare, la verifica periodica delle fonti e le verifiche necessarie prima di monetizzare.
+The private repository's issue tracker is accessible only to collaborators. Add a public operator contact for support, privacy and removal requests before a wider launch. Complete the operator privacy notice, periodic source reviews and checks required before monetisation. No contact email is invented by the code.

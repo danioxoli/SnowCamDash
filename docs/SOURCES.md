@@ -1,42 +1,44 @@
-# Registro delle fonti — 22 novembre 2026
+# Source register — 22 November 2026
 
-## Fonti attive nella demo
+## Active demo sources
 
 ### YouTube
 
-La [documentazione ufficiale dell’embed](https://support.google.com/youtube/answer/171780?hl=en) descrive il player e la modalità `youtube-nocookie.com`. Gli uploader possono disabilitare l’incorporamento. La demo conserva player, controlli e link al canale.
+The [official embedding documentation](https://support.google.com/youtube/answer/171780?hl=en) describes the player and youtube-nocookie.com privacy-enhanced mode. Uploaders can disable embedding. The demo preserves player controls and channel attribution.
 
-L’endpoint ufficiale oEmbed ha risposto **HTTP 200** per tutti e tre gli ID e ha restituito titolo, autore e iframe corrispondenti:
+The official oEmbed endpoint returned **HTTP 200**, matching titles, authors and iframe snippets for all three IDs:
 
-| Località | ID | Canale |
+| Location | Video ID | Channel |
 | --- | --- | --- |
-| Sassolungo | `7NwoSzJZofg` | Villa al Bosco |
-| Saalbach Hinterglemm | `7gikDXbCmVo` | WebCam NL |
-| La Plagne, Bergerie | `8aT69PVOFWY` | TRINUM SnapMyRide |
+| Sassolungo | 7NwoSzJZofg | Villa al Bosco |
+| Saalbach Hinterglemm | 7gikDXbCmVo | WebCam NL |
+| La Plagne, Bergerie | 8aT69PVOFWY | TRINUM SnapMyRide |
 
-Esempio verificabile: `https://www.youtube.com/oembed?url=https://www.youtube.com/watch?v=7NwoSzJZofg&format=json`.
+Example verification endpoint: https://www.youtube.com/oembed?url=https://www.youtube.com/watch?v=7NwoSzJZofg&format=json.
 
-Questa verifica conferma la pubblicazione del player; non prova la continuità del flusso, la freschezza delle immagini, l’assenza di blocchi geografici o una licenza commerciale separata sul contenuto. Nessuna estrazione video, copia di thumbnail o ripubblicazione dei flussi.
+This confirms a published player, not uninterrupted streaming, fresh images, geographic availability or a separate commercial content licence. No video extraction, thumbnail copying or re-streaming is performed.
 
 ### Foto-Webcam.eu
 
-Le [condizioni del fornitore](https://www.foto-webcam.eu/webcam/infos/) consentono l’incorporamento e indicano espressamente il player iframe. Richiedono attribuzione leggibile e cliccabile alla pagina della webcam; le immagini non devono essere ritagliate o deformate. Usiamo il player originale, libero di adattare le immagini, e aggiungiamo il credito `www.foto-webcam.eu` fuori dal frame.
+The [provider terms](https://www.foto-webcam.eu/webcam/infos/) explicitly permit the official iframe player. They require readable, clickable credit linking to the camera page and prohibit cropping or distorting images. We preserve the player and display the clickable www.foto-webcam.eu credit outside the frame.
 
-- [Renon / Berggasthof Plörr](https://www.foto-webcam.eu/webcam/ritten/): voce individuale verificata nella pagina delle condizioni.
-- [Rudolfshütte / Weißsee](https://www.foto-webcam.eu/webcam/rudolfshuette/): voce individuale verificata nella pagina delle condizioni.
-- [Zell am See](https://www.foto-webcam.eu/webcam/zellamsee/): webcam usata dallo stesso fornitore nell’esempio di iframe.
+- [Ritten / Renon, Berggasthof Plörr](https://www.foto-webcam.eu/webcam/ritten/): individual camera entry checked on the provider information page.
+- [Rudolfshütte / Weißsee](https://www.foto-webcam.eu/webcam/rudolfshuette/): individual camera entry checked on the same page.
+- [Zell am See](https://www.foto-webcam.eu/webcam/zellamsee/): camera used in the provider iframe example.
 
-Formato ufficiale: `https://www.foto-webcam.eu/webcam/ID/?frame=1`, ricavato dallo snippet nella pagina `webcam/iframe/?wc=ID` (quest’ultima è una pagina di istruzioni, non il player). Sono fotografie aggiornate periodicamente con archivio/animazione, non necessariamente un flusso video in tempo reale. Lo stato resta non verificabile.
+Official player format: https://www.foto-webcam.eu/webcam/ID/?frame=1, from the snippet on webcam/iframe/?wc=ID. The latter is an instruction page, not the player. These cameras show periodic photographs and archive/animation features, not necessarily continuous live video. Their status remains unverified.
 
-Verifica finale: tutti e sei gli endpoint rispondono HTTP 200. Nel browser sono state visualizzate immagini effettive su Sassolungo e Renon. Il video Sassolungo mostrava un timestamp precedente alla data del controllo: è un contenuto disponibile, non una diretta certificata. Renon mostrava immagini datate 22 novembre 2026. Nessuno dei due controlli alimenta un semaforo verde persistente.
+Initial final check: all six endpoints returned HTTP 200. Actual images were visible for Sassolungo and Ritten / Renon. Sassolungo showed an older timestamp: available content, not a certified live broadcast. Ritten / Renon showed images dated 22 November 2026. Neither observation feeds a persistent green status.
 
-## Fonti valutate ma non attivate
+## Sources evaluated but not activated
 
-- [World Ski Cams](https://www.worldskicams.com/en/terms): le condizioni pubblicate consentono embed anche commerciale con attribuzione. Tuttavia sito ed endpoint embed hanno restituito **HTTP 402, DEPLOYMENT_DISABLED** durante la verifica diretta. Non sono stati inseriti nel catalogo attivo. La dichiarazione dell’aggregatore non è una verifica indipendente dei diritti a monte.
-- [feratel](https://www.feratel.com/en/feratel-online-partners): programma gratuito di partnership con contatto e attivazione; nessuna richiesta inviata e nessun accordo attribuito al progetto.
+- [World Ski Cams](https://www.worldskicams.com/en/terms): published terms permit embedding, including commercial use, with attribution. However, its site and embed endpoint returned **HTTP 402, DEPLOYMENT_DISABLED** during direct checks. It is excluded from the active catalog. The aggregator statement does not independently verify upstream rights.
+- [feratel](https://www.feratel.com/en/feratel-online-partners): offers a free partnership program requiring contact and activation. No request was sent and no agreement is claimed for this project.
 
-## Privacy e limiti
+## Privacy and limitations
 
-Tutti i player richiedono un’attivazione esplicita per riquadro. Nessun frame, thumbnail remoto, font remoto, tracker o preconnect esterno prima del clic. L’attivazione non è persistita; le sole preferenze locali sono layout e ID delle camere. Il caricamento di un fornitore comunica comunque IP e dati tecnici, anche con YouTube in modalità privacy avanzata. Rimuovere un iframe interrompe nuove attività della pagina incorporata, non annulla i dati già trasmessi né elimina cookie esterni.
+Fresh visits start with empty panels. Selecting a camera reveals only local artwork and details. Every external player needs a separate explicit activation. No external frame, thumbnail, font, tracker or preconnect loads before that activation. Activation is not saved; only layout and camera choices are stored locally.
 
-Il progetto non certifica i diritti a monte e non garantisce disponibilità o aggiornamento. Prima di monetizzare: riesaminare le condizioni vigenti, le singole fonti, l’hosting e gli obblighi relativi a pubblicità e consenso. La demo non include annunci o analytics.
+Loading a provider still transmits IP and technical browser data, including with YouTube privacy-enhanced mode. Removing an iframe stops activity from the embedded page but cannot undo transmitted data or delete external cookies. Provider content may use its own language; the English SnowCamDash interface does not alter external players.
+
+The project does not certify upstream rights or guarantee availability or freshness. Before monetising, review current terms, individual sources, hosting rules and advertising/consent requirements. This demo adds no advertising or analytics.
