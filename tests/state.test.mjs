@@ -1,3 +1,4 @@
+import { safeEmbedUrl } from '../src/providers.js';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFile } from 'node:fs/promises';
@@ -35,5 +36,5 @@ test('only recent provider API evidence produces green or red',()=>{
 });
 test('every camera has attribution, rights review, source and a restricted embed host',()=>{
   assert.ok(cameras.length>=6);assert.equal(new Set(cameras.map(c=>c.id)).size,cameras.length);
-  for(const cam of cameras){assert.ok(cam.credit&&cam.owner&&cam.rights.reviewedAt&&cam.rights.basis&&cam.rights.restrictions);assert.equal(new URL(cam.sourceUrl).protocol,'https:');if(cam.embedUrl)assert.ok(['www.youtube-nocookie.com','www.foto-webcam.eu'].includes(new URL(cam.embedUrl).hostname));assert.equal(cam.health,null);}
+  for(const cam of cameras){assert.ok(cam.credit&&cam.owner&&cam.rights.reviewedAt&&cam.rights.basis&&cam.rights.restrictions);assert.equal(new URL(cam.sourceUrl).protocol,'https:');if(cam.embedUrl)assert.ok(safeEmbedUrl(cam.embedUrl));assert.equal(cam.health,null);}
 });

@@ -1,16 +1,19 @@
-export function canEmbed(camera) {
-  if (camera.type !== 'embed' || camera.rights?.embedAllowed !== true || camera.rights?.activation !== 'available') return false;
-  try {
-    const url = new URL(camera.embedUrl);
-    return url.protocol === 'https:' && !url.username && !url.password && !url.port && (
-      (url.hostname === 'www.youtube-nocookie.com' && /^\/embed\/[A-Za-z0-9_-]{11}$/.test(url.pathname)) ||
-      (url.hostname === 'www.foto-webcam.eu' && /^\/webcam\/[a-z0-9-]+\/$/.test(url.pathname) && url.search === '?frame=1')
-    );
-  } catch { return false; }
+import { embedEndpoints } from './embed-endpoints.js';
+const endpoints = new Set(embedEndpoints);
+export function safeEmbedUrl(value) {
+  try { const url=new URL(value); return url.protocol==='https:' && !url.username && !url.password && !url.port && endpoints.has(url.href); } catch {return false;}
 }
-export function accessLabel(camera) {
-  if (canEmbed(camera)) return 'In-page view';
-  if (camera.rights.activation === 'provider-setup-required') return 'Source link · provider setup required';
-  if (camera.sourceKind === 'discovery-directory') return 'Discovery directory · source link';
-  return 'Source link · embed not verified';
+// Technical demo capability is independent of reuse permission.
+export function availableViews(camera) {
+  if(camera.views)return camera.views.filter(v=>v.technical?.status==='available'&&safeEmbedUrl(v.url));
+  return camera.type==='embed'&&safeEmbedUrl(camera.embedUrl)?[{url:camera.embedUrl,label:camera.name,kind:'webcam',provider:camera.provider}]:[];
 }
+export function canEmbed(camera){return availableViews(camera).length>0;}
+export function accessLabel(camera){
+ const views=availableViews(camera);
+ if(views.some(v=>v.kind!=='source-page'))return `In-page view · ${views.filter(v=>v.kind!=='source-page').length} camera views`;
+ if(views.length)return 'In-page source website';
+ return camera.embedding?.reason || 'Source link · iframe unavailable';
+}
+
+export function cameraProviders(camera){return [...new Set([camera.provider,...availableViews(camera).map(v=>v.provider)].filter(Boolean))];}

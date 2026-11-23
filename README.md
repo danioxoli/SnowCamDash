@@ -33,9 +33,11 @@ Serve over HTTP: opening index.html directly with file:// is not supported becau
 
 ## Catalog and camera status
 
-The catalog in data/cameras.json contains 181 selectable sources: 175 resort/discovery links imported from the supplied census and six individual in-page views: Sassolungo, Saalbach, La Plagne, Ritten / Renon, Weißsee and Zell am See. Each entry records its source, owner or channel, credit, terms, review date and verification method. Place and provider names retain their original spelling.
+The catalog contains 181 selectable resort and webcam sources. The technical demo enables 160 in-page entries: 110 imported entries offer camera views or photographs, 44 show the source website inside the panel, and six retain the initial embeds. The remaining 21 entries have no usable endpoint from this check and retain external links with a reason.
 
-Three sources use official YouTube providers in privacy-enhanced mode; three use official Foto-Webcam.eu providers with periodic photographs and archives. Content rights remain with their owners. Original controls and attribution are preserved.
+Use **Camera view** inside a panel to switch between individual viewpoints. Sources include feratel, Panomax, Skaping, Webcam HD, Roundshot and YouTube. Explicit activation is still required. Public photographs load directly from their source, retain their aspect ratio, and are not downloaded or rehosted by the application.
+
+The user explicitly requested demo loading regardless of reuse classification. `rights` retains the workbook classification and permission caveats; `embedding` and each view's `technical` record describe availability independently. A green Valtline candidate does not confer green rights on an alternative provider. `providerOpenness` records that distinction. See [the technical demo report](docs/DEMO_EMBEDS.md).
 
 **Grey** means current camera status cannot be independently verified. An iframe load event, oEmbed response or HTTP response does not prove a live broadcast. The cameraStatus function accepts green/red only with provider API evidence no more than two minutes old. This demo has no active status API: “Provider requested” never means “camera online”.
 

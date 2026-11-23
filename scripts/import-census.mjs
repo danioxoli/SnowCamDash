@@ -27,7 +27,16 @@ for(const [i,r] of workbook['01_Italia_Alpi_Appennino'].slice(1).entries())add('
 for(const [i,r] of workbook['02_Pagine_webcam_verificate'].slice(1).entries())add('02_Pagine_webcam_verificate',i+2,['Italy',r[1],r[2],r[3],r[6],r[8],r[3],r[7]]);
 for(const [i,r] of workbook['03_Francia_Alpi'].slice(1).entries())add('03_Francia_Alpi',i+2,['France',r[1],r[2],r[4],r[6],null,r[7],null,r[3]]);
 const registry=[...entries.values()];
-const old=JSON.parse(await readFile('data/cameras.json','utf8')).filter(c=>!c.id.startsWith('census-'));
+const current=JSON.parse(await readFile('data/cameras.json','utf8'));
+// Preserve independently discovered technical endpoints across workbook reimports.
+for(const entry of registry){
+ const previous=current.find(c=>c.id===entry.id);
+ if(!previous?.embedding)continue;
+ for(const key of ['views','embedding','type','embedUrl','provider','name','credit','creditUrl'])entry[key]=previous[key];
+ for(const key of ['demoOverride','productionAllowed','providerOpenness','providerTermsStatus'])entry.rights[key]=previous.rights[key];
+ entry.rights.activation='demo-technical-check';
+}
+const old=current.filter(c=>!c.id.startsWith('census-'));
 for(const cam of old)Object.assign(cam.rights,{openness:cam.provider==='Foto-Webcam.eu'?'green':'yellow',embedAllowed:true,activation:'available',repostAllowed:false});
 await writeFile('data/source-registry.json',JSON.stringify({version:1,importedAt:'2026-11-22',sourceWorkbook:file,entries:registry},null,2)+'\n');
 await writeFile('data/cameras.json',JSON.stringify([...old,...registry.filter(c=>['green','yellow'].includes(c.rights.openness))],null,2)+'\n');

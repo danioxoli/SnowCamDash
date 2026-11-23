@@ -1,5 +1,7 @@
 # Resort census import — 22 November 2026
 
+This records the initial import. The later explicitly requested technical demo overrides link-only activation: see [DEMO_EMBEDS.md](DEMO_EMBEDS.md). Reuse classifications are retained.
+
 The supplied workbook inventories resort pages, not individual camera feeds. Imported all 399 data rows from its three location sheets into 299 distinct locality records. Exact country/locality matches join the Italian inventory and verified-pages sheets; separate resorts sharing a regional directory remain separate. Every record retains workbook filename, sheet and row references.
 
 | Workbook classification | Unique localities | Public integration |
@@ -18,7 +20,7 @@ The six existing embeds retain their prior checks and limitations in [SOURCES.md
 
 ## Updating the catalog
 
-Read the workbook without modifying it, exporting each sheet to a JSON array of rows (including headers), then run `node scripts/import-census.mjs path/to/extracted.json`. The importer preserves non-census cameras and stable IDs, reconciles duplicate rows, and generates both catalogs. Reimporting resets census candidates to source links deliberately; reviewed individual feeds should be added separately with unique IDs and source provenance.
+Read the workbook without modifying it, exporting each sheet to a JSON array of rows (including headers), then run `node scripts/import-census.mjs path/to/extracted.json`. The importer preserves non-census cameras and stable IDs, reconciles duplicate rows, and generates both catalogs. Reimporting preserves independently discovered demo endpoints for existing IDs; new records begin as source links.
 
 Before activating another provider, record the exact permission evidence, credit requirements and issued embed URL. Add its precise URL pattern to `src/providers.js`, build validation and the page CSP, then cover it with tests. Do not put private credentials in static JSON. Provider-issued public embed tokens require review before publication.
 

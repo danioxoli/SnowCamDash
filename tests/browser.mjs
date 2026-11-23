@@ -12,7 +12,7 @@ page.on('request', request => {
   if (!request.url().startsWith('http://127.0.0.1:4173')) external.push(request.url());
 });
 // Keep application checks independent of provider uptime.
-await page.route(/https:\/\/(www\.youtube-nocookie\.com|www\.foto-webcam\.eu)\//, route => route.fulfill({
+await page.route(/^https:\/\//, route => route.fulfill({
   contentType: 'text/html', body: '<!doctype html><title>Provider fixture</title><p>Test provider</p>',
 }));
 await mkdir('test-results', { recursive: true });
@@ -102,22 +102,39 @@ try {
   assert.deepEqual(errors, []);
 
   await page.getByRole('button', { name: 'Select a webcam for panel 1', exact: true }).click();
-  await page.locator('#provider-filter').selectOption('Valtline');
-  assert.equal(await page.locator('.camera-option').count(), 15);
+  await page.locator('#provider-filter').selectOption('feratel');
+  assert.ok(await page.locator('.camera-option').count()>6);
+  await page.locator('#provider-filter').selectOption('All');
   await page.getByRole('searchbox').fill('Livigno');
   await page.locator('.camera-option').click();
-  assert.equal(await page.locator('[data-slot="0"] iframe, [data-slot="0"] img').count(), 0);
-  assert.equal(await page.locator('[data-slot="0"] [data-action="activate"]').count(), 0);
-  assert.equal(await page.locator('[data-slot="0"] .source-preview a').getAttribute('href'), 'https://www.livigno.eu/webcam');
+  assert.equal(await page.locator('[data-slot="0"] iframe').count(),0);
+  await page.locator('[data-slot="0"] [data-action="activate"]').click();
+  const before=await page.locator('[data-slot="0"] iframe').getAttribute('src');
+  assert.ok(before.startsWith('https://'));
+  await page.locator('[data-slot="0"] .view-select').selectOption('1');
+  assert.notEqual(await page.locator('[data-slot="0"] iframe').getAttribute('src'),before);
+  assert.equal(await page.locator('[data-slot="0"] iframe').getAttribute('sandbox'),'allow-scripts allow-same-origin allow-forms allow-popups allow-presentation');
   await page.getByRole('button', { name: /Change webcam 1/ }).click();
   await page.locator('#access-filter').selectOption('embed');
-  assert.equal(await page.locator('.camera-option').count(), 6);
+  assert.ok(await page.locator('.camera-option').count()>100);
   await page.keyboard.press('Escape');
   await page.screenshot({path:'test-results/catalog-desktop.png',fullPage:true});
   await page.setViewportSize({width:390,height:844});
   await page.screenshot({path:'test-results/catalog-mobile.png',fullPage:true});
   assert.ok(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth));
   assert.deepEqual(errors, []);
+
+  // The same resort in two panels must keep independent viewpoint choices.
+  const currentSource = await page.locator('[data-slot="0"]').getAttribute('data-camera');
+  await page.goto(`http://127.0.0.1:4173/SnowCamDash/#layout=3&cams=${currentSource},${currentSource},`);
+  await page.waitForSelector('[data-slot="1"] .view-select');
+  const secondChoice=await page.locator('[data-slot="1"] .view-select').inputValue();
+  await page.locator('[data-slot="0"] .view-select').selectOption('2');
+  assert.equal(await page.locator('[data-slot="1"] .view-select').inputValue(),secondChoice);
+  await page.locator('[data-slot="1"] [data-action="activate"]').click();
+  const untouched=await page.locator('[data-slot="1"] iframe').getAttribute('src');
+  await page.locator('[data-slot="0"] .view-select').selectOption('1');
+  assert.equal(await page.locator('[data-slot="1"] iframe').getAttribute('src'),untouched);
 
   const blocked = await browser.newContext();
   await blocked.addInitScript(() => Object.defineProperty(window, 'localStorage', { get() { throw new Error('Blocked'); } }));

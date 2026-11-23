@@ -12,12 +12,15 @@ test('all workbook rows reconcile and green/yellow sources are selectable',()=>{
  for(const e of entries) assert.equal(cameras.some(c=>c.id===e.id),e.rights.openness!=='pending');
  assert.equal(cameras.length,181);
 });
-test('candidate colours never bypass embed authorization',()=>{
- for(const cam of cameras.filter(c=>c.id.startsWith('census-'))){
-  assert.equal(canEmbed(cam),false);assert.equal(cam.embedUrl,null);
-  assert.ok(accessLabel(cam).toLowerCase().includes('source link'));
- }
+test('demo embedding depends on technical capability, not reuse colour',()=>{
+ const livigno=cameras.find(c=>c.location==='Livigno');
+ assert.equal(canEmbed(livigno),true);assert.ok(livigno.views.length>2);
+ for(const openness of ['green','yellow','red'])assert.equal(canEmbed({...livigno,rights:{openness,embedAllowed:false}}),true);
+ assert.equal(canEmbed({...livigno,views:livigno.views.map(v=>({...v,technical:{status:'blocked'}}))}),false);
  const allowed=cameras.find(c=>c.id==='renon');assert.equal(canEmbed(allowed),true);
- for(const embedUrl of ['https://www.foto-webcam.eu.evil.test/webcam/ritten/?frame=1','javascript:alert(1)','https://evil.test/','https://user@www.foto-webcam.eu/webcam/ritten/?frame=1']) assert.equal(canEmbed({...allowed,embedUrl}),false);
- assert.equal(canEmbed({...allowed,rights:{...allowed.rights,embedAllowed:false}}),false);
+ for(const embedUrl of ['https://www.foto-webcam.eu.evil.test/webcam/ritten/?frame=1','javascript:alert(1)','https://evil.test/','https://user@www.foto-webcam.eu/webcam/ritten/?frame=1'])assert.equal(canEmbed({...allowed,embedUrl}),false);
+ for(const cam of cameras){
+  if(cam.views)for(const view of cam.views.filter(v=>v.technical.status==='available'))assert.equal(view.technical.httpStatus,200);
+  if(cam.embedding?.status==='unavailable')assert.equal(canEmbed(cam),false);
+ }
 });
