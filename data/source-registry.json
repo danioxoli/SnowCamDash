@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "importedAt": "2026-11-22",
+  "importedAt": "2026-11-23",
   "sourceWorkbook": "SnowCamDash_Alpi_Appennino_resort_webcam_census_v1_2026-11-22.xlsx",
   "entries": [
     {
@@ -20290,5 +20290,9 @@
         }
       ]
     }
+  ],
+  "sourceWorkbooks": [
+    "SnowCamDash_Alpi_Appennino_resort_webcam_census_v1_2026-11-22.xlsx",
+    "SnowCamDash_webcam_census_global_v2_2026-11-23.xlsx"
   ]
 }

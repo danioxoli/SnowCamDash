@@ -33,7 +33,7 @@ Serve over HTTP: opening index.html directly with file:// is not supported becau
 
 ## Catalog and camera status
 
-The catalog contains 181 selectable resort and webcam sources. The technical demo enables 160 in-page entries: 110 imported entries offer camera views or photographs, 44 show the source website inside the panel, and six retain the initial embeds. The remaining 21 entries have no usable endpoint from this check and retain external links with a reason.
+The catalog contains 218 selectable resort and webcam sources. The technical demo enables 191 in-page entries: 129 imported entries offer camera views or photographs, 56 show the source website inside the panel, and six retain the initial embeds. The remaining 27 entries have no usable endpoint from this check and retain external links with a reason.
 
 Use **Camera view** inside a panel to switch between individual viewpoints. Sources include feratel, Panomax, Skaping, Webcam HD, Roundshot and YouTube. Explicit activation is still required. Public photographs load directly from their source, retain their aspect ratio, and are not downloaded or rehosted by the application.
 
