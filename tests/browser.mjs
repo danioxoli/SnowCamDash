@@ -52,7 +52,7 @@ try {
 
   await page.getByRole('button', { name: 'Select a webcam for panel 6', exact: true }).click();
   await page.getByRole('searchbox').fill('Saalbach');
-  await page.locator('.camera-option').click();
+  await page.locator('[data-camera="saalbach"]').click();
   await page.locator('[data-slot="5"] [data-action="activate"]').click();
   assert.equal(await page.locator('iframe').count(), 2);
   await page.getByRole('button', { name: '3 cams' }).click();

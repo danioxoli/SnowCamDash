@@ -12,7 +12,7 @@ function technical(url,kind){
  if(kind!=='image'&&ancestors&&!ancestors.split(/\s+/).some(a=>a==='*'||a==='https:'||a==='http:'))reason='Provider restricts frame ancestors';
  else if(kind!=='image'&&!ancestors&&/deny|sameorigin/i.test(c.xFrameOptions||''))reason='Provider blocks external frames (X-Frame-Options)';
  if(!url.startsWith('https://')||!c.finalUrl?.startsWith('https://'))reason='HTTPS endpoint unavailable';
- return {status:reason?'blocked':'available',reason,httpStatus:c.status,xFrameOptions:c.xFrameOptions,frameAncestors:ancestors||null,finalUrl:c.finalUrl,checkedAt:date,method:'HTTP response and frame headers; live imagery not certified'};
+ return {status:reason?'blocked':'available',reason,httpStatus:c.status,xFrameOptions:c.xFrameOptions,frameAncestors:ancestors||null,finalUrl:c.finalUrl,checkedAt:c.checkedAt||date,method:'HTTP response and frame headers; live imagery not certified'};
 }
 function provider(url){const host=new URL(url).hostname;return /feratel/.test(host)?'feratel':/panomax/.test(host)?'Panomax':/skaping/.test(host)?'Skaping':/roundshot/.test(host)?'Roundshot':/youtube/.test(host)?'YouTube':/skyline/.test(host)?'SkylineWebcams':/webcam-hd/.test(host)?'Webcam HD':host.replace(/^www\./,'');}
 for(const cam of cameras){

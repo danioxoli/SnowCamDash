@@ -7646,6 +7646,1040 @@
         "kind": "source-page",
         "discoveredOn": "https://www.serre-chevalier.com/it/comprensorio-sciistico/webcam-live-serre-chevalier-e-briancon"
       }
+    ],
+    "global-austria-nassfeld-hermagor": [
+      {
+        "url": "https://webtv.feratel.com/webtv/?design=v5&cam=5030&c27=1",
+        "label": "webtv",
+        "kind": "webcam",
+        "discoveredOn": "https://www.nassfeld.at/en/Service/Live-aus-der-Region/Webcam"
+      },
+      {
+        "url": "https://www.nassfeld.at/en/Service/Live-aus-der-Region/Webcam",
+        "label": "Resort webcam page",
+        "kind": "source-page",
+        "discoveredOn": "https://www.nassfeld.at/en/Service/Live-aus-der-Region/Webcam"
+      }
+    ],
+    "global-austria-saalbach-hinterglemm": [
+      {
+        "url": "https://saalbach.panomax.com/zwoelferkogel",
+        "label": "zwoelferkogel",
+        "kind": "webcam",
+        "discoveredOn": "https://www.saalbach.com/en/live-info/livecams"
+      },
+      {
+        "url": "https://saalbach.panomax.com/wildenkarkogel",
+        "label": "wildenkarkogel",
+        "kind": "webcam",
+        "discoveredOn": "https://www.saalbach.com/en/live-info/livecams"
+      },
+      {
+        "url": "https://saalbach.panomax.com/kohlmais#",
+        "label": "kohlmais",
+        "kind": "webcam",
+        "discoveredOn": "https://www.saalbach.com/en/live-info/livecams"
+      },
+      {
+        "url": "https://saalbach.panomax.com/grosserasitz",
+        "label": "grosserasitz",
+        "kind": "webcam",
+        "discoveredOn": "https://www.saalbach.com/en/live-info/livecams"
+      },
+      {
+        "url": "https://saalbach.panomax.com/laerchfilzkogel",
+        "label": "laerchfilzkogel",
+        "kind": "webcam",
+        "discoveredOn": "https://www.saalbach.com/en/live-info/livecams"
+      },
+      {
+        "url": "https://fieberbrunn.panomax.com/streuboeden-talstation",
+        "label": "streuboeden talstation",
+        "kind": "webcam",
+        "discoveredOn": "https://www.saalbach.com/en/live-info/livecams"
+      },
+      {
+        "url": "https://fieberbrunn.panomax.com/reckmoos",
+        "label": "reckmoos",
+        "kind": "webcam",
+        "discoveredOn": "https://www.saalbach.com/en/live-info/livecams"
+      },
+      {
+        "url": "https://fieberbrunn.panomax.com/mittelstation",
+        "label": "mittelstation",
+        "kind": "webcam",
+        "discoveredOn": "https://www.saalbach.com/en/live-info/livecams"
+      },
+      {
+        "url": "https://webtv.feratel.com/webtv/?design=v5&pg=5EB12424-7C2D-428A-BEFF-0C9140CD772F&cam=75275",
+        "label": "webtv",
+        "kind": "webcam",
+        "discoveredOn": "https://www.saalbach.com/en/live-info/livecams"
+      },
+      {
+        "url": "https://saalbach.panomax.com/reiterkogel",
+        "label": "reiterkogel",
+        "kind": "webcam",
+        "discoveredOn": "https://www.saalbach.com/en/live-info/livecams"
+      },
+      {
+        "url": "https://webtv.feratel.com/webtv/?design=v5&pg=5EB12424-7C2D-428A-BEFF-0C9140CD772F&cam=5252",
+        "label": "webtv",
+        "kind": "webcam",
+        "discoveredOn": "https://www.saalbach.com/en/live-info/livecams"
+      },
+      {
+        "url": "https://www.saalbach.com/en/live-info/livecams",
+        "label": "Resort webcam page",
+        "kind": "source-page",
+        "discoveredOn": "https://www.saalbach.com/en/live-info/livecams"
+      }
+    ],
+    "global-austria-zell-am-see-kaprun-kitzsteinhorn": [
+      {
+        "url": "https://webtv.feratel.com/webtv/?design=v5&c2=0&cam=5297",
+        "label": "webtv",
+        "kind": "webcam",
+        "discoveredOn": "https://www.zellamsee-kaprun.com/en/service/live/webcams"
+      },
+      {
+        "url": "https://webtv.feratel.com/webtv/?design=v5&c2=0&cam=5235",
+        "label": "webtv",
+        "kind": "webcam",
+        "discoveredOn": "https://www.zellamsee-kaprun.com/en/service/live/webcams"
+      },
+      {
+        "url": "https://webtv.feratel.com/webtv/?design=v5&cam=5298&c4=1&c3=0&c8=0",
+        "label": "webtv",
+        "kind": "webcam",
+        "discoveredOn": "https://www.zellamsee-kaprun.com/en/service/live/webcams"
+      },
+      {
+        "url": "https://webtv.feratel.com/webtv/?design=v5&c2=0&cam=5237",
+        "label": "webtv",
+        "kind": "webcam",
+        "discoveredOn": "https://www.zellamsee-kaprun.com/en/service/live/webcams"
+      },
+      {
+        "url": "https://webtv.feratel.com/webtv/?design=v5&c2=0&cam=5238",
+        "label": "webtv",
+        "kind": "webcam",
+        "discoveredOn": "https://www.zellamsee-kaprun.com/en/service/live/webcams"
+      },
+      {
+        "url": "https://webtv.feratel.com/webtv/?design=v5&c2=0&cam=5391",
+        "label": "webtv",
+        "kind": "webcam",
+        "discoveredOn": "https://www.zellamsee-kaprun.com/en/service/live/webcams"
+      },
+      {
+        "url": "https://webtv.feratel.com/webtv/?design=v5&c2=0&cam=75295",
+        "label": "webtv",
+        "kind": "webcam",
+        "discoveredOn": "https://www.zellamsee-kaprun.com/en/service/live/webcams"
+      },
+      {
+        "url": "https://webtv.feratel.com/webtv/?design=v5&c2=0&cam=5239",
+        "label": "webtv",
+        "kind": "webcam",
+        "discoveredOn": "https://www.zellamsee-kaprun.com/en/service/live/webcams"
+      },
+      {
+        "url": "https://webtv.feratel.com/webtv/?design=v5&cam=5295&c4=1&c3=0&c8=0",
+        "label": "webtv",
+        "kind": "webcam",
+        "discoveredOn": "https://www.zellamsee-kaprun.com/en/service/live/webcams"
+      },
+      {
+        "url": "https://www.zellamsee-kaprun.com/en/service/live/webcams",
+        "label": "Resort webcam page",
+        "kind": "source-page",
+        "discoveredOn": "https://www.zellamsee-kaprun.com/en/service/live/webcams"
+      }
+    ],
+    "global-austria-ischgl-galtur": [
+      {
+        "url": "https://www.ischgl.com/en/plan-your-trip/webcams",
+        "label": "Resort webcam page",
+        "kind": "source-page",
+        "discoveredOn": "https://www.ischgl.com/en/plan-your-trip/webcams"
+      }
+    ],
+    "global-austria-kitzbuhel": [
+      {
+        "url": "https://webtv.feratel.com/webtv/?design=v5&cam=5604&c4=0&c34=0&c2=0",
+        "label": "webtv",
+        "kind": "webcam",
+        "discoveredOn": "https://www.kitzski.at/en/current-info/webcams.html"
+      },
+      {
+        "url": "https://webtv.feratel.com/webtv/?design=v5&cam=5599&c4=0&c34=0&c2=0",
+        "label": "webtv",
+        "kind": "webcam",
+        "discoveredOn": "https://www.kitzski.at/en/current-info/webcams.html"
+      },
+      {
+        "url": "https://webtv.feratel.com/webtv/?design=v5&cam=5601&c4=0&c34=0&c2=0",
+        "label": "webtv",
+        "kind": "webcam",
+        "discoveredOn": "https://www.kitzski.at/en/current-info/webcams.html"
+      },
+      {
+        "url": "https://webtv.feratel.com/webtv/?design=v5&cam=5608&c4=0&c34=0&c2=0",
+        "label": "webtv",
+        "kind": "webcam",
+        "discoveredOn": "https://www.kitzski.at/en/current-info/webcams.html"
+      },
+      {
+        "url": "https://webtv.feratel.com/webtv/?design=v5&cam=5602&c4=0&c34=0&c2=0",
+        "label": "webtv",
+        "kind": "webcam",
+        "discoveredOn": "https://www.kitzski.at/en/current-info/webcams.html"
+      },
+      {
+        "url": "https://webtv.feratel.com/webtv/?design=v5&cam=5609&c4=0&c34=0&c2=0",
+        "label": "webtv",
+        "kind": "webcam",
+        "discoveredOn": "https://www.kitzski.at/en/current-info/webcams.html"
+      },
+      {
+        "url": "https://webtv.feratel.com/webtv/?design=v5&cam=5603&c4=0&c34=0&c2=0",
+        "label": "webtv",
+        "kind": "webcam",
+        "discoveredOn": "https://www.kitzski.at/en/current-info/webcams.html"
+      },
+      {
+        "url": "https://www.kitzski.at/en/current-info/webcams.html",
+        "label": "Resort webcam page",
+        "kind": "source-page",
+        "discoveredOn": "https://www.kitzski.at/en/current-info/webcams.html"
+      }
+    ],
+    "global-austria-otztal": [
+      {
+        "url": "https://soelden.panomax.com/ort-winter",
+        "label": "ort winter",
+        "kind": "webcam",
+        "discoveredOn": "https://www.soelden.com/en/live-information/livecams"
+      },
+      {
+        "url": "https://webtv.feratel.com/webtv/?cam=5761&design=v4&c2=0&c8=0",
+        "label": "webtv",
+        "kind": "webcam",
+        "discoveredOn": "https://www.soelden.com/en/live-information/livecams"
+      },
+      {
+        "url": "https://soelden.panomax.com/gaislachkogl-mittelstation",
+        "label": "gaislachkogl mittelstation",
+        "kind": "webcam",
+        "discoveredOn": "https://www.soelden.com/en/live-information/livecams"
+      },
+      {
+        "url": "https://soelden.panomax.com/hochsoelden",
+        "label": "hochsoelden",
+        "kind": "webcam",
+        "discoveredOn": "https://www.soelden.com/en/live-information/livecams"
+      },
+      {
+        "url": "https://webtv.feratel.com/webtv/?cam=5762&design=v4&c2=0&c8=0",
+        "label": "webtv",
+        "kind": "webcam",
+        "discoveredOn": "https://www.soelden.com/en/live-information/livecams"
+      },
+      {
+        "url": "https://soelden.panomax.com/schwarzkogl-talstation",
+        "label": "schwarzkogl talstation",
+        "kind": "webcam",
+        "discoveredOn": "https://www.soelden.com/en/live-information/livecams"
+      },
+      {
+        "url": "https://webtv.feratel.com/webtv/?cam=5760&design=v4&c2=0&c8=0",
+        "label": "webtv",
+        "kind": "webcam",
+        "discoveredOn": "https://www.soelden.com/en/live-information/livecams"
+      },
+      {
+        "url": "https://soelden.panomax.com/rettenbach",
+        "label": "rettenbach",
+        "kind": "webcam",
+        "discoveredOn": "https://www.soelden.com/en/live-information/livecams"
+      },
+      {
+        "url": "https://webtv.feratel.com/webtv/?cam=5763&design=v4&c2=0&c8=0",
+        "label": "webtv",
+        "kind": "webcam",
+        "discoveredOn": "https://www.soelden.com/en/live-information/livecams"
+      },
+      {
+        "url": "https://soelden.panomax.com/schwarzeschneid",
+        "label": "schwarzeschneid",
+        "kind": "webcam",
+        "discoveredOn": "https://www.soelden.com/en/live-information/livecams"
+      },
+      {
+        "url": "https://soelden.panomax.com/tiefenbach",
+        "label": "tiefenbach",
+        "kind": "webcam",
+        "discoveredOn": "https://www.soelden.com/en/live-information/livecams"
+      },
+      {
+        "url": "https://soelden.panomax.com/tiefenbachkogl-felssteg",
+        "label": "tiefenbachkogl felssteg",
+        "kind": "webcam",
+        "discoveredOn": "https://www.soelden.com/en/live-information/livecams"
+      },
+      {
+        "url": "https://www.soelden.com/en/live-information/livecams",
+        "label": "Resort webcam page",
+        "kind": "source-page",
+        "discoveredOn": "https://www.soelden.com/en/live-information/livecams"
+      }
+    ],
+    "global-austria-sankt-anton-am-arlberg": [
+      {
+        "url": "https://www.stantonamarlberg.com/en/webcams",
+        "label": "Resort webcam page",
+        "kind": "source-page",
+        "discoveredOn": "https://www.stantonamarlberg.com/en/webcams"
+      }
+    ],
+    "global-switzerland-andermatt": [
+      {
+        "url": "https://www.andermatt-sedrun-disentis.ch/en/stories/webcams",
+        "label": "Resort webcam page",
+        "kind": "source-page",
+        "discoveredOn": "https://www.andermatt-sedrun-disentis.ch/en/stories/webcams"
+      }
+    ],
+    "global-switzerland-engelberg-titlis": [
+      {
+        "url": "https://www.titlis.ch/en/new-webcams",
+        "label": "Resort webcam page",
+        "kind": "source-page",
+        "discoveredOn": "https://www.titlis.ch/en/new-webcams"
+      }
+    ],
+    "global-switzerland-flumserberg": [
+      {
+        "url": "https://webtv.feratel.com/webtv/?bgcolor=96B400&cam=4166&amp;color1=FFFFFF&amp;color2=FFFFFF&amp;color3=FFFFFF&amp;color4=FFFFFF&amp;color5=8dc63f&amp;design=960v2&amp;lg=",
+        "label": "webtv",
+        "kind": "webcam",
+        "discoveredOn": "https://www.flumserberg.ch/en/information/Webcam"
+      },
+      {
+        "url": "https://webtv.feratel.com/webtv/?bgcolor=96B400&cam=4165&amp;color1=FFFFFF&amp;color2=FFFFFF&amp;color3=FFFFFF&amp;color4=FFFFFF&amp;color5=8dc63f&amp;design=960v2&amp;lg=",
+        "label": "webtv",
+        "kind": "webcam",
+        "discoveredOn": "https://www.flumserberg.ch/en/information/Webcam"
+      },
+      {
+        "url": "https://flumserberg.roundshot.com/leist#",
+        "label": "leist",
+        "kind": "webcam",
+        "discoveredOn": "https://www.flumserberg.ch/en/information/Webcam"
+      },
+      {
+        "url": "https://flumserberg.roundshot.com/prodkamm/#/",
+        "label": "prodkamm",
+        "kind": "webcam",
+        "discoveredOn": "https://www.flumserberg.ch/en/information/Webcam"
+      },
+      {
+        "url": "https://flumserberg.roundshot.com/stelligrat#",
+        "label": "stelligrat",
+        "kind": "webcam",
+        "discoveredOn": "https://www.flumserberg.ch/en/information/Webcam"
+      },
+      {
+        "url": "https://www.flumserberg.ch/en/information/Webcam",
+        "label": "Resort webcam page",
+        "kind": "source-page",
+        "discoveredOn": "https://www.flumserberg.ch/en/information/Webcam"
+      }
+    ],
+    "global-switzerland-adelboden": [
+      {
+        "url": "https://webtv.feratel.com/webtv/?cam=4107&design=v5&c0=0&c2=1&lg=de&s=0&lc=4107",
+        "label": "webtv",
+        "kind": "webcam",
+        "discoveredOn": "https://www.adelboden-lenk.ch/en/Service/Webcams"
+      },
+      {
+        "url": "https://adelbodenlenk.roundshot.com/",
+        "label": "adelbodenlenk",
+        "kind": "webcam",
+        "discoveredOn": "https://www.adelboden-lenk.ch/en/Service/Webcams"
+      },
+      {
+        "url": "https://webtv.feratel.com/webtv/?design=v5&cam=4230",
+        "label": "webtv",
+        "kind": "webcam",
+        "discoveredOn": "https://www.adelboden-lenk.ch/en/Service/Webcams"
+      },
+      {
+        "url": "https://webtv.feratel.com/webtv/?cam=4231&design=v5&c0=0&c2=1&lg=de&s=0&lc=4107",
+        "label": "webtv",
+        "kind": "webcam",
+        "discoveredOn": "https://www.adelboden-lenk.ch/en/Service/Webcams"
+      },
+      {
+        "url": "https://lenk.roundshot.com/leiterli/",
+        "label": "leiterli",
+        "kind": "webcam",
+        "discoveredOn": "https://www.adelboden-lenk.ch/en/Service/Webcams"
+      },
+      {
+        "url": "https://webtv.feratel.com/webtv/?cam=4111&design=v5&c0=0&c2=1&lg=de&s=0&lc=4107",
+        "label": "webtv",
+        "kind": "webcam",
+        "discoveredOn": "https://www.adelboden-lenk.ch/en/Service/Webcams"
+      },
+      {
+        "url": "https://engstligenalp.roundshot.com/",
+        "label": "engstligenalp",
+        "kind": "webcam",
+        "discoveredOn": "https://www.adelboden-lenk.ch/en/Service/Webcams"
+      },
+      {
+        "url": "https://tschentenalp.roundshot.com/",
+        "label": "tschentenalp",
+        "kind": "webcam",
+        "discoveredOn": "https://www.adelboden-lenk.ch/en/Service/Webcams"
+      },
+      {
+        "url": "https://www.adelboden-lenk.ch/en/Service/Webcams",
+        "label": "Resort webcam page",
+        "kind": "source-page",
+        "discoveredOn": "https://www.adelboden-lenk.ch/en/Service/Webcams"
+      }
+    ],
+    "global-switzerland-grindelwald": [
+      {
+        "url": "https://www.jungfrau.ch/en-gb/live/webcams/",
+        "label": "Resort webcam page",
+        "kind": "source-page",
+        "discoveredOn": "https://www.jungfrau.ch/en-gb/live/webcams/"
+      }
+    ],
+    "global-switzerland-gstaad": [
+      {
+        "url": "https://webtv.feratel.com/webtv/?design=v5&cam=4029",
+        "label": "webtv",
+        "kind": "webcam",
+        "discoveredOn": "https://www.gstaad.ch/en/quick-links/weather-webcams"
+      },
+      {
+        "url": "https://maisonhornberg.roundshot.com/",
+        "label": "maisonhornberg",
+        "kind": "webcam",
+        "discoveredOn": "https://www.gstaad.ch/en/quick-links/weather-webcams"
+      },
+      {
+        "url": "https://glacier3000.roundshot.com/",
+        "label": "glacier3000",
+        "kind": "webcam",
+        "discoveredOn": "https://www.gstaad.ch/en/quick-links/weather-webcams"
+      },
+      {
+        "url": "https://alpenland-lauenen.roundshot.com/",
+        "label": "alpenland lauenen",
+        "kind": "webcam",
+        "discoveredOn": "https://www.gstaad.ch/en/quick-links/weather-webcams"
+      },
+      {
+        "url": "https://palacegstaad.roundshot.com/",
+        "label": "palacegstaad",
+        "kind": "webcam",
+        "discoveredOn": "https://www.gstaad.ch/en/quick-links/weather-webcams"
+      },
+      {
+        "url": "https://gstaad-airport.roundshot.com/",
+        "label": "gstaad airport",
+        "kind": "webcam",
+        "discoveredOn": "https://www.gstaad.ch/en/quick-links/weather-webcams"
+      },
+      {
+        "url": "https://huusgstaad.roundshot.com/",
+        "label": "huusgstaad",
+        "kind": "webcam",
+        "discoveredOn": "https://www.gstaad.ch/en/quick-links/weather-webcams"
+      },
+      {
+        "url": "https://golfclubgstaadsaanenland.roundshot.com/#/",
+        "label": "golfclubgstaadsaanenland",
+        "kind": "webcam",
+        "discoveredOn": "https://www.gstaad.ch/en/quick-links/weather-webcams"
+      },
+      {
+        "url": "https://www.gstaad.ch/en/quick-links/weather-webcams",
+        "label": "Resort webcam page",
+        "kind": "source-page",
+        "discoveredOn": "https://www.gstaad.ch/en/quick-links/weather-webcams"
+      }
+    ],
+    "global-switzerland-arosa": [
+      {
+        "url": "https://weisshorn.roundshot.com/",
+        "label": "weisshorn",
+        "kind": "webcam",
+        "discoveredOn": "https://arosalenzerheide.swiss/en/Ski-Area/Up-to-date/Webcams"
+      },
+      {
+        "url": "https://lenzerheide.roundshot.com/talstation/",
+        "label": "talstation",
+        "kind": "webcam",
+        "discoveredOn": "https://arosalenzerheide.swiss/en/Ski-Area/Up-to-date/Webcams"
+      },
+      {
+        "url": "https://baerenland.roundshot.com/",
+        "label": "baerenland",
+        "kind": "webcam",
+        "discoveredOn": "https://arosalenzerheide.swiss/en/Ski-Area/Up-to-date/Webcams"
+      },
+      {
+        "url": "https://lenzerheide.roundshot.com/rothorn/",
+        "label": "rothorn",
+        "kind": "webcam",
+        "discoveredOn": "https://arosalenzerheide.swiss/en/Ski-Area/Up-to-date/Webcams"
+      },
+      {
+        "url": "https://arosalenzerheide.swiss/en/Ski-Area/Up-to-date/Webcams",
+        "label": "Resort webcam page",
+        "kind": "source-page",
+        "discoveredOn": "https://arosalenzerheide.swiss/en/Ski-Area/Up-to-date/Webcams"
+      }
+    ],
+    "global-switzerland-davos": [
+      {
+        "url": "https://webtv.feratel.com/webtv/?cam=4006&design=v5&c0=0&lg=en&sound=muted",
+        "label": "webtv",
+        "kind": "webcam",
+        "discoveredOn": "https://www.davos.ch/en/information/news/livecams"
+      },
+      {
+        "url": "https://www.davos.ch/en/information/news/livecams",
+        "label": "Resort webcam page",
+        "kind": "source-page",
+        "discoveredOn": "https://www.davos.ch/en/information/news/livecams"
+      }
+    ],
+    "global-switzerland-laax": [
+      {
+        "url": "https://laax.roundshot.com/caumasee/",
+        "label": "caumasee",
+        "kind": "webcam",
+        "discoveredOn": "https://live.laax.com/en/webcams"
+      },
+      {
+        "url": "https://laax.roundshot.com/crap-sogn-gion-plaun/",
+        "label": "crap sogn gion plaun",
+        "kind": "webcam",
+        "discoveredOn": "https://live.laax.com/en/webcams"
+      },
+      {
+        "url": "https://laax.roundshot.com/conn/",
+        "label": "conn",
+        "kind": "webcam",
+        "discoveredOn": "https://live.laax.com/en/webcams"
+      },
+      {
+        "url": "https://laax.roundshot.com/segneshuette/",
+        "label": "segneshuette",
+        "kind": "webcam",
+        "discoveredOn": "https://live.laax.com/en/webcams"
+      },
+      {
+        "url": "https://laax.roundshot.com/crap-sogn-gion-park/",
+        "label": "crap sogn gion park",
+        "kind": "webcam",
+        "discoveredOn": "https://live.laax.com/en/webcams"
+      },
+      {
+        "url": "https://laax.roundshot.com/rocksresort/",
+        "label": "rocksresort",
+        "kind": "webcam",
+        "discoveredOn": "https://live.laax.com/en/webcams"
+      },
+      {
+        "url": "https://laax.roundshot.com/crap-masegn/",
+        "label": "crap masegn",
+        "kind": "webcam",
+        "discoveredOn": "https://live.laax.com/en/webcams"
+      },
+      {
+        "url": "https://laax.roundshot.com/berghaus-nagens/",
+        "label": "berghaus nagens",
+        "kind": "webcam",
+        "discoveredOn": "https://live.laax.com/en/webcams"
+      },
+      {
+        "url": "https://laax.roundshot.com/mutta-rodunda/",
+        "label": "mutta rodunda",
+        "kind": "webcam",
+        "discoveredOn": "https://live.laax.com/en/webcams"
+      },
+      {
+        "url": "https://laax.roundshot.com/la-siala/",
+        "label": "la siala",
+        "kind": "webcam",
+        "discoveredOn": "https://live.laax.com/en/webcams"
+      },
+      {
+        "url": "https://laax.roundshot.com/cassons",
+        "label": "cassons",
+        "kind": "webcam",
+        "discoveredOn": "https://live.laax.com/en/webcams"
+      },
+      {
+        "url": "https://laax.roundshot.com/vorab-gletscher/",
+        "label": "vorab gletscher",
+        "kind": "webcam",
+        "discoveredOn": "https://live.laax.com/en/webcams"
+      },
+      {
+        "url": "https://laax.roundshot.com/bargis/",
+        "label": "bargis",
+        "kind": "webcam",
+        "discoveredOn": "https://live.laax.com/en/webcams"
+      },
+      {
+        "url": "https://live.laax.com/en/webcams",
+        "label": "Resort webcam page",
+        "kind": "source-page",
+        "discoveredOn": "https://live.laax.com/en/webcams"
+      }
+    ],
+    "global-switzerland-st-moritz": [
+      {
+        "url": "https://www.engadin.ch/en/reports/webcams",
+        "label": "Resort webcam page",
+        "kind": "source-page",
+        "discoveredOn": "https://www.engadin.ch/en/reports/webcams"
+      }
+    ],
+    "global-switzerland-crans-montana": [
+      {
+        "url": "https://www.skaping.com/crans-montana/la-tsa",
+        "label": "la tsa",
+        "kind": "webcam",
+        "discoveredOn": "https://www.crans-montana.ch/en/webcam"
+      },
+      {
+        "url": "https://api.skaping.com/media/getLatest?format=jpg&api_key=IDVw3-7re9s-FvFVp-swPBZ&quality=thumb&cmtcvv=1795426034",
+        "label": "getLatest",
+        "kind": "webcam",
+        "discoveredOn": "https://www.crans-montana.ch/en/webcam"
+      },
+      {
+        "url": "https://www.skaping.com/crans-montana/les-violettes",
+        "label": "les violettes",
+        "kind": "webcam",
+        "discoveredOn": "https://www.crans-montana.ch/en/webcam"
+      },
+      {
+        "url": "https://api.skaping.com/media/getLatest?format=jpg&api_key=yuLwo-Zmebn-UcxYr-oT8hH&quality=thumb&cmtcvv=1795426034",
+        "label": "getLatest",
+        "kind": "webcam",
+        "discoveredOn": "https://www.crans-montana.ch/en/webcam"
+      },
+      {
+        "url": "https://www.skaping.com/crans-montana/plaine-morte",
+        "label": "plaine morte",
+        "kind": "webcam",
+        "discoveredOn": "https://www.crans-montana.ch/en/webcam"
+      },
+      {
+        "url": "https://api.skaping.com/media/getLatest?format=jpg&api_key=ZD2bj-hc083-dtzZn-ysJ3W&quality=thumb&cmtcvv=1795426034",
+        "label": "getLatest",
+        "kind": "webcam",
+        "discoveredOn": "https://www.crans-montana.ch/en/webcam"
+      },
+      {
+        "url": "https://lhm.roundshot.com/",
+        "label": "lhm",
+        "kind": "webcam",
+        "discoveredOn": "https://www.crans-montana.ch/en/webcam"
+      },
+      {
+        "url": "https://www.crans-montana.ch/en/webcam",
+        "label": "Resort webcam page",
+        "kind": "source-page",
+        "discoveredOn": "https://www.crans-montana.ch/en/webcam"
+      }
+    ],
+    "global-switzerland-saas-fee": [
+      {
+        "url": "https://webtv.feratel.com/webtv/?design=v5&cam=4290&c1=0&c4=0&c34=0&t=9",
+        "label": "webtv",
+        "kind": "webcam",
+        "discoveredOn": "https://www.saas-fee.ch/en/webcams"
+      },
+      {
+        "url": "https://webtv.feratel.com/webtv/?design=v5&cam=4291&c1=0&c4=0&c34=0&lg=en",
+        "label": "webtv",
+        "kind": "webcam",
+        "discoveredOn": "https://www.saas-fee.ch/en/webcams"
+      },
+      {
+        "url": "https://webtv.feratel.com/webtv/?design=v5&cam=4293&c1=0&c4=0&c34=0&lg=en",
+        "label": "webtv",
+        "kind": "webcam",
+        "discoveredOn": "https://www.saas-fee.ch/en/webcams"
+      },
+      {
+        "url": "https://webtv.feratel.com/webtv/?design=v4&cam=4292&c3=0&c4=0&c34=0&c1=0&lg=en",
+        "label": "webtv",
+        "kind": "webcam",
+        "discoveredOn": "https://www.saas-fee.ch/en/webcams"
+      },
+      {
+        "url": "https://www.saas-fee.ch/en/webcams",
+        "label": "Resort webcam page",
+        "kind": "source-page",
+        "discoveredOn": "https://www.saas-fee.ch/en/webcams"
+      }
+    ],
+    "global-switzerland-verbier": [
+      {
+        "url": "https://lecarrefour.roundshot.com/#/init-lang/en",
+        "label": "lecarrefour",
+        "kind": "webcam",
+        "discoveredOn": "https://www.verbier.ch/en/practice/live/webcams/"
+      },
+      {
+        "url": "https://www.skaping.com/verbier/hotel-w",
+        "label": "hotel w",
+        "kind": "webcam",
+        "discoveredOn": "https://www.verbier.ch/en/practice/live/webcams/"
+      },
+      {
+        "url": "https://www.verbier.ch/en/practice/live/webcams/",
+        "label": "Resort webcam page",
+        "kind": "source-page",
+        "discoveredOn": "https://www.verbier.ch/en/practice/live/webcams/"
+      }
+    ],
+    "global-switzerland-zermatt-klein-matterhorn": [
+      {
+        "url": "https://zermatt.swiss/en/info/webcams",
+        "label": "Resort webcam page",
+        "kind": "source-page",
+        "discoveredOn": "https://zermatt.swiss/en/info/webcams"
+      }
+    ],
+    "global-germany-garmisch-partenkirchen": [
+      {
+        "url": "https://zugspitze.panomax.com/",
+        "label": "zugspitze",
+        "kind": "webcam",
+        "discoveredOn": "https://zugspitze.de/en/Service-information/Webcams"
+      },
+      {
+        "url": "https://alpspix.panomax.com/",
+        "label": "alpspix",
+        "kind": "webcam",
+        "discoveredOn": "https://zugspitze.de/en/Service-information/Webcams"
+      },
+      {
+        "url": "https://wank.panomax.com/",
+        "label": "wank",
+        "kind": "webcam",
+        "discoveredOn": "https://zugspitze.de/en/Service-information/Webcams"
+      },
+      {
+        "url": "https://zugspitze.de/en/Service-information/Webcams",
+        "label": "Resort webcam page",
+        "kind": "source-page",
+        "discoveredOn": "https://zugspitze.de/en/Service-information/Webcams"
+      }
+    ],
+    "global-germany-oberstdorf": [
+      {
+        "url": "https://ok-bergbahnen.panomax.com/nebelhorn",
+        "label": "nebelhorn",
+        "kind": "webcam",
+        "discoveredOn": "https://www.ok-bergbahnen.com/en/service/webcams-livecams/"
+      },
+      {
+        "url": "https://webtv.feratel.com/webtv/?design=v5&cam=3052&c1=0&c2=0&lg=de",
+        "label": "webtv",
+        "kind": "webcam",
+        "discoveredOn": "https://www.ok-bergbahnen.com/en/service/webcams-livecams/"
+      },
+      {
+        "url": "https://webtv.feratel.com/webtv/?design=v5&cam=3002&c1=0&c2=0&lg=de",
+        "label": "webtv",
+        "kind": "webcam",
+        "discoveredOn": "https://www.ok-bergbahnen.com/en/service/webcams-livecams/"
+      },
+      {
+        "url": "https://webtv.feratel.com/webtv/?design=v5&cam=3057&c1=0&c2=0&lg=de",
+        "label": "webtv",
+        "kind": "webcam",
+        "discoveredOn": "https://www.ok-bergbahnen.com/en/service/webcams-livecams/"
+      },
+      {
+        "url": "https://oberstdorf.panomax.com/schrattenwang",
+        "label": "schrattenwang",
+        "kind": "webcam",
+        "discoveredOn": "https://www.ok-bergbahnen.com/en/service/webcams-livecams/"
+      },
+      {
+        "url": "https://ok-bergbahnen.panomax.com/soellereck-mittelstation",
+        "label": "soellereck mittelstation",
+        "kind": "webcam",
+        "discoveredOn": "https://www.ok-bergbahnen.com/en/service/webcams-livecams/"
+      },
+      {
+        "url": "https://soellereck.panomax.com/",
+        "label": "soellereck",
+        "kind": "webcam",
+        "discoveredOn": "https://www.ok-bergbahnen.com/en/service/webcams-livecams/"
+      },
+      {
+        "url": "https://ok-bergbahnen.panomax.com/ochsenhoefle",
+        "label": "ochsenhoefle",
+        "kind": "webcam",
+        "discoveredOn": "https://www.ok-bergbahnen.com/en/service/webcams-livecams/"
+      },
+      {
+        "url": "https://webtv.feratel.com/webtv/?design=v5&cam=3056&c1=0&c2=0&lg=de",
+        "label": "webtv",
+        "kind": "webcam",
+        "discoveredOn": "https://www.ok-bergbahnen.com/en/service/webcams-livecams/"
+      },
+      {
+        "url": "https://ok-bergbahnen.panomax.com/kanzelwand",
+        "label": "kanzelwand",
+        "kind": "webcam",
+        "discoveredOn": "https://www.ok-bergbahnen.com/en/service/webcams-livecams/"
+      },
+      {
+        "url": "https://ok-bergbahnen.panomax.com/parsenn",
+        "label": "parsenn",
+        "kind": "webcam",
+        "discoveredOn": "https://www.ok-bergbahnen.com/en/service/webcams-livecams/"
+      },
+      {
+        "url": "https://webtv.feratel.com/webtv/?design=v5&cam=3050&c1=0&c2=0&lg=de",
+        "label": "webtv",
+        "kind": "webcam",
+        "discoveredOn": "https://www.ok-bergbahnen.com/en/service/webcams-livecams/"
+      },
+      {
+        "url": "https://webtv.feratel.com/webtv/?design=v5&cam=3048&c1=0",
+        "label": "webtv",
+        "kind": "webcam",
+        "discoveredOn": "https://www.ok-bergbahnen.com/en/service/webcams-livecams/"
+      },
+      {
+        "url": "https://ok-bergbahnen.panomax.com/ifen",
+        "label": "ifen",
+        "kind": "webcam",
+        "discoveredOn": "https://www.ok-bergbahnen.com/en/service/webcams-livecams/"
+      },
+      {
+        "url": "https://www.ok-bergbahnen.com/en/service/webcams-livecams/",
+        "label": "Resort webcam page",
+        "kind": "source-page",
+        "discoveredOn": "https://www.ok-bergbahnen.com/en/service/webcams-livecams/"
+      }
+    ],
+    "global-germany-feldberg": [
+      {
+        "url": "https://www.feldberg-erlebnis.de/en/news/webcam",
+        "label": "Resort webcam page",
+        "kind": "source-page",
+        "discoveredOn": "https://www.feldberg-erlebnis.de/en/news/webcam"
+      }
+    ],
+    "global-germany-sudelfeld": [
+      {
+        "url": "https://webtv.feratel.com/webtv/?design=v5&cam=3185&c32=0",
+        "label": "webtv",
+        "kind": "webcam",
+        "discoveredOn": "https://www.sudelfeld.de/webcams-am-sudelfeld/"
+      },
+      {
+        "url": "https://webtv.feratel.com/webtv/?design=v5&cam=3185&c32=0&c30=0",
+        "label": "webtv",
+        "kind": "webcam",
+        "discoveredOn": "https://www.sudelfeld.de/webcams-am-sudelfeld/"
+      },
+      {
+        "url": "https://www.sudelfeld.de/webcams-am-sudelfeld/",
+        "label": "Resort webcam page",
+        "kind": "source-page",
+        "discoveredOn": "https://www.sudelfeld.de/webcams-am-sudelfeld/"
+      }
+    ],
+    "global-germany-winterberg": [
+      {
+        "url": "https://winterberg.panomax.com/sprungschanze",
+        "label": "sprungschanze",
+        "kind": "webcam",
+        "discoveredOn": "https://www.skiliftkarussell.de/en/ski/live-info/webcams"
+      },
+      {
+        "url": "https://winterberg.panomax.com/moeppi",
+        "label": "moeppi",
+        "kind": "webcam",
+        "discoveredOn": "https://www.skiliftkarussell.de/en/ski/live-info/webcams"
+      },
+      {
+        "url": "https://webtv.feratel.com/webtv/?design=v5&cam=3096&c1=0",
+        "label": "webtv",
+        "kind": "webcam",
+        "discoveredOn": "https://www.skiliftkarussell.de/en/ski/live-info/webcams"
+      },
+      {
+        "url": "https://webtv.feratel.com/webtv/?design=v5&cam=3082&c1=0",
+        "label": "webtv",
+        "kind": "webcam",
+        "discoveredOn": "https://www.skiliftkarussell.de/en/ski/live-info/webcams"
+      },
+      {
+        "url": "https://webtv.feratel.com/webtv/?design=v5&cam=3083&c1=0",
+        "label": "webtv",
+        "kind": "webcam",
+        "discoveredOn": "https://www.skiliftkarussell.de/en/ski/live-info/webcams"
+      },
+      {
+        "url": "https://webtv.feratel.com/webtv/?design=v5&cam=3081&c1=0",
+        "label": "webtv",
+        "kind": "webcam",
+        "discoveredOn": "https://www.skiliftkarussell.de/en/ski/live-info/webcams"
+      },
+      {
+        "url": "https://webtv.feratel.com/webtv/?design=v5&cam=3093&c1=0",
+        "label": "webtv",
+        "kind": "webcam",
+        "discoveredOn": "https://www.skiliftkarussell.de/en/ski/live-info/webcams"
+      },
+      {
+        "url": "https://webtv.feratel.com/webtv/?design=v5&cam=3094&c1=0",
+        "label": "webtv",
+        "kind": "webcam",
+        "discoveredOn": "https://www.skiliftkarussell.de/en/ski/live-info/webcams"
+      },
+      {
+        "url": "https://webtv.feratel.com/webtv/?design=v5&cam=3099&c1=0",
+        "label": "webtv",
+        "kind": "webcam",
+        "discoveredOn": "https://www.skiliftkarussell.de/en/ski/live-info/webcams"
+      },
+      {
+        "url": "https://www.skiliftkarussell.de/en/ski/live-info/webcams",
+        "label": "Resort webcam page",
+        "kind": "source-page",
+        "discoveredOn": "https://www.skiliftkarussell.de/en/ski/live-info/webcams"
+      }
+    ],
+    "global-germany-willingen": [
+      {
+        "url": "https://webtv.feratel.com/webtv/?design=v5&sound=muted&pg=5EB12424-7C2D-428A-BEFF-0C9140CD772F&cam=3097&lg=de&c1=0&flc=1",
+        "label": "webtv",
+        "kind": "webcam",
+        "discoveredOn": "https://www.willingen.de/webcams"
+      },
+      {
+        "url": "https://webtv.feratel.com/webtv/?design=v5&sound=muted&pg=5EB12424-7C2D-428A-BEFF-0C9140CD772F&cam=3103&lg=de&c1=0&flc=1",
+        "label": "webtv",
+        "kind": "webcam",
+        "discoveredOn": "https://www.willingen.de/webcams"
+      },
+      {
+        "url": "https://webtv.feratel.com/webtv/?design=v5&sound=muted&pg=5EB12424-7C2D-428A-BEFF-0C9140CD772F&cam=3098&lg=de&c1=0&flc=1",
+        "label": "webtv",
+        "kind": "webcam",
+        "discoveredOn": "https://www.willingen.de/webcams"
+      },
+      {
+        "url": "https://www.willingen.de/webcams",
+        "label": "Resort webcam page",
+        "kind": "source-page",
+        "discoveredOn": "https://www.willingen.de/webcams"
+      }
+    ],
+    "global-slovenia-cerkno": [
+      {
+        "url": "https://www.hotel-cerkno.com/spletne-kamere?url=%2Fspletne-kamere%2F",
+        "label": "Resort webcam page",
+        "kind": "source-page",
+        "discoveredOn": "https://www.hotel-cerkno.com/spletne-kamere?url=%2Fspletne-kamere%2F"
+      }
+    ],
+    "global-slovenia-golte": [
+      {
+        "url": "https://en.golte.si/en/",
+        "label": "Resort webcam page",
+        "kind": "source-page",
+        "discoveredOn": "https://en.golte.si/en/"
+      }
+    ],
+    "global-slovenia-kope-ribnisko-pohorje": [
+      {
+        "url": "https://www.kope.si/en/webcams",
+        "label": "Resort webcam page",
+        "kind": "source-page",
+        "discoveredOn": "https://www.kope.si/en/webcams"
+      }
+    ],
+    "global-slovenia-kranjska-gora": [
+      {
+        "url": "https://kranjska-gora.si/it/webcam",
+        "label": "Resort webcam page",
+        "kind": "source-page",
+        "discoveredOn": "https://kranjska-gora.si/it/webcam"
+      }
+    ],
+    "global-slovenia-krvavec": [
+      {
+        "url": "https://rtc-krvavec.si/krvavec-live-en",
+        "label": "Resort webcam page",
+        "kind": "source-page",
+        "discoveredOn": "https://rtc-krvavec.si/krvavec-live-en"
+      }
+    ],
+    "global-slovenia-mariborsko-pohorje": [
+      {
+        "url": "https://www.visitpohorje.si/en/webcams/",
+        "label": "Resort webcam page",
+        "kind": "source-page",
+        "discoveredOn": "https://www.visitpohorje.si/en/webcams/"
+      }
+    ],
+    "global-slovenia-soriska-planina": [
+      {
+        "url": "https://www.soriska-planina.si/en/info",
+        "label": "Resort webcam page",
+        "kind": "source-page",
+        "discoveredOn": "https://www.soriska-planina.si/en/info"
+      }
+    ],
+    "global-slovenia-stari-vrh": [
+      {
+        "url": "https://starivrh.si/en/conditions/",
+        "label": "Resort webcam page",
+        "kind": "source-page",
+        "discoveredOn": "https://starivrh.si/en/conditions/"
+      }
+    ],
+    "global-slovenia-vogel": [
+      {
+        "url": "https://vogel.si/en/live-cameras/",
+        "label": "Resort webcam page",
+        "kind": "source-page",
+        "discoveredOn": "https://vogel.si/en/live-cameras/"
+      }
+    ],
+    "global-liechtenstein-malbun": [
+      {
+        "url": "https://www.triesenberg.li/service/virtuelles-triesenberg/live-webcam/",
+        "label": "Resort webcam page",
+        "kind": "source-page",
+        "discoveredOn": "https://www.triesenberg.li/service/virtuelles-triesenberg/live-webcam/"
+      }
     ]
   },
   "checks": [
@@ -13088,6 +14122,1536 @@
       "xFrameOptions": null,
       "csp": null,
       "error": null
+    },
+    {
+      "url": "https://www.zellamsee-kaprun.com/en/service/live/webcams",
+      "status": 200,
+      "finalUrl": "https://www.zellamsee-kaprun.com/en/service/live/webcams",
+      "xFrameOptions": null,
+      "csp": null
+    },
+    {
+      "url": "https://www.nassfeld.at/en/Service/Live-aus-der-Region/Webcam",
+      "status": 200,
+      "finalUrl": "https://www.nassfeld.at/en/Service/Live-aus-der-Region/Webcam",
+      "xFrameOptions": null,
+      "csp": null
+    },
+    {
+      "url": "https://www.kitzski.at/en/current-info/webcams.html",
+      "status": 200,
+      "finalUrl": "https://www.kitzski.at/en/current-info/webcams.html",
+      "xFrameOptions": "deny",
+      "csp": "frame-ancestors http://*.kitzski.at https://customer-kitzbuehel.loop21.net https://bbkitzbuehl.traumgutscheine.com"
+    },
+    {
+      "url": "https://www.ischgl.com/en/plan-your-trip/webcams",
+      "status": 200,
+      "finalUrl": "https://www.ischgl.com/en/plan-your-trip/webcams",
+      "xFrameOptions": null,
+      "csp": null
+    },
+    {
+      "url": "https://www.soelden.com/en/live-information/livecams",
+      "status": 200,
+      "finalUrl": "https://www.soelden.com/en/live-information/livecams",
+      "xFrameOptions": null,
+      "csp": "upgrade-insecure-requests;"
+    },
+    {
+      "url": "https://www.andermatt-sedrun-disentis.ch/en/stories/webcams",
+      "status": 200,
+      "finalUrl": "https://www.andermatt-sedrun-disentis.ch/en/stories/webcams",
+      "xFrameOptions": "SAMEORIGIN",
+      "csp": "frame-ancestors 'self' https://editor.contenthub.dev https://*.myservices.alturos.com https://myservices.alturos.com"
+    },
+    {
+      "url": "https://www.titlis.ch/en/new-webcams",
+      "status": 429,
+      "finalUrl": "https://www.titlis.ch/en/new-webcams",
+      "xFrameOptions": null,
+      "csp": null
+    },
+    {
+      "url": "https://www.stantonamarlberg.com/en/webcams",
+      "status": 200,
+      "finalUrl": "https://www.stantonamarlberg.com/en/webcams",
+      "xFrameOptions": null,
+      "csp": null
+    },
+    {
+      "url": "https://www.flumserberg.ch/en/information/Webcam",
+      "status": 200,
+      "finalUrl": "https://www.flumserberg.ch/en/information/Webcam",
+      "xFrameOptions": null,
+      "csp": null
+    },
+    {
+      "url": "https://www.saalbach.com/en/live-info/livecams",
+      "status": 200,
+      "finalUrl": "https://www.saalbach.com/en/live-info/livecams",
+      "xFrameOptions": null,
+      "csp": null
+    },
+    {
+      "url": "https://www.jungfrau.ch/en-gb/live/webcams/",
+      "status": 200,
+      "finalUrl": "https://www.jungfrau.ch/en-gb/live/webcams/",
+      "xFrameOptions": null,
+      "csp": "script-src 'self' 'unsafe-inline' 'unsafe-eval' blob: https://www.jungfrau.ch https://www.googletagmanager.com https://*.google-analytics.com https://www.google.com https://www.googleadservices.com https://*.doubleclick.net https://*.googlesyndication.com https://adservice.google.com https://cct.google https://www.gstatic.com https://www.youtube.com https://snap.licdn.com https://s.pinimg.com https://ct.pinterest.com https://*.clarity.ms https://*.hotjar.com https://*.hotjar.io https://connect.facebook.net https://static.cloudflareinsights.com https://cdn.cookielaw.org https://analytics.ahrefs.com https://jungfrau-ai.campfire.ch https://*.cognitoforms.com https://elfsightcdn.com https://static.elfsight.com https://pay.datatrans.com https://bzrcdn.openai.com https://analytics.tiktok.com https://www.redditstatic.com https://nuxt-assets.jungfrau.ch; worker-src 'self' blob: https://nuxt-assets.jungfrau.ch; connect-src 'self' https://*.jungfrau.ch https://*.jungfrau.io https://*.jbtest.ch https://assets.poc.jungfrau.dev https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com https://www.google.com https://www.googleadservices.com https://*.doubleclick.net https://*.googlesyndication.com https://adservice.google.com https://cct.google https://tagassistant.google.com https://px.ads.linkedin.com https://ct.pinterest.com https://s.pinimg.com https://*.clarity.ms https://*.hotjar.com https://*.hotjar.io https://www.facebook.com https://cloudflareinsights.com https://cdn.cookielaw.org https://geolocation.onetrust.com https://cookies-data.onetrust.io https://privacyportal-ch.onetrust.com https://analytics.ahrefs.com https://jungfrau-ai.campfire.ch https://*.ondigitalocean.app https://wmts.geo.admin.ch https://*.geo.admin.ch https://s3.amazonaws.com https://demotiles.maplibre.org https://*.cognitoforms.com https://*.elfsight.com https://elfsightcdn.com https://analytics-api-s.cloudinary.com https://video-analytics-api.cloudinary.com https://*.ingest.us.sentry.io https://*.ingest.sentry.io https://sentry.io https://pay.datatrans.com https://node-red-jfb.production.anexia.skiline.cc https://bzr.openai.com https://bzrcdn.openai.com https://analytics.tiktok.com https://pixel-config.reddit.com https://ads.reddit.com https://www.redditstatic.com https://alb.reddit.com; img-src 'self' data: blob: https:; frame-ancestors 'self' https://cp.jungfrau.ch"
+    },
+    {
+      "url": "https://www.gstaad.ch/en/quick-links/weather-webcams",
+      "status": 200,
+      "finalUrl": "https://www.gstaad.ch/en/quick-links/weather-webcams",
+      "xFrameOptions": null,
+      "csp": null
+    },
+    {
+      "url": "https://www.davos.ch/en/information/news/livecams",
+      "status": 200,
+      "finalUrl": "https://www.davos.ch/en/information/news/livecams",
+      "xFrameOptions": null,
+      "csp": null
+    },
+    {
+      "url": "https://arosalenzerheide.swiss/en/Ski-Area/Up-to-date/Webcams",
+      "status": 200,
+      "finalUrl": "https://arosalenzerheide.swiss/en/Ski-Area/Up-to-date/Webcams",
+      "xFrameOptions": "SAMEORIGIN",
+      "csp": null
+    },
+    {
+      "url": "https://www.engadin.ch/en/reports/webcams",
+      "status": 200,
+      "finalUrl": "https://www.engadin.ch/en/reports/webcams",
+      "xFrameOptions": null,
+      "csp": null
+    },
+    {
+      "url": "https://www.saas-fee.ch/en/webcams",
+      "status": 200,
+      "finalUrl": "https://www.saas-fee.ch/en/webcams",
+      "xFrameOptions": null,
+      "csp": null
+    },
+    {
+      "url": "https://live.laax.com/en/webcams",
+      "status": 200,
+      "finalUrl": "https://live.laax.com/en/webcams",
+      "xFrameOptions": null,
+      "csp": null
+    },
+    {
+      "url": "https://www.crans-montana.ch/en/webcam",
+      "status": 200,
+      "finalUrl": "https://www.crans-montana.ch/en/webcam",
+      "xFrameOptions": "DENY",
+      "csp": null
+    },
+    {
+      "url": "https://zermatt.swiss/en/info/webcams",
+      "status": 200,
+      "finalUrl": "https://zermatt.swiss/en/info/webcams",
+      "xFrameOptions": null,
+      "csp": "frame-ancestors 'self' *.amplience.net www.europaweg.ch www.randa.ch"
+    },
+    {
+      "url": "https://zugspitze.de/en/Service-information/Webcams",
+      "status": 200,
+      "finalUrl": "https://zugspitze.de/en/Service-information/Webcams",
+      "xFrameOptions": "SAMEORIGIN",
+      "csp": null
+    },
+    {
+      "url": "https://www.adelboden-lenk.ch/en/Service/Webcams",
+      "status": 200,
+      "finalUrl": "https://www.adelboden-lenk.ch/en/Service/Webcams",
+      "xFrameOptions": null,
+      "csp": null
+    },
+    {
+      "url": "https://www.feldberg-erlebnis.de/en/news/webcam",
+      "status": 200,
+      "finalUrl": "https://www.feldberg-erlebnis.de/en/news/webcam",
+      "xFrameOptions": null,
+      "csp": null
+    },
+    {
+      "url": "https://www.skiliftkarussell.de/en/ski/live-info/webcams",
+      "status": 200,
+      "finalUrl": "https://www.skiliftkarussell.de/en/ski/live-info/webcams",
+      "xFrameOptions": null,
+      "csp": null
+    },
+    {
+      "url": "https://www.verbier.ch/en/practice/live/webcams/",
+      "status": 200,
+      "finalUrl": "https://www.verbier.ch/en/practice/live/webcams/",
+      "xFrameOptions": null,
+      "csp": null
+    },
+    {
+      "url": "https://www.willingen.de/webcams",
+      "status": 200,
+      "finalUrl": "https://www.willingen.de/webcams",
+      "xFrameOptions": null,
+      "csp": null
+    },
+    {
+      "url": "https://www.hotel-cerkno.com/spletne-kamere?url=%2Fspletne-kamere%2F",
+      "status": 200,
+      "finalUrl": "https://www.hotel-cerkno.com/spletne-kamere?url=%2Fspletne-kamere%2F",
+      "xFrameOptions": null,
+      "csp": null
+    },
+    {
+      "url": "https://www.sudelfeld.de/webcams-am-sudelfeld/",
+      "status": 200,
+      "finalUrl": "https://www.sudelfeld.de/webcams-am-sudelfeld/",
+      "xFrameOptions": null,
+      "csp": null
+    },
+    {
+      "url": "https://www.kope.si/en/webcams",
+      "status": 200,
+      "finalUrl": "https://www.kope.si/en/webcams",
+      "xFrameOptions": "DENY",
+      "csp": "default-src 'self'; script-src 'self' 'unsafe-inline' https://gateway.bankart.si https://bankart.paymentsandbox.cloud https://secure.ixostagvault.com https://secure.ixopay.com https://secure.ixopayvault.com https://challenges.cloudflare.com https://critique.prezen.ca https://*.googletagmanager.com https://www.googleadservices.com https://googleads.g.doubleclick.net https://www.google.com https://connect.facebook.net; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https:; font-src 'self' data:; connect-src 'self' https://api.mapbox.com https://*.tiles.mapbox.com https://events.mapbox.com https://gateway.bankart.si https://bankart.paymentsandbox.cloud https://secure.ixostagvault.com https://secure.ixopay.com https://secure.ixopayvault.com https://challenges.cloudflare.com https://critique.prezen.ca https://*.whatsupcams.com https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com https://*.g.doubleclick.net https://*.google.com https://www.google.si https://www.google.hr https://www.google.de https://www.google.at https://www.google.it https://pagead2.googlesyndication.com https://www.googleadservices.com https://www.facebook.com https://connect.facebook.net; media-src 'self' blob: https://*.whatsupcams.com; frame-src https://gateway.bankart.si https://bankart.paymentsandbox.cloud https://secure.ixostagvault.com https://secure.ixopay.com https://secure.ixopayvault.com https://challenges.cloudflare.com https://*.whatsupcams.com https://*.googletagmanager.com https://td.doubleclick.net; worker-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'; upgrade-insecure-requests"
+    },
+    {
+      "url": "https://rtc-krvavec.si/krvavec-live-en",
+      "status": 200,
+      "finalUrl": "https://rtc-krvavec.si/krvavec-live-en",
+      "xFrameOptions": null,
+      "csp": null
+    },
+    {
+      "url": "https://kranjska-gora.si/it/webcam",
+      "status": 200,
+      "finalUrl": "https://kranjska-gora.si/it/webcam",
+      "xFrameOptions": null,
+      "csp": null
+    },
+    {
+      "url": "https://en.golte.si/en/",
+      "status": 200,
+      "finalUrl": "https://en.golte.si/en/",
+      "xFrameOptions": null,
+      "csp": null
+    },
+    {
+      "url": "https://starivrh.si/en/conditions/",
+      "status": 200,
+      "finalUrl": "https://starivrh.si/en/conditions/",
+      "xFrameOptions": null,
+      "csp": null
+    },
+    {
+      "url": "https://vogel.si/en/live-cameras/",
+      "status": 200,
+      "finalUrl": "https://vogel.si/en/live-cameras/",
+      "xFrameOptions": null,
+      "csp": null
+    },
+    {
+      "url": "https://www.triesenberg.li/service/virtuelles-triesenberg/live-webcam/",
+      "status": 200,
+      "finalUrl": "https://www.triesenberg.li/service/virtuelles-triesenberg/live-webcam/",
+      "xFrameOptions": "SAMEORIGIN",
+      "csp": null
+    },
+    {
+      "url": "https://www.soriska-planina.si/en/info",
+      "status": 200,
+      "finalUrl": "https://www.soriska-planina.si/en/info",
+      "xFrameOptions": null,
+      "csp": null
+    },
+    {
+      "url": "https://www.visitpohorje.si/en/webcams/",
+      "status": 200,
+      "finalUrl": "https://www.visitpohorje.si/en/webcams/",
+      "xFrameOptions": null,
+      "csp": null
+    },
+    {
+      "url": "https://www.ok-bergbahnen.com/en/service/webcams-livecams/",
+      "status": 200,
+      "finalUrl": "https://www.ok-bergbahnen.com/en/service/webcams-livecams/",
+      "xFrameOptions": null,
+      "csp": null
+    },
+    {
+      "url": "https://saalbach.panomax.com/kohlmais#",
+      "status": 200,
+      "finalUrl": "https://saalbach.panomax.com/kohlmais",
+      "xFrameOptions": null,
+      "csp": null,
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "url": "https://webtv.feratel.com/webtv/?design=v5&cam=5030&c27=1",
+      "status": 200,
+      "finalUrl": "https://webtv.feratel.com/webtv/?design=v5&cam=5030&c27=1",
+      "xFrameOptions": null,
+      "csp": null,
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "url": "https://saalbach.panomax.com/zwoelferkogel",
+      "status": 200,
+      "finalUrl": "https://saalbach.panomax.com/zwoelferkogel",
+      "xFrameOptions": null,
+      "csp": null,
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "url": "https://saalbach.panomax.com/laerchfilzkogel",
+      "status": 200,
+      "finalUrl": "https://saalbach.panomax.com/laerchfilzkogel",
+      "xFrameOptions": null,
+      "csp": null,
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "url": "https://fieberbrunn.panomax.com/reckmoos",
+      "status": 200,
+      "finalUrl": "https://fieberbrunn.panomax.com/reckmoos",
+      "xFrameOptions": null,
+      "csp": null,
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "url": "https://saalbach.panomax.com/wildenkarkogel",
+      "status": 200,
+      "finalUrl": "https://saalbach.panomax.com/wildenkarkogel",
+      "xFrameOptions": null,
+      "csp": null,
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "url": "https://webtv.feratel.com/webtv/?design=v5&pg=5EB12424-7C2D-428A-BEFF-0C9140CD772F&cam=75275",
+      "status": 200,
+      "finalUrl": "https://webtv.feratel.com/webtv/?design=v5&pg=5EB12424-7C2D-428A-BEFF-0C9140CD772F&cam=75275",
+      "xFrameOptions": null,
+      "csp": null,
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "url": "https://fieberbrunn.panomax.com/streuboeden-talstation",
+      "status": 200,
+      "finalUrl": "https://fieberbrunn.panomax.com/streuboeden-talstation",
+      "xFrameOptions": null,
+      "csp": null,
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "url": "https://webtv.feratel.com/webtv/?design=v5&pg=5EB12424-7C2D-428A-BEFF-0C9140CD772F&cam=5252",
+      "status": 200,
+      "finalUrl": "https://webtv.feratel.com/webtv/?design=v5&pg=5EB12424-7C2D-428A-BEFF-0C9140CD772F&cam=5252",
+      "xFrameOptions": null,
+      "csp": null,
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "url": "https://fieberbrunn.panomax.com/mittelstation",
+      "status": 200,
+      "finalUrl": "https://fieberbrunn.panomax.com/mittelstation",
+      "xFrameOptions": null,
+      "csp": null,
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "url": "https://webtv.feratel.com/webtv/?design=v5&c2=0&cam=5297",
+      "status": 200,
+      "finalUrl": "https://webtv.feratel.com/webtv/?design=v5&c2=0&cam=5297",
+      "xFrameOptions": null,
+      "csp": null,
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "url": "https://webtv.feratel.com/webtv/?design=v5&cam=5298&c4=1&c3=0&c8=0",
+      "status": 200,
+      "finalUrl": "https://webtv.feratel.com/webtv/?design=v5&cam=5298&c4=1&c3=0&c8=0",
+      "xFrameOptions": null,
+      "csp": null,
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "url": "https://webtv.feratel.com/webtv/?design=v5&c2=0&cam=5235",
+      "status": 200,
+      "finalUrl": "https://webtv.feratel.com/webtv/?design=v5&c2=0&cam=5235",
+      "xFrameOptions": null,
+      "csp": null,
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "url": "https://webtv.feratel.com/webtv/?design=v5&c2=0&cam=5237",
+      "status": 200,
+      "finalUrl": "https://webtv.feratel.com/webtv/?design=v5&c2=0&cam=5237",
+      "xFrameOptions": null,
+      "csp": null,
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "url": "https://webtv.feratel.com/webtv/?design=v5&c2=0&cam=5238",
+      "status": 200,
+      "finalUrl": "https://webtv.feratel.com/webtv/?design=v5&c2=0&cam=5238",
+      "xFrameOptions": null,
+      "csp": null,
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "url": "https://webtv.feratel.com/webtv/?design=v5&c2=0&cam=5391",
+      "status": 200,
+      "finalUrl": "https://webtv.feratel.com/webtv/?design=v5&c2=0&cam=5391",
+      "xFrameOptions": null,
+      "csp": null,
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "url": "https://webtv.feratel.com/webtv/?design=v5&c2=0&cam=75295",
+      "status": 200,
+      "finalUrl": "https://webtv.feratel.com/webtv/?design=v5&c2=0&cam=75295",
+      "xFrameOptions": null,
+      "csp": null,
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "url": "https://webtv.feratel.com/webtv/?design=v5&c2=0&cam=5239",
+      "status": 200,
+      "finalUrl": "https://webtv.feratel.com/webtv/?design=v5&c2=0&cam=5239",
+      "xFrameOptions": null,
+      "csp": null,
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "url": "https://webtv.feratel.com/webtv/?design=v5&cam=5295&c4=1&c3=0&c8=0",
+      "status": 200,
+      "finalUrl": "https://webtv.feratel.com/webtv/?design=v5&cam=5295&c4=1&c3=0&c8=0",
+      "xFrameOptions": null,
+      "csp": null,
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "url": "https://webtv.feratel.com/webtv/?design=v5&cam=5604&c4=0&c34=0&c2=0",
+      "status": 200,
+      "finalUrl": "https://webtv.feratel.com/webtv/?design=v5&cam=5604&c4=0&c34=0&c2=0",
+      "xFrameOptions": null,
+      "csp": null,
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "url": "https://webtv.feratel.com/webtv/?design=v5&cam=5599&c4=0&c34=0&c2=0",
+      "status": 200,
+      "finalUrl": "https://webtv.feratel.com/webtv/?design=v5&cam=5599&c4=0&c34=0&c2=0",
+      "xFrameOptions": null,
+      "csp": null,
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "url": "https://webtv.feratel.com/webtv/?design=v5&cam=5608&c4=0&c34=0&c2=0",
+      "status": 200,
+      "finalUrl": "https://webtv.feratel.com/webtv/?design=v5&cam=5608&c4=0&c34=0&c2=0",
+      "xFrameOptions": null,
+      "csp": null,
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "url": "https://webtv.feratel.com/webtv/?design=v5&cam=5601&c4=0&c34=0&c2=0",
+      "status": 200,
+      "finalUrl": "https://webtv.feratel.com/webtv/?design=v5&cam=5601&c4=0&c34=0&c2=0",
+      "xFrameOptions": null,
+      "csp": null,
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "url": "https://webtv.feratel.com/webtv/?design=v5&cam=5602&c4=0&c34=0&c2=0",
+      "status": 200,
+      "finalUrl": "https://webtv.feratel.com/webtv/?design=v5&cam=5602&c4=0&c34=0&c2=0",
+      "xFrameOptions": null,
+      "csp": null,
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "url": "https://webtv.feratel.com/webtv/?design=v5&cam=5609&c4=0&c34=0&c2=0",
+      "status": 200,
+      "finalUrl": "https://webtv.feratel.com/webtv/?design=v5&cam=5609&c4=0&c34=0&c2=0",
+      "xFrameOptions": null,
+      "csp": null,
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "url": "https://webtv.feratel.com/webtv/?design=v5&cam=5603&c4=0&c34=0&c2=0",
+      "status": 200,
+      "finalUrl": "https://webtv.feratel.com/webtv/?design=v5&cam=5603&c4=0&c34=0&c2=0",
+      "xFrameOptions": null,
+      "csp": null,
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "url": "https://saalbach.panomax.com/reiterkogel",
+      "status": 200,
+      "finalUrl": "https://saalbach.panomax.com/reiterkogel",
+      "xFrameOptions": null,
+      "csp": null,
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "url": "https://saalbach.panomax.com/grosserasitz",
+      "status": 200,
+      "finalUrl": "https://saalbach.panomax.com/grosserasitz",
+      "xFrameOptions": null,
+      "csp": null,
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "url": "https://video.panomax.com/cams/8676/videos/8676_fullHD.mp4",
+      "status": 200,
+      "finalUrl": "https://video.panomax.com/cams/8676/videos/8676_fullHD.mp4",
+      "xFrameOptions": null,
+      "csp": null,
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "url": "https://webtv.feratel.com/webtv/?cam=5761&design=v4&c2=0&c8=0",
+      "status": 200,
+      "finalUrl": "https://webtv.feratel.com/webtv/?cam=5761&design=v4&c2=0&c8=0",
+      "xFrameOptions": null,
+      "csp": null,
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "url": "https://video.panomax.com/cams/9670/videos/9670_fullHD.mp4",
+      "status": 200,
+      "finalUrl": "https://video.panomax.com/cams/9670/videos/9670_fullHD.mp4",
+      "xFrameOptions": null,
+      "csp": null,
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "url": "https://soelden.panomax.com/gaislachkogl-mittelstation",
+      "status": 200,
+      "finalUrl": "https://soelden.panomax.com/gaislachkogl-mittelstation",
+      "xFrameOptions": null,
+      "csp": null,
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "url": "https://soelden.panomax.com/ort-winter",
+      "status": 200,
+      "finalUrl": "https://soelden.panomax.com/ort",
+      "xFrameOptions": null,
+      "csp": null,
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "url": "https://soelden.panomax.com/hochsoelden",
+      "status": 200,
+      "finalUrl": "https://soelden.panomax.com/hochsoelden",
+      "xFrameOptions": null,
+      "csp": null,
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "url": "https://webtv.feratel.com/webtv/?cam=5762&design=v4&c2=0&c8=0",
+      "status": 200,
+      "finalUrl": "https://webtv.feratel.com/webtv/?cam=5762&design=v4&c2=0&c8=0",
+      "xFrameOptions": null,
+      "csp": null,
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "url": "https://video.panomax.com/cams/6657/videos/6657_fullHD.mp4",
+      "status": 200,
+      "finalUrl": "https://video.panomax.com/cams/6657/videos/6657_fullHD.mp4",
+      "xFrameOptions": null,
+      "csp": null,
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "url": "https://soelden.panomax.com/schwarzkogl-talstation",
+      "status": 200,
+      "finalUrl": "https://soelden.panomax.com/schwarzkogl-talstation",
+      "xFrameOptions": null,
+      "csp": null,
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "url": "https://webtv.feratel.com/webtv/?cam=5760&design=v4&c2=0&c8=0",
+      "status": 200,
+      "finalUrl": "https://webtv.feratel.com/webtv/?cam=5760&design=v4&c2=0&c8=0",
+      "xFrameOptions": null,
+      "csp": null,
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "url": "https://video.panomax.com/cams/6666/videos/6666_fullHD.mp4",
+      "status": 200,
+      "finalUrl": "https://video.panomax.com/cams/6666/videos/6666_fullHD.mp4",
+      "xFrameOptions": null,
+      "csp": null,
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "url": "https://soelden.panomax.com/rettenbach",
+      "status": 200,
+      "finalUrl": "https://soelden.panomax.com/rettenbach",
+      "xFrameOptions": null,
+      "csp": null,
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "url": "https://webtv.feratel.com/webtv/?cam=5763&design=v4&c2=0&c8=0",
+      "status": 200,
+      "finalUrl": "https://webtv.feratel.com/webtv/?cam=5763&design=v4&c2=0&c8=0",
+      "xFrameOptions": null,
+      "csp": null,
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "url": "https://video.panomax.com/cams/5572/videos/5572_fullHD.mp4",
+      "status": 200,
+      "finalUrl": "https://video.panomax.com/cams/5572/videos/5572_fullHD.mp4",
+      "xFrameOptions": null,
+      "csp": null,
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "url": "https://soelden.panomax.com/schwarzeschneid",
+      "status": 200,
+      "finalUrl": "https://soelden.panomax.com/schwarzeschneid",
+      "xFrameOptions": null,
+      "csp": null,
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "url": "https://video.panomax.com/cams/196/videos/196_fullHD.mp4",
+      "status": 200,
+      "finalUrl": "https://video.panomax.com/cams/196/videos/196_fullHD.mp4",
+      "xFrameOptions": null,
+      "csp": null,
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "url": "https://soelden.panomax.com/tiefenbach",
+      "status": 200,
+      "finalUrl": "https://soelden.panomax.com/tiefenbach",
+      "xFrameOptions": null,
+      "csp": null,
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "url": "https://video.panomax.com/cams/216/videos/216_fullHD.mp4",
+      "status": 200,
+      "finalUrl": "https://video.panomax.com/cams/216/videos/216_fullHD.mp4",
+      "xFrameOptions": null,
+      "csp": null,
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "url": "https://soelden.panomax.com/tiefenbachkogl-felssteg",
+      "status": 200,
+      "finalUrl": "https://soelden.panomax.com/tiefenbachkogl-felssteg",
+      "xFrameOptions": null,
+      "csp": null,
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "url": "https://webtv.feratel.com/webtv/?bgcolor=96B400&cam=4166&amp;color1=FFFFFF&amp;color2=FFFFFF&amp;color3=FFFFFF&amp;color4=FFFFFF&amp;color5=8dc63f&amp;design=960v2&amp;lg=",
+      "status": 200,
+      "finalUrl": "https://webtv.feratel.com/webtv/?bgcolor=96B400&cam=4166&amp;color1=FFFFFF&amp;color2=FFFFFF&amp;color3=FFFFFF&amp;color4=FFFFFF&amp;color5=8dc63f&amp;design=960v2&amp;lg=",
+      "xFrameOptions": null,
+      "csp": null,
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "url": "https://webtv.feratel.com/webtv/?bgcolor=96B400&cam=4165&amp;color1=FFFFFF&amp;color2=FFFFFF&amp;color3=FFFFFF&amp;color4=FFFFFF&amp;color5=8dc63f&amp;design=960v2&amp;lg=",
+      "status": 200,
+      "finalUrl": "https://webtv.feratel.com/webtv/?bgcolor=96B400&cam=4165&amp;color1=FFFFFF&amp;color2=FFFFFF&amp;color3=FFFFFF&amp;color4=FFFFFF&amp;color5=8dc63f&amp;design=960v2&amp;lg=",
+      "xFrameOptions": null,
+      "csp": null,
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "url": "https://flumserberg.roundshot.com/leist#",
+      "status": 200,
+      "finalUrl": "https://flumserberg.roundshot.com/leist/",
+      "xFrameOptions": null,
+      "csp": null,
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "url": "https://backend.roundshot.com/cams/bbc25124161364e9942064344d8957da/centerprev?ts=202611231022",
+      "status": 200,
+      "finalUrl": "https://storage2.roundshot.com/630c6b54bb8b42.13433260/2026-11-23/09-30-00/2026-11-23-09-30-00_centerprev.jpg",
+      "xFrameOptions": null,
+      "csp": null,
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "url": "https://flumserberg.roundshot.com/prodkamm/#/",
+      "status": 200,
+      "finalUrl": "https://flumserberg.roundshot.com/prodkamm/",
+      "xFrameOptions": null,
+      "csp": null,
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "url": "https://backend.roundshot.com/cams/3d15d83dd6c80a34dde992a7b0cf20cc/centerprev?ts=202611231022",
+      "status": 200,
+      "finalUrl": "https://storage2.roundshot.com/63c55e5f9ccd73.52998480/2026-11-23/09-30-00/2026-11-23-09-30-00_centerprev.jpg",
+      "xFrameOptions": null,
+      "csp": null,
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "url": "https://flumserberg.roundshot.com/stelligrat#",
+      "status": 200,
+      "finalUrl": "https://flumserberg.roundshot.com/stelligrat/",
+      "xFrameOptions": null,
+      "csp": null,
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "url": "https://backend.roundshot.com/cams/303308f2be7f1bc1f88f5bd977aced18/centerprev?ts=202611231022",
+      "status": 200,
+      "finalUrl": "https://storage4.roundshot.com/6867a5aa5beb69.05455998/2026-11-23/09-30-00/2026-11-23-09-30-00_centerprev.jpg",
+      "xFrameOptions": null,
+      "csp": null,
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "url": "https://webtv.feratel.com/webtv/?cam=4107&design=v5&c0=0&c2=1&lg=de&s=0&lc=4107",
+      "status": 200,
+      "finalUrl": "https://webtv.feratel.com/webtv/?cam=4107&design=v5&c0=0&c2=1&lg=de&s=0&lc=4107",
+      "xFrameOptions": null,
+      "csp": null,
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "url": "https://adelbodenlenk.roundshot.com/",
+      "status": 200,
+      "finalUrl": "https://adelbodenlenk.roundshot.com/hoechstbahn/",
+      "xFrameOptions": null,
+      "csp": null,
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "url": "https://webtv.feratel.com/webtv/?design=v5&cam=4230",
+      "status": 200,
+      "finalUrl": "https://webtv.feratel.com/webtv/?design=v5&cam=4230",
+      "xFrameOptions": null,
+      "csp": null,
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "url": "https://webtv.feratel.com/webtv/?cam=4231&design=v5&c0=0&c2=1&lg=de&s=0&lc=4107",
+      "status": 200,
+      "finalUrl": "https://webtv.feratel.com/webtv/?cam=4231&design=v5&c0=0&c2=1&lg=de&s=0&lc=4107",
+      "xFrameOptions": null,
+      "csp": null,
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "url": "https://lenk.roundshot.com/leiterli/",
+      "status": 200,
+      "finalUrl": "https://lenk.roundshot.com/leiterli/",
+      "xFrameOptions": null,
+      "csp": null,
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "url": "https://webtv.feratel.com/webtv/?cam=4111&design=v5&c0=0&c2=1&lg=de&s=0&lc=4107",
+      "status": 200,
+      "finalUrl": "https://webtv.feratel.com/webtv/?cam=4111&design=v5&c0=0&c2=1&lg=de&s=0&lc=4107",
+      "xFrameOptions": null,
+      "csp": null,
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "url": "https://video.panomax.com/cams/6660/videos/6660_fullHD.mp4",
+      "status": 200,
+      "finalUrl": "https://video.panomax.com/cams/6660/videos/6660_fullHD.mp4",
+      "xFrameOptions": null,
+      "csp": null,
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "url": "https://engstligenalp.roundshot.com/",
+      "status": 200,
+      "finalUrl": "https://engstligenalp.roundshot.com/",
+      "xFrameOptions": null,
+      "csp": null,
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "url": "https://tschentenalp.roundshot.com/",
+      "status": 200,
+      "finalUrl": "https://tschentenalp.roundshot.com/",
+      "xFrameOptions": null,
+      "csp": null,
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "url": "https://webtv.feratel.com/webtv/?design=v5&cam=4029",
+      "status": 200,
+      "finalUrl": "https://webtv.feratel.com/webtv/?design=v5&cam=4029",
+      "xFrameOptions": null,
+      "csp": null,
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "url": "https://maisonhornberg.roundshot.com/",
+      "status": 200,
+      "finalUrl": "https://maisonhornberg.roundshot.com/",
+      "xFrameOptions": null,
+      "csp": null,
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "url": "https://backend.roundshot.com/cams/840/thumbnail",
+      "status": 200,
+      "finalUrl": "https://storage4.roundshot.com/5baa1a03a16ed1.21510177/2026-11-23/09-30-00/2026-11-23-09-30-00_thumbnail.jpg",
+      "xFrameOptions": null,
+      "csp": null,
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "url": "https://glacier3000.roundshot.com/",
+      "status": 200,
+      "finalUrl": "https://glacier3000.roundshot.com/",
+      "xFrameOptions": null,
+      "csp": null,
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "url": "https://alpenland-lauenen.roundshot.com/",
+      "status": 200,
+      "finalUrl": "https://alpenland-lauenen.roundshot.com/",
+      "xFrameOptions": null,
+      "csp": null,
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "url": "https://backend.roundshot.com/cams/d54b34267ac75e2913f438e7614c2f6b/default",
+      "status": 200,
+      "finalUrl": "https://storage2.roundshot.com/53ce6a088e0b28.00564708/2026-11-17/11-50-00/2026-11-17-11-50-00_default.jpg",
+      "xFrameOptions": null,
+      "csp": null,
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "url": "https://video.panomax.com/cams/195/videos/195_fullHD.mp4",
+      "status": 200,
+      "finalUrl": "https://video.panomax.com/cams/195/videos/195_fullHD.mp4",
+      "xFrameOptions": null,
+      "csp": null,
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "url": "https://palacegstaad.roundshot.com/",
+      "status": 200,
+      "finalUrl": "https://palacegstaad.roundshot.com/",
+      "xFrameOptions": null,
+      "csp": null,
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "url": "https://backend.roundshot.com/cams/1612/quarter",
+      "status": 200,
+      "finalUrl": "https://storage4.roundshot.com/65e5e400b63b70.54439354/2026-11-23/09-20-00/2026-11-23-09-20-00_quarter.jpg",
+      "xFrameOptions": null,
+      "csp": null,
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "url": "https://backend.roundshot.com/cams/da4585ee1bd7fa06019d0d3343aef24e/optional",
+      "status": 200,
+      "finalUrl": "https://storage4.roundshot.com/66c46867952e39.49816897/2026-11-23/09-20-00/2026-11-23-09-20-00_optional.jpg",
+      "xFrameOptions": null,
+      "csp": null,
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "url": "https://gstaad-airport.roundshot.com/",
+      "status": 200,
+      "finalUrl": "https://gstaad-airport.roundshot.com/",
+      "xFrameOptions": null,
+      "csp": null,
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "url": "https://backend.roundshot.com/cams/671/thumbnail",
+      "status": 200,
+      "finalUrl": "https://storage2.roundshot.com/597f429a769f71.06054879/2026-11-23/09-20-00/2026-11-23-09-20-00_thumbnail.jpg",
+      "xFrameOptions": null,
+      "csp": null,
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "url": "https://huusgstaad.roundshot.com/",
+      "status": 200,
+      "finalUrl": "https://huusgstaad.roundshot.com/",
+      "xFrameOptions": null,
+      "csp": null,
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "url": "https://golfclubgstaadsaanenland.roundshot.com/#/",
+      "status": 200,
+      "finalUrl": "https://golfclubgstaadsaanenland.roundshot.com/",
+      "xFrameOptions": null,
+      "csp": null,
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "url": "https://backend.roundshot.com/cams/a0fcb316551e2d61c08de6b2d8496860/thumbnail",
+      "status": 200,
+      "finalUrl": "https://storage4.roundshot.com/66ccafc68e9316.67941644/2026-11-20/13-30-00/2026-11-20-13-30-00_thumbnail.jpg",
+      "xFrameOptions": null,
+      "csp": null,
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "url": "https://weisshorn.roundshot.com/",
+      "status": 200,
+      "finalUrl": "https://weisshorn.roundshot.com/",
+      "xFrameOptions": null,
+      "csp": null,
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "url": "https://lenzerheide.roundshot.com/talstation/",
+      "status": 200,
+      "finalUrl": "https://lenzerheide.roundshot.com/talstation/",
+      "xFrameOptions": null,
+      "csp": null,
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "url": "https://backend.roundshot.com/cams/581/",
+      "status": 200,
+      "finalUrl": "https://storage2.roundshot.com/582c2692c86f40.73389854/2026-11-23/09-20-00/2026-11-23-09-20-00_full.jpg",
+      "xFrameOptions": null,
+      "csp": null,
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "url": "https://lenzerheide.roundshot.com/rothorn/",
+      "status": 200,
+      "finalUrl": "https://lenzerheide.roundshot.com/rothorn/",
+      "xFrameOptions": null,
+      "csp": null,
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "url": "https://webtv.feratel.com/webtv/?cam=4006&design=v5&c0=0&lg=en&sound=muted",
+      "status": 200,
+      "finalUrl": "https://webtv.feratel.com/webtv/?cam=4006&design=v5&c0=0&lg=en&sound=muted",
+      "xFrameOptions": null,
+      "csp": null,
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "url": "https://backend.roundshot.com/cams/1bb71faa4346ca8d2ad3d882f0bad0e2/quarter?1795426034",
+      "status": 200,
+      "finalUrl": "https://storage4.roundshot.com/6671761b04ded9.06410542/2026-11-23/09-20-00/2026-11-23-09-20-00_quarter.jpg",
+      "xFrameOptions": null,
+      "csp": null,
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "url": "https://baerenland.roundshot.com/",
+      "status": 200,
+      "finalUrl": "https://baerenland.roundshot.com/",
+      "xFrameOptions": null,
+      "csp": null,
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "url": "https://backend.roundshot.com/cams/d9f2c76c7921cb952bfbe7a831a22ad7/centerprev?1795426034",
+      "status": 200,
+      "finalUrl": "https://storage4.roundshot.com/68cc112a47a582.22074518/2026-11-23/09-20-00/2026-11-23-09-20-00_centerprev.jpg",
+      "xFrameOptions": null,
+      "csp": null,
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "url": "https://laax.roundshot.com/caumasee/",
+      "status": 200,
+      "finalUrl": "https://laax.roundshot.com/caumasee/",
+      "xFrameOptions": null,
+      "csp": null,
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "url": "https://backend.roundshot.com/cams/61bad84de092008b3c26d785d1093b1b/centerprev?1795426034",
+      "status": 200,
+      "finalUrl": "https://storage2.roundshot.com/61c332b69648a0.73865022/2026-11-23/09-20-00/2026-11-23-09-20-00_centerprev.jpg",
+      "xFrameOptions": null,
+      "csp": null,
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "url": "https://laax.roundshot.com/crap-sogn-gion-plaun/",
+      "status": 200,
+      "finalUrl": "https://laax.roundshot.com/crap-sogn-gion-plaun/",
+      "xFrameOptions": null,
+      "csp": null,
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "url": "https://backend.roundshot.com/cams/13d08d569ebb4606130a6cb625b2d036/default",
+      "status": 200,
+      "finalUrl": "https://storage4.roundshot.com/55812d7391ce13.12122046/2026-11-23/10-20-00/2026-11-23-10-20-00_default.jpg",
+      "xFrameOptions": null,
+      "csp": null,
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "url": "https://laax.roundshot.com/conn/",
+      "status": 200,
+      "finalUrl": "https://laax.roundshot.com/conn/",
+      "xFrameOptions": null,
+      "csp": null,
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "url": "https://laax.roundshot.com/segneshuette/",
+      "status": 200,
+      "finalUrl": "https://laax.roundshot.com/segneshuette/",
+      "xFrameOptions": null,
+      "csp": null,
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "url": "https://backend.roundshot.com/cams/45/default",
+      "status": 200,
+      "finalUrl": "https://storage4.roundshot.com/53a9962e8aa056.47025501/2026-11-23/09-30-00/2026-11-23-09-30-00_default.jpg",
+      "xFrameOptions": null,
+      "csp": null,
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "url": "https://laax.roundshot.com/crap-sogn-gion-park/",
+      "status": 200,
+      "finalUrl": "https://laax.roundshot.com/crap-sogn-gion-park/",
+      "xFrameOptions": null,
+      "csp": null,
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "url": "https://backend.roundshot.com/cams/1692/default",
+      "status": 200,
+      "finalUrl": "https://storage4.roundshot.com/6671761b04ded9.06410542/2026-11-23/09-20-00/2026-11-23-09-20-00_default.jpg",
+      "xFrameOptions": null,
+      "csp": null,
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "url": "https://laax.roundshot.com/rocksresort/",
+      "status": 200,
+      "finalUrl": "https://laax.roundshot.com/rocksresort/",
+      "xFrameOptions": null,
+      "csp": null,
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "url": "https://backend.roundshot.com/cams/44/default",
+      "status": 200,
+      "finalUrl": "https://storage4.roundshot.com/53a99501edd533.09911744/2026-11-23/09-30-00/2026-11-23-09-30-00_default.jpg",
+      "xFrameOptions": null,
+      "csp": null,
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "url": "https://laax.roundshot.com/crap-masegn/",
+      "status": 200,
+      "finalUrl": "https://laax.roundshot.com/crap-masegn/",
+      "xFrameOptions": null,
+      "csp": null,
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "url": "https://backend.roundshot.com/cams/a1ce6f84470952a1b7a4e5af98c50cf8/default",
+      "status": 200,
+      "finalUrl": "https://storage4.roundshot.com/55812ec3db6989.48256032/2026-11-23/10-20-00/2026-11-23-10-20-00_default.jpg",
+      "xFrameOptions": null,
+      "csp": null,
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "url": "https://laax.roundshot.com/berghaus-nagens/",
+      "status": 200,
+      "finalUrl": "https://laax.roundshot.com/berghaus-nagens/",
+      "xFrameOptions": null,
+      "csp": null,
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "url": "https://backend.roundshot.com/cams/43/default",
+      "status": 200,
+      "finalUrl": "https://storage4.roundshot.com/53a993ada74135.72602423/2026-11-23/09-30-00/2026-11-23-09-30-00_default.jpg",
+      "xFrameOptions": null,
+      "csp": null,
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "url": "https://backend.roundshot.com/cams/46/default",
+      "status": 200,
+      "finalUrl": "https://storage4.roundshot.com/53a996c10ed670.35746690/2026-11-23/09-30-00/2026-11-23-09-30-00_default.jpg",
+      "xFrameOptions": null,
+      "csp": null,
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "url": "https://laax.roundshot.com/mutta-rodunda/",
+      "status": 200,
+      "finalUrl": "https://laax.roundshot.com/mutta-rodunda/",
+      "xFrameOptions": null,
+      "csp": null,
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "url": "https://backend.roundshot.com/cams/47/default",
+      "status": 200,
+      "finalUrl": "https://storage4.roundshot.com/53a9975b58ebb0.66139522/2026-11-23/09-30-00/2026-11-23-09-30-00_default.jpg",
+      "xFrameOptions": null,
+      "csp": null,
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "url": "https://laax.roundshot.com/la-siala/",
+      "status": 200,
+      "finalUrl": "https://laax.roundshot.com/la-siala/",
+      "xFrameOptions": null,
+      "csp": null,
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "url": "https://backend.roundshot.com/cams/48/default",
+      "status": 200,
+      "finalUrl": "https://storage4.roundshot.com/53a997e1013c14.63553348/2026-11-23/09-30-00/2026-11-23-09-30-00_default.jpg",
+      "xFrameOptions": null,
+      "csp": null,
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "url": "https://backend.roundshot.com/cams/2018/default",
+      "status": 200,
+      "finalUrl": "https://storage4.roundshot.com/68cc112a47a582.22074518/2026-11-23/09-20-00/2026-11-23-09-20-00_default.jpg",
+      "xFrameOptions": null,
+      "csp": null,
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "url": "https://backend.roundshot.com/cams/433/default",
+      "status": 200,
+      "finalUrl": "https://storage4.roundshot.com/5644bef8354f91.84288184/2026-11-23/09-30-00/2026-11-23-09-30-00_default.jpg",
+      "xFrameOptions": null,
+      "csp": null,
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "url": "https://laax.roundshot.com/cassons",
+      "status": 200,
+      "finalUrl": "https://laax.roundshot.com/cassons/",
+      "xFrameOptions": null,
+      "csp": null,
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "url": "https://laax.roundshot.com/vorab-gletscher/",
+      "status": 200,
+      "finalUrl": "https://laax.roundshot.com/vorab-gletscher/",
+      "xFrameOptions": null,
+      "csp": null,
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "url": "https://video.panomax.com/cams/501/videos/501_fullHD.mp4",
+      "status": 200,
+      "finalUrl": "https://video.panomax.com/cams/501/videos/501_fullHD.mp4",
+      "xFrameOptions": null,
+      "csp": null,
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "url": "https://laax.roundshot.com/bargis/",
+      "status": 200,
+      "finalUrl": "https://laax.roundshot.com/bargis/",
+      "xFrameOptions": null,
+      "csp": null,
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "url": "https://www.skaping.com/crans-montana/la-tsa",
+      "status": 200,
+      "finalUrl": "https://www.skaping.com/crans-montana/la-tsa",
+      "xFrameOptions": null,
+      "csp": null,
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "url": "https://www.skaping.com/crans-montana/les-violettes",
+      "status": 200,
+      "finalUrl": "https://www.skaping.com/crans-montana/les-violettes",
+      "xFrameOptions": null,
+      "csp": null,
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "url": "https://backend.roundshot.com/cams/1359/default",
+      "status": 200,
+      "finalUrl": "https://storage2.roundshot.com/61c332b69648a0.73865022/2026-11-23/09-20-00/2026-11-23-09-20-00_default.jpg",
+      "xFrameOptions": null,
+      "csp": null,
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "url": "https://www.skaping.com/crans-montana/plaine-morte",
+      "status": 200,
+      "finalUrl": "https://www.skaping.com/crans-montana/plaine-morte",
+      "xFrameOptions": null,
+      "csp": null,
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "url": "https://backend.roundshot.com/cams/49/default",
+      "status": 200,
+      "finalUrl": "https://storage4.roundshot.com/53a9986ade03f6.46565419/2026-11-14/14-40-00/2026-11-14-14-40-00_default.jpg",
+      "xFrameOptions": null,
+      "csp": null,
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "url": "https://lhm.roundshot.com/",
+      "status": 200,
+      "finalUrl": "https://lhm.roundshot.com/",
+      "xFrameOptions": null,
+      "csp": null,
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "url": "https://backend.roundshot.com/cams/57/archiveprev",
+      "status": 200,
+      "finalUrl": "https://storage2.roundshot.com/53aa92f61b1e20.59753483/2026-11-23/10-20-00/2026-11-23-10-20-00_archiveprev.jpg",
+      "xFrameOptions": null,
+      "csp": null,
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "url": "https://webtv.feratel.com/webtv/?design=v5&cam=4290&c1=0&c4=0&c34=0&t=9",
+      "status": 200,
+      "finalUrl": "https://webtv.feratel.com/webtv/?design=v5&cam=4290&c1=0&c4=0&c34=0&t=9",
+      "xFrameOptions": null,
+      "csp": null,
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "url": "https://webtv.feratel.com/webtv/?design=v5&cam=4291&c1=0&c4=0&c34=0&lg=en",
+      "status": 200,
+      "finalUrl": "https://webtv.feratel.com/webtv/?design=v5&cam=4291&c1=0&c4=0&c34=0&lg=en",
+      "xFrameOptions": null,
+      "csp": null,
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "url": "https://webtv.feratel.com/webtv/?design=v5&cam=4293&c1=0&c4=0&c34=0&lg=en",
+      "status": 200,
+      "finalUrl": "https://webtv.feratel.com/webtv/?design=v5&cam=4293&c1=0&c4=0&c34=0&lg=en",
+      "xFrameOptions": null,
+      "csp": null,
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "url": "https://webtv.feratel.com/webtv/?design=v4&cam=4292&c3=0&c4=0&c34=0&c1=0&lg=en",
+      "status": 200,
+      "finalUrl": "https://webtv.feratel.com/webtv/?design=v4&cam=4292&c3=0&c4=0&c34=0&c1=0&lg=en",
+      "xFrameOptions": null,
+      "csp": null,
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "url": "https://lecarrefour.roundshot.com/#/init-lang/en",
+      "status": 200,
+      "finalUrl": "https://lecarrefour.roundshot.com/",
+      "xFrameOptions": null,
+      "csp": null,
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "url": "https://www.skaping.com/verbier/hotel-w",
+      "status": 200,
+      "finalUrl": "https://www.skaping.com/verbier/hotel-w",
+      "xFrameOptions": null,
+      "csp": null,
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "url": "https://api.skaping.com/media/getLatest?format=jpg&api_key=ZD2bj-hc083-dtzZn-ysJ3W&quality=thumb&cmtcvv=1795426034",
+      "error": "fetch failed",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "url": "https://api.skaping.com/media/getLatest?format=jpg&api_key=IDVw3-7re9s-FvFVp-swPBZ&quality=thumb&cmtcvv=1795426034",
+      "error": "fetch failed",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "url": "https://api.skaping.com/media/getLatest?format=jpg&api_key=yuLwo-Zmebn-UcxYr-oT8hH&quality=thumb&cmtcvv=1795426034",
+      "error": "fetch failed",
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "url": "https://alpspix.panomax.com/",
+      "status": 200,
+      "finalUrl": "https://alpspix.panomax.com/",
+      "xFrameOptions": null,
+      "csp": null,
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "url": "https://ok-bergbahnen.panomax.com/nebelhorn",
+      "status": 200,
+      "finalUrl": "https://ok-bergbahnen.panomax.com/nebelhorn",
+      "xFrameOptions": null,
+      "csp": null,
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "url": "https://webtv.feratel.com/webtv/?design=v5&cam=3052&c1=0&c2=0&lg=de",
+      "status": 200,
+      "finalUrl": "https://webtv.feratel.com/webtv/?design=v5&cam=3052&c1=0&c2=0&lg=de",
+      "xFrameOptions": null,
+      "csp": null,
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "url": "https://webtv.feratel.com/webtv/?design=v5&cam=3057&c1=0&c2=0&lg=de",
+      "status": 200,
+      "finalUrl": "https://webtv.feratel.com/webtv/?design=v5&cam=3057&c1=0&c2=0&lg=de",
+      "xFrameOptions": null,
+      "csp": null,
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "url": "https://webtv.feratel.com/webtv/?design=v5&cam=3002&c1=0&c2=0&lg=de",
+      "status": 200,
+      "finalUrl": "https://webtv.feratel.com/webtv/?design=v5&cam=3002&c1=0&c2=0&lg=de",
+      "xFrameOptions": null,
+      "csp": null,
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "url": "https://wank.panomax.com/",
+      "status": 200,
+      "finalUrl": "https://wank.panomax.com/",
+      "xFrameOptions": null,
+      "csp": null,
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "url": "https://ok-bergbahnen.panomax.com/soellereck-mittelstation",
+      "status": 200,
+      "finalUrl": "https://ok-bergbahnen.panomax.com/soellereck-mittelstation",
+      "xFrameOptions": null,
+      "csp": null,
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "url": "https://ok-bergbahnen.panomax.com/ochsenhoefle",
+      "status": 200,
+      "finalUrl": "https://ok-bergbahnen.panomax.com/ochsenhoefle",
+      "xFrameOptions": null,
+      "csp": null,
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "url": "https://webtv.feratel.com/webtv/?design=v5&cam=3056&c1=0&c2=0&lg=de",
+      "status": 200,
+      "finalUrl": "https://webtv.feratel.com/webtv/?design=v5&cam=3056&c1=0&c2=0&lg=de",
+      "xFrameOptions": null,
+      "csp": null,
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "url": "https://soellereck.panomax.com/",
+      "status": 200,
+      "finalUrl": "https://ok-bergbahnen.panomax.com/soellereck-berg",
+      "xFrameOptions": null,
+      "csp": null,
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "url": "https://oberstdorf.panomax.com/schrattenwang",
+      "status": 200,
+      "finalUrl": "https://ok-bergbahnen.panomax.com/soellereck-schrattenwang",
+      "xFrameOptions": null,
+      "csp": null,
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "url": "https://ok-bergbahnen.panomax.com/parsenn",
+      "status": 200,
+      "finalUrl": "https://ok-bergbahnen.panomax.com/parsenn",
+      "xFrameOptions": null,
+      "csp": null,
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "url": "https://webtv.feratel.com/webtv/?design=v5&cam=3048&c1=0",
+      "status": 200,
+      "finalUrl": "https://webtv.feratel.com/webtv/?design=v5&cam=3048&c1=0",
+      "xFrameOptions": null,
+      "csp": null,
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "url": "https://ok-bergbahnen.panomax.com/ifen",
+      "status": 200,
+      "finalUrl": "https://ok-bergbahnen.panomax.com/ifen",
+      "xFrameOptions": null,
+      "csp": null,
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "url": "https://webtv.feratel.com/webtv/?design=v5&cam=3050&c1=0&c2=0&lg=de",
+      "status": 200,
+      "finalUrl": "https://webtv.feratel.com/webtv/?design=v5&cam=3050&c1=0&c2=0&lg=de",
+      "xFrameOptions": null,
+      "csp": null,
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "url": "https://webtv.feratel.com/webtv/?design=v5&cam=3185&c32=0",
+      "status": 200,
+      "finalUrl": "https://webtv.feratel.com/webtv/?design=v5&cam=3185&c32=0",
+      "xFrameOptions": null,
+      "csp": null,
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "url": "https://webtv.feratel.com/webtv/?design=v5&cam=3185&c32=0&c30=0",
+      "status": 200,
+      "finalUrl": "https://webtv.feratel.com/webtv/?design=v5&cam=3185&c32=0&c30=0",
+      "xFrameOptions": null,
+      "csp": null,
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "url": "https://winterberg.panomax.com/moeppi",
+      "status": 200,
+      "finalUrl": "https://winterberg.panomax.com/moeppi",
+      "xFrameOptions": null,
+      "csp": null,
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "url": "https://winterberg.panomax.com/sprungschanze",
+      "status": 200,
+      "finalUrl": "https://winterberg.panomax.com/sprungschanze",
+      "xFrameOptions": null,
+      "csp": null,
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "url": "https://zugspitze.panomax.com/",
+      "status": 200,
+      "finalUrl": "https://zugspitze.panomax.com/",
+      "xFrameOptions": null,
+      "csp": null,
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "url": "https://webtv.feratel.com/webtv/?design=v5&cam=3082&c1=0",
+      "status": 200,
+      "finalUrl": "https://webtv.feratel.com/webtv/?design=v5&cam=3082&c1=0",
+      "xFrameOptions": null,
+      "csp": null,
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "url": "https://webtv.feratel.com/webtv/?design=v5&cam=3096&c1=0",
+      "status": 200,
+      "finalUrl": "https://webtv.feratel.com/webtv/?design=v5&cam=3096&c1=0",
+      "xFrameOptions": null,
+      "csp": null,
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "url": "https://webtv.feratel.com/webtv/?design=v5&cam=3083&c1=0",
+      "status": 200,
+      "finalUrl": "https://webtv.feratel.com/webtv/?design=v5&cam=3083&c1=0",
+      "xFrameOptions": null,
+      "csp": null,
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "url": "https://webtv.feratel.com/webtv/?design=v5&cam=3081&c1=0",
+      "status": 200,
+      "finalUrl": "https://webtv.feratel.com/webtv/?design=v5&cam=3081&c1=0",
+      "xFrameOptions": null,
+      "csp": null,
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "url": "https://webtv.feratel.com/webtv/?design=v5&cam=3094&c1=0",
+      "status": 200,
+      "finalUrl": "https://webtv.feratel.com/webtv/?design=v5&cam=3094&c1=0",
+      "xFrameOptions": null,
+      "csp": null,
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "url": "https://webtv.feratel.com/webtv/?design=v5&cam=3099&c1=0",
+      "status": 200,
+      "finalUrl": "https://webtv.feratel.com/webtv/?design=v5&cam=3099&c1=0",
+      "xFrameOptions": null,
+      "csp": null,
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "url": "https://webtv.feratel.com/webtv/?design=v5&cam=3093&c1=0",
+      "status": 200,
+      "finalUrl": "https://webtv.feratel.com/webtv/?design=v5&cam=3093&c1=0",
+      "xFrameOptions": null,
+      "csp": null,
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "url": "https://ok-bergbahnen.panomax.com/kanzelwand",
+      "status": 200,
+      "finalUrl": "https://ok-bergbahnen.panomax.com/kanzelwand",
+      "xFrameOptions": null,
+      "csp": null,
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "url": "https://webtv.feratel.com/webtv/?design=v5&sound=muted&pg=5EB12424-7C2D-428A-BEFF-0C9140CD772F&cam=3098&lg=de&c1=0&flc=1",
+      "status": 200,
+      "finalUrl": "https://webtv.feratel.com/webtv/?design=v5&sound=muted&pg=5EB12424-7C2D-428A-BEFF-0C9140CD772F&cam=3098&lg=de&c1=0&flc=1",
+      "xFrameOptions": null,
+      "csp": null,
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "url": "https://webtv.feratel.com/webtv/?design=v5&sound=muted&pg=5EB12424-7C2D-428A-BEFF-0C9140CD772F&cam=3103&lg=de&c1=0&flc=1",
+      "status": 200,
+      "finalUrl": "https://webtv.feratel.com/webtv/?design=v5&sound=muted&pg=5EB12424-7C2D-428A-BEFF-0C9140CD772F&cam=3103&lg=de&c1=0&flc=1",
+      "xFrameOptions": null,
+      "csp": null,
+      "checkedAt": "2026-11-23"
+    },
+    {
+      "url": "https://webtv.feratel.com/webtv/?design=v5&sound=muted&pg=5EB12424-7C2D-428A-BEFF-0C9140CD772F&cam=3097&lg=de&c1=0&flc=1",
+      "status": 200,
+      "finalUrl": "https://webtv.feratel.com/webtv/?design=v5&sound=muted&pg=5EB12424-7C2D-428A-BEFF-0C9140CD772F&cam=3097&lg=de&c1=0&flc=1",
+      "xFrameOptions": null,
+      "csp": null,
+      "checkedAt": "2026-11-23"
     }
   ]
 }
