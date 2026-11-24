@@ -62,8 +62,9 @@ try {
   const report = { checkedAt: new Date().toISOString(), base, camera, mode: live ? 'live sample' : 'isolated fixture', findings, sandbox, requests, responses, failures, snapshots,
     certification: false,
     limitations: ['One camera and one fresh Chrome session, not every provider, region or device.', 'Fixture mode does not measure actual provider cookies or tracking.', 'Cookie absence does not prove absence of fingerprinting, server logging or international transfers.', 'HttpOnly cookie metadata is included, values and URL queries are omitted. Third-party frame storage and legal bases require separate review.', 'Stop removes frames but cannot undo processing or cookies already created.', 'Controller identity, purposes, retention, lawful bases, transfers, rights requests and source licences need human review.'] };
-  await mkdir('output/privacy-audit', {recursive:true});
-  await writeFile('output/privacy-audit/report.json', JSON.stringify(report,null,2));
-  console.log(JSON.stringify({mode:report.mode, findings, report:'output/privacy-audit/report.json'}));
+  const output = option('--output', 'reports/privacy/' + new Date().toISOString().replace(/[:.]/g, '-'));
+  await mkdir(output, {recursive:true});
+  await writeFile(output + '/report.json', JSON.stringify(report,null,2));
+  console.log(JSON.stringify({mode:report.mode, findings, report:output + '/report.json'}));
   if (Object.values(findings).some(v => !v)) process.exitCode = 1;
 } finally { await browser.close(); }

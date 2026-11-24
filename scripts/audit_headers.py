@@ -126,7 +126,7 @@ def main():
     parser.add_argument('--workers', type=int, default=4)
     parser.add_argument('--timeout', type=float, default=15)
     parser.add_argument('--limit', type=int, default=0, help='Sample only; zero audits the entire catalog')
-    parser.add_argument('--output', type=Path, default=ROOT / 'output/header-audit')
+    parser.add_argument('--output', type=Path, default=ROOT / 'reports/audits' / datetime.now(timezone.utc).strftime('%Y%m%dT%H%M%S%fZ'))
     parser.add_argument('--policies', action='store_true', help='Also discover copyright/reuse policy evidence')
     parser.add_argument('--policies-only', action='store_true', help='Discover policies without repeating header requests')
     parser.add_argument('--policy-pages', type=int, default=4, help='Maximum pages per provider/endpoint host (1-10)')
@@ -151,12 +151,23 @@ def main():
               'headerAuditStatus': 'skipped' if args.policies_only else 'performed',
               'scope': 'complete' if len(rows) == total else 'sample', 'summary': counts,
               'providers': providers, 'legalClearance': False, 'results': rows}
+    from rights_registry import review_report
+    report['authorizationReview'] = review_report({cid for item in items for cid in item['cameras']})
     if args.policies or args.policies_only:
         from audit_policies import audit
         report['policyEvidence'] = audit(ROOT, items, args.timeout, args.policy_pages)
         report['policyEvidence']['scope'] = 'complete inventory, bounded discovery' if len(items) == total else 'sample, bounded discovery'
     args.output.mkdir(parents=True, exist_ok=True)
     (args.output / 'report.json').write_text(json.dumps(report, indent=2, ensure_ascii=False), encoding='utf-8')
+    with (args.output / 'authorizations.csv').open('w', newline='', encoding='utf-8-sig') as f:
+        writer = csv.writer(f)
+        writer.writerow(['Camera ID', 'Review status', 'Embedding', 'Commercial use', 'Official widget', 'Partnership', 'Evidence references', 'Notes'])
+        for record in report['authorizationReview']['records']:
+            values = [record['cameraId'], record['reviewStatus'], record.get('embedding', 'unknown'),
+                      record.get('commercialUse', 'unknown'), record.get('officialWidget', {}).get('status', 'unverified'),
+                      record.get('partnership', {}).get('status', 'not-documented'),
+                      json.dumps(record.get('permissionEvidence', []), ensure_ascii=False), record.get('notes', '')]
+            writer.writerow(["'" + v if v.lstrip().startswith(('=', '+', '-', '@')) else v for v in values])
     with (args.output / 'report.csv').open('w', newline='', encoding='utf-8-sig') as f:
         writer = csv.writer(f)
         writer.writerow(['Providers', 'URL', 'Kind', 'Result', 'Reason', 'Rights flags', 'HTTP', 'XFO', 'CSP'])
@@ -165,6 +176,11 @@ def main():
     lines = ['# Header audit', '', f'Origin: {args.site_origin}. Audited {len(rows)}/{total} endpoints.', '',
              'Technical observations only. No legal or GDPR certification. No catalog entries changed.', '', '| Provider | Results |', '| --- | --- |']
     lines += [f'| {p.replace(chr(124), " ")} | {dict(c)} |' for p, c in sorted(providers.items())]
+    lines += ['', '## Separate authorization review', '',
+              str(report['authorizationReview']['reviewStatusCounts']), '',
+              report['authorizationReview']['preferredIntegration'], '',
+              report['authorizationReview']['demoBehaviour'], '',
+              'See authorizationReview in report.json. Unknown rights are not permission. Official-widget and partnership evidence require manual verification.']
     if 'policyEvidence' in report:
         lines += ['', '## Copyright and reuse evidence', '', 'All findings require human review. No automatic permission or prohibition decision. See policies.csv for excerpts and report.json for provenance, timestamps, hashes and crawl errors.', '']
         with (args.output / 'policies.csv').open('w', newline='', encoding='utf-8-sig') as f:

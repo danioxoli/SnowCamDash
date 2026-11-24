@@ -1,0 +1,79 @@
+{
+  "checkedAt": "2026-11-24T11:00:53.948Z",
+  "base": "http://127.0.0.1:4173/SnowCamDash/",
+  "camera": "renon",
+  "mode": "isolated fixture",
+  "findings": {
+    "noExternalRequestsBeforeActivation": true,
+    "activationObserved": true,
+    "noNewExternalRequestsAfterStop": true,
+    "providerElementsRemoved": true
+  },
+  "sandbox": "allow-scripts allow-same-origin allow-forms allow-popups allow-presentation",
+  "requests": [
+    {
+      "phase": "enabled",
+      "url": "https://www.foto-webcam.eu/webcam/ritten/",
+      "type": "document"
+    }
+  ],
+  "responses": [
+    {
+      "phase": "enabled",
+      "url": "https://www.foto-webcam.eu/webcam/ritten/",
+      "status": 200
+    }
+  ],
+  "failures": [],
+  "snapshots": [
+    {
+      "phase": "before-activation",
+      "cookies": [],
+      "storageKeys": {
+        "local": [
+          "snowcamdash:v1"
+        ],
+        "session": []
+      },
+      "frames": [
+        "http://127.0.0.1:4173/SnowCamDash/"
+      ]
+    },
+    {
+      "phase": "enabled",
+      "cookies": [],
+      "storageKeys": {
+        "local": [
+          "snowcamdash:v1"
+        ],
+        "session": []
+      },
+      "frames": [
+        "http://127.0.0.1:4173/SnowCamDash/",
+        "https://www.foto-webcam.eu/webcam/ritten/"
+      ]
+    },
+    {
+      "phase": "after-stop",
+      "cookies": [],
+      "storageKeys": {
+        "local": [
+          "snowcamdash:v1"
+        ],
+        "session": []
+      },
+      "frames": [
+        "http://127.0.0.1:4173/SnowCamDash/"
+      ]
+    }
+  ],
+  "certification": false,
+  "limitations": [
+    "One camera and one fresh Chrome session, not every provider, region or device.",
+    "Fixture mode does not measure actual provider cookies or tracking.",
+    "Cookie absence does not prove absence of fingerprinting, server logging or international transfers.",
+    "HttpOnly cookie metadata is included, values and URL queries are omitted. Third-party frame storage and legal bases require separate review.",
+    "Stop removes frames but cannot undo processing or cookies already created.",
+    "Controller identity, purposes, retention, lawful bases, transfers, rights requests and source licences need human review."
+  ]
+}

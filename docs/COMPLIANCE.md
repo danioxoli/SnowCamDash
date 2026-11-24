@@ -14,7 +14,7 @@ python scripts/audit_headers.py --site-origin https://danioxoli.github.io
 python scripts/audit_headers.py --limit 10
 ```
 
-If Windows uses the Python launcher, replace `python` with `py`. Reports overwrite `output/header-audit/report.json`, `report.csv` and `README.md`. They contain per-URL findings, grouped provider counts, source IDs, rights flags, response headers, redirects and timestamps. Outputs are ignored by Git. Archive dated copies to compare subsequent runs. Default concurrency is four; lower `--workers` if providers rate-limit you. Do not run continuously.
+If Windows uses the Python launcher, replace `python` with `py`. Reports are saved in a new timestamped `reports/audits/` directory, with `report.json`, `report.csv` and `README.md`. They contain per-URL findings, grouped provider counts, source IDs, rights flags, response headers, redirects and timestamps. These logs can be committed to Git and are excluded from the static build. See [periodic logging](../reports/README.md) and [internal authorization cards](../internal/README.md). Default concurrency is four; lower `--workers` if providers rate-limit you. Do not run continuously.
 
 The script deduplicates all camera views, including currently blocked views; entries without views use their embed or source URL. It performs GET requests but does not read or archive response bodies. It follows ordinary HTTPS redirects without bypassing access controls. Cookies are not retained or sent back. HTTP errors, timeouts and login/access challenges require manual review. A successful HTTP response can still be a login page, stale image or anti-bot challenge.
 
@@ -54,7 +54,7 @@ node scripts/audit_privacy.mjs
 node scripts/audit_privacy.mjs --live --camera renon
 ```
 
-Use `--url https://your-host/SnowCamDash/` to inspect a deployment. `--camera` accepts an embedded camera ID from `data/cameras.json`. Without `--live`, remote requests receive isolated local fixtures: it tests the application's activation gate, not provider tracking. Both modes collect request origins/paths by phase, cookie metadata without values, top-level storage keys, frame URLs and frame removal after stop. Reports overwrite `output/privacy-audit/report.json`; a failed behavioural check exits nonzero. Query strings are omitted, but reports still contain source paths: review before sharing.
+Use `--url https://your-host/SnowCamDash/` to inspect a deployment. `--camera` accepts an embedded camera ID from `data/cameras.json`. Without `--live`, remote requests receive isolated local fixtures: it tests the application's activation gate, not provider tracking. Both modes collect request origins/paths by phase, cookie metadata without values, top-level storage keys, frame URLs and frame removal after stop. Reports are saved in timestamped `reports/privacy/` directories; a failed behavioural check exits nonzero. Query strings are omitted, but reports still contain source paths: review before sharing.
 
 Repeat live samples across provider families, image sources, regions and browser settings. A single sample is not a catalog-wide audit. Third-party storage, fingerprinting, server-side logging, transfers and retention cannot be excluded by seeing no cookies. Stop removes embedded content; it cannot erase data already transmitted or provider cookies. Review any requests continuing after stop, including service workers. Source credits and providers should be checked against their own current policies.
 

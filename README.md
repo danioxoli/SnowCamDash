@@ -103,8 +103,10 @@ Add a stable ID, accurate place and region, official HTTPS embed URL, source, cl
 
 ## Before a wider public launch
 
-The private repository's issue tracker is accessible only to collaborators. Add a public operator contact for support, privacy and removal requests before a wider launch. Complete the operator privacy notice, periodic source reviews and checks required before monetisation. No contact email is invented by the code.
+The private repository's issue tracker is accessible only to collaborators. Add a public operator contact for support, privacy and removal requests before a wider launch. Complete the operator privacy notice, periodic source reviews and checks required before monetisation. The demo displays `rights@snowcamdash.example`, explicitly labelled as an inactive placeholder; replace it with a working public address before launch.
 
 ## Compliance audits
 
 Run `python scripts/audit_headers.py` for provider framing reports and `node scripts/audit_privacy.mjs` for browser activation/privacy evidence. See [setup, commands, limitations and publication checklist](docs/COMPLIANCE.md). These checks do not certify legal compliance or guarantee AdSense approval.
+
+Authorization cards live in `internal/authorizations.json`; dated audit reports live in `reports/`. Both are versioned separately from the public site and never copied into `dist/`. See [review cards](internal/README.md) and [periodic audit commands](reports/README.md). Technical results never automatically grant permissions or change the demo.
