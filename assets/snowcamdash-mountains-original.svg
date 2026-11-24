@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="170" viewBox="0 0 360 170" role="img" aria-labelledby="title">
+  <title id="title">SnowCamDash mountain illustration</title>
+  <g fill="none" stroke="#77928b" stroke-width="1" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="270" cy="44" r="25" fill="#e7eddd" stroke="none"/>
+    <path d="m8 142 69-74 36 36 67-93 68 98 33-38 70 71M44 142l63-51m36-27 36 8 17-36m-22 106 48-72m40 24 20 11 9-14"/>
+    <path stroke="#bdc7bd" d="M0 156q70-21 140 0t220-4M20 169q68-18 131-3t190-3"/>
+  </g>
+</svg>
