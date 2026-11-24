@@ -112,6 +112,8 @@ try {
   const before=await page.locator('[data-slot="0"] iframe').getAttribute('src');
   assert.ok(before.startsWith('https://'));
   await page.locator('[data-slot="0"] .view-select').selectOption('1');
+  assert.equal(await page.locator('[data-slot="0"] iframe').count(),0, 'Changing views must pause the provider');
+  await page.locator('[data-slot="0"] [data-action="activate"]').click();
   assert.notEqual(await page.locator('[data-slot="0"] iframe').getAttribute('src'),before);
   assert.equal(await page.locator('[data-slot="0"] iframe').getAttribute('sandbox'),'allow-scripts allow-same-origin allow-forms allow-popups allow-presentation');
   await page.getByRole('button', { name: /Change webcam 1/ }).click();

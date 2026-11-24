@@ -104,3 +104,7 @@ Add a stable ID, accurate place and region, official HTTPS embed URL, source, cl
 ## Before a wider public launch
 
 The private repository's issue tracker is accessible only to collaborators. Add a public operator contact for support, privacy and removal requests before a wider launch. Complete the operator privacy notice, periodic source reviews and checks required before monetisation. No contact email is invented by the code.
+
+## Compliance audits
+
+Run `python scripts/audit_headers.py` for provider framing reports and `node scripts/audit_privacy.mjs` for browser activation/privacy evidence. See [setup, commands, limitations and publication checklist](docs/COMPLIANCE.md). These checks do not certify legal compliance or guarantee AdSense approval.

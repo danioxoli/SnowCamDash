@@ -1,0 +1,163 @@
+"""Read-only framing audit. Python 3.10+, standard library only; never a rights clearance."""
+import argparse
+import concurrent.futures
+import csv
+import json
+import re
+from collections import Counter
+from datetime import datetime, timezone
+from pathlib import Path
+from urllib.error import HTTPError
+from urllib.parse import urlsplit
+from urllib.request import Request, build_opener, HTTPRedirectHandler
+
+ROOT = Path(__file__).resolve().parents[1]
+
+
+def origin(url):
+    p = urlsplit(url)
+    return (p.scheme.lower(), (p.hostname or '').lower(), p.port or (443 if p.scheme == 'https' else 80))
+
+
+def matches(token, site, target):
+    if token == "'none'":
+        return False
+    if token == "'self'":
+        return origin(site) == origin(target)
+    if token == '*':
+        return True
+    if re.fullmatch(r'https?:', token):
+        return origin(site)[0] == token[:-1]
+    # Unsupported or malformed expressions require browser review, never an allow verdict.
+    if not re.fullmatch(r'(https?://)?(?:\*\.)?[a-zA-Z0-9.-]+(?::(?:\d+|\*))?', token):
+        return None
+    scheme = token.split('://')[0] if '://' in token else origin(target)[0]
+    host = token.split('://')[-1]
+    host, sep, port = host.partition(':')
+    ss, sh, sp = origin(site)
+    hm = sh.endswith('.' + host[2:]) if host.startswith('*.') else sh == host.lower()
+    return ss == scheme and hm and (port == '*' or sp == (int(port) if sep else (443 if scheme == 'https' else 80)))
+
+
+def evaluate(headers, site, target, kind='webcam'):
+    if kind == 'image':
+        return 'not-applicable', 'XFO/frame-ancestors do not govern image hotlinking; review rights and browser loading separately.'
+    policies = []
+    for value in headers.get_all('Content-Security-Policy', []):
+        for policy in value.split(','):
+            for directive in policy.split(';'):
+                words = directive.strip().split()
+                if words and words[0].lower() == 'frame-ancestors':
+                    policies.append(words[1:])
+                    break
+    if policies:
+        uncertain = False
+        for tokens in policies:
+            results = [matches(t, site, target) for t in tokens]
+            if not any(r is True for r in results):
+                if None in results:
+                    uncertain = True
+                else:
+                    return 'blocked', 'Enforced CSP frame-ancestors excludes the supplied site origin.'
+        return ('review', 'Unsupported CSP expression; verify in a browser.') if uncertain else ('no-block-observed', 'Enforced frame-ancestors permits this origin; not permission to reuse.')
+    values = [v.strip().upper() for value in headers.get_all('X-Frame-Options', []) for v in value.split(',')]
+    if 'DENY' in values or ('SAMEORIGIN' in values and origin(site) != origin(target)):
+        return 'blocked', 'X-Frame-Options blocks this origin.'
+    if any(v not in ('DENY', 'SAMEORIGIN') for v in values):
+        return 'review', 'Unrecognised/obsolete X-Frame-Options directive.'
+    return 'no-block-observed', 'No applicable header block observed; this is not legal clearance or proof the frame works.'
+
+
+class Redirects(HTTPRedirectHandler):
+    def __init__(self):
+        self.chain = []
+
+    def redirect_request(self, req, fp, code, msg, headers, newurl):
+        self.chain.append({'url': req.full_url, 'status': code, 'location': newurl})
+        if urlsplit(newurl).scheme != 'https':
+            raise ValueError('Non-HTTPS redirect refused')
+        return super().redirect_request(req, fp, code, msg, headers, newurl)
+
+
+def inventory():
+    entries = {}
+    for cam in json.loads((ROOT / 'data/cameras.json').read_text(encoding='utf-8')):
+        views = cam.get('views') or [{'url': cam.get('embedUrl') or cam['sourceUrl'], 'kind': 'source-page'}]
+        for view in views:
+            key = (view['url'], view.get('kind', 'webcam'))
+            item = entries.setdefault(key, {'url': key[0], 'kind': key[1], 'providers': [], 'cameras': [], 'rights': []})
+            for field, value in [('providers', view.get('provider') or cam['provider']), ('cameras', cam['id']), ('rights', cam['rights']['openness'])]:
+                if value not in item[field]:
+                    item[field].append(value)
+    return list(entries.values())
+
+
+def check(item, site, timeout):
+    result = dict(item, checkedAt=datetime.now(timezone.utc).isoformat())
+    redirects = Redirects()
+    try:
+        if urlsplit(item['url']).scheme != 'https':
+            raise ValueError('Only HTTPS endpoints are audited')
+        req = Request(item['url'], headers={'User-Agent': 'SnowCamDash-HeaderAudit/1.0', 'Accept': 'text/html,image/*;q=0.8'})
+        try:
+            response = build_opener(redirects).open(req, timeout=timeout)
+        except HTTPError as exc:
+            response = exc
+        with response:
+            headers, status, final = response.headers, response.code, response.url
+            # Read no response body: no videos, images or page content are archived.
+            verdict, reason = evaluate(headers, site, final, item['kind'])
+            if not 200 <= status < 300:
+                verdict, reason = 'unverified', f'HTTP {status}; no successful representation audited.'
+            result.update(status=verdict, reason=reason, httpStatus=status, finalUrl=final,
+                          xFrameOptions=headers.get_all('X-Frame-Options', []),
+                          csp=headers.get_all('Content-Security-Policy', []),
+                          cspReportOnly=headers.get_all('Content-Security-Policy-Report-Only', []),
+                          setsCookies=bool(headers.get_all('Set-Cookie', [])))
+    except Exception as exc:
+        result.update(status='unverified', reason=str(exc))
+    result['redirects'] = redirects.chain
+    return result
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--site-origin', default='http://127.0.0.1:4173')
+    parser.add_argument('--workers', type=int, default=4)
+    parser.add_argument('--timeout', type=float, default=15)
+    parser.add_argument('--limit', type=int, default=0, help='Sample only; zero audits the entire catalog')
+    parser.add_argument('--output', type=Path, default=ROOT / 'output/header-audit')
+    args = parser.parse_args()
+    if urlsplit(args.site_origin).scheme not in ('http', 'https') or not urlsplit(args.site_origin).hostname:
+        parser.error('--site-origin must be an HTTP(S) origin')
+    items = inventory()
+    total = len(items)
+    if args.limit:
+        items = items[:args.limit]
+    with concurrent.futures.ThreadPoolExecutor(max_workers=max(1, min(args.workers, 8))) as pool:
+        rows = list(pool.map(lambda item: check(item, args.site_origin, args.timeout), items))
+    counts = dict(Counter(r['status'] for r in rows))
+    providers = {}
+    for row in rows:
+        for provider in row['providers']:
+            counts_for_provider = providers.setdefault(provider, Counter())
+            counts_for_provider[row['status']] += 1
+    report = {'siteOrigin': args.site_origin, 'catalogEndpoints': total, 'auditedEndpoints': len(rows),
+              'scope': 'complete' if len(rows) == total else 'sample', 'summary': counts,
+              'providers': providers, 'legalClearance': False, 'results': rows}
+    args.output.mkdir(parents=True, exist_ok=True)
+    (args.output / 'report.json').write_text(json.dumps(report, indent=2, ensure_ascii=False), encoding='utf-8')
+    with (args.output / 'report.csv').open('w', newline='', encoding='utf-8-sig') as f:
+        writer = csv.writer(f)
+        writer.writerow(['Providers', 'URL', 'Kind', 'Result', 'Reason', 'Rights flags', 'HTTP', 'XFO', 'CSP'])
+        for r in rows:
+            writer.writerow(['; '.join(r['providers']), r['url'], r['kind'], r['status'], r['reason'], ', '.join(r['rights']), r.get('httpStatus'), r.get('xFrameOptions'), r.get('csp')])
+    lines = ['# Header audit', '', f'Origin: {args.site_origin}. Audited {len(rows)}/{total} endpoints.', '',
+             'Technical observations only. No legal or GDPR certification. No catalog entries changed.', '', '| Provider | Results |', '| --- | --- |']
+    lines += [f'| {p.replace(chr(124), " ")} | {dict(c)} |' for p, c in sorted(providers.items())]
+    (args.output / 'README.md').write_text('\n'.join(lines), encoding='utf-8')
+    print(json.dumps({'output': str(args.output), 'summary': counts, 'audited': len(rows), 'total': total}))
+
+
+if __name__ == '__main__':
+    main()
