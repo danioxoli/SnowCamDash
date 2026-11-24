@@ -2,7 +2,7 @@
 
 **Less scrolling. More mountain time.**
 
-Compare your favourite mountain webcams on one page and choose where to ski. An English-language static demo with three or six panels, a searchable catalog, local preferences and shareable views. No backend, account, analytics or runtime dependencies.
+Your mountain webcam dashboard. Compare your favourite views on one page and plan your next adventure. An English-language static demo with three or six panels, searchable webcam sources, local preferences and shareable views. No backend, account, analytics or runtime dependencies.
 
 ## Getting started
 
@@ -31,7 +31,7 @@ Serve over HTTP: opening index.html directly with file:// is not supported becau
 - “Clear preferences and reset” clears local preferences and empties every panel.
 - Original SVG previews, clearly labelled as illustrations. No copied webcam images or external thumbnails.
 
-## Catalog and camera status
+## Webcam sources and camera status
 
 The catalog contains 218 selectable resort and webcam sources. The technical demo enables 191 in-page entries: 129 imported entries offer camera views or photographs, 56 show the source website inside the panel, and six retain the initial embeds. The remaining 27 entries have no usable endpoint from this check and retain external links with a reason.
 

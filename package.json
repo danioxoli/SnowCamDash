@@ -3,7 +3,7 @@
   "version": "0.1.0",
   "private": true,
   "type": "module",
-  "description": "Less scrolling. More mountain time. Compare your favourite ski webcams on one page.",
+  "description": "Less scrolling. More mountain time. Your mountain webcam dashboard. Plan your next adventure.",
   "scripts": {
     "dev": "node scripts/serve.mjs",
     "build": "node scripts/build.mjs",
