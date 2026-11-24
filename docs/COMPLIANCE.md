@@ -20,6 +20,27 @@ The script deduplicates all camera views, including currently blocked views; ent
 
 Enforced CSP `frame-ancestors` takes precedence over XFO in modern browsers; multiple CSP policies intersect. Report-only CSP does not block. Host wildcards, schemes, ports and self are evaluated for the supplied top-level origin; unsupported syntax yields review. Images are marked not applicable because these framing headers do not authorise or block image hotlinking. CSP from nested provider frames, script-based refusals and actual rendering require browser checks. No-block-observed means only that: it is not permission, rights clearance or proof the camera works. Reports do not automatically alter the catalog.
 
+## Copyright and reuse policy discovery
+
+The header script can also collect policy evidence, using only Python's standard library:
+
+```powershell
+# Headers plus policy discovery for the catalog:
+python scripts/audit_headers.py --policies --site-origin https://danioxoli.github.io
+# Policies only, keeping previous header reports in their own directory:
+python scripts/audit_headers.py --policies-only --output output/policy-audit
+# Small discovery sample:
+python scripts/audit_headers.py --policies-only --limit 4 --policy-pages 3 --output output/policy-sample
+```
+
+The JSON report gains `policyEvidence`; `policies.csv` contains provider, endpoint host, camera IDs, page URL, topic labels, source excerpts, timestamps and fetch errors. The Markdown summary lists inspected provider/host groups. `--policies-only` explicitly skips header checks; it does not import previous results. A run overwrites reports in the selected output directory.
+
+Discovery starts from catalog/provider terms URLs and endpoint-host homepages, then follows same-host links mentioning terms, copyright, licences, legal notices, embedding or partnerships. It inspects four pages per provider/host by default (`--policy-pages 1` to `10`), caches repeated URLs within a run, spaces requests and respects robots disallow/crawl-delay directives. If robots cannot be checked (except an absent 404 file), discovery is skipped. Cross-host redirects are reported for manual review, not followed. Endpoint-specific subdomains are separate groups; a full catalog run may take time.
+
+The script extracts visible HTML/text without executing scripts, limits each page to 512 KiB, and retains up to eight short excerpts rather than archiving full pages. SHA-256 hashes of extracted text help compare saved runs, but changes can reflect navigation/footer changes rather than changed terms. Topic patterns cover common English, Italian, German and French phrases; they are not exhaustive. PDFs, script-rendered terms, gated pages and other languages require manual review. Error/challenge pages may also contain copyright text: a keyword match alone is not evidence of applicable terms.
+
+Every group remains `manual-review-required`, with `legalClearance: false`. No evidence does not mean permission; a copyright footer does not prove embedding is prohibited. General platform terms may not cover a specific webcam, owner, advertising model or republication. Review the linked page and complete conditions before updating the catalog's rights flags; the script never updates those flags automatically.
+
 ## Browser privacy audit
 
 Requires Node 22+, Google Chrome and Playwright for the audit only (the site still has no runtime dependencies):

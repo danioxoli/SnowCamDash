@@ -127,7 +127,12 @@ def main():
     parser.add_argument('--timeout', type=float, default=15)
     parser.add_argument('--limit', type=int, default=0, help='Sample only; zero audits the entire catalog')
     parser.add_argument('--output', type=Path, default=ROOT / 'output/header-audit')
+    parser.add_argument('--policies', action='store_true', help='Also discover copyright/reuse policy evidence')
+    parser.add_argument('--policies-only', action='store_true', help='Discover policies without repeating header requests')
+    parser.add_argument('--policy-pages', type=int, default=4, help='Maximum pages per provider/endpoint host (1-10)')
     args = parser.parse_args()
+    if not 1 <= args.policy_pages <= 10 or args.limit < 0:
+        parser.error('--policy-pages must be 1-10 and --limit must be nonnegative')
     if urlsplit(args.site_origin).scheme not in ('http', 'https') or not urlsplit(args.site_origin).hostname:
         parser.error('--site-origin must be an HTTP(S) origin')
     items = inventory()
@@ -135,7 +140,7 @@ def main():
     if args.limit:
         items = items[:args.limit]
     with concurrent.futures.ThreadPoolExecutor(max_workers=max(1, min(args.workers, 8))) as pool:
-        rows = list(pool.map(lambda item: check(item, args.site_origin, args.timeout), items))
+        rows = [] if args.policies_only else list(pool.map(lambda item: check(item, args.site_origin, args.timeout), items))
     counts = dict(Counter(r['status'] for r in rows))
     providers = {}
     for row in rows:
@@ -143,8 +148,13 @@ def main():
             counts_for_provider = providers.setdefault(provider, Counter())
             counts_for_provider[row['status']] += 1
     report = {'siteOrigin': args.site_origin, 'catalogEndpoints': total, 'auditedEndpoints': len(rows),
+              'headerAuditStatus': 'skipped' if args.policies_only else 'performed',
               'scope': 'complete' if len(rows) == total else 'sample', 'summary': counts,
               'providers': providers, 'legalClearance': False, 'results': rows}
+    if args.policies or args.policies_only:
+        from audit_policies import audit
+        report['policyEvidence'] = audit(ROOT, items, args.timeout, args.policy_pages)
+        report['policyEvidence']['scope'] = 'complete inventory, bounded discovery' if len(items) == total else 'sample, bounded discovery'
     args.output.mkdir(parents=True, exist_ok=True)
     (args.output / 'report.json').write_text(json.dumps(report, indent=2, ensure_ascii=False), encoding='utf-8')
     with (args.output / 'report.csv').open('w', newline='', encoding='utf-8-sig') as f:
@@ -155,6 +165,17 @@ def main():
     lines = ['# Header audit', '', f'Origin: {args.site_origin}. Audited {len(rows)}/{total} endpoints.', '',
              'Technical observations only. No legal or GDPR certification. No catalog entries changed.', '', '| Provider | Results |', '| --- | --- |']
     lines += [f'| {p.replace(chr(124), " ")} | {dict(c)} |' for p, c in sorted(providers.items())]
+    if 'policyEvidence' in report:
+        lines += ['', '## Copyright and reuse evidence', '', 'All findings require human review. No automatic permission or prohibition decision. See policies.csv for excerpts and report.json for provenance, timestamps, hashes and crawl errors.', '']
+        with (args.output / 'policies.csv').open('w', newline='', encoding='utf-8-sig') as f:
+            writer = csv.writer(f)
+            writer.writerow(['Provider', 'Endpoint host', 'Camera IDs', 'Policy URL', 'Status', 'Topics', 'Excerpt', 'Checked at', 'Error'])
+            for group in report['policyEvidence']['results']:
+                lines.append(f"- {group['provider']}: {group['endpointHost']} — {len(group['pages'])} pages inspected; manual review required.")
+                for page in group['pages']:
+                    for evidence in page['evidence'] or [{'topics': [], 'excerpt': ''}]:
+                        values = [group['provider'], group['endpointHost'], '; '.join(group['cameras']), page['url'], page['status'], '; '.join(evidence['topics']), evidence['excerpt'], page['checkedAt'], page.get('reason', '')]
+                        writer.writerow(["'" + v if v.lstrip().startswith(('=', '+', '-', '@')) else v for v in values])
     (args.output / 'README.md').write_text('\n'.join(lines), encoding='utf-8')
     print(json.dumps({'output': str(args.output), 'summary': counts, 'audited': len(rows), 'total': total}))
 
