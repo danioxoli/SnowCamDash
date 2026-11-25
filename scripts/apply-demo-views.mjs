@@ -22,11 +22,11 @@ for(const cam of cameras){
  const preferred=available.find(v=>v.kind!=='source-page')||available[0];
  cam.embedding={mode:'demo',rightsEnforced:false,status:preferred?'available':'unavailable',reason:preferred?null:cam.views.at(-1)?.technical.reason,checkedAt:date};
  cam.type=preferred?'embed':'link';cam.embedUrl=preferred?.url||null;
- if(preferred){cam.provider=preferred.provider;cam.name=preferred.kind!=='source-page'?'Select a camera view':'Webcam source website';}
+ if(preferred&&!cam.importVersion){cam.provider=preferred.provider;cam.name=preferred.kind!=='source-page'?'Select a camera view':'Webcam source website';}
  cam.rights.demoOverride=true;
  cam.rights.providerOpenness='yellow';
  cam.rights.providerTermsStatus='Not verified for the selected demo endpoint';
- if(preferred){cam.credit=cam.provider+' - source attribution';cam.creditUrl=cam.sourceUrl;}
+ if(preferred&&!cam.importVersion){cam.credit=cam.provider+' - source attribution';cam.creditUrl=cam.sourceUrl;}
  cam.rights.productionAllowed=false;
  cam.rights.activation='demo-technical-check';
  cam.rights.verification='Workbook reuse classification retained. Demo frame availability checked separately; no additional permission implied.';

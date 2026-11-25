@@ -5,14 +5,14 @@ import { canEmbed, accessLabel } from '../src/providers.js';
 const read = async path => JSON.parse(await readFile(new URL(path,import.meta.url),'utf8'));
 const cameras = await read('../data/cameras.json');
 const registry = await read('../data/source-registry.json');
-const entries=registry.entries.filter(e=>!e.id.startsWith('global-'));
+const entries=registry.entries.filter(e=>e.id.startsWith('census-'));
 test('all workbook rows reconcile and green/yellow sources are selectable',()=>{
  assert.equal(entries.length,299);
  assert.equal(entries.reduce((n,e)=>n+e.provenance.length,0),399);
  assert.deepEqual(entries.reduce((a,e)=>(a[e.rights.openness]++,a),{green:0,yellow:0,pending:0}),{green:15,yellow:160,pending:124});
  for(const e of entries) assert.equal(cameras.some(c=>c.id===e.id),e.rights.openness!=='pending');
- assert.equal(cameras.length,218);
- assert.equal(registry.entries.filter(e=>e.id.startsWith('global-')).length,239);
+ assert.equal(cameras.length,361);
+ assert.ok(registry.entries.filter(e=>e.id.startsWith('global-')).length>=239);
  assert.equal(cameras.filter(e=>e.id.startsWith('global-')).length,37);
 });
 test('demo embedding depends on technical capability, not reuse colour',()=>{

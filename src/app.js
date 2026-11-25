@@ -86,7 +86,7 @@ function activate(index) {
   frame.addEventListener('error',()=>{if(active.get(index)!==entry)return;clearTimeout(entry.timer);message.textContent='Provider error · open source';});
   frame.src=view.url;
   element.querySelector('.provider-name').textContent=selectedView(cam,index).provider||cam.provider;
-  element.querySelector('.provider-area').replaceChildren(frame);
+  if(view.kind==='image'){const link=document.createElement('a');link.href=cam.sourceUrl;link.target='_blank';link.rel='noopener noreferrer';link.className='webcam-image-link';link.append(frame);element.querySelector('.provider-area').replaceChildren(link);}else element.querySelector('.provider-area').replaceChildren(frame);
   element.querySelector('.provider-tools').hidden=false;
   updateControls();
 }
@@ -116,7 +116,7 @@ const demoContact = '<h3>Rights & privacy contact</h3><p><code>rights@snowcamdas
 const info = {
   about: {
     title: 'Less scrolling. More mountain time.',
-    body: '<p>Your mountain webcam dashboard. Compare the places that matter to you, side by side. Plan your next adventure. Start with three or six empty panels, select a webcam for each, and return to your saved view next time.</p><h3>A first look</h3><p>This demo includes individual webcams and resort webcam directories, no account, and no advertising or analytics added by SnowCamDash. After you select a webcam, its preview is an original illustration, not a photograph of the location.</p><p>Mountain conditions change quickly. Always check official forecasts and safety bulletins before heading out.</p>',
+    body: '<p>Your mountain webcam dashboard. Compare mountain places that matter to you, side by side. Plan your next adventure. Start with three or six empty panels, select a webcam for each, and return to your saved view next time.</p><h3>A first look</h3><p>This demo includes individual webcams and resort webcam directories, no account, and no advertising or analytics added by SnowCamDash. After you select a webcam, its preview is an original illustration, not a photograph of the location.</p><p>Mountain conditions change quickly. Always check official forecasts and safety bulletins before heading out.</p>',
   },
   status: {
     title: 'Know what each status means.',

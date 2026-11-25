@@ -1,0 +1,1150 @@
+{
+  "added": 143,
+  "feedCount": 143,
+  "checks": [
+    {
+      "url": "https://www.youtube-nocookie.com/embed/nFhaQUonFJE",
+      "checkedAt": "2026-11-25",
+      "status": 200,
+      "finalUrl": "https://www.youtube-nocookie.com/embed/nFhaQUonFJE",
+      "xFrameOptions": null,
+      "csp": "require-trusted-types-for 'script', base-uri 'self';object-src 'none';script-src 'report-sample' 'nonce-9JzFoHFWoNZF68FAEKPBbQ' 'unsafe-inline' 'strict-dynamic' https: http: 'unsafe-eval';report-uri https://csp.withgoogle.com/csp/youtube_other/strict"
+    },
+    {
+      "url": "https://www.youtube-nocookie.com/embed/BQrd_T39oGM",
+      "checkedAt": "2026-11-25",
+      "status": 200,
+      "finalUrl": "https://www.youtube-nocookie.com/embed/BQrd_T39oGM",
+      "xFrameOptions": null,
+      "csp": "base-uri 'self';object-src 'none';script-src 'report-sample' 'nonce-5tPHiOwoTG3gnkxWhfTvDw' 'unsafe-inline' 'strict-dynamic' https: http: 'unsafe-eval';report-uri https://csp.withgoogle.com/csp/youtube_other/strict, require-trusted-types-for 'script'"
+    },
+    {
+      "url": "https://www.youtube-nocookie.com/embed/yQdKq9NuEa0",
+      "checkedAt": "2026-11-25",
+      "status": 200,
+      "finalUrl": "https://www.youtube-nocookie.com/embed/yQdKq9NuEa0",
+      "xFrameOptions": null,
+      "csp": "base-uri 'self';object-src 'none';script-src 'report-sample' 'nonce-CFqijbHGsA_TgVpj3bhpew' 'unsafe-inline' 'strict-dynamic' https: http: 'unsafe-eval';report-uri https://csp.withgoogle.com/csp/youtube_other/strict, require-trusted-types-for 'script'"
+    },
+    {
+      "url": "https://www.youtube-nocookie.com/embed/tmS73xQ4zVc",
+      "checkedAt": "2026-11-25",
+      "status": 200,
+      "finalUrl": "https://www.youtube-nocookie.com/embed/tmS73xQ4zVc",
+      "xFrameOptions": null,
+      "csp": "base-uri 'self';object-src 'none';script-src 'report-sample' 'nonce-QU4bSil5VUZK6DCH-mfWhA' 'unsafe-inline' 'strict-dynamic' https: http: 'unsafe-eval';report-uri https://csp.withgoogle.com/csp/youtube_other/strict, require-trusted-types-for 'script'"
+    },
+    {
+      "url": "https://www.youtube-nocookie.com/embed/7oMMz6hvjyw",
+      "checkedAt": "2026-11-25",
+      "status": 200,
+      "finalUrl": "https://www.youtube-nocookie.com/embed/7oMMz6hvjyw",
+      "xFrameOptions": null,
+      "csp": "base-uri 'self';object-src 'none';script-src 'report-sample' 'nonce-aOLK92ydwsJpO2j7tD6Psg' 'unsafe-inline' 'strict-dynamic' https: http: 'unsafe-eval';report-uri https://csp.withgoogle.com/csp/youtube_other/strict, require-trusted-types-for 'script'"
+    },
+    {
+      "url": "https://www.youtube-nocookie.com/embed/uyt8JsITTac",
+      "checkedAt": "2026-11-25",
+      "status": 200,
+      "finalUrl": "https://www.youtube-nocookie.com/embed/uyt8JsITTac",
+      "xFrameOptions": null,
+      "csp": "base-uri 'self';object-src 'none';script-src 'report-sample' 'nonce-AeEUBzU-nDRwEitxuaVcrQ' 'unsafe-inline' 'strict-dynamic' https: http: 'unsafe-eval';report-uri https://csp.withgoogle.com/csp/youtube_other/strict, require-trusted-types-for 'script'"
+    },
+    {
+      "url": "https://www.youtube-nocookie.com/embed/tWNxInShxZI",
+      "checkedAt": "2026-11-25",
+      "status": 200,
+      "finalUrl": "https://www.youtube-nocookie.com/embed/tWNxInShxZI",
+      "xFrameOptions": null,
+      "csp": "require-trusted-types-for 'script', base-uri 'self';object-src 'none';script-src 'report-sample' 'nonce-RWffTNjRE0jKwyICQVsJ0A' 'unsafe-inline' 'strict-dynamic' https: http: 'unsafe-eval';report-uri https://csp.withgoogle.com/csp/youtube_other/strict"
+    },
+    {
+      "url": "https://www.foto-webcam.eu/webcam/feldkopf/current/640.jpg",
+      "checkedAt": "2026-11-25",
+      "status": 200,
+      "finalUrl": "https://www.foto-webcam.eu/webcam/feldkopf/current/640.jpg",
+      "xFrameOptions": null,
+      "csp": null
+    },
+    {
+      "url": "https://www.foto-webcam.eu/webcam/zellamsee/current/640.jpg",
+      "checkedAt": "2026-11-25",
+      "status": 200,
+      "finalUrl": "https://www.foto-webcam.eu/webcam/zellamsee/current/640.jpg",
+      "xFrameOptions": null,
+      "csp": null
+    },
+    {
+      "url": "https://www.foto-webcam.eu/webcam/lech/current/640.jpg",
+      "checkedAt": "2026-11-25",
+      "status": 200,
+      "finalUrl": "https://www.foto-webcam.eu/webcam/lech/current/640.jpg",
+      "xFrameOptions": null,
+      "csp": null
+    },
+    {
+      "url": "https://www.foto-webcam.eu/webcam/moesern/current/640.jpg",
+      "checkedAt": "2026-11-25",
+      "status": 200,
+      "finalUrl": "https://www.foto-webcam.eu/webcam/moesern/current/640.jpg",
+      "xFrameOptions": null,
+      "csp": null
+    },
+    {
+      "url": "https://www.foto-webcam.eu/webcam/saalfelden/current/640.jpg",
+      "checkedAt": "2026-11-25",
+      "status": 200,
+      "finalUrl": "https://www.foto-webcam.eu/webcam/saalfelden/current/640.jpg",
+      "xFrameOptions": null,
+      "csp": null
+    },
+    {
+      "url": "https://www.foto-webcam.eu/webcam/obertauern2/current/640.jpg",
+      "checkedAt": "2026-11-25",
+      "status": 200,
+      "finalUrl": "https://www.foto-webcam.eu/webcam/obertauern2/current/640.jpg",
+      "xFrameOptions": null,
+      "csp": null
+    },
+    {
+      "url": "https://www.youtube-nocookie.com/embed/vLawo-FrBKk",
+      "checkedAt": "2026-11-25",
+      "status": 200,
+      "finalUrl": "https://www.youtube-nocookie.com/embed/vLawo-FrBKk",
+      "xFrameOptions": null,
+      "csp": "require-trusted-types-for 'script', base-uri 'self';object-src 'none';script-src 'report-sample' 'nonce-0EXxax3xW6b5vJDxsWcspg' 'unsafe-inline' 'strict-dynamic' https: http: 'unsafe-eval';report-uri https://csp.withgoogle.com/csp/youtube_other/strict"
+    },
+    {
+      "url": "https://www.foto-webcam.eu/webcam/konkordiahuette/current/640.jpg",
+      "checkedAt": "2026-11-25",
+      "status": 200,
+      "finalUrl": "https://www.foto-webcam.eu/webcam/konkordiahuette/current/640.jpg",
+      "xFrameOptions": null,
+      "csp": null
+    },
+    {
+      "url": "https://www.foto-webcam.eu/webcam/herzogstand/current/640.jpg",
+      "checkedAt": "2026-11-25",
+      "status": 200,
+      "finalUrl": "https://www.foto-webcam.eu/webcam/herzogstand/current/640.jpg",
+      "xFrameOptions": null,
+      "csp": null
+    },
+    {
+      "url": "https://www.foto-webcam.eu/webcam/funtenseetauern/current/640.jpg",
+      "checkedAt": "2026-11-25",
+      "status": 200,
+      "finalUrl": "https://www.foto-webcam.eu/webcam/funtenseetauern/current/640.jpg",
+      "xFrameOptions": null,
+      "csp": null
+    },
+    {
+      "url": "https://www.foto-webcam.eu/webcam/schwaigerhaus/current/640.jpg",
+      "checkedAt": "2026-11-25",
+      "status": 200,
+      "finalUrl": "https://www.foto-webcam.eu/webcam/schwaigerhaus/current/640.jpg",
+      "xFrameOptions": null,
+      "csp": null
+    },
+    {
+      "url": "https://www.foto-webcam.eu/webcam/malcesine/current/640.jpg",
+      "checkedAt": "2026-11-25",
+      "status": 200,
+      "finalUrl": "https://www.foto-webcam.eu/webcam/malcesine/current/640.jpg",
+      "xFrameOptions": null,
+      "csp": null
+    },
+    {
+      "url": "https://www.foto-webcam.eu/webcam/feldkirch/current/640.jpg",
+      "checkedAt": "2026-11-25",
+      "status": 200,
+      "finalUrl": "https://www.foto-webcam.eu/webcam/feldkirch/current/640.jpg",
+      "xFrameOptions": null,
+      "csp": null
+    },
+    {
+      "url": "https://www.foto-webcam.eu/webcam/schleching/current/640.jpg",
+      "checkedAt": "2026-11-25",
+      "status": 200,
+      "finalUrl": "https://www.foto-webcam.eu/webcam/schleching/current/640.jpg",
+      "xFrameOptions": null,
+      "csp": null
+    },
+    {
+      "url": "https://www.foto-webcam.eu/webcam/pendling-ost/current/640.jpg",
+      "checkedAt": "2026-11-25",
+      "status": 200,
+      "finalUrl": "https://www.foto-webcam.eu/webcam/pendling-ost/current/640.jpg",
+      "xFrameOptions": null,
+      "csp": null
+    },
+    {
+      "url": "https://www.foto-webcam.eu/webcam/zugspitze/current/640.jpg",
+      "checkedAt": "2026-11-25",
+      "status": 200,
+      "finalUrl": "https://www.foto-webcam.eu/webcam/zugspitze/current/640.jpg",
+      "xFrameOptions": null,
+      "csp": null
+    },
+    {
+      "url": "https://www.foto-webcam.eu/webcam/freiwandeck/current/640.jpg",
+      "checkedAt": "2026-11-25",
+      "status": 200,
+      "finalUrl": "https://www.foto-webcam.eu/webcam/freiwandeck/current/640.jpg",
+      "xFrameOptions": null,
+      "csp": null
+    },
+    {
+      "url": "https://www.foto-webcam.eu/webcam/hochstaufen/current/640.jpg",
+      "checkedAt": "2026-11-25",
+      "status": 200,
+      "finalUrl": "https://www.foto-webcam.eu/webcam/hochstaufen/current/640.jpg",
+      "xFrameOptions": null,
+      "csp": null
+    },
+    {
+      "url": "https://www.foto-webcam.eu/webcam/zugspitze-ost/current/640.jpg",
+      "checkedAt": "2026-11-25",
+      "status": 200,
+      "finalUrl": "https://www.foto-webcam.eu/webcam/zugspitze-ost/current/640.jpg",
+      "xFrameOptions": null,
+      "csp": null
+    },
+    {
+      "url": "https://www.foto-webcam.eu/webcam/schlegeis/current/640.jpg",
+      "checkedAt": "2026-11-25",
+      "status": 200,
+      "finalUrl": "https://www.foto-webcam.eu/webcam/schlegeis/current/640.jpg",
+      "xFrameOptions": null,
+      "csp": null
+    },
+    {
+      "url": "https://www.foto-webcam.eu/webcam/turrach-west/current/640.jpg",
+      "checkedAt": "2026-11-25",
+      "status": 200,
+      "finalUrl": "https://www.foto-webcam.eu/webcam/turrach-west/current/640.jpg",
+      "xFrameOptions": null,
+      "csp": null
+    },
+    {
+      "url": "https://www.foto-webcam.eu/webcam/asitz/current/640.jpg",
+      "checkedAt": "2026-11-25",
+      "status": 200,
+      "finalUrl": "https://www.foto-webcam.eu/webcam/asitz/current/640.jpg",
+      "xFrameOptions": null,
+      "csp": null
+    },
+    {
+      "url": "https://www.foto-webcam.eu/webcam/bzb-gipfel/current/640.jpg",
+      "checkedAt": "2026-11-25",
+      "status": 200,
+      "finalUrl": "https://www.foto-webcam.eu/webcam/bzb-gipfel/current/640.jpg",
+      "xFrameOptions": null,
+      "csp": null
+    },
+    {
+      "url": "https://www.foto-webcam.eu/webcam/traunstein-sued/current/640.jpg",
+      "checkedAt": "2026-11-25",
+      "status": 200,
+      "finalUrl": "https://www.foto-webcam.eu/webcam/traunstein-sued/current/640.jpg",
+      "xFrameOptions": null,
+      "csp": null
+    },
+    {
+      "url": "https://www.foto-webcam.eu/webcam/stveit/current/640.jpg",
+      "checkedAt": "2026-11-25",
+      "status": 200,
+      "finalUrl": "https://www.foto-webcam.eu/webcam/stveit/current/640.jpg",
+      "xFrameOptions": null,
+      "csp": null
+    },
+    {
+      "url": "https://www.foto-webcam.eu/webcam/gletscher-sued/current/640.jpg",
+      "checkedAt": "2026-11-25",
+      "status": 200,
+      "finalUrl": "https://www.foto-webcam.eu/webcam/gletscher-sued/current/640.jpg",
+      "xFrameOptions": null,
+      "csp": null
+    },
+    {
+      "url": "https://www.foto-webcam.eu/webcam/eppan/current/640.jpg",
+      "checkedAt": "2026-11-25",
+      "status": 200,
+      "finalUrl": "https://www.foto-webcam.eu/webcam/eppan/current/640.jpg",
+      "xFrameOptions": null,
+      "csp": null
+    },
+    {
+      "url": "https://www.foto-webcam.eu/webcam/gernkogel/current/640.jpg",
+      "checkedAt": "2026-11-25",
+      "status": 200,
+      "finalUrl": "https://www.foto-webcam.eu/webcam/gernkogel/current/640.jpg",
+      "xFrameOptions": null,
+      "csp": null
+    },
+    {
+      "url": "https://www.foto-webcam.eu/webcam/tuxertal/current/640.jpg",
+      "checkedAt": "2026-11-25",
+      "status": 200,
+      "finalUrl": "https://www.foto-webcam.eu/webcam/tuxertal/current/640.jpg",
+      "xFrameOptions": null,
+      "csp": null
+    },
+    {
+      "url": "https://www.foto-webcam.eu/webcam/zugspitze-nord/current/640.jpg",
+      "checkedAt": "2026-11-25",
+      "status": 200,
+      "finalUrl": "https://www.foto-webcam.eu/webcam/zugspitze-nord/current/640.jpg",
+      "xFrameOptions": null,
+      "csp": null
+    },
+    {
+      "url": "https://www.foto-webcam.eu/webcam/feldkopf-west/current/640.jpg",
+      "checkedAt": "2026-11-25",
+      "status": 200,
+      "finalUrl": "https://www.foto-webcam.eu/webcam/feldkopf-west/current/640.jpg",
+      "xFrameOptions": null,
+      "csp": null
+    },
+    {
+      "url": "https://www.foto-webcam.eu/webcam/stoehrhaus/current/640.jpg",
+      "checkedAt": "2026-11-25",
+      "status": 200,
+      "finalUrl": "https://www.foto-webcam.eu/webcam/stoehrhaus/current/640.jpg",
+      "xFrameOptions": null,
+      "csp": null
+    },
+    {
+      "url": "https://www.foto-webcam.eu/webcam/tegelberg/current/640.jpg",
+      "checkedAt": "2026-11-25",
+      "status": 200,
+      "finalUrl": "https://www.foto-webcam.eu/webcam/tegelberg/current/640.jpg",
+      "xFrameOptions": null,
+      "csp": null
+    },
+    {
+      "url": "https://www.foto-webcam.eu/webcam/langenferner/current/640.jpg",
+      "checkedAt": "2026-11-25",
+      "status": 200,
+      "finalUrl": "https://www.foto-webcam.eu/webcam/langenferner/current/640.jpg",
+      "xFrameOptions": null,
+      "csp": null
+    },
+    {
+      "url": "https://www.foto-webcam.eu/webcam/jamtalferner/current/640.jpg",
+      "checkedAt": "2026-11-25",
+      "status": 200,
+      "finalUrl": "https://www.foto-webcam.eu/webcam/jamtalferner/current/640.jpg",
+      "xFrameOptions": null,
+      "csp": null
+    },
+    {
+      "url": "https://www.foto-webcam.eu/webcam/rauris/current/640.jpg",
+      "checkedAt": "2026-11-25",
+      "status": 200,
+      "finalUrl": "https://www.foto-webcam.eu/webcam/rauris/current/640.jpg",
+      "xFrameOptions": null,
+      "csp": null
+    },
+    {
+      "url": "https://www.foto-webcam.eu/webcam/lorenzalm/current/640.jpg",
+      "checkedAt": "2026-11-25",
+      "status": 200,
+      "finalUrl": "https://www.foto-webcam.eu/webcam/lorenzalm/current/640.jpg",
+      "xFrameOptions": null,
+      "csp": null
+    },
+    {
+      "url": "https://www.foto-webcam.eu/webcam/rudolfshuette/current/640.jpg",
+      "checkedAt": "2026-11-25",
+      "status": 200,
+      "finalUrl": "https://www.foto-webcam.eu/webcam/rudolfshuette/current/640.jpg",
+      "xFrameOptions": null,
+      "csp": null
+    },
+    {
+      "url": "https://www.foto-webcam.eu/webcam/st-johann-in-tirol-west/current/640.jpg",
+      "checkedAt": "2026-11-25",
+      "status": 200,
+      "finalUrl": "https://www.foto-webcam.eu/webcam/st-johann-in-tirol-west/current/640.jpg",
+      "xFrameOptions": null,
+      "csp": null
+    },
+    {
+      "url": "https://www.foto-webcam.eu/webcam/mooserboden/current/640.jpg",
+      "checkedAt": "2026-11-25",
+      "status": 200,
+      "finalUrl": "https://www.foto-webcam.eu/webcam/mooserboden/current/640.jpg",
+      "xFrameOptions": null,
+      "csp": null
+    },
+    {
+      "url": "https://www.foto-webcam.eu/webcam/wendelstein-west/current/640.jpg",
+      "checkedAt": "2026-11-25",
+      "status": 200,
+      "finalUrl": "https://www.foto-webcam.eu/webcam/wendelstein-west/current/640.jpg",
+      "xFrameOptions": null,
+      "csp": null
+    },
+    {
+      "url": "https://www.foto-webcam.eu/webcam/hochries/current/640.jpg",
+      "checkedAt": "2026-11-25",
+      "status": 200,
+      "finalUrl": "https://www.foto-webcam.eu/webcam/hochries/current/640.jpg",
+      "xFrameOptions": null,
+      "csp": null
+    },
+    {
+      "url": "https://www.foto-webcam.eu/webcam/virgen-nord/current/640.jpg",
+      "checkedAt": "2026-11-25",
+      "status": 200,
+      "finalUrl": "https://www.foto-webcam.eu/webcam/virgen-nord/current/640.jpg",
+      "xFrameOptions": null,
+      "csp": null
+    },
+    {
+      "url": "https://www.foto-webcam.eu/webcam/kampenwand/current/640.jpg",
+      "checkedAt": "2026-11-25",
+      "status": 200,
+      "finalUrl": "https://www.foto-webcam.eu/webcam/kampenwand/current/640.jpg",
+      "xFrameOptions": null,
+      "csp": null
+    },
+    {
+      "url": "https://www.foto-webcam.eu/webcam/wasserfallboden/current/640.jpg",
+      "checkedAt": "2026-11-25",
+      "status": 200,
+      "finalUrl": "https://www.foto-webcam.eu/webcam/wasserfallboden/current/640.jpg",
+      "xFrameOptions": null,
+      "csp": null
+    },
+    {
+      "url": "https://www.foto-webcam.eu/webcam/huebenburg/current/640.jpg",
+      "checkedAt": "2026-11-25",
+      "status": 200,
+      "finalUrl": "https://www.foto-webcam.eu/webcam/huebenburg/current/640.jpg",
+      "xFrameOptions": null,
+      "csp": null
+    },
+    {
+      "url": "https://www.foto-webcam.eu/webcam/traunstein/current/640.jpg",
+      "checkedAt": "2026-11-25",
+      "status": 200,
+      "finalUrl": "https://www.foto-webcam.eu/webcam/traunstein/current/640.jpg",
+      "xFrameOptions": null,
+      "csp": null
+    },
+    {
+      "url": "https://www.foto-webcam.eu/webcam/kochelsee/current/640.jpg",
+      "checkedAt": "2026-11-25",
+      "status": 200,
+      "finalUrl": "https://www.foto-webcam.eu/webcam/kochelsee/current/640.jpg",
+      "xFrameOptions": null,
+      "csp": null
+    },
+    {
+      "url": "https://www.foto-webcam.eu/webcam/sonnblick/current/640.jpg",
+      "checkedAt": "2026-11-25",
+      "status": 200,
+      "finalUrl": "https://www.foto-webcam.eu/webcam/sonnblick/current/640.jpg",
+      "xFrameOptions": null,
+      "csp": null
+    },
+    {
+      "url": "https://www.foto-webcam.eu/webcam/toblach/current/640.jpg",
+      "checkedAt": "2026-11-25",
+      "status": 200,
+      "finalUrl": "https://www.foto-webcam.eu/webcam/toblach/current/640.jpg",
+      "xFrameOptions": null,
+      "csp": null
+    },
+    {
+      "url": "https://www.foto-webcam.eu/webcam/wallackhaus/current/640.jpg",
+      "checkedAt": "2026-11-25",
+      "status": 200,
+      "finalUrl": "https://www.foto-webcam.eu/webcam/wallackhaus/current/640.jpg",
+      "xFrameOptions": null,
+      "csp": null
+    },
+    {
+      "url": "https://www.foto-webcam.eu/webcam/flattach-west/current/640.jpg",
+      "checkedAt": "2026-11-25",
+      "status": 200,
+      "finalUrl": "https://www.foto-webcam.eu/webcam/flattach-west/current/640.jpg",
+      "xFrameOptions": null,
+      "csp": null
+    },
+    {
+      "url": "https://www.foto-webcam.eu/webcam/turrach-ost/current/640.jpg",
+      "checkedAt": "2026-11-25",
+      "status": 200,
+      "finalUrl": "https://www.foto-webcam.eu/webcam/turrach-ost/current/640.jpg",
+      "xFrameOptions": null,
+      "csp": null
+    },
+    {
+      "url": "https://www.foto-webcam.eu/webcam/luesen/current/640.jpg",
+      "checkedAt": "2026-11-25",
+      "status": 200,
+      "finalUrl": "https://www.foto-webcam.eu/webcam/luesen/current/640.jpg",
+      "xFrameOptions": null,
+      "csp": null
+    },
+    {
+      "url": "https://www.foto-webcam.eu/webcam/wendelstein-ost/current/640.jpg",
+      "checkedAt": "2026-11-25",
+      "status": 200,
+      "finalUrl": "https://www.foto-webcam.eu/webcam/wendelstein-ost/current/640.jpg",
+      "xFrameOptions": null,
+      "csp": null
+    },
+    {
+      "url": "https://www.foto-webcam.eu/webcam/nockalm-berg/current/640.jpg",
+      "checkedAt": "2026-11-25",
+      "status": 200,
+      "finalUrl": "https://www.foto-webcam.eu/webcam/nockalm-berg/current/640.jpg",
+      "xFrameOptions": null,
+      "csp": null
+    },
+    {
+      "url": "https://www.foto-webcam.eu/webcam/hochries-ost/current/640.jpg",
+      "checkedAt": "2026-11-25",
+      "status": 200,
+      "finalUrl": "https://www.foto-webcam.eu/webcam/hochries-ost/current/640.jpg",
+      "xFrameOptions": null,
+      "csp": null
+    },
+    {
+      "url": "https://www.foto-webcam.eu/webcam/stahlhaus/current/640.jpg",
+      "checkedAt": "2026-11-25",
+      "status": 200,
+      "finalUrl": "https://www.foto-webcam.eu/webcam/stahlhaus/current/640.jpg",
+      "xFrameOptions": null,
+      "csp": null
+    },
+    {
+      "url": "https://www.foto-webcam.eu/webcam/salzburg/current/640.jpg",
+      "checkedAt": "2026-11-25",
+      "status": 200,
+      "finalUrl": "https://www.foto-webcam.eu/webcam/salzburg/current/640.jpg",
+      "xFrameOptions": null,
+      "csp": null
+    },
+    {
+      "url": "https://www.foto-webcam.eu/webcam/lucknerhaus/current/640.jpg",
+      "checkedAt": "2026-11-25",
+      "status": 200,
+      "finalUrl": "https://www.foto-webcam.eu/webcam/lucknerhaus/current/640.jpg",
+      "xFrameOptions": null,
+      "csp": null
+    },
+    {
+      "url": "https://www.foto-webcam.eu/webcam/falkert-nord/current/640.jpg",
+      "checkedAt": "2026-11-25",
+      "status": 200,
+      "finalUrl": "https://www.foto-webcam.eu/webcam/falkert-nord/current/640.jpg",
+      "xFrameOptions": null,
+      "csp": null
+    },
+    {
+      "url": "https://www.foto-webcam.eu/webcam/hochleckenhaus/current/640.jpg",
+      "checkedAt": "2026-11-25",
+      "status": 200,
+      "finalUrl": "https://www.foto-webcam.eu/webcam/hochleckenhaus/current/640.jpg",
+      "xFrameOptions": null,
+      "csp": null
+    },
+    {
+      "url": "https://www.foto-webcam.eu/webcam/burgstalleralm/current/640.jpg",
+      "checkedAt": "2026-11-25",
+      "status": 200,
+      "finalUrl": "https://www.foto-webcam.eu/webcam/burgstalleralm/current/640.jpg",
+      "xFrameOptions": null,
+      "csp": null
+    },
+    {
+      "url": "https://www.foto-webcam.eu/webcam/hausberg/current/640.jpg",
+      "checkedAt": "2026-11-25",
+      "status": 200,
+      "finalUrl": "https://www.foto-webcam.eu/webcam/hausberg/current/640.jpg",
+      "xFrameOptions": null,
+      "csp": null
+    },
+    {
+      "url": "https://www.foto-webcam.eu/webcam/wildalpen/current/640.jpg",
+      "checkedAt": "2026-11-25",
+      "status": 200,
+      "finalUrl": "https://www.foto-webcam.eu/webcam/wildalpen/current/640.jpg",
+      "xFrameOptions": null,
+      "csp": null
+    },
+    {
+      "url": "https://www.foto-webcam.eu/webcam/hochkar/current/640.jpg",
+      "checkedAt": "2026-11-25",
+      "status": 200,
+      "finalUrl": "https://www.foto-webcam.eu/webcam/hochkar/current/640.jpg",
+      "xFrameOptions": null,
+      "csp": null
+    },
+    {
+      "url": "https://www.foto-webcam.eu/webcam/glocknerwinkel/current/640.jpg",
+      "checkedAt": "2026-11-25",
+      "status": 200,
+      "finalUrl": "https://www.foto-webcam.eu/webcam/glocknerwinkel/current/640.jpg",
+      "xFrameOptions": null,
+      "csp": null
+    },
+    {
+      "url": "https://www.foto-webcam.eu/webcam/jenner-sued/current/640.jpg",
+      "checkedAt": "2026-11-25",
+      "status": 200,
+      "finalUrl": "https://www.foto-webcam.eu/webcam/jenner-sued/current/640.jpg",
+      "xFrameOptions": null,
+      "csp": null
+    },
+    {
+      "url": "https://www.foto-webcam.eu/webcam/jachenau/current/640.jpg",
+      "checkedAt": "2026-11-25",
+      "status": 200,
+      "finalUrl": "https://www.foto-webcam.eu/webcam/jachenau/current/640.jpg",
+      "xFrameOptions": null,
+      "csp": null
+    },
+    {
+      "url": "https://www.foto-webcam.eu/webcam/unterammergau/current/640.jpg",
+      "checkedAt": "2026-11-25",
+      "status": 200,
+      "finalUrl": "https://www.foto-webcam.eu/webcam/unterammergau/current/640.jpg",
+      "xFrameOptions": null,
+      "csp": null
+    },
+    {
+      "url": "https://www.foto-webcam.eu/webcam/schwarzenbach/current/640.jpg",
+      "checkedAt": "2026-11-25",
+      "status": 200,
+      "finalUrl": "https://www.foto-webcam.eu/webcam/schwarzenbach/current/640.jpg",
+      "xFrameOptions": null,
+      "csp": null
+    },
+    {
+      "url": "https://www.foto-webcam.eu/webcam/naturns/current/640.jpg",
+      "checkedAt": "2026-11-25",
+      "status": 200,
+      "finalUrl": "https://www.foto-webcam.eu/webcam/naturns/current/640.jpg",
+      "xFrameOptions": null,
+      "csp": null
+    },
+    {
+      "url": "https://www.foto-webcam.eu/webcam/russkopf/current/640.jpg",
+      "checkedAt": "2026-11-25",
+      "status": 200,
+      "finalUrl": "https://www.foto-webcam.eu/webcam/russkopf/current/640.jpg",
+      "xFrameOptions": null,
+      "csp": null
+    },
+    {
+      "url": "https://www.foto-webcam.eu/webcam/kandahar-express/current/640.jpg",
+      "checkedAt": "2026-11-25",
+      "status": 200,
+      "finalUrl": "https://www.foto-webcam.eu/webcam/kandahar-express/current/640.jpg",
+      "xFrameOptions": null,
+      "csp": null
+    },
+    {
+      "url": "https://www.foto-webcam.eu/webcam/oberstaufen/current/640.jpg",
+      "checkedAt": "2026-11-25",
+      "status": 200,
+      "finalUrl": "https://www.foto-webcam.eu/webcam/oberstaufen/current/640.jpg",
+      "xFrameOptions": null,
+      "csp": null
+    },
+    {
+      "url": "https://www.foto-webcam.eu/webcam/obermaiselstein/current/640.jpg",
+      "checkedAt": "2026-11-25",
+      "status": 200,
+      "finalUrl": "https://www.foto-webcam.eu/webcam/obermaiselstein/current/640.jpg",
+      "xFrameOptions": null,
+      "csp": null
+    },
+    {
+      "url": "https://www.foto-webcam.eu/webcam/tschagguns/current/640.jpg",
+      "checkedAt": "2026-11-25",
+      "status": 200,
+      "finalUrl": "https://www.foto-webcam.eu/webcam/tschagguns/current/640.jpg",
+      "xFrameOptions": null,
+      "csp": null
+    },
+    {
+      "url": "https://www.foto-webcam.eu/webcam/obertauern1/current/640.jpg",
+      "checkedAt": "2026-11-25",
+      "status": 200,
+      "finalUrl": "https://www.foto-webcam.eu/webcam/obertauern1/current/640.jpg",
+      "xFrameOptions": null,
+      "csp": null
+    },
+    {
+      "url": "https://www.foto-webcam.eu/webcam/falkert/current/640.jpg",
+      "checkedAt": "2026-11-25",
+      "status": 200,
+      "finalUrl": "https://www.foto-webcam.eu/webcam/falkert/current/640.jpg",
+      "xFrameOptions": null,
+      "csp": null
+    },
+    {
+      "url": "https://www.foto-webcam.eu/webcam/wiesernock/current/640.jpg",
+      "checkedAt": "2026-11-25",
+      "status": 200,
+      "finalUrl": "https://www.foto-webcam.eu/webcam/wiesernock/current/640.jpg",
+      "xFrameOptions": null,
+      "csp": null
+    },
+    {
+      "url": "https://www.foto-webcam.eu/webcam/grandsberg/current/640.jpg",
+      "checkedAt": "2026-11-25",
+      "status": 200,
+      "finalUrl": "https://www.foto-webcam.eu/webcam/grandsberg/current/640.jpg",
+      "xFrameOptions": null,
+      "csp": null
+    },
+    {
+      "url": "https://www.foto-webcam.eu/webcam/st-kassian/current/640.jpg",
+      "checkedAt": "2026-11-25",
+      "status": 200,
+      "finalUrl": "https://www.foto-webcam.eu/webcam/st-kassian/current/640.jpg",
+      "xFrameOptions": null,
+      "csp": null
+    },
+    {
+      "url": "https://www.foto-webcam.eu/webcam/dellach/current/640.jpg",
+      "checkedAt": "2026-11-25",
+      "status": 200,
+      "finalUrl": "https://www.foto-webcam.eu/webcam/dellach/current/640.jpg",
+      "xFrameOptions": null,
+      "csp": null
+    },
+    {
+      "url": "https://www.foto-webcam.eu/webcam/funtensee/current/640.jpg",
+      "checkedAt": "2026-11-25",
+      "status": 200,
+      "finalUrl": "https://www.foto-webcam.eu/webcam/funtensee/current/640.jpg",
+      "xFrameOptions": null,
+      "csp": null
+    },
+    {
+      "url": "https://www.foto-webcam.eu/webcam/hackelhuette/current/640.jpg",
+      "checkedAt": "2026-11-25",
+      "status": 200,
+      "finalUrl": "https://www.foto-webcam.eu/webcam/hackelhuette/current/640.jpg",
+      "xFrameOptions": null,
+      "csp": null
+    },
+    {
+      "url": "https://www.foto-webcam.eu/webcam/simonyhuette/current/640.jpg",
+      "checkedAt": "2026-11-25",
+      "status": 200,
+      "finalUrl": "https://www.foto-webcam.eu/webcam/simonyhuette/current/640.jpg",
+      "xFrameOptions": null,
+      "csp": null
+    },
+    {
+      "url": "https://www.foto-webcam.eu/webcam/wallackhaus-nord/current/640.jpg",
+      "checkedAt": "2026-11-25",
+      "status": 200,
+      "finalUrl": "https://www.foto-webcam.eu/webcam/wallackhaus-nord/current/640.jpg",
+      "xFrameOptions": null,
+      "csp": null
+    },
+    {
+      "url": "https://www.foto-webcam.eu/webcam/krakau/current/640.jpg",
+      "checkedAt": "2026-11-25",
+      "status": 200,
+      "finalUrl": "https://www.foto-webcam.eu/webcam/krakau/current/640.jpg",
+      "xFrameOptions": null,
+      "csp": null
+    },
+    {
+      "url": "https://www.foto-webcam.eu/webcam/st-christina/current/640.jpg",
+      "checkedAt": "2026-11-25",
+      "status": 200,
+      "finalUrl": "https://www.foto-webcam.eu/webcam/st-christina/current/640.jpg",
+      "xFrameOptions": null,
+      "csp": null
+    },
+    {
+      "url": "https://www.foto-webcam.eu/webcam/kreuzeck/current/640.jpg",
+      "checkedAt": "2026-11-25",
+      "status": 200,
+      "finalUrl": "https://www.foto-webcam.eu/webcam/kreuzeck/current/640.jpg",
+      "xFrameOptions": null,
+      "csp": null
+    },
+    {
+      "url": "https://www.foto-webcam.eu/webcam/kals-nord/current/640.jpg",
+      "checkedAt": "2026-11-25",
+      "status": 200,
+      "finalUrl": "https://www.foto-webcam.eu/webcam/kals-nord/current/640.jpg",
+      "xFrameOptions": null,
+      "csp": null
+    },
+    {
+      "url": "https://www.foto-webcam.eu/webcam/vorderloiplsau/current/640.jpg",
+      "checkedAt": "2026-11-25",
+      "status": 200,
+      "finalUrl": "https://www.foto-webcam.eu/webcam/vorderloiplsau/current/640.jpg",
+      "xFrameOptions": null,
+      "csp": null
+    },
+    {
+      "url": "https://www.foto-webcam.eu/webcam/furkajoch/current/640.jpg",
+      "checkedAt": "2026-11-25",
+      "status": 200,
+      "finalUrl": "https://www.foto-webcam.eu/webcam/furkajoch/current/640.jpg",
+      "xFrameOptions": null,
+      "csp": null
+    },
+    {
+      "url": "https://www.foto-webcam.eu/webcam/ritten/current/640.jpg",
+      "checkedAt": "2026-11-25",
+      "status": 200,
+      "finalUrl": "https://www.foto-webcam.eu/webcam/ritten/current/640.jpg",
+      "xFrameOptions": null,
+      "csp": null
+    },
+    {
+      "url": "https://www.foto-webcam.eu/webcam/passthurn/current/640.jpg",
+      "checkedAt": "2026-11-25",
+      "status": 200,
+      "finalUrl": "https://www.foto-webcam.eu/webcam/passthurn/current/640.jpg",
+      "xFrameOptions": null,
+      "csp": null
+    },
+    {
+      "url": "https://www.foto-webcam.eu/webcam/brunnach/current/640.jpg",
+      "checkedAt": "2026-11-25",
+      "status": 200,
+      "finalUrl": "https://www.foto-webcam.eu/webcam/brunnach/current/640.jpg",
+      "xFrameOptions": null,
+      "csp": null
+    },
+    {
+      "url": "https://www.foto-webcam.eu/webcam/ewa/current/640.jpg",
+      "checkedAt": "2026-11-25",
+      "status": 200,
+      "finalUrl": "https://www.foto-webcam.eu/webcam/ewa/current/640.jpg",
+      "xFrameOptions": null,
+      "csp": null
+    },
+    {
+      "url": "https://www.foto-webcam.eu/webcam/das-kaltenbach/current/640.jpg",
+      "checkedAt": "2026-11-25",
+      "status": 200,
+      "finalUrl": "https://www.foto-webcam.eu/webcam/das-kaltenbach/current/640.jpg",
+      "xFrameOptions": null,
+      "csp": null
+    },
+    {
+      "url": "https://www.foto-webcam.eu/webcam/tisenjoch/current/640.jpg",
+      "checkedAt": "2026-11-25",
+      "status": 200,
+      "finalUrl": "https://www.foto-webcam.eu/webcam/tisenjoch/current/640.jpg",
+      "xFrameOptions": null,
+      "csp": null
+    },
+    {
+      "url": "https://www.foto-webcam.eu/webcam/ettelsberg/current/640.jpg",
+      "checkedAt": "2026-11-25",
+      "status": 200,
+      "finalUrl": "https://www.foto-webcam.eu/webcam/ettelsberg/current/640.jpg",
+      "xFrameOptions": null,
+      "csp": null
+    },
+    {
+      "url": "https://www.foto-webcam.eu/webcam/ankogel-sued/current/640.jpg",
+      "checkedAt": "2026-11-25",
+      "status": 200,
+      "finalUrl": "https://www.foto-webcam.eu/webcam/ankogel-sued/current/640.jpg",
+      "xFrameOptions": null,
+      "csp": null
+    },
+    {
+      "url": "https://www.foto-webcam.eu/webcam/schwaerzenlifte/current/640.jpg",
+      "checkedAt": "2026-11-25",
+      "status": 200,
+      "finalUrl": "https://www.foto-webcam.eu/webcam/schwaerzenlifte/current/640.jpg",
+      "xFrameOptions": null,
+      "csp": null
+    },
+    {
+      "url": "https://www.foto-webcam.eu/webcam/brunnen/current/640.jpg",
+      "checkedAt": "2026-11-25",
+      "status": 200,
+      "finalUrl": "https://www.foto-webcam.eu/webcam/brunnen/current/640.jpg",
+      "xFrameOptions": null,
+      "csp": null
+    },
+    {
+      "url": "https://www.foto-webcam.eu/webcam/grimming/current/640.jpg",
+      "checkedAt": "2026-11-25",
+      "status": 200,
+      "finalUrl": "https://www.foto-webcam.eu/webcam/grimming/current/640.jpg",
+      "xFrameOptions": null,
+      "csp": null
+    },
+    {
+      "url": "https://www.foto-webcam.eu/webcam/pendling-west/current/640.jpg",
+      "checkedAt": "2026-11-25",
+      "status": 200,
+      "finalUrl": "https://www.foto-webcam.eu/webcam/pendling-west/current/640.jpg",
+      "xFrameOptions": null,
+      "csp": null
+    },
+    {
+      "url": "https://www.foto-webcam.eu/webcam/sexten-sued/current/640.jpg",
+      "checkedAt": "2026-11-25",
+      "status": 200,
+      "finalUrl": "https://www.foto-webcam.eu/webcam/sexten-sued/current/640.jpg",
+      "xFrameOptions": null,
+      "csp": null
+    },
+    {
+      "url": "https://www.foto-webcam.eu/webcam/meilerhuette-haus/current/640.jpg",
+      "checkedAt": "2026-11-25",
+      "status": 200,
+      "finalUrl": "https://www.foto-webcam.eu/webcam/meilerhuette-haus/current/640.jpg",
+      "xFrameOptions": null,
+      "csp": null
+    },
+    {
+      "url": "https://www.foto-webcam.eu/webcam/sausteige/current/640.jpg",
+      "checkedAt": "2026-11-25",
+      "status": 200,
+      "finalUrl": "https://www.foto-webcam.eu/webcam/sausteige/current/640.jpg",
+      "xFrameOptions": null,
+      "csp": null
+    },
+    {
+      "url": "https://www.foto-webcam.eu/webcam/maishofen/current/640.jpg",
+      "checkedAt": "2026-11-25",
+      "status": 200,
+      "finalUrl": "https://www.foto-webcam.eu/webcam/maishofen/current/640.jpg",
+      "xFrameOptions": null,
+      "csp": null
+    },
+    {
+      "url": "https://www.foto-webcam.eu/webcam/mayrhofen/current/640.jpg",
+      "checkedAt": "2026-11-25",
+      "status": 200,
+      "finalUrl": "https://www.foto-webcam.eu/webcam/mayrhofen/current/640.jpg",
+      "xFrameOptions": null,
+      "csp": null
+    },
+    {
+      "url": "https://www.foto-webcam.eu/webcam/sonthofen/current/640.jpg",
+      "checkedAt": "2026-11-25",
+      "status": 200,
+      "finalUrl": "https://www.foto-webcam.eu/webcam/sonthofen/current/640.jpg",
+      "xFrameOptions": null,
+      "csp": null
+    },
+    {
+      "url": "https://www.foto-webcam.eu/webcam/kirchheimerhof/current/640.jpg",
+      "checkedAt": "2026-11-25",
+      "status": 200,
+      "finalUrl": "https://www.foto-webcam.eu/webcam/kirchheimerhof/current/640.jpg",
+      "xFrameOptions": null,
+      "csp": null
+    },
+    {
+      "url": "https://www.foto-webcam.eu/webcam/stuben/current/640.jpg",
+      "checkedAt": "2026-11-25",
+      "status": 200,
+      "finalUrl": "https://www.foto-webcam.eu/webcam/stuben/current/640.jpg",
+      "xFrameOptions": null,
+      "csp": null
+    },
+    {
+      "url": "https://www.foto-webcam.eu/webcam/moertschach/current/640.jpg",
+      "checkedAt": "2026-11-25",
+      "status": 200,
+      "finalUrl": "https://www.foto-webcam.eu/webcam/moertschach/current/640.jpg",
+      "xFrameOptions": null,
+      "csp": null
+    },
+    {
+      "url": "https://www.foto-webcam.eu/webcam/sexten-west/current/640.jpg",
+      "checkedAt": "2026-11-25",
+      "status": 200,
+      "finalUrl": "https://www.foto-webcam.eu/webcam/sexten-west/current/640.jpg",
+      "xFrameOptions": null,
+      "csp": null
+    },
+    {
+      "url": "https://www.foto-webcam.eu/webcam/fanningberg/current/640.jpg",
+      "checkedAt": "2026-11-25",
+      "status": 200,
+      "finalUrl": "https://www.foto-webcam.eu/webcam/fanningberg/current/640.jpg",
+      "xFrameOptions": null,
+      "csp": null
+    },
+    {
+      "url": "https://www.foto-webcam.eu/webcam/annamarialech/current/640.jpg",
+      "checkedAt": "2026-11-25",
+      "status": 200,
+      "finalUrl": "https://www.foto-webcam.eu/webcam/annamarialech/current/640.jpg",
+      "xFrameOptions": null,
+      "csp": null
+    },
+    {
+      "url": "https://www.foto-webcam.eu/webcam/hanuselhof-west/current/640.jpg",
+      "checkedAt": "2026-11-25",
+      "status": 200,
+      "finalUrl": "https://www.foto-webcam.eu/webcam/hanuselhof-west/current/640.jpg",
+      "xFrameOptions": null,
+      "csp": null
+    },
+    {
+      "url": "https://www.foto-webcam.eu/webcam/schareben/current/640.jpg",
+      "checkedAt": "2026-11-25",
+      "status": 200,
+      "finalUrl": "https://www.foto-webcam.eu/webcam/schareben/current/640.jpg",
+      "xFrameOptions": null,
+      "csp": null
+    },
+    {
+      "url": "https://www.foto-webcam.eu/webcam/flattach/current/640.jpg",
+      "checkedAt": "2026-11-25",
+      "status": 200,
+      "finalUrl": "https://www.foto-webcam.eu/webcam/flattach/current/640.jpg",
+      "xFrameOptions": null,
+      "csp": null
+    },
+    {
+      "url": "https://www.foto-webcam.eu/webcam/glecksteinhuette/current/640.jpg",
+      "checkedAt": "2026-11-25",
+      "status": 200,
+      "finalUrl": "https://www.foto-webcam.eu/webcam/glecksteinhuette/current/640.jpg",
+      "xFrameOptions": null,
+      "csp": null
+    },
+    {
+      "url": "https://www.foto-webcam.eu/webcam/bzb-tal/current/640.jpg",
+      "checkedAt": "2026-11-25",
+      "status": 200,
+      "finalUrl": "https://www.foto-webcam.eu/webcam/bzb-tal/current/640.jpg",
+      "xFrameOptions": null,
+      "csp": null
+    },
+    {
+      "url": "https://www.foto-webcam.eu/webcam/hotel-berghaus/current/640.jpg",
+      "checkedAt": "2026-11-25",
+      "status": 200,
+      "finalUrl": "https://www.foto-webcam.eu/webcam/hotel-berghaus/current/640.jpg",
+      "xFrameOptions": null,
+      "csp": null
+    },
+    {
+      "url": "https://www.foto-webcam.eu/webcam/dolomitenhuette/current/640.jpg",
+      "checkedAt": "2026-11-25",
+      "status": 200,
+      "finalUrl": "https://www.foto-webcam.eu/webcam/dolomitenhuette/current/640.jpg",
+      "xFrameOptions": null,
+      "csp": null
+    },
+    {
+      "url": "https://www.foto-webcam.eu/webcam/spitzeck-berg/current/640.jpg",
+      "checkedAt": "2026-11-25",
+      "status": 200,
+      "finalUrl": "https://www.foto-webcam.eu/webcam/spitzeck-berg/current/640.jpg",
+      "xFrameOptions": null,
+      "csp": null
+    },
+    {
+      "url": "https://www.foto-webcam.eu/webcam/dobratsch/current/640.jpg",
+      "checkedAt": "2026-11-25",
+      "status": 200,
+      "finalUrl": "https://www.foto-webcam.eu/webcam/dobratsch/current/640.jpg",
+      "xFrameOptions": null,
+      "csp": null
+    },
+    {
+      "url": "https://www.foto-webcam.eu/webcam/amonti/current/640.jpg",
+      "checkedAt": "2026-11-25",
+      "status": 200,
+      "finalUrl": "https://www.foto-webcam.eu/webcam/amonti/current/640.jpg",
+      "xFrameOptions": null,
+      "csp": null
+    },
+    {
+      "url": "https://www.foto-webcam.eu/webcam/polinik/current/640.jpg",
+      "checkedAt": "2026-11-25",
+      "status": 200,
+      "finalUrl": "https://www.foto-webcam.eu/webcam/polinik/current/640.jpg",
+      "xFrameOptions": null,
+      "csp": null
+    },
+    {
+      "url": "https://www.foto-webcam.eu/webcam/ruefikopf/current/640.jpg",
+      "checkedAt": "2026-11-25",
+      "status": 200,
+      "finalUrl": "https://www.foto-webcam.eu/webcam/ruefikopf/current/640.jpg",
+      "xFrameOptions": null,
+      "csp": null
+    },
+    {
+      "url": "https://www.foto-webcam.eu/webcam/damuels/current/640.jpg",
+      "checkedAt": "2026-11-25",
+      "status": 200,
+      "finalUrl": "https://www.foto-webcam.eu/webcam/damuels/current/640.jpg",
+      "xFrameOptions": null,
+      "csp": null
+    },
+    {
+      "url": "https://www.foto-webcam.eu/webcam/hasenbuehel/current/640.jpg",
+      "checkedAt": "2026-11-25",
+      "status": 200,
+      "finalUrl": "https://www.foto-webcam.eu/webcam/hasenbuehel/current/640.jpg",
+      "xFrameOptions": null,
+      "csp": null
+    },
+    {
+      "url": "https://www.foto-webcam.eu/webcam/haldenhof/current/640.jpg",
+      "checkedAt": "2026-11-25",
+      "status": 200,
+      "finalUrl": "https://www.foto-webcam.eu/webcam/haldenhof/current/640.jpg",
+      "xFrameOptions": null,
+      "csp": null
+    },
+    {
+      "url": "https://www.foto-webcam.eu/webcam/schmelzhof/current/640.jpg",
+      "checkedAt": "2026-11-25",
+      "status": 200,
+      "finalUrl": "https://www.foto-webcam.eu/webcam/schmelzhof/current/640.jpg",
+      "xFrameOptions": null,
+      "csp": null
+    },
+    {
+      "url": "https://www.foto-webcam.eu/webcam/oberlech/current/640.jpg",
+      "checkedAt": "2026-11-25",
+      "status": 200,
+      "finalUrl": "https://www.foto-webcam.eu/webcam/oberlech/current/640.jpg",
+      "xFrameOptions": null,
+      "csp": null
+    },
+    {
+      "url": "https://www.foto-webcam.eu/webcam/sibratsgfaell/current/640.jpg",
+      "checkedAt": "2026-11-25",
+      "status": 200,
+      "finalUrl": "https://www.foto-webcam.eu/webcam/sibratsgfaell/current/640.jpg",
+      "xFrameOptions": null,
+      "csp": null
+    },
+    {
+      "url": "https://www.foto-webcam.eu/webcam/gnesau/current/640.jpg",
+      "checkedAt": "2026-11-25",
+      "status": 200,
+      "finalUrl": "https://www.foto-webcam.eu/webcam/gnesau/current/640.jpg",
+      "xFrameOptions": null,
+      "csp": null
+    }
+  ]
+}
