@@ -83,7 +83,7 @@ try {
     assert.ok(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), `Overflow at ${width}px`);
   }
   await page.getByRole('button', { name: 'Privacy & providers', exact: true }).click();
-  await page.getByRole('button', { name: 'Clear preferences and reset' }).click();
+  await page.locator('#info-dialog').getByRole('button', { name: 'Clear preferences and reset' }).click();
   assert.equal(await page.evaluate(() => localStorage.getItem('snowcamdash:v1')), null);
   assert.equal(await page.locator('.empty-card').count(), 3);
   assert.equal(await page.locator('#camera-grid img, #camera-grid iframe').count(), 0);
@@ -176,6 +176,12 @@ try {
   await page.screenshot({path:'test-results/locations-picker-desktop.png',fullPage:true});
   await page.keyboard.press('Escape');
   assert.deepEqual(errors,[]);
+
+  await page.locator('#reset-view').click();
+  assert.equal(await page.evaluate(()=>localStorage.getItem('snowcamdash:v1')),null);
+  assert.equal(await page.locator('.empty-card').count(),3);
+  assert.equal(await page.locator('#camera-grid iframe, #camera-grid img').count(),0);
+  assert.equal(await page.locator('#picker').evaluate(el=>el.open),false);
 
   const blocked = await browser.newContext();
   await blocked.addInitScript(() => Object.defineProperty(window, 'localStorage', { get() { throw new Error('Blocked'); } }));

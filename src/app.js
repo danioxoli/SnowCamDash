@@ -175,7 +175,7 @@ document.addEventListener('click', async event=>{
       try{if(!frame?.requestFullscreen)throw new Error();await frame.requestFullscreen();}catch{toast('Use the full-screen button inside the provider.');}
     }
   }
-  if(button.id==='clear-preferences'){
+  if(button.id==='clear-preferences'||button.id==='reset-view'){
     stopAll();try{localStorage.removeItem(STORAGE_KEY);}catch{}
     viewSelections.clear();state=normalizeState(null,cameras);history.replaceState(null,'',location.pathname+location.search);if(cameras.length)renderGrid();$('#info-dialog').close();toast('Preferences cleared. Start with a fresh view.');
   }

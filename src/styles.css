@@ -55,3 +55,4 @@ select:focus-visible{outline:3px solid var(--accent-dark);outline-offset:3px}
 @media(max-width:520px){#picker .catalog-filters{flex-wrap:wrap;gap:8px}#picker .catalog-filters label{flex:1 1 40%}#picker .catalog-filters label:last-child{flex-basis:100%}#picker .camera-results{max-height:35vh}.camera-option{gap:9px}.camera-option img{width:44px;height:36px}.camera-option strong{font-size:13px}}
 
 .footer-version{display:block;white-space:nowrap;letter-spacing:.3px;font-size:10px}
+.dashboard-controls{display:flex;flex-direction:column;align-items:flex-end;gap:8px;flex-shrink:0}
