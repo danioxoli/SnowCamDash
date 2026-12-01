@@ -37662,6 +37662,3817 @@
         "objectFit": "contain",
         "refreshSeconds": 300
       }
+    },
+    {
+      "id": "discovery-d6896b2ae53c00cd",
+      "country": "Italy",
+      "region": "Valtellina",
+      "location": "Livigno",
+      "name": "Webcam Livigno",
+      "sourceUrl": "https://webcam.valtline.it/webcam-livigno",
+      "credit": "Valtline · Valtline Webcam",
+      "provider": "webcam.valtline.it",
+      "owner": "Valtline · Valtline Webcam",
+      "creditUrl": "https://webcam.valtline.it/webcam-livigno",
+      "sourceKind": "camera-view",
+      "type": "link",
+      "embedUrl": null,
+      "art": "alpine-1.svg",
+      "health": null,
+      "importVersion": 5,
+      "rights": {
+        "openness": "yellow",
+        "embedAllowed": false,
+        "productionAllowed": false,
+        "basis": "Public source discovery; technical demo only. Rights not granted by accessibility.",
+        "termsUrl": "https://webcam.valtline.it/embed/terms",
+        "reviewedAt": "2026-12-01",
+        "commercialUse": "Unverified",
+        "repostAllowed": false,
+        "restrictions": "Keep source attribution and original image proportions. No proxy, recording or rehosting. Official Valtline widgets require site-specific registration; no keys copied.",
+        "verification": "Endpoint reachability checked separately from permission and image freshness."
+      },
+      "provenance": [
+        {
+          "type": "public-source-discovery",
+          "url": "https://webcam.valtline.it/webcam-livigno",
+          "reviewedAt": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "id": "discovery-0b98ebfcd9dc44ab",
+      "country": "Italy",
+      "region": "Valtellina",
+      "location": "Bormio",
+      "name": "Webcam Bormio",
+      "sourceUrl": "https://webcam.valtline.it/webcam-bormio",
+      "credit": "Valtline · Valtline Webcam",
+      "provider": "webcam.valtline.it",
+      "owner": "Valtline · Valtline Webcam",
+      "creditUrl": "https://webcam.valtline.it/webcam-bormio",
+      "sourceKind": "camera-view",
+      "type": "link",
+      "embedUrl": null,
+      "art": "alpine-1.svg",
+      "health": null,
+      "importVersion": 5,
+      "rights": {
+        "openness": "yellow",
+        "embedAllowed": false,
+        "productionAllowed": false,
+        "basis": "Public source discovery; technical demo only. Rights not granted by accessibility.",
+        "termsUrl": "https://webcam.valtline.it/embed/terms",
+        "reviewedAt": "2026-12-01",
+        "commercialUse": "Unverified",
+        "repostAllowed": false,
+        "restrictions": "Keep source attribution and original image proportions. No proxy, recording or rehosting. Official Valtline widgets require site-specific registration; no keys copied.",
+        "verification": "Endpoint reachability checked separately from permission and image freshness."
+      },
+      "provenance": [
+        {
+          "type": "public-source-discovery",
+          "url": "https://webcam.valtline.it/webcam-bormio",
+          "reviewedAt": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "id": "discovery-6340d271893ff091",
+      "country": "Italy",
+      "region": "Valtellina",
+      "location": "Tirano",
+      "name": "Webcam Tirano",
+      "sourceUrl": "https://webcam.valtline.it/webcam-tirano",
+      "credit": "Valtline · rhb.ch",
+      "provider": "webcam.valtline.it",
+      "owner": "Valtline · rhb.ch",
+      "creditUrl": "https://webcam.valtline.it/webcam-tirano",
+      "sourceKind": "camera-view",
+      "type": "link",
+      "embedUrl": null,
+      "art": "alpine-1.svg",
+      "health": null,
+      "importVersion": 5,
+      "rights": {
+        "openness": "yellow",
+        "embedAllowed": false,
+        "productionAllowed": false,
+        "basis": "Public source discovery; technical demo only. Rights not granted by accessibility.",
+        "termsUrl": "https://webcam.valtline.it/embed/terms",
+        "reviewedAt": "2026-12-01",
+        "commercialUse": "Unverified",
+        "repostAllowed": false,
+        "restrictions": "Keep source attribution and original image proportions. No proxy, recording or rehosting. Official Valtline widgets require site-specific registration; no keys copied.",
+        "verification": "Endpoint reachability checked separately from permission and image freshness."
+      },
+      "provenance": [
+        {
+          "type": "public-source-discovery",
+          "url": "https://webcam.valtline.it/webcam-tirano",
+          "reviewedAt": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "id": "discovery-5e23f4508c5acab4",
+      "country": "Italy",
+      "region": "Valtellina",
+      "location": "Passo dello Stelvio",
+      "name": "Webcam Passo dello Stelvio",
+      "sourceUrl": "https://webcam.valtline.it/webcam-passo-dello-stelvio",
+      "credit": "Valtline · passostelvio.webcam",
+      "provider": "webcam.valtline.it",
+      "owner": "Valtline · passostelvio.webcam",
+      "creditUrl": "https://webcam.valtline.it/webcam-passo-dello-stelvio",
+      "sourceKind": "camera-view",
+      "type": "link",
+      "embedUrl": null,
+      "art": "alpine-1.svg",
+      "health": null,
+      "importVersion": 5,
+      "rights": {
+        "openness": "yellow",
+        "embedAllowed": false,
+        "productionAllowed": false,
+        "basis": "Public source discovery; technical demo only. Rights not granted by accessibility.",
+        "termsUrl": "https://webcam.valtline.it/embed/terms",
+        "reviewedAt": "2026-12-01",
+        "commercialUse": "Unverified",
+        "repostAllowed": false,
+        "restrictions": "Keep source attribution and original image proportions. No proxy, recording or rehosting. Official Valtline widgets require site-specific registration; no keys copied.",
+        "verification": "Endpoint reachability checked separately from permission and image freshness."
+      },
+      "provenance": [
+        {
+          "type": "public-source-discovery",
+          "url": "https://webcam.valtline.it/webcam-passo-dello-stelvio",
+          "reviewedAt": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "id": "discovery-fe304823de0ab4d3",
+      "country": "Italy",
+      "region": "Valtellina",
+      "location": "Morbegno",
+      "name": "Webcam Morbegno",
+      "sourceUrl": "https://webcam.valtline.it/webcam-morbegno",
+      "credit": "Valtline · inossidabile.biz",
+      "provider": "webcam.valtline.it",
+      "owner": "Valtline · inossidabile.biz",
+      "creditUrl": "https://webcam.valtline.it/webcam-morbegno",
+      "sourceKind": "camera-view",
+      "type": "link",
+      "embedUrl": null,
+      "art": "alpine-1.svg",
+      "health": null,
+      "importVersion": 5,
+      "rights": {
+        "openness": "yellow",
+        "embedAllowed": false,
+        "productionAllowed": false,
+        "basis": "Public source discovery; technical demo only. Rights not granted by accessibility.",
+        "termsUrl": "https://webcam.valtline.it/embed/terms",
+        "reviewedAt": "2026-12-01",
+        "commercialUse": "Unverified",
+        "repostAllowed": false,
+        "restrictions": "Keep source attribution and original image proportions. No proxy, recording or rehosting. Official Valtline widgets require site-specific registration; no keys copied.",
+        "verification": "Endpoint reachability checked separately from permission and image freshness."
+      },
+      "provenance": [
+        {
+          "type": "public-source-discovery",
+          "url": "https://webcam.valtline.it/webcam-morbegno",
+          "reviewedAt": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "id": "discovery-141c333cb98f5f58",
+      "country": "Italy",
+      "region": "Valtellina",
+      "location": "Aprica",
+      "name": "Webcam Aprica",
+      "sourceUrl": "https://webcam.valtline.it/webcam-aprica",
+      "credit": "Valtline · apricaonline.com",
+      "provider": "webcam.valtline.it",
+      "owner": "Valtline · apricaonline.com",
+      "creditUrl": "https://webcam.valtline.it/webcam-aprica",
+      "sourceKind": "camera-view",
+      "type": "link",
+      "embedUrl": null,
+      "art": "alpine-1.svg",
+      "health": null,
+      "importVersion": 5,
+      "rights": {
+        "openness": "yellow",
+        "embedAllowed": false,
+        "productionAllowed": false,
+        "basis": "Public source discovery; technical demo only. Rights not granted by accessibility.",
+        "termsUrl": "https://webcam.valtline.it/embed/terms",
+        "reviewedAt": "2026-12-01",
+        "commercialUse": "Unverified",
+        "repostAllowed": false,
+        "restrictions": "Keep source attribution and original image proportions. No proxy, recording or rehosting. Official Valtline widgets require site-specific registration; no keys copied.",
+        "verification": "Endpoint reachability checked separately from permission and image freshness."
+      },
+      "provenance": [
+        {
+          "type": "public-source-discovery",
+          "url": "https://webcam.valtline.it/webcam-aprica",
+          "reviewedAt": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "id": "discovery-12e88f19026a680f",
+      "country": "Italy",
+      "region": "Valtellina",
+      "location": "Passo Gavia",
+      "name": "Webcam Passo Gavia",
+      "sourceUrl": "https://webcam.valtline.it/webcam-passo-gavia",
+      "credit": "Valtline · scenaridigitali.com",
+      "provider": "webcam.valtline.it",
+      "owner": "Valtline · scenaridigitali.com",
+      "creditUrl": "https://webcam.valtline.it/webcam-passo-gavia",
+      "sourceKind": "camera-view",
+      "type": "link",
+      "embedUrl": null,
+      "art": "alpine-1.svg",
+      "health": null,
+      "importVersion": 5,
+      "rights": {
+        "openness": "yellow",
+        "embedAllowed": false,
+        "productionAllowed": false,
+        "basis": "Public source discovery; technical demo only. Rights not granted by accessibility.",
+        "termsUrl": "https://webcam.valtline.it/embed/terms",
+        "reviewedAt": "2026-12-01",
+        "commercialUse": "Unverified",
+        "repostAllowed": false,
+        "restrictions": "Keep source attribution and original image proportions. No proxy, recording or rehosting. Official Valtline widgets require site-specific registration; no keys copied.",
+        "verification": "Endpoint reachability checked separately from permission and image freshness."
+      },
+      "provenance": [
+        {
+          "type": "public-source-discovery",
+          "url": "https://webcam.valtline.it/webcam-passo-gavia",
+          "reviewedAt": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "id": "discovery-19ade6c5d6a4064c",
+      "country": "Italy",
+      "region": "Valtellina",
+      "location": "Valmalenco",
+      "name": "Webcam Valmalenco",
+      "sourceUrl": "https://webcam.valtline.it/webcam-valmalenco",
+      "credit": "Valtline · sondrioevalmalenco.it",
+      "provider": "webcam.valtline.it",
+      "owner": "Valtline · sondrioevalmalenco.it",
+      "creditUrl": "https://webcam.valtline.it/webcam-valmalenco",
+      "sourceKind": "camera-view",
+      "type": "link",
+      "embedUrl": null,
+      "art": "alpine-1.svg",
+      "health": null,
+      "importVersion": 5,
+      "rights": {
+        "openness": "yellow",
+        "embedAllowed": false,
+        "productionAllowed": false,
+        "basis": "Public source discovery; technical demo only. Rights not granted by accessibility.",
+        "termsUrl": "https://webcam.valtline.it/embed/terms",
+        "reviewedAt": "2026-12-01",
+        "commercialUse": "Unverified",
+        "repostAllowed": false,
+        "restrictions": "Keep source attribution and original image proportions. No proxy, recording or rehosting. Official Valtline widgets require site-specific registration; no keys copied.",
+        "verification": "Endpoint reachability checked separately from permission and image freshness."
+      },
+      "provenance": [
+        {
+          "type": "public-source-discovery",
+          "url": "https://webcam.valtline.it/webcam-valmalenco",
+          "reviewedAt": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "id": "discovery-bd6058bcba8df589",
+      "country": "Italy",
+      "region": "Valtellina",
+      "location": "Valdidentro",
+      "name": "Webcam Valdidentro",
+      "sourceUrl": "https://webcam.valtline.it/webcam-valdidentro",
+      "credit": "Valtline · webtv.feratel.com",
+      "provider": "webcam.valtline.it",
+      "owner": "Valtline · webtv.feratel.com",
+      "creditUrl": "https://webcam.valtline.it/webcam-valdidentro",
+      "sourceKind": "camera-view",
+      "type": "link",
+      "embedUrl": null,
+      "art": "alpine-1.svg",
+      "health": null,
+      "importVersion": 5,
+      "rights": {
+        "openness": "yellow",
+        "embedAllowed": false,
+        "productionAllowed": false,
+        "basis": "Public source discovery; technical demo only. Rights not granted by accessibility.",
+        "termsUrl": "https://webcam.valtline.it/embed/terms",
+        "reviewedAt": "2026-12-01",
+        "commercialUse": "Unverified",
+        "repostAllowed": false,
+        "restrictions": "Keep source attribution and original image proportions. No proxy, recording or rehosting. Official Valtline widgets require site-specific registration; no keys copied.",
+        "verification": "Endpoint reachability checked separately from permission and image freshness."
+      },
+      "provenance": [
+        {
+          "type": "public-source-discovery",
+          "url": "https://webcam.valtline.it/webcam-valdidentro",
+          "reviewedAt": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "id": "discovery-ae4f54b1c1041e73",
+      "country": "Italy",
+      "region": "Valtellina",
+      "location": "Valfurva",
+      "name": "Webcam Valfurva",
+      "sourceUrl": "https://webcam.valtline.it/webcam-valfurva",
+      "credit": "Valtline · webtv.feratel.com",
+      "provider": "webcam.valtline.it",
+      "owner": "Valtline · webtv.feratel.com",
+      "creditUrl": "https://webcam.valtline.it/webcam-valfurva",
+      "sourceKind": "camera-view",
+      "type": "link",
+      "embedUrl": null,
+      "art": "alpine-1.svg",
+      "health": null,
+      "importVersion": 5,
+      "rights": {
+        "openness": "yellow",
+        "embedAllowed": false,
+        "productionAllowed": false,
+        "basis": "Public source discovery; technical demo only. Rights not granted by accessibility.",
+        "termsUrl": "https://webcam.valtline.it/embed/terms",
+        "reviewedAt": "2026-12-01",
+        "commercialUse": "Unverified",
+        "repostAllowed": false,
+        "restrictions": "Keep source attribution and original image proportions. No proxy, recording or rehosting. Official Valtline widgets require site-specific registration; no keys copied.",
+        "verification": "Endpoint reachability checked separately from permission and image freshness."
+      },
+      "provenance": [
+        {
+          "type": "public-source-discovery",
+          "url": "https://webcam.valtline.it/webcam-valfurva",
+          "reviewedAt": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "id": "discovery-df201d1ae2920785",
+      "country": "Italy",
+      "region": "Valtellina",
+      "location": "Sondalo: Val di Rezzalo",
+      "name": "Webcam Sondalo: Val di Rezzalo",
+      "sourceUrl": "https://webcam.valtline.it/webcam-val-di-rezzalo",
+      "credit": "Valtline · 3bmeteo.com",
+      "provider": "webcam.valtline.it",
+      "owner": "Valtline · 3bmeteo.com",
+      "creditUrl": "https://webcam.valtline.it/webcam-val-di-rezzalo",
+      "sourceKind": "camera-view",
+      "type": "link",
+      "embedUrl": null,
+      "art": "alpine-1.svg",
+      "health": null,
+      "importVersion": 5,
+      "rights": {
+        "openness": "yellow",
+        "embedAllowed": false,
+        "productionAllowed": false,
+        "basis": "Public source discovery; technical demo only. Rights not granted by accessibility.",
+        "termsUrl": "https://webcam.valtline.it/embed/terms",
+        "reviewedAt": "2026-12-01",
+        "commercialUse": "Unverified",
+        "repostAllowed": false,
+        "restrictions": "Keep source attribution and original image proportions. No proxy, recording or rehosting. Official Valtline widgets require site-specific registration; no keys copied.",
+        "verification": "Endpoint reachability checked separately from permission and image freshness."
+      },
+      "provenance": [
+        {
+          "type": "public-source-discovery",
+          "url": "https://webcam.valtline.it/webcam-val-di-rezzalo",
+          "reviewedAt": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "id": "discovery-c9cdc7c0857c0031",
+      "country": "Italy",
+      "region": "Valtellina",
+      "location": "Grosio",
+      "name": "Webcam Grosio",
+      "sourceUrl": "https://webcam.valtline.it/webcam-grosio",
+      "credit": "Valtline · comune.grosio.so.it",
+      "provider": "webcam.valtline.it",
+      "owner": "Valtline · comune.grosio.so.it",
+      "creditUrl": "https://webcam.valtline.it/webcam-grosio",
+      "sourceKind": "camera-view",
+      "type": "link",
+      "embedUrl": null,
+      "art": "alpine-1.svg",
+      "health": null,
+      "importVersion": 5,
+      "rights": {
+        "openness": "yellow",
+        "embedAllowed": false,
+        "productionAllowed": false,
+        "basis": "Public source discovery; technical demo only. Rights not granted by accessibility.",
+        "termsUrl": "https://webcam.valtline.it/embed/terms",
+        "reviewedAt": "2026-12-01",
+        "commercialUse": "Unverified",
+        "repostAllowed": false,
+        "restrictions": "Keep source attribution and original image proportions. No proxy, recording or rehosting. Official Valtline widgets require site-specific registration; no keys copied.",
+        "verification": "Endpoint reachability checked separately from permission and image freshness."
+      },
+      "provenance": [
+        {
+          "type": "public-source-discovery",
+          "url": "https://webcam.valtline.it/webcam-grosio",
+          "reviewedAt": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "id": "discovery-15b060f030b21915",
+      "country": "Italy",
+      "region": "Valtellina",
+      "location": "Val Gerola (Pescegallo)",
+      "name": "Webcam Val Gerola (Pescegallo)",
+      "sourceUrl": "https://webcam.valtline.it/webcam-val-gerola",
+      "credit": "Valtline · pescegallovalgerola.it",
+      "provider": "webcam.valtline.it",
+      "owner": "Valtline · pescegallovalgerola.it",
+      "creditUrl": "https://webcam.valtline.it/webcam-val-gerola",
+      "sourceKind": "camera-view",
+      "type": "link",
+      "embedUrl": null,
+      "art": "alpine-1.svg",
+      "health": null,
+      "importVersion": 5,
+      "rights": {
+        "openness": "yellow",
+        "embedAllowed": false,
+        "productionAllowed": false,
+        "basis": "Public source discovery; technical demo only. Rights not granted by accessibility.",
+        "termsUrl": "https://webcam.valtline.it/embed/terms",
+        "reviewedAt": "2026-12-01",
+        "commercialUse": "Unverified",
+        "repostAllowed": false,
+        "restrictions": "Keep source attribution and original image proportions. No proxy, recording or rehosting. Official Valtline widgets require site-specific registration; no keys copied.",
+        "verification": "Endpoint reachability checked separately from permission and image freshness."
+      },
+      "provenance": [
+        {
+          "type": "public-source-discovery",
+          "url": "https://webcam.valtline.it/webcam-val-gerola",
+          "reviewedAt": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "id": "discovery-a08f8ca9db3f3e16",
+      "country": "Italy",
+      "region": "Valtellina",
+      "location": "Trivigno",
+      "name": "Webcam Trivigno",
+      "sourceUrl": "https://webcam.valtline.it/webcam-trivigno",
+      "credit": "Valtline · meteotrivigno.it",
+      "provider": "webcam.valtline.it",
+      "owner": "Valtline · meteotrivigno.it",
+      "creditUrl": "https://webcam.valtline.it/webcam-trivigno",
+      "sourceKind": "camera-view",
+      "type": "link",
+      "embedUrl": null,
+      "art": "alpine-1.svg",
+      "health": null,
+      "importVersion": 5,
+      "rights": {
+        "openness": "yellow",
+        "embedAllowed": false,
+        "productionAllowed": false,
+        "basis": "Public source discovery; technical demo only. Rights not granted by accessibility.",
+        "termsUrl": "https://webcam.valtline.it/embed/terms",
+        "reviewedAt": "2026-12-01",
+        "commercialUse": "Unverified",
+        "repostAllowed": false,
+        "restrictions": "Keep source attribution and original image proportions. No proxy, recording or rehosting. Official Valtline widgets require site-specific registration; no keys copied.",
+        "verification": "Endpoint reachability checked separately from permission and image freshness."
+      },
+      "provenance": [
+        {
+          "type": "public-source-discovery",
+          "url": "https://webcam.valtline.it/webcam-trivigno",
+          "reviewedAt": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "id": "discovery-bc03a5491de4c216",
+      "country": "Italy",
+      "region": "Valtellina",
+      "location": "Oga",
+      "name": "Webcam Oga",
+      "sourceUrl": "https://webcam.valtline.it/webcam-oga",
+      "credit": "Valtline · webtv.feratel.com",
+      "provider": "webcam.valtline.it",
+      "owner": "Valtline · webtv.feratel.com",
+      "creditUrl": "https://webcam.valtline.it/webcam-oga",
+      "sourceKind": "camera-view",
+      "type": "link",
+      "embedUrl": null,
+      "art": "alpine-1.svg",
+      "health": null,
+      "importVersion": 5,
+      "rights": {
+        "openness": "yellow",
+        "embedAllowed": false,
+        "productionAllowed": false,
+        "basis": "Public source discovery; technical demo only. Rights not granted by accessibility.",
+        "termsUrl": "https://webcam.valtline.it/embed/terms",
+        "reviewedAt": "2026-12-01",
+        "commercialUse": "Unverified",
+        "repostAllowed": false,
+        "restrictions": "Keep source attribution and original image proportions. No proxy, recording or rehosting. Official Valtline widgets require site-specific registration; no keys copied.",
+        "verification": "Endpoint reachability checked separately from permission and image freshness."
+      },
+      "provenance": [
+        {
+          "type": "public-source-discovery",
+          "url": "https://webcam.valtline.it/webcam-oga",
+          "reviewedAt": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "id": "discovery-8e0331caa500e082",
+      "country": "Italy",
+      "region": "Valtellina",
+      "location": "Piateda",
+      "name": "Webcam Piateda",
+      "sourceUrl": "https://webcam.valtline.it/webcam-piateda",
+      "credit": "Valtline · valtellinameteo.it",
+      "provider": "webcam.valtline.it",
+      "owner": "Valtline · valtellinameteo.it",
+      "creditUrl": "https://webcam.valtline.it/webcam-piateda",
+      "sourceKind": "camera-view",
+      "type": "link",
+      "embedUrl": null,
+      "art": "alpine-1.svg",
+      "health": null,
+      "importVersion": 5,
+      "rights": {
+        "openness": "yellow",
+        "embedAllowed": false,
+        "productionAllowed": false,
+        "basis": "Public source discovery; technical demo only. Rights not granted by accessibility.",
+        "termsUrl": "https://webcam.valtline.it/embed/terms",
+        "reviewedAt": "2026-12-01",
+        "commercialUse": "Unverified",
+        "repostAllowed": false,
+        "restrictions": "Keep source attribution and original image proportions. No proxy, recording or rehosting. Official Valtline widgets require site-specific registration; no keys copied.",
+        "verification": "Endpoint reachability checked separately from permission and image freshness."
+      },
+      "provenance": [
+        {
+          "type": "public-source-discovery",
+          "url": "https://webcam.valtline.it/webcam-piateda",
+          "reviewedAt": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "id": "discovery-0c4817299153288f",
+      "country": "Italy",
+      "region": "Valtellina",
+      "location": "Rifugio Marco e Rosa",
+      "name": "Webcam Rifugio Marco e Rosa",
+      "sourceUrl": "https://webcam.valtline.it/webcam-rifugio-marco-e-rosa",
+      "credit": "Valtline · meteoproject.it",
+      "provider": "webcam.valtline.it",
+      "owner": "Valtline · meteoproject.it",
+      "creditUrl": "https://webcam.valtline.it/webcam-rifugio-marco-e-rosa",
+      "sourceKind": "camera-view",
+      "type": "link",
+      "embedUrl": null,
+      "art": "alpine-1.svg",
+      "health": null,
+      "importVersion": 5,
+      "rights": {
+        "openness": "yellow",
+        "embedAllowed": false,
+        "productionAllowed": false,
+        "basis": "Public source discovery; technical demo only. Rights not granted by accessibility.",
+        "termsUrl": "https://webcam.valtline.it/embed/terms",
+        "reviewedAt": "2026-12-01",
+        "commercialUse": "Unverified",
+        "repostAllowed": false,
+        "restrictions": "Keep source attribution and original image proportions. No proxy, recording or rehosting. Official Valtline widgets require site-specific registration; no keys copied.",
+        "verification": "Endpoint reachability checked separately from permission and image freshness."
+      },
+      "provenance": [
+        {
+          "type": "public-source-discovery",
+          "url": "https://webcam.valtline.it/webcam-rifugio-marco-e-rosa",
+          "reviewedAt": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "id": "discovery-497289db6a00020e",
+      "country": "Italy",
+      "region": "Valtellina",
+      "location": "Passo del Foscagno",
+      "name": "Webcam Passo del Foscagno",
+      "sourceUrl": "https://webcam.valtline.it/webcam-passo-di-foscagno",
+      "credit": "Valtline · livigno.eu",
+      "provider": "webcam.valtline.it",
+      "owner": "Valtline · livigno.eu",
+      "creditUrl": "https://webcam.valtline.it/webcam-passo-di-foscagno",
+      "sourceKind": "camera-view",
+      "type": "link",
+      "embedUrl": null,
+      "art": "alpine-1.svg",
+      "health": null,
+      "importVersion": 5,
+      "rights": {
+        "openness": "yellow",
+        "embedAllowed": false,
+        "productionAllowed": false,
+        "basis": "Public source discovery; technical demo only. Rights not granted by accessibility.",
+        "termsUrl": "https://webcam.valtline.it/embed/terms",
+        "reviewedAt": "2026-12-01",
+        "commercialUse": "Unverified",
+        "repostAllowed": false,
+        "restrictions": "Keep source attribution and original image proportions. No proxy, recording or rehosting. Official Valtline widgets require site-specific registration; no keys copied.",
+        "verification": "Endpoint reachability checked separately from permission and image freshness."
+      },
+      "provenance": [
+        {
+          "type": "public-source-discovery",
+          "url": "https://webcam.valtline.it/webcam-passo-di-foscagno",
+          "reviewedAt": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "id": "discovery-1ca51817fa105762",
+      "country": "Italy",
+      "region": "Valtellina",
+      "location": "Forcola La Brace",
+      "name": "Webcam Forcola La Brace",
+      "sourceUrl": "https://webcam.valtline.it/webcam-forcola-la-brace",
+      "credit": "Valtline · Valtline Webcam",
+      "provider": "webcam.valtline.it",
+      "owner": "Valtline · Valtline Webcam",
+      "creditUrl": "https://webcam.valtline.it/webcam-forcola-la-brace",
+      "sourceKind": "camera-view",
+      "type": "link",
+      "embedUrl": null,
+      "art": "alpine-1.svg",
+      "health": null,
+      "importVersion": 5,
+      "rights": {
+        "openness": "yellow",
+        "embedAllowed": false,
+        "productionAllowed": false,
+        "basis": "Public source discovery; technical demo only. Rights not granted by accessibility.",
+        "termsUrl": "https://webcam.valtline.it/embed/terms",
+        "reviewedAt": "2026-12-01",
+        "commercialUse": "Unverified",
+        "repostAllowed": false,
+        "restrictions": "Keep source attribution and original image proportions. No proxy, recording or rehosting. Official Valtline widgets require site-specific registration; no keys copied.",
+        "verification": "Endpoint reachability checked separately from permission and image freshness."
+      },
+      "provenance": [
+        {
+          "type": "public-source-discovery",
+          "url": "https://webcam.valtline.it/webcam-forcola-la-brace",
+          "reviewedAt": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "id": "discovery-5341cd68400ac0b2",
+      "country": "Italy",
+      "region": "Lago di Como",
+      "location": "Como",
+      "name": "Webcam Como",
+      "sourceUrl": "https://webcam.valtline.it/webcam-como",
+      "credit": "Valtline · weathercam.it",
+      "provider": "webcam.valtline.it",
+      "owner": "Valtline · weathercam.it",
+      "creditUrl": "https://webcam.valtline.it/webcam-como",
+      "sourceKind": "camera-view",
+      "type": "link",
+      "embedUrl": null,
+      "art": "alpine-1.svg",
+      "health": null,
+      "importVersion": 5,
+      "rights": {
+        "openness": "yellow",
+        "embedAllowed": false,
+        "productionAllowed": false,
+        "basis": "Public source discovery; technical demo only. Rights not granted by accessibility.",
+        "termsUrl": "https://webcam.valtline.it/embed/terms",
+        "reviewedAt": "2026-12-01",
+        "commercialUse": "Unverified",
+        "repostAllowed": false,
+        "restrictions": "Keep source attribution and original image proportions. No proxy, recording or rehosting. Official Valtline widgets require site-specific registration; no keys copied.",
+        "verification": "Endpoint reachability checked separately from permission and image freshness."
+      },
+      "provenance": [
+        {
+          "type": "public-source-discovery",
+          "url": "https://webcam.valtline.it/webcam-como",
+          "reviewedAt": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "id": "discovery-5be84c2402e7c1c1",
+      "country": "Italy",
+      "region": "Valtellina",
+      "location": "Passo d'Eira",
+      "name": "Webcam Passo d'Eira",
+      "sourceUrl": "https://webcam.valtline.it/webcam-passo-d-eira",
+      "credit": "Valtline · livigno.eu",
+      "provider": "webcam.valtline.it",
+      "owner": "Valtline · livigno.eu",
+      "creditUrl": "https://webcam.valtline.it/webcam-passo-d-eira",
+      "sourceKind": "camera-view",
+      "type": "link",
+      "embedUrl": null,
+      "art": "alpine-1.svg",
+      "health": null,
+      "importVersion": 5,
+      "rights": {
+        "openness": "yellow",
+        "embedAllowed": false,
+        "productionAllowed": false,
+        "basis": "Public source discovery; technical demo only. Rights not granted by accessibility.",
+        "termsUrl": "https://webcam.valtline.it/embed/terms",
+        "reviewedAt": "2026-12-01",
+        "commercialUse": "Unverified",
+        "repostAllowed": false,
+        "restrictions": "Keep source attribution and original image proportions. No proxy, recording or rehosting. Official Valtline widgets require site-specific registration; no keys copied.",
+        "verification": "Endpoint reachability checked separately from permission and image freshness."
+      },
+      "provenance": [
+        {
+          "type": "public-source-discovery",
+          "url": "https://webcam.valtline.it/webcam-passo-d-eira",
+          "reviewedAt": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "id": "discovery-03d5ee9f68c35dcc",
+      "country": "Italy",
+      "region": "Lago di Como",
+      "location": "Varenna",
+      "name": "Webcam Varenna",
+      "sourceUrl": "https://webcam.valtline.it/webcam-varenna",
+      "credit": "Valtline · tlmservice.it",
+      "provider": "webcam.valtline.it",
+      "owner": "Valtline · tlmservice.it",
+      "creditUrl": "https://webcam.valtline.it/webcam-varenna",
+      "sourceKind": "camera-view",
+      "type": "link",
+      "embedUrl": null,
+      "art": "alpine-1.svg",
+      "health": null,
+      "importVersion": 5,
+      "rights": {
+        "openness": "yellow",
+        "embedAllowed": false,
+        "productionAllowed": false,
+        "basis": "Public source discovery; technical demo only. Rights not granted by accessibility.",
+        "termsUrl": "https://webcam.valtline.it/embed/terms",
+        "reviewedAt": "2026-12-01",
+        "commercialUse": "Unverified",
+        "repostAllowed": false,
+        "restrictions": "Keep source attribution and original image proportions. No proxy, recording or rehosting. Official Valtline widgets require site-specific registration; no keys copied.",
+        "verification": "Endpoint reachability checked separately from permission and image freshness."
+      },
+      "provenance": [
+        {
+          "type": "public-source-discovery",
+          "url": "https://webcam.valtline.it/webcam-varenna",
+          "reviewedAt": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "id": "discovery-1f3116869d89296b",
+      "country": "Italy",
+      "region": "Lago di Como",
+      "location": "Colico",
+      "name": "Webcam Colico",
+      "sourceUrl": "https://webcam.valtline.it/webcam-colico",
+      "credit": "Valtline · weathercam.it",
+      "provider": "webcam.valtline.it",
+      "owner": "Valtline · weathercam.it",
+      "creditUrl": "https://webcam.valtline.it/webcam-colico",
+      "sourceKind": "camera-view",
+      "type": "link",
+      "embedUrl": null,
+      "art": "alpine-1.svg",
+      "health": null,
+      "importVersion": 5,
+      "rights": {
+        "openness": "yellow",
+        "embedAllowed": false,
+        "productionAllowed": false,
+        "basis": "Public source discovery; technical demo only. Rights not granted by accessibility.",
+        "termsUrl": "https://webcam.valtline.it/embed/terms",
+        "reviewedAt": "2026-12-01",
+        "commercialUse": "Unverified",
+        "repostAllowed": false,
+        "restrictions": "Keep source attribution and original image proportions. No proxy, recording or rehosting. Official Valtline widgets require site-specific registration; no keys copied.",
+        "verification": "Endpoint reachability checked separately from permission and image freshness."
+      },
+      "provenance": [
+        {
+          "type": "public-source-discovery",
+          "url": "https://webcam.valtline.it/webcam-colico",
+          "reviewedAt": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "id": "discovery-4e6e6b514b96e32c",
+      "country": "Italy",
+      "region": "Lago di Como",
+      "location": "Lenno",
+      "name": "Webcam Lenno",
+      "sourceUrl": "https://webcam.valtline.it/webcam-lenno",
+      "credit": "Valtline · weathercam.it",
+      "provider": "webcam.valtline.it",
+      "owner": "Valtline · weathercam.it",
+      "creditUrl": "https://webcam.valtline.it/webcam-lenno",
+      "sourceKind": "camera-view",
+      "type": "link",
+      "embedUrl": null,
+      "art": "alpine-1.svg",
+      "health": null,
+      "importVersion": 5,
+      "rights": {
+        "openness": "yellow",
+        "embedAllowed": false,
+        "productionAllowed": false,
+        "basis": "Public source discovery; technical demo only. Rights not granted by accessibility.",
+        "termsUrl": "https://webcam.valtline.it/embed/terms",
+        "reviewedAt": "2026-12-01",
+        "commercialUse": "Unverified",
+        "repostAllowed": false,
+        "restrictions": "Keep source attribution and original image proportions. No proxy, recording or rehosting. Official Valtline widgets require site-specific registration; no keys copied.",
+        "verification": "Endpoint reachability checked separately from permission and image freshness."
+      },
+      "provenance": [
+        {
+          "type": "public-source-discovery",
+          "url": "https://webcam.valtline.it/webcam-lenno",
+          "reviewedAt": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "id": "discovery-d1e98dfd718d82c8",
+      "country": "Italy",
+      "region": "Lago di Como",
+      "location": "Bellano",
+      "name": "Webcam Bellano",
+      "sourceUrl": "https://webcam.valtline.it/webcam-bellano",
+      "credit": "Valtline · villalarissa.net",
+      "provider": "webcam.valtline.it",
+      "owner": "Valtline · villalarissa.net",
+      "creditUrl": "https://webcam.valtline.it/webcam-bellano",
+      "sourceKind": "camera-view",
+      "type": "link",
+      "embedUrl": null,
+      "art": "alpine-1.svg",
+      "health": null,
+      "importVersion": 5,
+      "rights": {
+        "openness": "yellow",
+        "embedAllowed": false,
+        "productionAllowed": false,
+        "basis": "Public source discovery; technical demo only. Rights not granted by accessibility.",
+        "termsUrl": "https://webcam.valtline.it/embed/terms",
+        "reviewedAt": "2026-12-01",
+        "commercialUse": "Unverified",
+        "repostAllowed": false,
+        "restrictions": "Keep source attribution and original image proportions. No proxy, recording or rehosting. Official Valtline widgets require site-specific registration; no keys copied.",
+        "verification": "Endpoint reachability checked separately from permission and image freshness."
+      },
+      "provenance": [
+        {
+          "type": "public-source-discovery",
+          "url": "https://webcam.valtline.it/webcam-bellano",
+          "reviewedAt": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "id": "discovery-6b1bbb12c5a43a5c",
+      "country": "Italy",
+      "region": "Lago di Como",
+      "location": "Domaso",
+      "name": "Webcam Domaso",
+      "sourceUrl": "https://webcam.valtline.it/webcam-domaso",
+      "credit": "Valtline · domasocamping.com",
+      "provider": "webcam.valtline.it",
+      "owner": "Valtline · domasocamping.com",
+      "creditUrl": "https://webcam.valtline.it/webcam-domaso",
+      "sourceKind": "camera-view",
+      "type": "link",
+      "embedUrl": null,
+      "art": "alpine-1.svg",
+      "health": null,
+      "importVersion": 5,
+      "rights": {
+        "openness": "yellow",
+        "embedAllowed": false,
+        "productionAllowed": false,
+        "basis": "Public source discovery; technical demo only. Rights not granted by accessibility.",
+        "termsUrl": "https://webcam.valtline.it/embed/terms",
+        "reviewedAt": "2026-12-01",
+        "commercialUse": "Unverified",
+        "repostAllowed": false,
+        "restrictions": "Keep source attribution and original image proportions. No proxy, recording or rehosting. Official Valtline widgets require site-specific registration; no keys copied.",
+        "verification": "Endpoint reachability checked separately from permission and image freshness."
+      },
+      "provenance": [
+        {
+          "type": "public-source-discovery",
+          "url": "https://webcam.valtline.it/webcam-domaso",
+          "reviewedAt": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "id": "discovery-fff387d35ecbd28a",
+      "country": "Italy",
+      "region": "Lago di Como",
+      "location": "Sala Comacina",
+      "name": "Webcam Sala Comacina",
+      "sourceUrl": "https://webcam.valtline.it/webcam-sala-comacina",
+      "credit": "Valtline · villamolli.it",
+      "provider": "webcam.valtline.it",
+      "owner": "Valtline · villamolli.it",
+      "creditUrl": "https://webcam.valtline.it/webcam-sala-comacina",
+      "sourceKind": "camera-view",
+      "type": "link",
+      "embedUrl": null,
+      "art": "alpine-1.svg",
+      "health": null,
+      "importVersion": 5,
+      "rights": {
+        "openness": "yellow",
+        "embedAllowed": false,
+        "productionAllowed": false,
+        "basis": "Public source discovery; technical demo only. Rights not granted by accessibility.",
+        "termsUrl": "https://webcam.valtline.it/embed/terms",
+        "reviewedAt": "2026-12-01",
+        "commercialUse": "Unverified",
+        "repostAllowed": false,
+        "restrictions": "Keep source attribution and original image proportions. No proxy, recording or rehosting. Official Valtline widgets require site-specific registration; no keys copied.",
+        "verification": "Endpoint reachability checked separately from permission and image freshness."
+      },
+      "provenance": [
+        {
+          "type": "public-source-discovery",
+          "url": "https://webcam.valtline.it/webcam-sala-comacina",
+          "reviewedAt": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "id": "discovery-ab39538cdbcca09d",
+      "country": "Italy",
+      "region": "Valchiavenna",
+      "location": "Montespluga",
+      "name": "Webcam Montespluga",
+      "sourceUrl": "https://webcam.valtline.it/webcam-montespluga",
+      "credit": "Valtline · montespluga.panomax.com",
+      "provider": "webcam.valtline.it",
+      "owner": "Valtline · montespluga.panomax.com",
+      "creditUrl": "https://webcam.valtline.it/webcam-montespluga",
+      "sourceKind": "camera-view",
+      "type": "link",
+      "embedUrl": null,
+      "art": "alpine-1.svg",
+      "health": null,
+      "importVersion": 5,
+      "rights": {
+        "openness": "yellow",
+        "embedAllowed": false,
+        "productionAllowed": false,
+        "basis": "Public source discovery; technical demo only. Rights not granted by accessibility.",
+        "termsUrl": "https://webcam.valtline.it/embed/terms",
+        "reviewedAt": "2026-12-01",
+        "commercialUse": "Unverified",
+        "repostAllowed": false,
+        "restrictions": "Keep source attribution and original image proportions. No proxy, recording or rehosting. Official Valtline widgets require site-specific registration; no keys copied.",
+        "verification": "Endpoint reachability checked separately from permission and image freshness."
+      },
+      "provenance": [
+        {
+          "type": "public-source-discovery",
+          "url": "https://webcam.valtline.it/webcam-montespluga",
+          "reviewedAt": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "id": "discovery-ec38577134a05c39",
+      "country": "Italy",
+      "region": "Valchiavenna",
+      "location": "Campodolcino (Motta)",
+      "name": "Webcam Campodolcino (Motta)",
+      "sourceUrl": "https://webcam.valtline.it/webcam-campodolcino",
+      "credit": "Valtline · dropedia.it",
+      "provider": "webcam.valtline.it",
+      "owner": "Valtline · dropedia.it",
+      "creditUrl": "https://webcam.valtline.it/webcam-campodolcino",
+      "sourceKind": "camera-view",
+      "type": "link",
+      "embedUrl": null,
+      "art": "alpine-1.svg",
+      "health": null,
+      "importVersion": 5,
+      "rights": {
+        "openness": "yellow",
+        "embedAllowed": false,
+        "productionAllowed": false,
+        "basis": "Public source discovery; technical demo only. Rights not granted by accessibility.",
+        "termsUrl": "https://webcam.valtline.it/embed/terms",
+        "reviewedAt": "2026-12-01",
+        "commercialUse": "Unverified",
+        "repostAllowed": false,
+        "restrictions": "Keep source attribution and original image proportions. No proxy, recording or rehosting. Official Valtline widgets require site-specific registration; no keys copied.",
+        "verification": "Endpoint reachability checked separately from permission and image freshness."
+      },
+      "provenance": [
+        {
+          "type": "public-source-discovery",
+          "url": "https://webcam.valtline.it/webcam-campodolcino",
+          "reviewedAt": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "id": "discovery-751c8a9cfd71ff41",
+      "country": "Italy",
+      "region": "Lago di Como",
+      "location": "Tremezzo",
+      "name": "Webcam Tremezzo",
+      "sourceUrl": "https://webcam.valtline.it/webcam-tremezzo",
+      "credit": "Valtline · ladarsena.it",
+      "provider": "webcam.valtline.it",
+      "owner": "Valtline · ladarsena.it",
+      "creditUrl": "https://webcam.valtline.it/webcam-tremezzo",
+      "sourceKind": "camera-view",
+      "type": "link",
+      "embedUrl": null,
+      "art": "alpine-1.svg",
+      "health": null,
+      "importVersion": 5,
+      "rights": {
+        "openness": "yellow",
+        "embedAllowed": false,
+        "productionAllowed": false,
+        "basis": "Public source discovery; technical demo only. Rights not granted by accessibility.",
+        "termsUrl": "https://webcam.valtline.it/embed/terms",
+        "reviewedAt": "2026-12-01",
+        "commercialUse": "Unverified",
+        "repostAllowed": false,
+        "restrictions": "Keep source attribution and original image proportions. No proxy, recording or rehosting. Official Valtline widgets require site-specific registration; no keys copied.",
+        "verification": "Endpoint reachability checked separately from permission and image freshness."
+      },
+      "provenance": [
+        {
+          "type": "public-source-discovery",
+          "url": "https://webcam.valtline.it/webcam-tremezzo",
+          "reviewedAt": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "id": "discovery-41535017e41df6b4",
+      "country": "Switzerland",
+      "region": "Valchiavenna",
+      "location": "Soglio",
+      "name": "Webcam Soglio",
+      "sourceUrl": "https://webcam.valtline.it/webcam-soglio",
+      "credit": "Valtline · bregagliaturismo.roundshot.com",
+      "provider": "webcam.valtline.it",
+      "owner": "Valtline · bregagliaturismo.roundshot.com",
+      "creditUrl": "https://webcam.valtline.it/webcam-soglio",
+      "sourceKind": "camera-view",
+      "type": "link",
+      "embedUrl": null,
+      "art": "alpine-1.svg",
+      "health": null,
+      "importVersion": 5,
+      "rights": {
+        "openness": "yellow",
+        "embedAllowed": false,
+        "productionAllowed": false,
+        "basis": "Public source discovery; technical demo only. Rights not granted by accessibility.",
+        "termsUrl": "https://webcam.valtline.it/embed/terms",
+        "reviewedAt": "2026-12-01",
+        "commercialUse": "Unverified",
+        "repostAllowed": false,
+        "restrictions": "Keep source attribution and original image proportions. No proxy, recording or rehosting. Official Valtline widgets require site-specific registration; no keys copied.",
+        "verification": "Endpoint reachability checked separately from permission and image freshness."
+      },
+      "provenance": [
+        {
+          "type": "public-source-discovery",
+          "url": "https://webcam.valtline.it/webcam-soglio",
+          "reviewedAt": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "id": "discovery-547345b3cc2d03b3",
+      "country": "Italy",
+      "region": "Val Venosta",
+      "location": "Malles (Mals)",
+      "name": "Webcam Malles (Mals)",
+      "sourceUrl": "https://webcam.valtline.it/webcam-malles",
+      "credit": "Valtline · foto-webcam.eu",
+      "provider": "webcam.valtline.it",
+      "owner": "Valtline · foto-webcam.eu",
+      "creditUrl": "https://webcam.valtline.it/webcam-malles",
+      "sourceKind": "camera-view",
+      "type": "link",
+      "embedUrl": null,
+      "art": "alpine-1.svg",
+      "health": null,
+      "importVersion": 5,
+      "rights": {
+        "openness": "yellow",
+        "embedAllowed": false,
+        "productionAllowed": false,
+        "basis": "Public source discovery; technical demo only. Rights not granted by accessibility.",
+        "termsUrl": "https://webcam.valtline.it/embed/terms",
+        "reviewedAt": "2026-12-01",
+        "commercialUse": "Unverified",
+        "repostAllowed": false,
+        "restrictions": "Keep source attribution and original image proportions. No proxy, recording or rehosting. Official Valtline widgets require site-specific registration; no keys copied.",
+        "verification": "Endpoint reachability checked separately from permission and image freshness."
+      },
+      "provenance": [
+        {
+          "type": "public-source-discovery",
+          "url": "https://webcam.valtline.it/webcam-malles",
+          "reviewedAt": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "id": "discovery-513dcfdc9bf934af",
+      "country": "Italy",
+      "region": "Val Venosta",
+      "location": "Trafoi",
+      "name": "Webcam Trafoi",
+      "sourceUrl": "https://webcam.valtline.it/webcam-trafoi",
+      "credit": "Valtline · foto-webcam.eu",
+      "provider": "webcam.valtline.it",
+      "owner": "Valtline · foto-webcam.eu",
+      "creditUrl": "https://webcam.valtline.it/webcam-trafoi",
+      "sourceKind": "camera-view",
+      "type": "link",
+      "embedUrl": null,
+      "art": "alpine-1.svg",
+      "health": null,
+      "importVersion": 5,
+      "rights": {
+        "openness": "yellow",
+        "embedAllowed": false,
+        "productionAllowed": false,
+        "basis": "Public source discovery; technical demo only. Rights not granted by accessibility.",
+        "termsUrl": "https://webcam.valtline.it/embed/terms",
+        "reviewedAt": "2026-12-01",
+        "commercialUse": "Unverified",
+        "repostAllowed": false,
+        "restrictions": "Keep source attribution and original image proportions. No proxy, recording or rehosting. Official Valtline widgets require site-specific registration; no keys copied.",
+        "verification": "Endpoint reachability checked separately from permission and image freshness."
+      },
+      "provenance": [
+        {
+          "type": "public-source-discovery",
+          "url": "https://webcam.valtline.it/webcam-trafoi",
+          "reviewedAt": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "id": "discovery-2b8ce49ff51daef3",
+      "country": "Italy",
+      "region": "Valchiavenna",
+      "location": "Madesimo",
+      "name": "Webcam Madesimo",
+      "sourceUrl": "https://webcam.valtline.it/webcam-madesimo",
+      "credit": "Valtline · madesimo.panomax.com",
+      "provider": "webcam.valtline.it",
+      "owner": "Valtline · madesimo.panomax.com",
+      "creditUrl": "https://webcam.valtline.it/webcam-madesimo",
+      "sourceKind": "camera-view",
+      "type": "link",
+      "embedUrl": null,
+      "art": "alpine-1.svg",
+      "health": null,
+      "importVersion": 5,
+      "rights": {
+        "openness": "yellow",
+        "embedAllowed": false,
+        "productionAllowed": false,
+        "basis": "Public source discovery; technical demo only. Rights not granted by accessibility.",
+        "termsUrl": "https://webcam.valtline.it/embed/terms",
+        "reviewedAt": "2026-12-01",
+        "commercialUse": "Unverified",
+        "repostAllowed": false,
+        "restrictions": "Keep source attribution and original image proportions. No proxy, recording or rehosting. Official Valtline widgets require site-specific registration; no keys copied.",
+        "verification": "Endpoint reachability checked separately from permission and image freshness."
+      },
+      "provenance": [
+        {
+          "type": "public-source-discovery",
+          "url": "https://webcam.valtline.it/webcam-madesimo",
+          "reviewedAt": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "id": "discovery-64f710e999fa1296",
+      "country": "Italy",
+      "region": "Valchiavenna",
+      "location": "Chiavenna",
+      "name": "Webcam Chiavenna",
+      "sourceUrl": "https://webcam.valtline.it/webcam-chiavenna",
+      "credit": "Valtline · valchiavenna.com",
+      "provider": "webcam.valtline.it",
+      "owner": "Valtline · valchiavenna.com",
+      "creditUrl": "https://webcam.valtline.it/webcam-chiavenna",
+      "sourceKind": "camera-view",
+      "type": "link",
+      "embedUrl": null,
+      "art": "alpine-1.svg",
+      "health": null,
+      "importVersion": 5,
+      "rights": {
+        "openness": "yellow",
+        "embedAllowed": false,
+        "productionAllowed": false,
+        "basis": "Public source discovery; technical demo only. Rights not granted by accessibility.",
+        "termsUrl": "https://webcam.valtline.it/embed/terms",
+        "reviewedAt": "2026-12-01",
+        "commercialUse": "Unverified",
+        "repostAllowed": false,
+        "restrictions": "Keep source attribution and original image proportions. No proxy, recording or rehosting. Official Valtline widgets require site-specific registration; no keys copied.",
+        "verification": "Endpoint reachability checked separately from permission and image freshness."
+      },
+      "provenance": [
+        {
+          "type": "public-source-discovery",
+          "url": "https://webcam.valtline.it/webcam-chiavenna",
+          "reviewedAt": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "id": "discovery-2d4f3a96b7fff437",
+      "country": "Italy",
+      "region": "Val Venosta",
+      "location": "Solda",
+      "name": "Webcam Solda",
+      "sourceUrl": "https://webcam.valtline.it/webcam-solda",
+      "credit": "Valtline · webcam.myortler.it",
+      "provider": "webcam.valtline.it",
+      "owner": "Valtline · webcam.myortler.it",
+      "creditUrl": "https://webcam.valtline.it/webcam-solda",
+      "sourceKind": "camera-view",
+      "type": "link",
+      "embedUrl": null,
+      "art": "alpine-1.svg",
+      "health": null,
+      "importVersion": 5,
+      "rights": {
+        "openness": "yellow",
+        "embedAllowed": false,
+        "productionAllowed": false,
+        "basis": "Public source discovery; technical demo only. Rights not granted by accessibility.",
+        "termsUrl": "https://webcam.valtline.it/embed/terms",
+        "reviewedAt": "2026-12-01",
+        "commercialUse": "Unverified",
+        "repostAllowed": false,
+        "restrictions": "Keep source attribution and original image proportions. No proxy, recording or rehosting. Official Valtline widgets require site-specific registration; no keys copied.",
+        "verification": "Endpoint reachability checked separately from permission and image freshness."
+      },
+      "provenance": [
+        {
+          "type": "public-source-discovery",
+          "url": "https://webcam.valtline.it/webcam-solda",
+          "reviewedAt": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "id": "discovery-b5375e83dc4bc9a5",
+      "country": "Italy",
+      "region": "Val Venosta",
+      "location": "Prato allo Stelvio",
+      "name": "Webcam Prato allo Stelvio",
+      "sourceUrl": "https://webcam.valtline.it/webcam-prato-allo-stelvio",
+      "credit": "Valtline · prad.it-wms.com",
+      "provider": "webcam.valtline.it",
+      "owner": "Valtline · prad.it-wms.com",
+      "creditUrl": "https://webcam.valtline.it/webcam-prato-allo-stelvio",
+      "sourceKind": "camera-view",
+      "type": "link",
+      "embedUrl": null,
+      "art": "alpine-1.svg",
+      "health": null,
+      "importVersion": 5,
+      "rights": {
+        "openness": "yellow",
+        "embedAllowed": false,
+        "productionAllowed": false,
+        "basis": "Public source discovery; technical demo only. Rights not granted by accessibility.",
+        "termsUrl": "https://webcam.valtline.it/embed/terms",
+        "reviewedAt": "2026-12-01",
+        "commercialUse": "Unverified",
+        "repostAllowed": false,
+        "restrictions": "Keep source attribution and original image proportions. No proxy, recording or rehosting. Official Valtline widgets require site-specific registration; no keys copied.",
+        "verification": "Endpoint reachability checked separately from permission and image freshness."
+      },
+      "provenance": [
+        {
+          "type": "public-source-discovery",
+          "url": "https://webcam.valtline.it/webcam-prato-allo-stelvio",
+          "reviewedAt": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "id": "discovery-70d57268df9899c5",
+      "country": "Italy",
+      "region": "Val Camonica",
+      "location": "Ponte di Legno",
+      "name": "Webcam Ponte di Legno",
+      "sourceUrl": "https://webcam.valtline.it/webcam-ponte-di-legno",
+      "credit": "Valtline · ponte-di-legno.panomax.com",
+      "provider": "webcam.valtline.it",
+      "owner": "Valtline · ponte-di-legno.panomax.com",
+      "creditUrl": "https://webcam.valtline.it/webcam-ponte-di-legno",
+      "sourceKind": "camera-view",
+      "type": "link",
+      "embedUrl": null,
+      "art": "alpine-1.svg",
+      "health": null,
+      "importVersion": 5,
+      "rights": {
+        "openness": "yellow",
+        "embedAllowed": false,
+        "productionAllowed": false,
+        "basis": "Public source discovery; technical demo only. Rights not granted by accessibility.",
+        "termsUrl": "https://webcam.valtline.it/embed/terms",
+        "reviewedAt": "2026-12-01",
+        "commercialUse": "Unverified",
+        "repostAllowed": false,
+        "restrictions": "Keep source attribution and original image proportions. No proxy, recording or rehosting. Official Valtline widgets require site-specific registration; no keys copied.",
+        "verification": "Endpoint reachability checked separately from permission and image freshness."
+      },
+      "provenance": [
+        {
+          "type": "public-source-discovery",
+          "url": "https://webcam.valtline.it/webcam-ponte-di-legno",
+          "reviewedAt": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "id": "discovery-0cb58b9de5526ff4",
+      "country": "Italy",
+      "region": "Val Camonica",
+      "location": "Passo del Tonale",
+      "name": "Webcam Passo del Tonale",
+      "sourceUrl": "https://webcam.valtline.it/webcam-passo-del-tonale",
+      "credit": "Valtline · pontedilegnotonale.panomax.com",
+      "provider": "webcam.valtline.it",
+      "owner": "Valtline · pontedilegnotonale.panomax.com",
+      "creditUrl": "https://webcam.valtline.it/webcam-passo-del-tonale",
+      "sourceKind": "camera-view",
+      "type": "link",
+      "embedUrl": null,
+      "art": "alpine-1.svg",
+      "health": null,
+      "importVersion": 5,
+      "rights": {
+        "openness": "yellow",
+        "embedAllowed": false,
+        "productionAllowed": false,
+        "basis": "Public source discovery; technical demo only. Rights not granted by accessibility.",
+        "termsUrl": "https://webcam.valtline.it/embed/terms",
+        "reviewedAt": "2026-12-01",
+        "commercialUse": "Unverified",
+        "repostAllowed": false,
+        "restrictions": "Keep source attribution and original image proportions. No proxy, recording or rehosting. Official Valtline widgets require site-specific registration; no keys copied.",
+        "verification": "Endpoint reachability checked separately from permission and image freshness."
+      },
+      "provenance": [
+        {
+          "type": "public-source-discovery",
+          "url": "https://webcam.valtline.it/webcam-passo-del-tonale",
+          "reviewedAt": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "id": "discovery-9348b72d896f91a2",
+      "country": "Italy",
+      "region": "Valmasino",
+      "location": "Sasso Remenno",
+      "name": "Webcam Sasso Remenno",
+      "sourceUrl": "https://webcam.valtline.it/webcam-sasso-remenno",
+      "credit": "Valtline · Valtline Webcam",
+      "provider": "webcam.valtline.it",
+      "owner": "Valtline · Valtline Webcam",
+      "creditUrl": "https://webcam.valtline.it/webcam-sasso-remenno",
+      "sourceKind": "camera-view",
+      "type": "link",
+      "embedUrl": null,
+      "art": "alpine-1.svg",
+      "health": null,
+      "importVersion": 5,
+      "rights": {
+        "openness": "yellow",
+        "embedAllowed": false,
+        "productionAllowed": false,
+        "basis": "Public source discovery; technical demo only. Rights not granted by accessibility.",
+        "termsUrl": "https://webcam.valtline.it/embed/terms",
+        "reviewedAt": "2026-12-01",
+        "commercialUse": "Unverified",
+        "repostAllowed": false,
+        "restrictions": "Keep source attribution and original image proportions. No proxy, recording or rehosting. Official Valtline widgets require site-specific registration; no keys copied.",
+        "verification": "Endpoint reachability checked separately from permission and image freshness."
+      },
+      "provenance": [
+        {
+          "type": "public-source-discovery",
+          "url": "https://webcam.valtline.it/webcam-sasso-remenno",
+          "reviewedAt": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "id": "discovery-cffe9546d17cc6b5",
+      "country": "Italy",
+      "region": "Appennino",
+      "location": "Abetone",
+      "name": "Webcam Abetone",
+      "sourceUrl": "https://webcam.valtline.it/webcam-abetone",
+      "credit": "Valtline · abetonemeteo.it",
+      "provider": "webcam.valtline.it",
+      "owner": "Valtline · abetonemeteo.it",
+      "creditUrl": "https://webcam.valtline.it/webcam-abetone",
+      "sourceKind": "camera-view",
+      "type": "link",
+      "embedUrl": null,
+      "art": "alpine-1.svg",
+      "health": null,
+      "importVersion": 5,
+      "rights": {
+        "openness": "yellow",
+        "embedAllowed": false,
+        "productionAllowed": false,
+        "basis": "Public source discovery; technical demo only. Rights not granted by accessibility.",
+        "termsUrl": "https://webcam.valtline.it/embed/terms",
+        "reviewedAt": "2026-12-01",
+        "commercialUse": "Unverified",
+        "repostAllowed": false,
+        "restrictions": "Keep source attribution and original image proportions. No proxy, recording or rehosting. Official Valtline widgets require site-specific registration; no keys copied.",
+        "verification": "Endpoint reachability checked separately from permission and image freshness."
+      },
+      "provenance": [
+        {
+          "type": "public-source-discovery",
+          "url": "https://webcam.valtline.it/webcam-abetone",
+          "reviewedAt": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "id": "discovery-a4e602e23e4d4cec",
+      "country": "Italy",
+      "region": "Appennino",
+      "location": "Campo Imperatore",
+      "name": "Webcam Campo Imperatore",
+      "sourceUrl": "https://webcam.valtline.it/webcam-campo-imperatore",
+      "credit": "Valtline · ilgransasso.it",
+      "provider": "webcam.valtline.it",
+      "owner": "Valtline · ilgransasso.it",
+      "creditUrl": "https://webcam.valtline.it/webcam-campo-imperatore",
+      "sourceKind": "camera-view",
+      "type": "link",
+      "embedUrl": null,
+      "art": "alpine-1.svg",
+      "health": null,
+      "importVersion": 5,
+      "rights": {
+        "openness": "yellow",
+        "embedAllowed": false,
+        "productionAllowed": false,
+        "basis": "Public source discovery; technical demo only. Rights not granted by accessibility.",
+        "termsUrl": "https://webcam.valtline.it/embed/terms",
+        "reviewedAt": "2026-12-01",
+        "commercialUse": "Unverified",
+        "repostAllowed": false,
+        "restrictions": "Keep source attribution and original image proportions. No proxy, recording or rehosting. Official Valtline widgets require site-specific registration; no keys copied.",
+        "verification": "Endpoint reachability checked separately from permission and image freshness."
+      },
+      "provenance": [
+        {
+          "type": "public-source-discovery",
+          "url": "https://webcam.valtline.it/webcam-campo-imperatore",
+          "reviewedAt": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "id": "discovery-31ff7b9aa43623a1",
+      "country": "Italy",
+      "region": "Appennino",
+      "location": "Monte Cimone",
+      "name": "Webcam Monte Cimone",
+      "sourceUrl": "https://webcam.valtline.it/webcam-monte-cimone",
+      "credit": "Valtline · cimonesci.it",
+      "provider": "webcam.valtline.it",
+      "owner": "Valtline · cimonesci.it",
+      "creditUrl": "https://webcam.valtline.it/webcam-monte-cimone",
+      "sourceKind": "camera-view",
+      "type": "link",
+      "embedUrl": null,
+      "art": "alpine-1.svg",
+      "health": null,
+      "importVersion": 5,
+      "rights": {
+        "openness": "yellow",
+        "embedAllowed": false,
+        "productionAllowed": false,
+        "basis": "Public source discovery; technical demo only. Rights not granted by accessibility.",
+        "termsUrl": "https://webcam.valtline.it/embed/terms",
+        "reviewedAt": "2026-12-01",
+        "commercialUse": "Unverified",
+        "repostAllowed": false,
+        "restrictions": "Keep source attribution and original image proportions. No proxy, recording or rehosting. Official Valtline widgets require site-specific registration; no keys copied.",
+        "verification": "Endpoint reachability checked separately from permission and image freshness."
+      },
+      "provenance": [
+        {
+          "type": "public-source-discovery",
+          "url": "https://webcam.valtline.it/webcam-monte-cimone",
+          "reviewedAt": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "id": "discovery-51d1c74a2510bb35",
+      "country": "Italy",
+      "region": "Appennino",
+      "location": "Campo Felice",
+      "name": "Webcam Campo Felice",
+      "sourceUrl": "https://webcam.valtline.it/webcam-campo-felice",
+      "credit": "Valtline · webtv.feratel.com",
+      "provider": "webcam.valtline.it",
+      "owner": "Valtline · webtv.feratel.com",
+      "creditUrl": "https://webcam.valtline.it/webcam-campo-felice",
+      "sourceKind": "camera-view",
+      "type": "link",
+      "embedUrl": null,
+      "art": "alpine-1.svg",
+      "health": null,
+      "importVersion": 5,
+      "rights": {
+        "openness": "yellow",
+        "embedAllowed": false,
+        "productionAllowed": false,
+        "basis": "Public source discovery; technical demo only. Rights not granted by accessibility.",
+        "termsUrl": "https://webcam.valtline.it/embed/terms",
+        "reviewedAt": "2026-12-01",
+        "commercialUse": "Unverified",
+        "repostAllowed": false,
+        "restrictions": "Keep source attribution and original image proportions. No proxy, recording or rehosting. Official Valtline widgets require site-specific registration; no keys copied.",
+        "verification": "Endpoint reachability checked separately from permission and image freshness."
+      },
+      "provenance": [
+        {
+          "type": "public-source-discovery",
+          "url": "https://webcam.valtline.it/webcam-campo-felice",
+          "reviewedAt": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "id": "discovery-bcbb9a9c49936f50",
+      "country": "Italy",
+      "region": "Appennino",
+      "location": "Cerreto Laghi",
+      "name": "Webcam Cerreto Laghi",
+      "sourceUrl": "https://webcam.valtline.it/webcam-cerreto-laghi",
+      "credit": "Valtline · cerretolaghi.info",
+      "provider": "webcam.valtline.it",
+      "owner": "Valtline · cerretolaghi.info",
+      "creditUrl": "https://webcam.valtline.it/webcam-cerreto-laghi",
+      "sourceKind": "camera-view",
+      "type": "link",
+      "embedUrl": null,
+      "art": "alpine-1.svg",
+      "health": null,
+      "importVersion": 5,
+      "rights": {
+        "openness": "yellow",
+        "embedAllowed": false,
+        "productionAllowed": false,
+        "basis": "Public source discovery; technical demo only. Rights not granted by accessibility.",
+        "termsUrl": "https://webcam.valtline.it/embed/terms",
+        "reviewedAt": "2026-12-01",
+        "commercialUse": "Unverified",
+        "repostAllowed": false,
+        "restrictions": "Keep source attribution and original image proportions. No proxy, recording or rehosting. Official Valtline widgets require site-specific registration; no keys copied.",
+        "verification": "Endpoint reachability checked separately from permission and image freshness."
+      },
+      "provenance": [
+        {
+          "type": "public-source-discovery",
+          "url": "https://webcam.valtline.it/webcam-cerreto-laghi",
+          "reviewedAt": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "id": "discovery-b4aed609b9caafae",
+      "country": "Switzerland",
+      "region": "Engadina",
+      "location": "St. Moritz",
+      "name": "Webcam St. Moritz",
+      "sourceUrl": "https://webcam.valtline.it/webcam-st-moritz",
+      "credit": "Valtline · stmoritz.com",
+      "provider": "webcam.valtline.it",
+      "owner": "Valtline · stmoritz.com",
+      "creditUrl": "https://webcam.valtline.it/webcam-st-moritz",
+      "sourceKind": "camera-view",
+      "type": "link",
+      "embedUrl": null,
+      "art": "alpine-1.svg",
+      "health": null,
+      "importVersion": 5,
+      "rights": {
+        "openness": "yellow",
+        "embedAllowed": false,
+        "productionAllowed": false,
+        "basis": "Public source discovery; technical demo only. Rights not granted by accessibility.",
+        "termsUrl": "https://webcam.valtline.it/embed/terms",
+        "reviewedAt": "2026-12-01",
+        "commercialUse": "Unverified",
+        "repostAllowed": false,
+        "restrictions": "Keep source attribution and original image proportions. No proxy, recording or rehosting. Official Valtline widgets require site-specific registration; no keys copied.",
+        "verification": "Endpoint reachability checked separately from permission and image freshness."
+      },
+      "provenance": [
+        {
+          "type": "public-source-discovery",
+          "url": "https://webcam.valtline.it/webcam-st-moritz",
+          "reviewedAt": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "id": "discovery-d78bf429dd02c92f",
+      "country": "Italy",
+      "region": "Appennino",
+      "location": "Sestola",
+      "name": "Webcam Sestola",
+      "sourceUrl": "https://webcam.valtline.it/webcam-sestola",
+      "credit": "Valtline · meteosestola.it",
+      "provider": "webcam.valtline.it",
+      "owner": "Valtline · meteosestola.it",
+      "creditUrl": "https://webcam.valtline.it/webcam-sestola",
+      "sourceKind": "camera-view",
+      "type": "link",
+      "embedUrl": null,
+      "art": "alpine-1.svg",
+      "health": null,
+      "importVersion": 5,
+      "rights": {
+        "openness": "yellow",
+        "embedAllowed": false,
+        "productionAllowed": false,
+        "basis": "Public source discovery; technical demo only. Rights not granted by accessibility.",
+        "termsUrl": "https://webcam.valtline.it/embed/terms",
+        "reviewedAt": "2026-12-01",
+        "commercialUse": "Unverified",
+        "repostAllowed": false,
+        "restrictions": "Keep source attribution and original image proportions. No proxy, recording or rehosting. Official Valtline widgets require site-specific registration; no keys copied.",
+        "verification": "Endpoint reachability checked separately from permission and image freshness."
+      },
+      "provenance": [
+        {
+          "type": "public-source-discovery",
+          "url": "https://webcam.valtline.it/webcam-sestola",
+          "reviewedAt": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "id": "discovery-356abf8209cacee9",
+      "country": "Switzerland",
+      "region": "Engadina",
+      "location": "Scuol",
+      "name": "Webcam Scuol",
+      "sourceUrl": "https://webcam.valtline.it/webcam-scuol",
+      "credit": "Valtline · belvedere.roundshot.com",
+      "provider": "webcam.valtline.it",
+      "owner": "Valtline · belvedere.roundshot.com",
+      "creditUrl": "https://webcam.valtline.it/webcam-scuol",
+      "sourceKind": "camera-view",
+      "type": "link",
+      "embedUrl": null,
+      "art": "alpine-1.svg",
+      "health": null,
+      "importVersion": 5,
+      "rights": {
+        "openness": "yellow",
+        "embedAllowed": false,
+        "productionAllowed": false,
+        "basis": "Public source discovery; technical demo only. Rights not granted by accessibility.",
+        "termsUrl": "https://webcam.valtline.it/embed/terms",
+        "reviewedAt": "2026-12-01",
+        "commercialUse": "Unverified",
+        "repostAllowed": false,
+        "restrictions": "Keep source attribution and original image proportions. No proxy, recording or rehosting. Official Valtline widgets require site-specific registration; no keys copied.",
+        "verification": "Endpoint reachability checked separately from permission and image freshness."
+      },
+      "provenance": [
+        {
+          "type": "public-source-discovery",
+          "url": "https://webcam.valtline.it/webcam-scuol",
+          "reviewedAt": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "id": "discovery-7e082e25d58f5396",
+      "country": "Switzerland",
+      "region": "Engadina",
+      "location": "Pontresina",
+      "name": "Webcam Pontresina",
+      "sourceUrl": "https://webcam.valtline.it/webcam-pontresina",
+      "credit": "Valtline · engadin.ch",
+      "provider": "webcam.valtline.it",
+      "owner": "Valtline · engadin.ch",
+      "creditUrl": "https://webcam.valtline.it/webcam-pontresina",
+      "sourceKind": "camera-view",
+      "type": "link",
+      "embedUrl": null,
+      "art": "alpine-1.svg",
+      "health": null,
+      "importVersion": 5,
+      "rights": {
+        "openness": "yellow",
+        "embedAllowed": false,
+        "productionAllowed": false,
+        "basis": "Public source discovery; technical demo only. Rights not granted by accessibility.",
+        "termsUrl": "https://webcam.valtline.it/embed/terms",
+        "reviewedAt": "2026-12-01",
+        "commercialUse": "Unverified",
+        "repostAllowed": false,
+        "restrictions": "Keep source attribution and original image proportions. No proxy, recording or rehosting. Official Valtline widgets require site-specific registration; no keys copied.",
+        "verification": "Endpoint reachability checked separately from permission and image freshness."
+      },
+      "provenance": [
+        {
+          "type": "public-source-discovery",
+          "url": "https://webcam.valtline.it/webcam-pontresina",
+          "reviewedAt": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "id": "discovery-c4d2768aebbd5f36",
+      "country": "Switzerland",
+      "region": "Engadina",
+      "location": "Samedan",
+      "name": "Webcam Samedan",
+      "sourceUrl": "https://webcam.valtline.it/webcam-samedan",
+      "credit": "Valtline · engadin.ch",
+      "provider": "webcam.valtline.it",
+      "owner": "Valtline · engadin.ch",
+      "creditUrl": "https://webcam.valtline.it/webcam-samedan",
+      "sourceKind": "camera-view",
+      "type": "link",
+      "embedUrl": null,
+      "art": "alpine-1.svg",
+      "health": null,
+      "importVersion": 5,
+      "rights": {
+        "openness": "yellow",
+        "embedAllowed": false,
+        "productionAllowed": false,
+        "basis": "Public source discovery; technical demo only. Rights not granted by accessibility.",
+        "termsUrl": "https://webcam.valtline.it/embed/terms",
+        "reviewedAt": "2026-12-01",
+        "commercialUse": "Unverified",
+        "repostAllowed": false,
+        "restrictions": "Keep source attribution and original image proportions. No proxy, recording or rehosting. Official Valtline widgets require site-specific registration; no keys copied.",
+        "verification": "Endpoint reachability checked separately from permission and image freshness."
+      },
+      "provenance": [
+        {
+          "type": "public-source-discovery",
+          "url": "https://webcam.valtline.it/webcam-samedan",
+          "reviewedAt": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "id": "discovery-63bca7e40ddd04cf",
+      "country": "Switzerland",
+      "region": "Engadina",
+      "location": "Silvaplana",
+      "name": "Webcam Silvaplana",
+      "sourceUrl": "https://webcam.valtline.it/webcam-silvaplana",
+      "credit": "Valtline · webtv.feratel.com",
+      "provider": "webcam.valtline.it",
+      "owner": "Valtline · webtv.feratel.com",
+      "creditUrl": "https://webcam.valtline.it/webcam-silvaplana",
+      "sourceKind": "camera-view",
+      "type": "link",
+      "embedUrl": null,
+      "art": "alpine-1.svg",
+      "health": null,
+      "importVersion": 5,
+      "rights": {
+        "openness": "yellow",
+        "embedAllowed": false,
+        "productionAllowed": false,
+        "basis": "Public source discovery; technical demo only. Rights not granted by accessibility.",
+        "termsUrl": "https://webcam.valtline.it/embed/terms",
+        "reviewedAt": "2026-12-01",
+        "commercialUse": "Unverified",
+        "repostAllowed": false,
+        "restrictions": "Keep source attribution and original image proportions. No proxy, recording or rehosting. Official Valtline widgets require site-specific registration; no keys copied.",
+        "verification": "Endpoint reachability checked separately from permission and image freshness."
+      },
+      "provenance": [
+        {
+          "type": "public-source-discovery",
+          "url": "https://webcam.valtline.it/webcam-silvaplana",
+          "reviewedAt": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "id": "discovery-2bb341f83f8af84c",
+      "country": "Switzerland",
+      "region": "Engadina",
+      "location": "Celerina",
+      "name": "Webcam Celerina",
+      "sourceUrl": "https://webcam.valtline.it/webcam-celerina",
+      "credit": "Valtline · celerina.roundshot.com",
+      "provider": "webcam.valtline.it",
+      "owner": "Valtline · celerina.roundshot.com",
+      "creditUrl": "https://webcam.valtline.it/webcam-celerina",
+      "sourceKind": "camera-view",
+      "type": "link",
+      "embedUrl": null,
+      "art": "alpine-1.svg",
+      "health": null,
+      "importVersion": 5,
+      "rights": {
+        "openness": "yellow",
+        "embedAllowed": false,
+        "productionAllowed": false,
+        "basis": "Public source discovery; technical demo only. Rights not granted by accessibility.",
+        "termsUrl": "https://webcam.valtline.it/embed/terms",
+        "reviewedAt": "2026-12-01",
+        "commercialUse": "Unverified",
+        "repostAllowed": false,
+        "restrictions": "Keep source attribution and original image proportions. No proxy, recording or rehosting. Official Valtline widgets require site-specific registration; no keys copied.",
+        "verification": "Endpoint reachability checked separately from permission and image freshness."
+      },
+      "provenance": [
+        {
+          "type": "public-source-discovery",
+          "url": "https://webcam.valtline.it/webcam-celerina",
+          "reviewedAt": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "id": "discovery-bcdfac674f72ffcd",
+      "country": "Switzerland",
+      "region": "Engadina",
+      "location": "Sils Maria",
+      "name": "Webcam Sils Maria",
+      "sourceUrl": "https://webcam.valtline.it/webcam-sils-maria",
+      "credit": "Valtline · sils.roundshot.com",
+      "provider": "webcam.valtline.it",
+      "owner": "Valtline · sils.roundshot.com",
+      "creditUrl": "https://webcam.valtline.it/webcam-sils-maria",
+      "sourceKind": "camera-view",
+      "type": "link",
+      "embedUrl": null,
+      "art": "alpine-1.svg",
+      "health": null,
+      "importVersion": 5,
+      "rights": {
+        "openness": "yellow",
+        "embedAllowed": false,
+        "productionAllowed": false,
+        "basis": "Public source discovery; technical demo only. Rights not granted by accessibility.",
+        "termsUrl": "https://webcam.valtline.it/embed/terms",
+        "reviewedAt": "2026-12-01",
+        "commercialUse": "Unverified",
+        "repostAllowed": false,
+        "restrictions": "Keep source attribution and original image proportions. No proxy, recording or rehosting. Official Valtline widgets require site-specific registration; no keys copied.",
+        "verification": "Endpoint reachability checked separately from permission and image freshness."
+      },
+      "provenance": [
+        {
+          "type": "public-source-discovery",
+          "url": "https://webcam.valtline.it/webcam-sils-maria",
+          "reviewedAt": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "id": "discovery-6a5bdb313f8198c6",
+      "country": "Switzerland",
+      "region": "Engadina",
+      "location": "Zuoz",
+      "name": "Webcam Zuoz",
+      "sourceUrl": "https://webcam.valtline.it/webcam-zuoz",
+      "credit": "Valtline · zuozgemeinde.roundshot.com",
+      "provider": "webcam.valtline.it",
+      "owner": "Valtline · zuozgemeinde.roundshot.com",
+      "creditUrl": "https://webcam.valtline.it/webcam-zuoz",
+      "sourceKind": "camera-view",
+      "type": "link",
+      "embedUrl": null,
+      "art": "alpine-1.svg",
+      "health": null,
+      "importVersion": 5,
+      "rights": {
+        "openness": "yellow",
+        "embedAllowed": false,
+        "productionAllowed": false,
+        "basis": "Public source discovery; technical demo only. Rights not granted by accessibility.",
+        "termsUrl": "https://webcam.valtline.it/embed/terms",
+        "reviewedAt": "2026-12-01",
+        "commercialUse": "Unverified",
+        "repostAllowed": false,
+        "restrictions": "Keep source attribution and original image proportions. No proxy, recording or rehosting. Official Valtline widgets require site-specific registration; no keys copied.",
+        "verification": "Endpoint reachability checked separately from permission and image freshness."
+      },
+      "provenance": [
+        {
+          "type": "public-source-discovery",
+          "url": "https://webcam.valtline.it/webcam-zuoz",
+          "reviewedAt": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "id": "discovery-6d87860ebeb8a0c0",
+      "country": "Switzerland",
+      "region": "Engadina",
+      "location": "Passo del Maloja",
+      "name": "Webcam Passo del Maloja",
+      "sourceUrl": "https://webcam.valtline.it/webcam-maloja",
+      "credit": "Valtline · Valtline Webcam",
+      "provider": "webcam.valtline.it",
+      "owner": "Valtline · Valtline Webcam",
+      "creditUrl": "https://webcam.valtline.it/webcam-maloja",
+      "sourceKind": "camera-view",
+      "type": "link",
+      "embedUrl": null,
+      "art": "alpine-1.svg",
+      "health": null,
+      "importVersion": 5,
+      "rights": {
+        "openness": "yellow",
+        "embedAllowed": false,
+        "productionAllowed": false,
+        "basis": "Public source discovery; technical demo only. Rights not granted by accessibility.",
+        "termsUrl": "https://webcam.valtline.it/embed/terms",
+        "reviewedAt": "2026-12-01",
+        "commercialUse": "Unverified",
+        "repostAllowed": false,
+        "restrictions": "Keep source attribution and original image proportions. No proxy, recording or rehosting. Official Valtline widgets require site-specific registration; no keys copied.",
+        "verification": "Endpoint reachability checked separately from permission and image freshness."
+      },
+      "provenance": [
+        {
+          "type": "public-source-discovery",
+          "url": "https://webcam.valtline.it/webcam-maloja",
+          "reviewedAt": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "id": "discovery-2b56c15cc0e16835",
+      "country": "Switzerland",
+      "region": "Engadina",
+      "location": "Corvatsch",
+      "name": "Webcam Corvatsch",
+      "sourceUrl": "https://webcam.valtline.it/webcam-corvatsch",
+      "credit": "Valtline · webtv.feratel.com",
+      "provider": "webcam.valtline.it",
+      "owner": "Valtline · webtv.feratel.com",
+      "creditUrl": "https://webcam.valtline.it/webcam-corvatsch",
+      "sourceKind": "camera-view",
+      "type": "link",
+      "embedUrl": null,
+      "art": "alpine-1.svg",
+      "health": null,
+      "importVersion": 5,
+      "rights": {
+        "openness": "yellow",
+        "embedAllowed": false,
+        "productionAllowed": false,
+        "basis": "Public source discovery; technical demo only. Rights not granted by accessibility.",
+        "termsUrl": "https://webcam.valtline.it/embed/terms",
+        "reviewedAt": "2026-12-01",
+        "commercialUse": "Unverified",
+        "repostAllowed": false,
+        "restrictions": "Keep source attribution and original image proportions. No proxy, recording or rehosting. Official Valtline widgets require site-specific registration; no keys copied.",
+        "verification": "Endpoint reachability checked separately from permission and image freshness."
+      },
+      "provenance": [
+        {
+          "type": "public-source-discovery",
+          "url": "https://webcam.valtline.it/webcam-corvatsch",
+          "reviewedAt": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "id": "discovery-fffd56dfc26ecf6d",
+      "country": "Switzerland",
+      "region": "Engadina",
+      "location": "Diavolezza",
+      "name": "Webcam Diavolezza",
+      "sourceUrl": "https://webcam.valtline.it/webcam-diavolezza",
+      "credit": "Valtline · webtv.feratel.com",
+      "provider": "webcam.valtline.it",
+      "owner": "Valtline · webtv.feratel.com",
+      "creditUrl": "https://webcam.valtline.it/webcam-diavolezza",
+      "sourceKind": "camera-view",
+      "type": "link",
+      "embedUrl": null,
+      "art": "alpine-1.svg",
+      "health": null,
+      "importVersion": 5,
+      "rights": {
+        "openness": "yellow",
+        "embedAllowed": false,
+        "productionAllowed": false,
+        "basis": "Public source discovery; technical demo only. Rights not granted by accessibility.",
+        "termsUrl": "https://webcam.valtline.it/embed/terms",
+        "reviewedAt": "2026-12-01",
+        "commercialUse": "Unverified",
+        "repostAllowed": false,
+        "restrictions": "Keep source attribution and original image proportions. No proxy, recording or rehosting. Official Valtline widgets require site-specific registration; no keys copied.",
+        "verification": "Endpoint reachability checked separately from permission and image freshness."
+      },
+      "provenance": [
+        {
+          "type": "public-source-discovery",
+          "url": "https://webcam.valtline.it/webcam-diavolezza",
+          "reviewedAt": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "id": "discovery-56f6d9fdc13e2a19",
+      "country": "Switzerland",
+      "region": "Engadina",
+      "location": "Zernez",
+      "name": "Webcam Zernez",
+      "sourceUrl": "https://webcam.valtline.it/webcam-zernez",
+      "credit": "Valtline · webcam.nationalpark.ch",
+      "provider": "webcam.valtline.it",
+      "owner": "Valtline · webcam.nationalpark.ch",
+      "creditUrl": "https://webcam.valtline.it/webcam-zernez",
+      "sourceKind": "camera-view",
+      "type": "link",
+      "embedUrl": null,
+      "art": "alpine-1.svg",
+      "health": null,
+      "importVersion": 5,
+      "rights": {
+        "openness": "yellow",
+        "embedAllowed": false,
+        "productionAllowed": false,
+        "basis": "Public source discovery; technical demo only. Rights not granted by accessibility.",
+        "termsUrl": "https://webcam.valtline.it/embed/terms",
+        "reviewedAt": "2026-12-01",
+        "commercialUse": "Unverified",
+        "repostAllowed": false,
+        "restrictions": "Keep source attribution and original image proportions. No proxy, recording or rehosting. Official Valtline widgets require site-specific registration; no keys copied.",
+        "verification": "Endpoint reachability checked separately from permission and image freshness."
+      },
+      "provenance": [
+        {
+          "type": "public-source-discovery",
+          "url": "https://webcam.valtline.it/webcam-zernez",
+          "reviewedAt": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "id": "discovery-048322da5598295b",
+      "country": "Switzerland",
+      "region": "Engadina",
+      "location": "Samnaun",
+      "name": "Webcam Samnaun",
+      "sourceUrl": "https://webcam.valtline.it/webcam-samnaun",
+      "credit": "Valtline · samnaun.panomax.com",
+      "provider": "webcam.valtline.it",
+      "owner": "Valtline · samnaun.panomax.com",
+      "creditUrl": "https://webcam.valtline.it/webcam-samnaun",
+      "sourceKind": "camera-view",
+      "type": "link",
+      "embedUrl": null,
+      "art": "alpine-1.svg",
+      "health": null,
+      "importVersion": 5,
+      "rights": {
+        "openness": "yellow",
+        "embedAllowed": false,
+        "productionAllowed": false,
+        "basis": "Public source discovery; technical demo only. Rights not granted by accessibility.",
+        "termsUrl": "https://webcam.valtline.it/embed/terms",
+        "reviewedAt": "2026-12-01",
+        "commercialUse": "Unverified",
+        "repostAllowed": false,
+        "restrictions": "Keep source attribution and original image proportions. No proxy, recording or rehosting. Official Valtline widgets require site-specific registration; no keys copied.",
+        "verification": "Endpoint reachability checked separately from permission and image freshness."
+      },
+      "provenance": [
+        {
+          "type": "public-source-discovery",
+          "url": "https://webcam.valtline.it/webcam-samnaun",
+          "reviewedAt": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "id": "discovery-73067dcb0b6884a1",
+      "country": "Switzerland",
+      "region": "Engadina",
+      "location": "Lagalb",
+      "name": "Webcam Lagalb",
+      "sourceUrl": "https://webcam.valtline.it/webcam-lagalb",
+      "credit": "Valtline · webtv.feratel.com",
+      "provider": "webcam.valtline.it",
+      "owner": "Valtline · webtv.feratel.com",
+      "creditUrl": "https://webcam.valtline.it/webcam-lagalb",
+      "sourceKind": "camera-view",
+      "type": "link",
+      "embedUrl": null,
+      "art": "alpine-1.svg",
+      "health": null,
+      "importVersion": 5,
+      "rights": {
+        "openness": "yellow",
+        "embedAllowed": false,
+        "productionAllowed": false,
+        "basis": "Public source discovery; technical demo only. Rights not granted by accessibility.",
+        "termsUrl": "https://webcam.valtline.it/embed/terms",
+        "reviewedAt": "2026-12-01",
+        "commercialUse": "Unverified",
+        "repostAllowed": false,
+        "restrictions": "Keep source attribution and original image proportions. No proxy, recording or rehosting. Official Valtline widgets require site-specific registration; no keys copied.",
+        "verification": "Endpoint reachability checked separately from permission and image freshness."
+      },
+      "provenance": [
+        {
+          "type": "public-source-discovery",
+          "url": "https://webcam.valtline.it/webcam-lagalb",
+          "reviewedAt": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "id": "discovery-da68f8b5c933a0ec",
+      "country": "Switzerland",
+      "region": "Engadina",
+      "location": "Muottas Muragl",
+      "name": "Webcam Muottas Muragl",
+      "sourceUrl": "https://webcam.valtline.it/webcam-muottas-muragl",
+      "credit": "Valtline · webtv.feratel.com",
+      "provider": "webcam.valtline.it",
+      "owner": "Valtline · webtv.feratel.com",
+      "creditUrl": "https://webcam.valtline.it/webcam-muottas-muragl",
+      "sourceKind": "camera-view",
+      "type": "link",
+      "embedUrl": null,
+      "art": "alpine-1.svg",
+      "health": null,
+      "importVersion": 5,
+      "rights": {
+        "openness": "yellow",
+        "embedAllowed": false,
+        "productionAllowed": false,
+        "basis": "Public source discovery; technical demo only. Rights not granted by accessibility.",
+        "termsUrl": "https://webcam.valtline.it/embed/terms",
+        "reviewedAt": "2026-12-01",
+        "commercialUse": "Unverified",
+        "repostAllowed": false,
+        "restrictions": "Keep source attribution and original image proportions. No proxy, recording or rehosting. Official Valtline widgets require site-specific registration; no keys copied.",
+        "verification": "Endpoint reachability checked separately from permission and image freshness."
+      },
+      "provenance": [
+        {
+          "type": "public-source-discovery",
+          "url": "https://webcam.valtline.it/webcam-muottas-muragl",
+          "reviewedAt": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "id": "discovery-baddd4dbd3247086",
+      "country": "Switzerland",
+      "region": "Engadina",
+      "location": "Passo del Flüela",
+      "name": "Webcam Passo del Flüela",
+      "sourceUrl": "https://webcam.valtline.it/webcam-passo-del-fluela",
+      "credit": "Valtline · meteoschweiz.roundshot.com",
+      "provider": "webcam.valtline.it",
+      "owner": "Valtline · meteoschweiz.roundshot.com",
+      "creditUrl": "https://webcam.valtline.it/webcam-passo-del-fluela",
+      "sourceKind": "camera-view",
+      "type": "link",
+      "embedUrl": null,
+      "art": "alpine-1.svg",
+      "health": null,
+      "importVersion": 5,
+      "rights": {
+        "openness": "yellow",
+        "embedAllowed": false,
+        "productionAllowed": false,
+        "basis": "Public source discovery; technical demo only. Rights not granted by accessibility.",
+        "termsUrl": "https://webcam.valtline.it/embed/terms",
+        "reviewedAt": "2026-12-01",
+        "commercialUse": "Unverified",
+        "repostAllowed": false,
+        "restrictions": "Keep source attribution and original image proportions. No proxy, recording or rehosting. Official Valtline widgets require site-specific registration; no keys copied.",
+        "verification": "Endpoint reachability checked separately from permission and image freshness."
+      },
+      "provenance": [
+        {
+          "type": "public-source-discovery",
+          "url": "https://webcam.valtline.it/webcam-passo-del-fluela",
+          "reviewedAt": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "id": "discovery-788d7995ee9456e2",
+      "country": "Switzerland",
+      "region": "Engadina",
+      "location": "La Punt Chamues-ch",
+      "name": "Webcam La Punt Chamues-ch",
+      "sourceUrl": "https://webcam.valtline.it/webcam-la-punt-chamues-ch",
+      "credit": "Valtline · webtv.feratel.com",
+      "provider": "webcam.valtline.it",
+      "owner": "Valtline · webtv.feratel.com",
+      "creditUrl": "https://webcam.valtline.it/webcam-la-punt-chamues-ch",
+      "sourceKind": "camera-view",
+      "type": "link",
+      "embedUrl": null,
+      "art": "alpine-1.svg",
+      "health": null,
+      "importVersion": 5,
+      "rights": {
+        "openness": "yellow",
+        "embedAllowed": false,
+        "productionAllowed": false,
+        "basis": "Public source discovery; technical demo only. Rights not granted by accessibility.",
+        "termsUrl": "https://webcam.valtline.it/embed/terms",
+        "reviewedAt": "2026-12-01",
+        "commercialUse": "Unverified",
+        "repostAllowed": false,
+        "restrictions": "Keep source attribution and original image proportions. No proxy, recording or rehosting. Official Valtline widgets require site-specific registration; no keys copied.",
+        "verification": "Endpoint reachability checked separately from permission and image freshness."
+      },
+      "provenance": [
+        {
+          "type": "public-source-discovery",
+          "url": "https://webcam.valtline.it/webcam-la-punt-chamues-ch",
+          "reviewedAt": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "id": "discovery-0959a2146834eef2",
+      "country": "Switzerland",
+      "region": "Engadina",
+      "location": "Ardez",
+      "name": "Webcam Ardez",
+      "sourceUrl": "https://webcam.valtline.it/webcam-ardez",
+      "credit": "Valtline · engadin.ch",
+      "provider": "webcam.valtline.it",
+      "owner": "Valtline · engadin.ch",
+      "creditUrl": "https://webcam.valtline.it/webcam-ardez",
+      "sourceKind": "camera-view",
+      "type": "link",
+      "embedUrl": null,
+      "art": "alpine-1.svg",
+      "health": null,
+      "importVersion": 5,
+      "rights": {
+        "openness": "yellow",
+        "embedAllowed": false,
+        "productionAllowed": false,
+        "basis": "Public source discovery; technical demo only. Rights not granted by accessibility.",
+        "termsUrl": "https://webcam.valtline.it/embed/terms",
+        "reviewedAt": "2026-12-01",
+        "commercialUse": "Unverified",
+        "repostAllowed": false,
+        "restrictions": "Keep source attribution and original image proportions. No proxy, recording or rehosting. Official Valtline widgets require site-specific registration; no keys copied.",
+        "verification": "Endpoint reachability checked separately from permission and image freshness."
+      },
+      "provenance": [
+        {
+          "type": "public-source-discovery",
+          "url": "https://webcam.valtline.it/webcam-ardez",
+          "reviewedAt": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "id": "discovery-a76e1d7cf2e8aa2a",
+      "country": "Switzerland",
+      "region": "Valposchiavo",
+      "location": "Passo del Bernina",
+      "name": "Webcam Passo del Bernina",
+      "sourceUrl": "https://webcam.valtline.it/webcam-passo-del-bernina",
+      "credit": "Valtline · Valtline Webcam",
+      "provider": "webcam.valtline.it",
+      "owner": "Valtline · Valtline Webcam",
+      "creditUrl": "https://webcam.valtline.it/webcam-passo-del-bernina",
+      "sourceKind": "camera-view",
+      "type": "link",
+      "embedUrl": null,
+      "art": "alpine-1.svg",
+      "health": null,
+      "importVersion": 5,
+      "rights": {
+        "openness": "yellow",
+        "embedAllowed": false,
+        "productionAllowed": false,
+        "basis": "Public source discovery; technical demo only. Rights not granted by accessibility.",
+        "termsUrl": "https://webcam.valtline.it/embed/terms",
+        "reviewedAt": "2026-12-01",
+        "commercialUse": "Unverified",
+        "repostAllowed": false,
+        "restrictions": "Keep source attribution and original image proportions. No proxy, recording or rehosting. Official Valtline widgets require site-specific registration; no keys copied.",
+        "verification": "Endpoint reachability checked separately from permission and image freshness."
+      },
+      "provenance": [
+        {
+          "type": "public-source-discovery",
+          "url": "https://webcam.valtline.it/webcam-passo-del-bernina",
+          "reviewedAt": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "id": "discovery-5795b1d7bdee2580",
+      "country": "Switzerland",
+      "region": "Valposchiavo",
+      "location": "Brusio",
+      "name": "Webcam Brusio",
+      "sourceUrl": "https://webcam.valtline.it/webcam-brusio",
+      "credit": "Valtline · Valtline Webcam",
+      "provider": "webcam.valtline.it",
+      "owner": "Valtline · Valtline Webcam",
+      "creditUrl": "https://webcam.valtline.it/webcam-brusio",
+      "sourceKind": "camera-view",
+      "type": "link",
+      "embedUrl": null,
+      "art": "alpine-1.svg",
+      "health": null,
+      "importVersion": 5,
+      "rights": {
+        "openness": "yellow",
+        "embedAllowed": false,
+        "productionAllowed": false,
+        "basis": "Public source discovery; technical demo only. Rights not granted by accessibility.",
+        "termsUrl": "https://webcam.valtline.it/embed/terms",
+        "reviewedAt": "2026-12-01",
+        "commercialUse": "Unverified",
+        "repostAllowed": false,
+        "restrictions": "Keep source attribution and original image proportions. No proxy, recording or rehosting. Official Valtline widgets require site-specific registration; no keys copied.",
+        "verification": "Endpoint reachability checked separately from permission and image freshness."
+      },
+      "provenance": [
+        {
+          "type": "public-source-discovery",
+          "url": "https://webcam.valtline.it/webcam-brusio",
+          "reviewedAt": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "id": "discovery-9b89242bd8d978e1",
+      "country": "Italy",
+      "region": "Valtellina",
+      "location": "Pista Stelvio Bormio",
+      "name": "Webcam Pista Stelvio Bormio",
+      "sourceUrl": "https://webcam.valtline.it/webcam-bormio-pista-stelvio",
+      "credit": "Valtline · Valtline Webcam",
+      "provider": "webcam.valtline.it",
+      "owner": "Valtline · Valtline Webcam",
+      "creditUrl": "https://webcam.valtline.it/webcam-bormio-pista-stelvio",
+      "sourceKind": "camera-view",
+      "type": "link",
+      "embedUrl": null,
+      "art": "alpine-1.svg",
+      "health": null,
+      "importVersion": 5,
+      "rights": {
+        "openness": "yellow",
+        "embedAllowed": false,
+        "productionAllowed": false,
+        "basis": "Public source discovery; technical demo only. Rights not granted by accessibility.",
+        "termsUrl": "https://webcam.valtline.it/embed/terms",
+        "reviewedAt": "2026-12-01",
+        "commercialUse": "Unverified",
+        "repostAllowed": false,
+        "restrictions": "Keep source attribution and original image proportions. No proxy, recording or rehosting. Official Valtline widgets require site-specific registration; no keys copied.",
+        "verification": "Endpoint reachability checked separately from permission and image freshness."
+      },
+      "provenance": [
+        {
+          "type": "public-source-discovery",
+          "url": "https://webcam.valtline.it/webcam-bormio-pista-stelvio",
+          "reviewedAt": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "id": "discovery-7da95cb1a8b405b2",
+      "country": "Italy",
+      "region": "Valtellina",
+      "location": "Livigno Carosello 3000",
+      "name": "Webcam Livigno Carosello 3000",
+      "sourceUrl": "https://webcam.valtline.it/webcam-livigno-carosello-3000",
+      "credit": "Valtline · webtv.feratel.com",
+      "provider": "webcam.valtline.it",
+      "owner": "Valtline · webtv.feratel.com",
+      "creditUrl": "https://webcam.valtline.it/webcam-livigno-carosello-3000",
+      "sourceKind": "camera-view",
+      "type": "link",
+      "embedUrl": null,
+      "art": "alpine-1.svg",
+      "health": null,
+      "importVersion": 5,
+      "rights": {
+        "openness": "yellow",
+        "embedAllowed": false,
+        "productionAllowed": false,
+        "basis": "Public source discovery; technical demo only. Rights not granted by accessibility.",
+        "termsUrl": "https://webcam.valtline.it/embed/terms",
+        "reviewedAt": "2026-12-01",
+        "commercialUse": "Unverified",
+        "repostAllowed": false,
+        "restrictions": "Keep source attribution and original image proportions. No proxy, recording or rehosting. Official Valtline widgets require site-specific registration; no keys copied.",
+        "verification": "Endpoint reachability checked separately from permission and image freshness."
+      },
+      "provenance": [
+        {
+          "type": "public-source-discovery",
+          "url": "https://webcam.valtline.it/webcam-livigno-carosello-3000",
+          "reviewedAt": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "id": "discovery-314c51cb8e798a9f",
+      "country": "Italy",
+      "region": "Valtellina",
+      "location": "Bormio: Bait da Mighel",
+      "name": "Webcam Bormio: Bait da Mighel",
+      "sourceUrl": "https://webcam.valtline.it/webcam-bait-da-miguel",
+      "credit": "Valtline · Valtline Webcam",
+      "provider": "webcam.valtline.it",
+      "owner": "Valtline · Valtline Webcam",
+      "creditUrl": "https://webcam.valtline.it/webcam-bait-da-miguel",
+      "sourceKind": "camera-view",
+      "type": "link",
+      "embedUrl": null,
+      "art": "alpine-1.svg",
+      "health": null,
+      "importVersion": 5,
+      "rights": {
+        "openness": "yellow",
+        "embedAllowed": false,
+        "productionAllowed": false,
+        "basis": "Public source discovery; technical demo only. Rights not granted by accessibility.",
+        "termsUrl": "https://webcam.valtline.it/embed/terms",
+        "reviewedAt": "2026-12-01",
+        "commercialUse": "Unverified",
+        "repostAllowed": false,
+        "restrictions": "Keep source attribution and original image proportions. No proxy, recording or rehosting. Official Valtline widgets require site-specific registration; no keys copied.",
+        "verification": "Endpoint reachability checked separately from permission and image freshness."
+      },
+      "provenance": [
+        {
+          "type": "public-source-discovery",
+          "url": "https://webcam.valtline.it/webcam-bait-da-miguel",
+          "reviewedAt": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "id": "discovery-1b7926a3eff2fc9f",
+      "country": "Italy",
+      "region": "Valtellina",
+      "location": "Livigno Mottolino",
+      "name": "Webcam Livigno Mottolino",
+      "sourceUrl": "https://webcam.valtline.it/webcam-livigno-mottolino",
+      "credit": "Valtline · webtv.feratel.com",
+      "provider": "webcam.valtline.it",
+      "owner": "Valtline · webtv.feratel.com",
+      "creditUrl": "https://webcam.valtline.it/webcam-livigno-mottolino",
+      "sourceKind": "camera-view",
+      "type": "link",
+      "embedUrl": null,
+      "art": "alpine-1.svg",
+      "health": null,
+      "importVersion": 5,
+      "rights": {
+        "openness": "yellow",
+        "embedAllowed": false,
+        "productionAllowed": false,
+        "basis": "Public source discovery; technical demo only. Rights not granted by accessibility.",
+        "termsUrl": "https://webcam.valtline.it/embed/terms",
+        "reviewedAt": "2026-12-01",
+        "commercialUse": "Unverified",
+        "repostAllowed": false,
+        "restrictions": "Keep source attribution and original image proportions. No proxy, recording or rehosting. Official Valtline widgets require site-specific registration; no keys copied.",
+        "verification": "Endpoint reachability checked separately from permission and image freshness."
+      },
+      "provenance": [
+        {
+          "type": "public-source-discovery",
+          "url": "https://webcam.valtline.it/webcam-livigno-mottolino",
+          "reviewedAt": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "id": "discovery-ad13f22fb588b0e2",
+      "country": "Italy",
+      "region": "Valtellina",
+      "location": "Livigno paese",
+      "name": "Webcam Livigno paese",
+      "sourceUrl": "https://webcam.valtline.it/webcam-livigno-paese",
+      "credit": "Valtline · Valtline Webcam",
+      "provider": "webcam.valtline.it",
+      "owner": "Valtline · Valtline Webcam",
+      "creditUrl": "https://webcam.valtline.it/webcam-livigno-paese",
+      "sourceKind": "camera-view",
+      "type": "link",
+      "embedUrl": null,
+      "art": "alpine-1.svg",
+      "health": null,
+      "importVersion": 5,
+      "rights": {
+        "openness": "yellow",
+        "embedAllowed": false,
+        "productionAllowed": false,
+        "basis": "Public source discovery; technical demo only. Rights not granted by accessibility.",
+        "termsUrl": "https://webcam.valtline.it/embed/terms",
+        "reviewedAt": "2026-12-01",
+        "commercialUse": "Unverified",
+        "repostAllowed": false,
+        "restrictions": "Keep source attribution and original image proportions. No proxy, recording or rehosting. Official Valtline widgets require site-specific registration; no keys copied.",
+        "verification": "Endpoint reachability checked separately from permission and image freshness."
+      },
+      "provenance": [
+        {
+          "type": "public-source-discovery",
+          "url": "https://webcam.valtline.it/webcam-livigno-paese",
+          "reviewedAt": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "id": "discovery-8a8ff287bb55248f",
+      "country": "Italy",
+      "region": "Valtellina",
+      "location": "Livigno: Trepalle",
+      "name": "Webcam Livigno: Trepalle",
+      "sourceUrl": "https://webcam.valtline.it/webcam-trepalle",
+      "credit": "Valtline · paesaggidigitali.it",
+      "provider": "webcam.valtline.it",
+      "owner": "Valtline · paesaggidigitali.it",
+      "creditUrl": "https://webcam.valtline.it/webcam-trepalle",
+      "sourceKind": "camera-view",
+      "type": "link",
+      "embedUrl": null,
+      "art": "alpine-1.svg",
+      "health": null,
+      "importVersion": 5,
+      "rights": {
+        "openness": "yellow",
+        "embedAllowed": false,
+        "productionAllowed": false,
+        "basis": "Public source discovery; technical demo only. Rights not granted by accessibility.",
+        "termsUrl": "https://webcam.valtline.it/embed/terms",
+        "reviewedAt": "2026-12-01",
+        "commercialUse": "Unverified",
+        "repostAllowed": false,
+        "restrictions": "Keep source attribution and original image proportions. No proxy, recording or rehosting. Official Valtline widgets require site-specific registration; no keys copied.",
+        "verification": "Endpoint reachability checked separately from permission and image freshness."
+      },
+      "provenance": [
+        {
+          "type": "public-source-discovery",
+          "url": "https://webcam.valtline.it/webcam-trepalle",
+          "reviewedAt": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "id": "discovery-f723ebb56d8662e9",
+      "country": "Italy",
+      "region": "Valtellina",
+      "location": "Piste del ghiacciaio dello Stelvio",
+      "name": "Webcam Piste del ghiacciaio dello Stelvio",
+      "sourceUrl": "https://webcam.valtline.it/webcam-stelvio",
+      "credit": "Valtline · pirovano.it",
+      "provider": "webcam.valtline.it",
+      "owner": "Valtline · pirovano.it",
+      "creditUrl": "https://webcam.valtline.it/webcam-stelvio",
+      "sourceKind": "camera-view",
+      "type": "link",
+      "embedUrl": null,
+      "art": "alpine-1.svg",
+      "health": null,
+      "importVersion": 5,
+      "rights": {
+        "openness": "yellow",
+        "embedAllowed": false,
+        "productionAllowed": false,
+        "basis": "Public source discovery; technical demo only. Rights not granted by accessibility.",
+        "termsUrl": "https://webcam.valtline.it/embed/terms",
+        "reviewedAt": "2026-12-01",
+        "commercialUse": "Unverified",
+        "repostAllowed": false,
+        "restrictions": "Keep source attribution and original image proportions. No proxy, recording or rehosting. Official Valtline widgets require site-specific registration; no keys copied.",
+        "verification": "Endpoint reachability checked separately from permission and image freshness."
+      },
+      "provenance": [
+        {
+          "type": "public-source-discovery",
+          "url": "https://webcam.valtline.it/webcam-stelvio",
+          "reviewedAt": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "id": "discovery-a717571b4019e95b",
+      "country": "Italy",
+      "region": "Valtellina",
+      "location": "San Nicolò Valfurva",
+      "name": "Webcam San Nicolò Valfurva",
+      "sourceUrl": "https://webcam.valtline.it/webcam-san-nicolo-valfurva",
+      "credit": "Valtline · dropedia.it",
+      "provider": "webcam.valtline.it",
+      "owner": "Valtline · dropedia.it",
+      "creditUrl": "https://webcam.valtline.it/webcam-san-nicolo-valfurva",
+      "sourceKind": "camera-view",
+      "type": "link",
+      "embedUrl": null,
+      "art": "alpine-1.svg",
+      "health": null,
+      "importVersion": 5,
+      "rights": {
+        "openness": "yellow",
+        "embedAllowed": false,
+        "productionAllowed": false,
+        "basis": "Public source discovery; technical demo only. Rights not granted by accessibility.",
+        "termsUrl": "https://webcam.valtline.it/embed/terms",
+        "reviewedAt": "2026-12-01",
+        "commercialUse": "Unverified",
+        "repostAllowed": false,
+        "restrictions": "Keep source attribution and original image proportions. No proxy, recording or rehosting. Official Valtline widgets require site-specific registration; no keys copied.",
+        "verification": "Endpoint reachability checked separately from permission and image freshness."
+      },
+      "provenance": [
+        {
+          "type": "public-source-discovery",
+          "url": "https://webcam.valtline.it/webcam-san-nicolo-valfurva",
+          "reviewedAt": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "id": "discovery-8bf9fb513757652c",
+      "country": "Italy",
+      "region": "Valtellina",
+      "location": "Santa Caterina Valfurva",
+      "name": "Webcam Santa Caterina Valfurva",
+      "sourceUrl": "https://webcam.valtline.it/webcam-santa-caterina-valfurva",
+      "credit": "Valtline · santacaterina.it",
+      "provider": "webcam.valtline.it",
+      "owner": "Valtline · santacaterina.it",
+      "creditUrl": "https://webcam.valtline.it/webcam-santa-caterina-valfurva",
+      "sourceKind": "camera-view",
+      "type": "link",
+      "embedUrl": null,
+      "art": "alpine-1.svg",
+      "health": null,
+      "importVersion": 5,
+      "rights": {
+        "openness": "yellow",
+        "embedAllowed": false,
+        "productionAllowed": false,
+        "basis": "Public source discovery; technical demo only. Rights not granted by accessibility.",
+        "termsUrl": "https://webcam.valtline.it/embed/terms",
+        "reviewedAt": "2026-12-01",
+        "commercialUse": "Unverified",
+        "repostAllowed": false,
+        "restrictions": "Keep source attribution and original image proportions. No proxy, recording or rehosting. Official Valtline widgets require site-specific registration; no keys copied.",
+        "verification": "Endpoint reachability checked separately from permission and image freshness."
+      },
+      "provenance": [
+        {
+          "type": "public-source-discovery",
+          "url": "https://webcam.valtline.it/webcam-santa-caterina-valfurva",
+          "reviewedAt": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "id": "discovery-39d07361fb2d6db8",
+      "country": "Italy",
+      "region": "Valtellina",
+      "location": "Valfurva: Sunny Valley",
+      "name": "Webcam Valfurva: Sunny Valley",
+      "sourceUrl": "https://webcam.valtline.it/webcam-sunny-valley",
+      "credit": "Valtline · sunnyvalley.panomax.com",
+      "provider": "webcam.valtline.it",
+      "owner": "Valtline · sunnyvalley.panomax.com",
+      "creditUrl": "https://webcam.valtline.it/webcam-sunny-valley",
+      "sourceKind": "camera-view",
+      "type": "link",
+      "embedUrl": null,
+      "art": "alpine-1.svg",
+      "health": null,
+      "importVersion": 5,
+      "rights": {
+        "openness": "yellow",
+        "embedAllowed": false,
+        "productionAllowed": false,
+        "basis": "Public source discovery; technical demo only. Rights not granted by accessibility.",
+        "termsUrl": "https://webcam.valtline.it/embed/terms",
+        "reviewedAt": "2026-12-01",
+        "commercialUse": "Unverified",
+        "repostAllowed": false,
+        "restrictions": "Keep source attribution and original image proportions. No proxy, recording or rehosting. Official Valtline widgets require site-specific registration; no keys copied.",
+        "verification": "Endpoint reachability checked separately from permission and image freshness."
+      },
+      "provenance": [
+        {
+          "type": "public-source-discovery",
+          "url": "https://webcam.valtline.it/webcam-sunny-valley",
+          "reviewedAt": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "id": "discovery-ecab11ea0bb16e35",
+      "country": "Italy",
+      "region": "Valtellina",
+      "location": "Isolaccia Valdidentro",
+      "name": "Webcam Isolaccia Valdidentro",
+      "sourceUrl": "https://webcam.valtline.it/webcam-isolaccia-valdidentro",
+      "credit": "Valtline · skiareavalalpisella.it",
+      "provider": "webcam.valtline.it",
+      "owner": "Valtline · skiareavalalpisella.it",
+      "creditUrl": "https://webcam.valtline.it/webcam-isolaccia-valdidentro",
+      "sourceKind": "camera-view",
+      "type": "link",
+      "embedUrl": null,
+      "art": "alpine-1.svg",
+      "health": null,
+      "importVersion": 5,
+      "rights": {
+        "openness": "yellow",
+        "embedAllowed": false,
+        "productionAllowed": false,
+        "basis": "Public source discovery; technical demo only. Rights not granted by accessibility.",
+        "termsUrl": "https://webcam.valtline.it/embed/terms",
+        "reviewedAt": "2026-12-01",
+        "commercialUse": "Unverified",
+        "repostAllowed": false,
+        "restrictions": "Keep source attribution and original image proportions. No proxy, recording or rehosting. Official Valtline widgets require site-specific registration; no keys copied.",
+        "verification": "Endpoint reachability checked separately from permission and image freshness."
+      },
+      "provenance": [
+        {
+          "type": "public-source-discovery",
+          "url": "https://webcam.valtline.it/webcam-isolaccia-valdidentro",
+          "reviewedAt": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "id": "discovery-d12ab28cc06ff0d4",
+      "country": "Italy",
+      "region": "Valtellina",
+      "location": "Grosio: Grosotto",
+      "name": "Webcam Grosio: Grosotto",
+      "sourceUrl": "https://webcam.valtline.it/webcam-grosotto",
+      "credit": "Valtline · laghettogrosotto.fish",
+      "provider": "webcam.valtline.it",
+      "owner": "Valtline · laghettogrosotto.fish",
+      "creditUrl": "https://webcam.valtline.it/webcam-grosotto",
+      "sourceKind": "camera-view",
+      "type": "link",
+      "embedUrl": null,
+      "art": "alpine-1.svg",
+      "health": null,
+      "importVersion": 5,
+      "rights": {
+        "openness": "yellow",
+        "embedAllowed": false,
+        "productionAllowed": false,
+        "basis": "Public source discovery; technical demo only. Rights not granted by accessibility.",
+        "termsUrl": "https://webcam.valtline.it/embed/terms",
+        "reviewedAt": "2026-12-01",
+        "commercialUse": "Unverified",
+        "repostAllowed": false,
+        "restrictions": "Keep source attribution and original image proportions. No proxy, recording or rehosting. Official Valtline widgets require site-specific registration; no keys copied.",
+        "verification": "Endpoint reachability checked separately from permission and image freshness."
+      },
+      "provenance": [
+        {
+          "type": "public-source-discovery",
+          "url": "https://webcam.valtline.it/webcam-grosotto",
+          "reviewedAt": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "id": "discovery-14f2e399bcdf656f",
+      "country": "Italy",
+      "region": "Valtellina",
+      "location": "Grosio: Malghera",
+      "name": "Webcam Grosio: Malghera",
+      "sourceUrl": "https://webcam.valtline.it/webcam-malghera",
+      "credit": "Valtline · rifugiomalghera.it",
+      "provider": "webcam.valtline.it",
+      "owner": "Valtline · rifugiomalghera.it",
+      "creditUrl": "https://webcam.valtline.it/webcam-malghera",
+      "sourceKind": "camera-view",
+      "type": "link",
+      "embedUrl": null,
+      "art": "alpine-1.svg",
+      "health": null,
+      "importVersion": 5,
+      "rights": {
+        "openness": "yellow",
+        "embedAllowed": false,
+        "productionAllowed": false,
+        "basis": "Public source discovery; technical demo only. Rights not granted by accessibility.",
+        "termsUrl": "https://webcam.valtline.it/embed/terms",
+        "reviewedAt": "2026-12-01",
+        "commercialUse": "Unverified",
+        "repostAllowed": false,
+        "restrictions": "Keep source attribution and original image proportions. No proxy, recording or rehosting. Official Valtline widgets require site-specific registration; no keys copied.",
+        "verification": "Endpoint reachability checked separately from permission and image freshness."
+      },
+      "provenance": [
+        {
+          "type": "public-source-discovery",
+          "url": "https://webcam.valtline.it/webcam-malghera",
+          "reviewedAt": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "id": "discovery-3e6f015cd286b3c5",
+      "country": "Switzerland",
+      "region": "Val Müstair",
+      "location": "Müstair panorama",
+      "name": "Webcam Müstair panorama",
+      "sourceUrl": "https://webcam.valtline.it/webcam-mustair-panorama",
+      "credit": "Valtline · val-muestair.ch",
+      "provider": "webcam.valtline.it",
+      "owner": "Valtline · val-muestair.ch",
+      "creditUrl": "https://webcam.valtline.it/webcam-mustair-panorama",
+      "sourceKind": "camera-view",
+      "type": "link",
+      "embedUrl": null,
+      "art": "alpine-1.svg",
+      "health": null,
+      "importVersion": 5,
+      "rights": {
+        "openness": "yellow",
+        "embedAllowed": false,
+        "productionAllowed": false,
+        "basis": "Public source discovery; technical demo only. Rights not granted by accessibility.",
+        "termsUrl": "https://webcam.valtline.it/embed/terms",
+        "reviewedAt": "2026-12-01",
+        "commercialUse": "Unverified",
+        "repostAllowed": false,
+        "restrictions": "Keep source attribution and original image proportions. No proxy, recording or rehosting. Official Valtline widgets require site-specific registration; no keys copied.",
+        "verification": "Endpoint reachability checked separately from permission and image freshness."
+      },
+      "provenance": [
+        {
+          "type": "public-source-discovery",
+          "url": "https://webcam.valtline.it/webcam-mustair-panorama",
+          "reviewedAt": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "id": "discovery-94f93c4c6cd59641",
+      "country": "Switzerland",
+      "region": "Val Müstair",
+      "location": "Müstair: Passo del Forno",
+      "name": "Webcam Müstair: Passo del Forno",
+      "sourceUrl": "https://webcam.valtline.it/webcam-passo-del-forno",
+      "credit": "Valtline · val-muestair.ch",
+      "provider": "webcam.valtline.it",
+      "owner": "Valtline · val-muestair.ch",
+      "creditUrl": "https://webcam.valtline.it/webcam-passo-del-forno",
+      "sourceKind": "camera-view",
+      "type": "link",
+      "embedUrl": null,
+      "art": "alpine-1.svg",
+      "health": null,
+      "importVersion": 5,
+      "rights": {
+        "openness": "yellow",
+        "embedAllowed": false,
+        "productionAllowed": false,
+        "basis": "Public source discovery; technical demo only. Rights not granted by accessibility.",
+        "termsUrl": "https://webcam.valtline.it/embed/terms",
+        "reviewedAt": "2026-12-01",
+        "commercialUse": "Unverified",
+        "repostAllowed": false,
+        "restrictions": "Keep source attribution and original image proportions. No proxy, recording or rehosting. Official Valtline widgets require site-specific registration; no keys copied.",
+        "verification": "Endpoint reachability checked separately from permission and image freshness."
+      },
+      "provenance": [
+        {
+          "type": "public-source-discovery",
+          "url": "https://webcam.valtline.it/webcam-passo-del-forno",
+          "reviewedAt": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "id": "discovery-fb58a1f468f31748",
+      "country": "Italy",
+      "region": "Valsassina",
+      "location": "Val Biandino",
+      "name": "Val Biandino",
+      "sourceUrl": "https://www.lavalsassina.com/webcam_id-10.html",
+      "credit": "www.lavalsassina.com",
+      "provider": "www.lavalsassina.com",
+      "owner": "www.lavalsassina.com",
+      "creditUrl": "https://www.lavalsassina.com/webcam_id-10.html",
+      "sourceKind": "camera-view",
+      "type": "link",
+      "embedUrl": null,
+      "art": "alpine-1.svg",
+      "health": null,
+      "importVersion": 5,
+      "rights": {
+        "openness": "yellow",
+        "embedAllowed": false,
+        "productionAllowed": false,
+        "basis": "Public source discovery; technical demo only. Rights not granted by accessibility.",
+        "termsUrl": null,
+        "reviewedAt": "2026-12-01",
+        "commercialUse": "Unverified",
+        "repostAllowed": false,
+        "restrictions": "Keep source attribution and original image proportions. No proxy, recording or rehosting. Official Valtline widgets require site-specific registration; no keys copied.",
+        "verification": "Endpoint reachability checked separately from permission and image freshness."
+      },
+      "provenance": [
+        {
+          "type": "public-source-discovery",
+          "url": "https://www.lavalsassina.com/webcam_id-10.html",
+          "reviewedAt": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "id": "discovery-69e40a5f96d0be56",
+      "country": "Italy",
+      "region": "Valsassina",
+      "location": "Piani di Bobbio",
+      "name": "Piani di Bobbio: Arrivo cabinovia",
+      "sourceUrl": "https://www.lavalsassina.com/webcam_id-4.html",
+      "credit": "www.lavalsassina.com",
+      "provider": "www.lavalsassina.com",
+      "owner": "www.lavalsassina.com",
+      "creditUrl": "https://www.lavalsassina.com/webcam_id-4.html",
+      "sourceKind": "camera-view",
+      "type": "link",
+      "embedUrl": null,
+      "art": "alpine-1.svg",
+      "health": null,
+      "importVersion": 5,
+      "rights": {
+        "openness": "yellow",
+        "embedAllowed": false,
+        "productionAllowed": false,
+        "basis": "Public source discovery; technical demo only. Rights not granted by accessibility.",
+        "termsUrl": null,
+        "reviewedAt": "2026-12-01",
+        "commercialUse": "Unverified",
+        "repostAllowed": false,
+        "restrictions": "Keep source attribution and original image proportions. No proxy, recording or rehosting. Official Valtline widgets require site-specific registration; no keys copied.",
+        "verification": "Endpoint reachability checked separately from permission and image freshness."
+      },
+      "provenance": [
+        {
+          "type": "public-source-discovery",
+          "url": "https://www.lavalsassina.com/webcam_id-4.html",
+          "reviewedAt": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "id": "discovery-128050cd11c12865",
+      "country": "Italy",
+      "region": "Valsassina",
+      "location": "Barzio",
+      "name": "Vista sulla Grigna da Barzio",
+      "sourceUrl": "https://www.lavalsassina.com/webcam_id-7.html",
+      "credit": "www.lavalsassina.com",
+      "provider": "www.lavalsassina.com",
+      "owner": "www.lavalsassina.com",
+      "creditUrl": "https://www.lavalsassina.com/webcam_id-7.html",
+      "sourceKind": "camera-view",
+      "type": "link",
+      "embedUrl": null,
+      "art": "alpine-1.svg",
+      "health": null,
+      "importVersion": 5,
+      "rights": {
+        "openness": "yellow",
+        "embedAllowed": false,
+        "productionAllowed": false,
+        "basis": "Public source discovery; technical demo only. Rights not granted by accessibility.",
+        "termsUrl": null,
+        "reviewedAt": "2026-12-01",
+        "commercialUse": "Unverified",
+        "repostAllowed": false,
+        "restrictions": "Keep source attribution and original image proportions. No proxy, recording or rehosting. Official Valtline widgets require site-specific registration; no keys copied.",
+        "verification": "Endpoint reachability checked separately from permission and image freshness."
+      },
+      "provenance": [
+        {
+          "type": "public-source-discovery",
+          "url": "https://www.lavalsassina.com/webcam_id-7.html",
+          "reviewedAt": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "id": "discovery-d8efb847332a1343",
+      "country": "Italy",
+      "region": "Valsassina",
+      "location": "Piani d'Erna",
+      "name": "Piani d'Erna: Vista su Lecco",
+      "sourceUrl": "https://www.lavalsassina.com/webcam_id-12.html",
+      "credit": "www.lavalsassina.com",
+      "provider": "www.lavalsassina.com",
+      "owner": "www.lavalsassina.com",
+      "creditUrl": "https://www.lavalsassina.com/webcam_id-12.html",
+      "sourceKind": "camera-view",
+      "type": "link",
+      "embedUrl": null,
+      "art": "alpine-1.svg",
+      "health": null,
+      "importVersion": 5,
+      "rights": {
+        "openness": "yellow",
+        "embedAllowed": false,
+        "productionAllowed": false,
+        "basis": "Public source discovery; technical demo only. Rights not granted by accessibility.",
+        "termsUrl": null,
+        "reviewedAt": "2026-12-01",
+        "commercialUse": "Unverified",
+        "repostAllowed": false,
+        "restrictions": "Keep source attribution and original image proportions. No proxy, recording or rehosting. Official Valtline widgets require site-specific registration; no keys copied.",
+        "verification": "Endpoint reachability checked separately from permission and image freshness."
+      },
+      "provenance": [
+        {
+          "type": "public-source-discovery",
+          "url": "https://www.lavalsassina.com/webcam_id-12.html",
+          "reviewedAt": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "id": "discovery-7ea8ac54d1f2262e",
+      "country": "Italy",
+      "region": "Valsassina",
+      "location": "Piani di Artavaggio",
+      "name": "Piani di Artavaggio",
+      "sourceUrl": "https://www.lavalsassina.com/webcam_id-13.html",
+      "credit": "www.lavalsassina.com",
+      "provider": "www.lavalsassina.com",
+      "owner": "www.lavalsassina.com",
+      "creditUrl": "https://www.lavalsassina.com/webcam_id-13.html",
+      "sourceKind": "camera-view",
+      "type": "link",
+      "embedUrl": null,
+      "art": "alpine-1.svg",
+      "health": null,
+      "importVersion": 5,
+      "rights": {
+        "openness": "yellow",
+        "embedAllowed": false,
+        "productionAllowed": false,
+        "basis": "Public source discovery; technical demo only. Rights not granted by accessibility.",
+        "termsUrl": null,
+        "reviewedAt": "2026-12-01",
+        "commercialUse": "Unverified",
+        "repostAllowed": false,
+        "restrictions": "Keep source attribution and original image proportions. No proxy, recording or rehosting. Official Valtline widgets require site-specific registration; no keys copied.",
+        "verification": "Endpoint reachability checked separately from permission and image freshness."
+      },
+      "provenance": [
+        {
+          "type": "public-source-discovery",
+          "url": "https://www.lavalsassina.com/webcam_id-13.html",
+          "reviewedAt": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "id": "discovery-652085c2e42010be",
+      "country": "Italy",
+      "region": "Valsassina",
+      "location": "Moggio",
+      "name": "Centro di Moggio",
+      "sourceUrl": "https://www.lavalsassina.com/webcam_id-18.html",
+      "credit": "www.lavalsassina.com",
+      "provider": "www.lavalsassina.com",
+      "owner": "www.lavalsassina.com",
+      "creditUrl": "https://www.lavalsassina.com/webcam_id-18.html",
+      "sourceKind": "camera-view",
+      "type": "link",
+      "embedUrl": null,
+      "art": "alpine-1.svg",
+      "health": null,
+      "importVersion": 5,
+      "rights": {
+        "openness": "yellow",
+        "embedAllowed": false,
+        "productionAllowed": false,
+        "basis": "Public source discovery; technical demo only. Rights not granted by accessibility.",
+        "termsUrl": null,
+        "reviewedAt": "2026-12-01",
+        "commercialUse": "Unverified",
+        "repostAllowed": false,
+        "restrictions": "Keep source attribution and original image proportions. No proxy, recording or rehosting. Official Valtline widgets require site-specific registration; no keys copied.",
+        "verification": "Endpoint reachability checked separately from permission and image freshness."
+      },
+      "provenance": [
+        {
+          "type": "public-source-discovery",
+          "url": "https://www.lavalsassina.com/webcam_id-18.html",
+          "reviewedAt": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "id": "discovery-fdc266ea3fb19cf4",
+      "country": "Italy",
+      "region": "Valsassina",
+      "location": "Moggio",
+      "name": "Panoramica su Moggio",
+      "sourceUrl": "https://www.lavalsassina.com/webcam_id-20.html",
+      "credit": "www.lavalsassina.com",
+      "provider": "www.lavalsassina.com",
+      "owner": "www.lavalsassina.com",
+      "creditUrl": "https://www.lavalsassina.com/webcam_id-20.html",
+      "sourceKind": "camera-view",
+      "type": "link",
+      "embedUrl": null,
+      "art": "alpine-1.svg",
+      "health": null,
+      "importVersion": 5,
+      "rights": {
+        "openness": "yellow",
+        "embedAllowed": false,
+        "productionAllowed": false,
+        "basis": "Public source discovery; technical demo only. Rights not granted by accessibility.",
+        "termsUrl": null,
+        "reviewedAt": "2026-12-01",
+        "commercialUse": "Unverified",
+        "repostAllowed": false,
+        "restrictions": "Keep source attribution and original image proportions. No proxy, recording or rehosting. Official Valtline widgets require site-specific registration; no keys copied.",
+        "verification": "Endpoint reachability checked separately from permission and image freshness."
+      },
+      "provenance": [
+        {
+          "type": "public-source-discovery",
+          "url": "https://www.lavalsassina.com/webcam_id-20.html",
+          "reviewedAt": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "id": "discovery-e108381d8f2d069d",
+      "country": "Italy",
+      "region": "Valsassina",
+      "location": "Mandello del Lario",
+      "name": "Mandello del Lario verso la Grigna",
+      "sourceUrl": "https://www.lavalsassina.com/webcam_id-24.html",
+      "credit": "www.lavalsassina.com",
+      "provider": "www.lavalsassina.com",
+      "owner": "www.lavalsassina.com",
+      "creditUrl": "https://www.lavalsassina.com/webcam_id-24.html",
+      "sourceKind": "camera-view",
+      "type": "link",
+      "embedUrl": null,
+      "art": "alpine-1.svg",
+      "health": null,
+      "importVersion": 5,
+      "rights": {
+        "openness": "yellow",
+        "embedAllowed": false,
+        "productionAllowed": false,
+        "basis": "Public source discovery; technical demo only. Rights not granted by accessibility.",
+        "termsUrl": null,
+        "reviewedAt": "2026-12-01",
+        "commercialUse": "Unverified",
+        "repostAllowed": false,
+        "restrictions": "Keep source attribution and original image proportions. No proxy, recording or rehosting. Official Valtline widgets require site-specific registration; no keys copied.",
+        "verification": "Endpoint reachability checked separately from permission and image freshness."
+      },
+      "provenance": [
+        {
+          "type": "public-source-discovery",
+          "url": "https://www.lavalsassina.com/webcam_id-24.html",
+          "reviewedAt": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "id": "discovery-af15bf43b0d130f6",
+      "country": "Italy",
+      "region": "Valsassina",
+      "location": "Rifugio Nicola",
+      "name": "Vista dal Rifugio Nicola",
+      "sourceUrl": "https://www.lavalsassina.com/webcam_id-28.html",
+      "credit": "www.lavalsassina.com",
+      "provider": "www.lavalsassina.com",
+      "owner": "www.lavalsassina.com",
+      "creditUrl": "https://www.lavalsassina.com/webcam_id-28.html",
+      "sourceKind": "camera-view",
+      "type": "link",
+      "embedUrl": null,
+      "art": "alpine-1.svg",
+      "health": null,
+      "importVersion": 5,
+      "rights": {
+        "openness": "yellow",
+        "embedAllowed": false,
+        "productionAllowed": false,
+        "basis": "Public source discovery; technical demo only. Rights not granted by accessibility.",
+        "termsUrl": null,
+        "reviewedAt": "2026-12-01",
+        "commercialUse": "Unverified",
+        "repostAllowed": false,
+        "restrictions": "Keep source attribution and original image proportions. No proxy, recording or rehosting. Official Valtline widgets require site-specific registration; no keys copied.",
+        "verification": "Endpoint reachability checked separately from permission and image freshness."
+      },
+      "provenance": [
+        {
+          "type": "public-source-discovery",
+          "url": "https://www.lavalsassina.com/webcam_id-28.html",
+          "reviewedAt": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "id": "discovery-ade19f4560fb4645",
+      "country": "Italy",
+      "region": "Valsassina",
+      "location": "Grignone",
+      "name": "Grignone",
+      "sourceUrl": "https://www.lavalsassina.com/webcam_id-30.html",
+      "credit": "www.lavalsassina.com",
+      "provider": "www.lavalsassina.com",
+      "owner": "www.lavalsassina.com",
+      "creditUrl": "https://www.lavalsassina.com/webcam_id-30.html",
+      "sourceKind": "camera-view",
+      "type": "link",
+      "embedUrl": null,
+      "art": "alpine-1.svg",
+      "health": null,
+      "importVersion": 5,
+      "rights": {
+        "openness": "yellow",
+        "embedAllowed": false,
+        "productionAllowed": false,
+        "basis": "Public source discovery; technical demo only. Rights not granted by accessibility.",
+        "termsUrl": null,
+        "reviewedAt": "2026-12-01",
+        "commercialUse": "Unverified",
+        "repostAllowed": false,
+        "restrictions": "Keep source attribution and original image proportions. No proxy, recording or rehosting. Official Valtline widgets require site-specific registration; no keys copied.",
+        "verification": "Endpoint reachability checked separately from permission and image freshness."
+      },
+      "provenance": [
+        {
+          "type": "public-source-discovery",
+          "url": "https://www.lavalsassina.com/webcam_id-30.html",
+          "reviewedAt": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "id": "discovery-264a634a6e928909",
+      "country": "Italy",
+      "region": "Valsassina",
+      "location": "Grigne",
+      "name": "Grigne",
+      "sourceUrl": "https://www.lavalsassina.com/webcam_id-31.html",
+      "credit": "www.lavalsassina.com",
+      "provider": "www.lavalsassina.com",
+      "owner": "www.lavalsassina.com",
+      "creditUrl": "https://www.lavalsassina.com/webcam_id-31.html",
+      "sourceKind": "camera-view",
+      "type": "link",
+      "embedUrl": null,
+      "art": "alpine-1.svg",
+      "health": null,
+      "importVersion": 5,
+      "rights": {
+        "openness": "yellow",
+        "embedAllowed": false,
+        "productionAllowed": false,
+        "basis": "Public source discovery; technical demo only. Rights not granted by accessibility.",
+        "termsUrl": null,
+        "reviewedAt": "2026-12-01",
+        "commercialUse": "Unverified",
+        "repostAllowed": false,
+        "restrictions": "Keep source attribution and original image proportions. No proxy, recording or rehosting. Official Valtline widgets require site-specific registration; no keys copied.",
+        "verification": "Endpoint reachability checked separately from permission and image freshness."
+      },
+      "provenance": [
+        {
+          "type": "public-source-discovery",
+          "url": "https://www.lavalsassina.com/webcam_id-31.html",
+          "reviewedAt": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "id": "discovery-2ea70a499832ff3f",
+      "country": "Italy",
+      "region": "Lombardia",
+      "location": "Bormio",
+      "name": "Webcam Bormio",
+      "sourceUrl": "https://www.mtbi.it/bike/bormio/webcam/bormio-panorama",
+      "credit": "Camera owner credited by MTBi",
+      "provider": "www.webcam.valtline.it",
+      "owner": "Camera owner credited by MTBi",
+      "creditUrl": "https://www.mtbi.it/bike/bormio/webcam/bormio-panorama",
+      "sourceKind": "camera-view",
+      "type": "link",
+      "embedUrl": null,
+      "art": "alpine-1.svg",
+      "health": null,
+      "importVersion": 5,
+      "rights": {
+        "openness": "yellow",
+        "embedAllowed": false,
+        "productionAllowed": false,
+        "basis": "Public source discovery; technical demo only. Rights not granted by accessibility.",
+        "termsUrl": null,
+        "reviewedAt": "2026-12-01",
+        "commercialUse": "Unverified",
+        "repostAllowed": false,
+        "restrictions": "Keep source attribution and original image proportions. No proxy, recording or rehosting. Official Valtline widgets require site-specific registration; no keys copied.",
+        "verification": "Endpoint reachability checked separately from permission and image freshness."
+      },
+      "provenance": [
+        {
+          "type": "public-source-discovery",
+          "url": "https://www.mtbi.it/bike/bormio/webcam/bormio-panorama",
+          "reviewedAt": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "id": "discovery-376028661832a0bb",
+      "country": "Italy",
+      "region": "Lombardia",
+      "location": "Bormio",
+      "name": "Webcam Bormio Centro via Roma",
+      "sourceUrl": "https://www.mtbi.it/bike/bormio/webcam/bormio-centro-via-roma",
+      "credit": "Camera owner credited by MTBi",
+      "provider": "www.webcam.valtline.it",
+      "owner": "Camera owner credited by MTBi",
+      "creditUrl": "https://www.mtbi.it/bike/bormio/webcam/bormio-centro-via-roma",
+      "sourceKind": "camera-view",
+      "type": "link",
+      "embedUrl": null,
+      "art": "alpine-1.svg",
+      "health": null,
+      "importVersion": 5,
+      "rights": {
+        "openness": "yellow",
+        "embedAllowed": false,
+        "productionAllowed": false,
+        "basis": "Public source discovery; technical demo only. Rights not granted by accessibility.",
+        "termsUrl": null,
+        "reviewedAt": "2026-12-01",
+        "commercialUse": "Unverified",
+        "repostAllowed": false,
+        "restrictions": "Keep source attribution and original image proportions. No proxy, recording or rehosting. Official Valtline widgets require site-specific registration; no keys copied.",
+        "verification": "Endpoint reachability checked separately from permission and image freshness."
+      },
+      "provenance": [
+        {
+          "type": "public-source-discovery",
+          "url": "https://www.mtbi.it/bike/bormio/webcam/bormio-centro-via-roma",
+          "reviewedAt": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "id": "discovery-954f8acad7605cb7",
+      "country": "Italy",
+      "region": "Lombardia",
+      "location": "Bormio",
+      "name": "Webcam Bormio Cima Bianca",
+      "sourceUrl": "https://www.mtbi.it/bike/bormio/webcam/bormio-cima-bianca",
+      "credit": "Camera owner credited by MTBi",
+      "provider": "webtv.feratel.com",
+      "owner": "Camera owner credited by MTBi",
+      "creditUrl": "https://www.mtbi.it/bike/bormio/webcam/bormio-cima-bianca",
+      "sourceKind": "camera-view",
+      "type": "link",
+      "embedUrl": null,
+      "art": "alpine-1.svg",
+      "health": null,
+      "importVersion": 5,
+      "rights": {
+        "openness": "yellow",
+        "embedAllowed": false,
+        "productionAllowed": false,
+        "basis": "Public source discovery; technical demo only. Rights not granted by accessibility.",
+        "termsUrl": null,
+        "reviewedAt": "2026-12-01",
+        "commercialUse": "Unverified",
+        "repostAllowed": false,
+        "restrictions": "Keep source attribution and original image proportions. No proxy, recording or rehosting. Official Valtline widgets require site-specific registration; no keys copied.",
+        "verification": "Endpoint reachability checked separately from permission and image freshness."
+      },
+      "provenance": [
+        {
+          "type": "public-source-discovery",
+          "url": "https://www.mtbi.it/bike/bormio/webcam/bormio-cima-bianca",
+          "reviewedAt": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "id": "discovery-06a37ac1f36a69d6",
+      "country": "Italy",
+      "region": "Lombardia",
+      "location": "Bormio",
+      "name": "Webcam Bormio 2000",
+      "sourceUrl": "https://www.mtbi.it/bike/bormio/webcam/bormio-2000",
+      "credit": "Camera owner credited by MTBi",
+      "provider": "webtv.feratel.com",
+      "owner": "Camera owner credited by MTBi",
+      "creditUrl": "https://www.mtbi.it/bike/bormio/webcam/bormio-2000",
+      "sourceKind": "camera-view",
+      "type": "link",
+      "embedUrl": null,
+      "art": "alpine-1.svg",
+      "health": null,
+      "importVersion": 5,
+      "rights": {
+        "openness": "yellow",
+        "embedAllowed": false,
+        "productionAllowed": false,
+        "basis": "Public source discovery; technical demo only. Rights not granted by accessibility.",
+        "termsUrl": null,
+        "reviewedAt": "2026-12-01",
+        "commercialUse": "Unverified",
+        "repostAllowed": false,
+        "restrictions": "Keep source attribution and original image proportions. No proxy, recording or rehosting. Official Valtline widgets require site-specific registration; no keys copied.",
+        "verification": "Endpoint reachability checked separately from permission and image freshness."
+      },
+      "provenance": [
+        {
+          "type": "public-source-discovery",
+          "url": "https://www.mtbi.it/bike/bormio/webcam/bormio-2000",
+          "reviewedAt": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "id": "discovery-1204c7775ded6bfa",
+      "country": "Italy",
+      "region": "Valsassina",
+      "location": "Monte Legnone",
+      "name": "Monte Legnone",
+      "sourceUrl": "https://www.lavalsassina.com/webcam_id-32.html",
+      "credit": "www.lavalsassina.com",
+      "provider": "www.lavalsassina.com",
+      "owner": "www.lavalsassina.com",
+      "creditUrl": "https://www.lavalsassina.com/webcam_id-32.html",
+      "sourceKind": "camera-view",
+      "type": "link",
+      "embedUrl": null,
+      "art": "alpine-1.svg",
+      "health": null,
+      "importVersion": 5,
+      "rights": {
+        "openness": "yellow",
+        "embedAllowed": false,
+        "productionAllowed": false,
+        "basis": "Public source discovery; technical demo only. Rights not granted by accessibility.",
+        "termsUrl": null,
+        "reviewedAt": "2026-12-01",
+        "commercialUse": "Unverified",
+        "repostAllowed": false,
+        "restrictions": "Keep source attribution and original image proportions. No proxy, recording or rehosting. Official Valtline widgets require site-specific registration; no keys copied.",
+        "verification": "Endpoint reachability checked separately from permission and image freshness."
+      },
+      "provenance": [
+        {
+          "type": "public-source-discovery",
+          "url": "https://www.lavalsassina.com/webcam_id-32.html",
+          "reviewedAt": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "id": "discovery-4898bb5b127f0575",
+      "country": "Italy",
+      "region": "Valsassina",
+      "location": "Pizzo Tre Signori",
+      "name": "Pizzo Tre Signori",
+      "sourceUrl": "https://www.lavalsassina.com/webcam_id-33.html",
+      "credit": "www.lavalsassina.com",
+      "provider": "www.lavalsassina.com",
+      "owner": "www.lavalsassina.com",
+      "creditUrl": "https://www.lavalsassina.com/webcam_id-33.html",
+      "sourceKind": "camera-view",
+      "type": "link",
+      "embedUrl": null,
+      "art": "alpine-1.svg",
+      "health": null,
+      "importVersion": 5,
+      "rights": {
+        "openness": "yellow",
+        "embedAllowed": false,
+        "productionAllowed": false,
+        "basis": "Public source discovery; technical demo only. Rights not granted by accessibility.",
+        "termsUrl": null,
+        "reviewedAt": "2026-12-01",
+        "commercialUse": "Unverified",
+        "repostAllowed": false,
+        "restrictions": "Keep source attribution and original image proportions. No proxy, recording or rehosting. Official Valtline widgets require site-specific registration; no keys copied.",
+        "verification": "Endpoint reachability checked separately from permission and image freshness."
+      },
+      "provenance": [
+        {
+          "type": "public-source-discovery",
+          "url": "https://www.lavalsassina.com/webcam_id-33.html",
+          "reviewedAt": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "id": "discovery-4fb0c8c459d6d840",
+      "country": "Italy",
+      "region": "Valsassina",
+      "location": "Monte Orscellera",
+      "name": "Zuccone Campelli dal Monte Orscellera",
+      "sourceUrl": "https://www.lavalsassina.com/webcam_id-34.html",
+      "credit": "www.lavalsassina.com",
+      "provider": "www.lavalsassina.com",
+      "owner": "www.lavalsassina.com",
+      "creditUrl": "https://www.lavalsassina.com/webcam_id-34.html",
+      "sourceKind": "camera-view",
+      "type": "link",
+      "embedUrl": null,
+      "art": "alpine-1.svg",
+      "health": null,
+      "importVersion": 5,
+      "rights": {
+        "openness": "yellow",
+        "embedAllowed": false,
+        "productionAllowed": false,
+        "basis": "Public source discovery; technical demo only. Rights not granted by accessibility.",
+        "termsUrl": null,
+        "reviewedAt": "2026-12-01",
+        "commercialUse": "Unverified",
+        "repostAllowed": false,
+        "restrictions": "Keep source attribution and original image proportions. No proxy, recording or rehosting. Official Valtline widgets require site-specific registration; no keys copied.",
+        "verification": "Endpoint reachability checked separately from permission and image freshness."
+      },
+      "provenance": [
+        {
+          "type": "public-source-discovery",
+          "url": "https://www.lavalsassina.com/webcam_id-34.html",
+          "reviewedAt": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "id": "discovery-470e9762a548765a",
+      "country": "Italy",
+      "region": "Lombardia",
+      "location": "Oga",
+      "name": "Webcam Bormio Oga San Colombano m. 2400",
+      "sourceUrl": "https://www.mtbi.it/bike/bormio/webcam/oga-san-colombano-m-2400",
+      "credit": "Camera owner credited by MTBi",
+      "provider": "www.oga.so.it",
+      "owner": "Camera owner credited by MTBi",
+      "creditUrl": "https://www.mtbi.it/bike/bormio/webcam/oga-san-colombano-m-2400",
+      "sourceKind": "camera-view",
+      "type": "link",
+      "embedUrl": null,
+      "art": "alpine-1.svg",
+      "health": null,
+      "importVersion": 5,
+      "rights": {
+        "openness": "yellow",
+        "embedAllowed": false,
+        "productionAllowed": false,
+        "basis": "Public source discovery; technical demo only. Rights not granted by accessibility.",
+        "termsUrl": null,
+        "reviewedAt": "2026-12-01",
+        "commercialUse": "Unverified",
+        "repostAllowed": false,
+        "restrictions": "Keep source attribution and original image proportions. No proxy, recording or rehosting. Official Valtline widgets require site-specific registration; no keys copied.",
+        "verification": "Endpoint reachability checked separately from permission and image freshness."
+      },
+      "provenance": [
+        {
+          "type": "public-source-discovery",
+          "url": "https://www.mtbi.it/bike/bormio/webcam/oga-san-colombano-m-2400",
+          "reviewedAt": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "id": "discovery-e85d09d65fad8975",
+      "country": "Italy",
+      "region": "Lombardia",
+      "location": "Foppolo",
+      "name": "Foppolo and Rifugio Montebello",
+      "sourceUrl": "https://foppolowebcam.com/",
+      "credit": "Camera owners credited by Foppolo Webcam",
+      "provider": "www.clan2cdm.it",
+      "owner": "Camera owners credited by Foppolo Webcam",
+      "creditUrl": "https://foppolowebcam.com/",
+      "sourceKind": "camera-view",
+      "type": "link",
+      "embedUrl": null,
+      "art": "alpine-1.svg",
+      "health": null,
+      "importVersion": 5,
+      "rights": {
+        "openness": "yellow",
+        "embedAllowed": false,
+        "productionAllowed": false,
+        "basis": "Public source discovery; technical demo only. Rights not granted by accessibility.",
+        "termsUrl": null,
+        "reviewedAt": "2026-12-01",
+        "commercialUse": "Unverified",
+        "repostAllowed": false,
+        "restrictions": "Keep source attribution and original image proportions. No proxy, recording or rehosting. Official Valtline widgets require site-specific registration; no keys copied.",
+        "verification": "Endpoint reachability checked separately from permission and image freshness."
+      },
+      "provenance": [
+        {
+          "type": "public-source-discovery",
+          "url": "https://foppolowebcam.com/",
+          "reviewedAt": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "id": "discovery-0906b2232c612823",
+      "country": "Italy",
+      "region": "Lombardia",
+      "location": "Pian delle Betulle - Alpe di Paglio",
+      "name": "Pian delle Betulle — provider website",
+      "sourceUrl": "https://www.relivecam.com/it/webcam/Italia/Lombardia/Lecco/Margno/Pian-delle-Betulle.html",
+      "credit": "ReLiveCam",
+      "provider": "www.relivecam.com",
+      "owner": "ReLiveCam",
+      "creditUrl": "https://www.relivecam.com/it/webcam/Italia/Lombardia/Lecco/Margno/Pian-delle-Betulle.html",
+      "sourceKind": "camera-view",
+      "type": "link",
+      "embedUrl": null,
+      "art": "alpine-1.svg",
+      "health": null,
+      "importVersion": 5,
+      "rights": {
+        "openness": "yellow",
+        "embedAllowed": false,
+        "productionAllowed": false,
+        "basis": "Public source discovery; technical demo only. Rights not granted by accessibility.",
+        "termsUrl": null,
+        "reviewedAt": "2026-12-01",
+        "commercialUse": "Unverified",
+        "repostAllowed": false,
+        "restrictions": "Keep source attribution and original image proportions. No proxy, recording or rehosting. Official Valtline widgets require site-specific registration; no keys copied.",
+        "verification": "Endpoint reachability checked separately from permission and image freshness."
+      },
+      "provenance": [
+        {
+          "type": "public-source-discovery",
+          "url": "https://www.relivecam.com/it/webcam/Italia/Lombardia/Lecco/Margno/Pian-delle-Betulle.html",
+          "reviewedAt": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "id": "discovery-aae1d8fb98c11977",
+      "country": "Italy",
+      "region": "Lombardia",
+      "location": "Oga",
+      "name": "Webcam Bormio Oga dall'Albergo al forte",
+      "sourceUrl": "https://www.mtbi.it/bike/bormio/webcam/oga-dallalbergo-al-forte",
+      "credit": "Camera owner credited by MTBi",
+      "provider": "www.oga.so.it",
+      "owner": "Camera owner credited by MTBi",
+      "creditUrl": "https://www.mtbi.it/bike/bormio/webcam/oga-dallalbergo-al-forte",
+      "sourceKind": "camera-view",
+      "type": "link",
+      "embedUrl": null,
+      "art": "alpine-1.svg",
+      "health": null,
+      "importVersion": 5,
+      "rights": {
+        "openness": "yellow",
+        "embedAllowed": false,
+        "productionAllowed": false,
+        "basis": "Public source discovery; technical demo only. Rights not granted by accessibility.",
+        "termsUrl": null,
+        "reviewedAt": "2026-12-01",
+        "commercialUse": "Unverified",
+        "repostAllowed": false,
+        "restrictions": "Keep source attribution and original image proportions. No proxy, recording or rehosting. Official Valtline widgets require site-specific registration; no keys copied.",
+        "verification": "Endpoint reachability checked separately from permission and image freshness."
+      },
+      "provenance": [
+        {
+          "type": "public-source-discovery",
+          "url": "https://www.mtbi.it/bike/bormio/webcam/oga-dallalbergo-al-forte",
+          "reviewedAt": "2026-12-01"
+        }
+      ]
     }
   ],
   "sourceWorkbooks": [

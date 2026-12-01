@@ -1,0 +1,3199 @@
+{
+  "checkedAt": "2026-12-01T12:12:43.387398+00:00",
+  "addedSources": 103,
+  "candidateSources": 104,
+  "checkedEndpoints": 123,
+  "results": [
+    {
+      "url": "https://webcam.valtline.it/api/webcam/livigno-via-plan/latest",
+      "kind": "image",
+      "providers": [
+        "webcam.valtline.it"
+      ],
+      "cameras": [
+        "discovery-d6896b2ae53c00cd"
+      ],
+      "rights": [
+        "yellow"
+      ],
+      "checkedAt": "2026-12-01T12:12:34.083326+00:00",
+      "status": "not-applicable",
+      "reason": "XFO/frame-ancestors do not govern image hotlinking; review rights and browser loading separately.",
+      "httpStatus": 200,
+      "finalUrl": "https://webcam.valtline.it/api/webcam/livigno-via-plan/latest",
+      "xFrameOptions": [
+        "SAMEORIGIN"
+      ],
+      "csp": [
+        "object-src 'none'; base-uri 'self'; frame-ancestors 'self'; report-uri /api/csp"
+      ],
+      "cspReportOnly": [],
+      "setsCookies": false,
+      "redirects": []
+    },
+    {
+      "url": "https://webcam.valtline.it/api/webcam/bormio-paese/latest",
+      "kind": "image",
+      "providers": [
+        "webcam.valtline.it"
+      ],
+      "cameras": [
+        "discovery-0b98ebfcd9dc44ab"
+      ],
+      "rights": [
+        "yellow"
+      ],
+      "checkedAt": "2026-12-01T12:12:34.087877+00:00",
+      "status": "not-applicable",
+      "reason": "XFO/frame-ancestors do not govern image hotlinking; review rights and browser loading separately.",
+      "httpStatus": 200,
+      "finalUrl": "https://webcam.valtline.it/api/webcam/bormio-paese/latest",
+      "xFrameOptions": [
+        "SAMEORIGIN"
+      ],
+      "csp": [
+        "object-src 'none'; base-uri 'self'; frame-ancestors 'self'; report-uri /api/csp"
+      ],
+      "cspReportOnly": [],
+      "setsCookies": false,
+      "redirects": []
+    },
+    {
+      "url": "https://webcam.valtline.it/api/webcam/tirano/latest",
+      "kind": "image",
+      "providers": [
+        "webcam.valtline.it"
+      ],
+      "cameras": [
+        "discovery-6340d271893ff091"
+      ],
+      "rights": [
+        "yellow"
+      ],
+      "checkedAt": "2026-12-01T12:12:34.087877+00:00",
+      "status": "not-applicable",
+      "reason": "XFO/frame-ancestors do not govern image hotlinking; review rights and browser loading separately.",
+      "httpStatus": 200,
+      "finalUrl": "https://webcam.valtline.it/api/webcam/tirano/latest",
+      "xFrameOptions": [
+        "SAMEORIGIN"
+      ],
+      "csp": [
+        "object-src 'none'; base-uri 'self'; frame-ancestors 'self'; report-uri /api/csp"
+      ],
+      "cspReportOnly": [],
+      "setsCookies": false,
+      "redirects": []
+    },
+    {
+      "url": "https://webcam.valtline.it/api/webcam/passo-dello-stelvio-valico/latest",
+      "kind": "image",
+      "providers": [
+        "webcam.valtline.it"
+      ],
+      "cameras": [
+        "discovery-5e23f4508c5acab4"
+      ],
+      "rights": [
+        "yellow"
+      ],
+      "checkedAt": "2026-12-01T12:12:34.087877+00:00",
+      "status": "not-applicable",
+      "reason": "XFO/frame-ancestors do not govern image hotlinking; review rights and browser loading separately.",
+      "httpStatus": 200,
+      "finalUrl": "https://webcam.valtline.it/api/webcam/passo-dello-stelvio-valico/latest",
+      "xFrameOptions": [
+        "SAMEORIGIN"
+      ],
+      "csp": [
+        "object-src 'none'; base-uri 'self'; frame-ancestors 'self'; report-uri /api/csp"
+      ],
+      "cspReportOnly": [],
+      "setsCookies": false,
+      "redirects": []
+    },
+    {
+      "url": "https://webcam.valtline.it/api/webcam/morbegno/latest",
+      "kind": "image",
+      "providers": [
+        "webcam.valtline.it"
+      ],
+      "cameras": [
+        "discovery-fe304823de0ab4d3"
+      ],
+      "rights": [
+        "yellow"
+      ],
+      "checkedAt": "2026-12-01T12:12:34.087877+00:00",
+      "status": "not-applicable",
+      "reason": "XFO/frame-ancestors do not govern image hotlinking; review rights and browser loading separately.",
+      "httpStatus": 200,
+      "finalUrl": "https://webcam.valtline.it/api/webcam/morbegno/latest",
+      "xFrameOptions": [
+        "SAMEORIGIN"
+      ],
+      "csp": [
+        "object-src 'none'; base-uri 'self'; frame-ancestors 'self'; report-uri /api/csp"
+      ],
+      "cspReportOnly": [],
+      "setsCookies": false,
+      "redirects": []
+    },
+    {
+      "url": "https://webcam.valtline.it/api/webcam/aprica/latest",
+      "kind": "image",
+      "providers": [
+        "webcam.valtline.it"
+      ],
+      "cameras": [
+        "discovery-141c333cb98f5f58"
+      ],
+      "rights": [
+        "yellow"
+      ],
+      "checkedAt": "2026-12-01T12:12:34.087877+00:00",
+      "status": "not-applicable",
+      "reason": "XFO/frame-ancestors do not govern image hotlinking; review rights and browser loading separately.",
+      "httpStatus": 200,
+      "finalUrl": "https://webcam.valtline.it/api/webcam/aprica/latest",
+      "xFrameOptions": [
+        "SAMEORIGIN"
+      ],
+      "csp": [
+        "object-src 'none'; base-uri 'self'; frame-ancestors 'self'; report-uri /api/csp"
+      ],
+      "cspReportOnly": [],
+      "setsCookies": false,
+      "redirects": []
+    },
+    {
+      "url": "https://webcam.valtline.it/api/webcam/passo-gavia/latest",
+      "kind": "image",
+      "providers": [
+        "webcam.valtline.it"
+      ],
+      "cameras": [
+        "discovery-12e88f19026a680f"
+      ],
+      "rights": [
+        "yellow"
+      ],
+      "checkedAt": "2026-12-01T12:12:34.300875+00:00",
+      "status": "not-applicable",
+      "reason": "XFO/frame-ancestors do not govern image hotlinking; review rights and browser loading separately.",
+      "httpStatus": 200,
+      "finalUrl": "https://webcam.valtline.it/api/webcam/passo-gavia/latest",
+      "xFrameOptions": [
+        "SAMEORIGIN"
+      ],
+      "csp": [
+        "object-src 'none'; base-uri 'self'; frame-ancestors 'self'; report-uri /api/csp"
+      ],
+      "cspReportOnly": [],
+      "setsCookies": false,
+      "redirects": []
+    },
+    {
+      "url": "https://webcam.valtline.it/api/webcam/valmalenco/latest",
+      "kind": "image",
+      "providers": [
+        "webcam.valtline.it"
+      ],
+      "cameras": [
+        "discovery-19ade6c5d6a4064c"
+      ],
+      "rights": [
+        "yellow"
+      ],
+      "checkedAt": "2026-12-01T12:12:34.317540+00:00",
+      "status": "not-applicable",
+      "reason": "XFO/frame-ancestors do not govern image hotlinking; review rights and browser loading separately.",
+      "httpStatus": 200,
+      "finalUrl": "https://webcam.valtline.it/api/webcam/valmalenco/latest",
+      "xFrameOptions": [
+        "SAMEORIGIN"
+      ],
+      "csp": [
+        "object-src 'none'; base-uri 'self'; frame-ancestors 'self'; report-uri /api/csp"
+      ],
+      "cspReportOnly": [],
+      "setsCookies": false,
+      "redirects": []
+    },
+    {
+      "url": "https://webcam.valtline.it/api/webcam/cima-piazzi/latest",
+      "kind": "image",
+      "providers": [
+        "webcam.valtline.it"
+      ],
+      "cameras": [
+        "discovery-bd6058bcba8df589"
+      ],
+      "rights": [
+        "yellow"
+      ],
+      "checkedAt": "2026-12-01T12:12:34.318545+00:00",
+      "status": "not-applicable",
+      "reason": "XFO/frame-ancestors do not govern image hotlinking; review rights and browser loading separately.",
+      "httpStatus": 200,
+      "finalUrl": "https://webcam.valtline.it/api/webcam/cima-piazzi/latest",
+      "xFrameOptions": [
+        "SAMEORIGIN"
+      ],
+      "csp": [
+        "object-src 'none'; base-uri 'self'; frame-ancestors 'self'; report-uri /api/csp"
+      ],
+      "cspReportOnly": [],
+      "setsCookies": false,
+      "redirects": []
+    },
+    {
+      "url": "https://webcam.valtline.it/api/webcam/ghiacciaio-dei-forni/latest",
+      "kind": "image",
+      "providers": [
+        "webcam.valtline.it"
+      ],
+      "cameras": [
+        "discovery-ae4f54b1c1041e73"
+      ],
+      "rights": [
+        "yellow"
+      ],
+      "checkedAt": "2026-12-01T12:12:34.318545+00:00",
+      "status": "not-applicable",
+      "reason": "XFO/frame-ancestors do not govern image hotlinking; review rights and browser loading separately.",
+      "httpStatus": 200,
+      "finalUrl": "https://webcam.valtline.it/api/webcam/ghiacciaio-dei-forni/latest",
+      "xFrameOptions": [
+        "SAMEORIGIN"
+      ],
+      "csp": [
+        "object-src 'none'; base-uri 'self'; frame-ancestors 'self'; report-uri /api/csp"
+      ],
+      "cspReportOnly": [],
+      "setsCookies": false,
+      "redirects": []
+    },
+    {
+      "url": "https://webcam.valtline.it/api/webcam/val-di-rezzalo/latest",
+      "kind": "image",
+      "providers": [
+        "webcam.valtline.it"
+      ],
+      "cameras": [
+        "discovery-df201d1ae2920785"
+      ],
+      "rights": [
+        "yellow"
+      ],
+      "checkedAt": "2026-12-01T12:12:34.341301+00:00",
+      "status": "not-applicable",
+      "reason": "XFO/frame-ancestors do not govern image hotlinking; review rights and browser loading separately.",
+      "httpStatus": 200,
+      "finalUrl": "https://webcam.valtline.it/api/webcam/val-di-rezzalo/latest",
+      "xFrameOptions": [
+        "SAMEORIGIN"
+      ],
+      "csp": [
+        "object-src 'none'; base-uri 'self'; frame-ancestors 'self'; report-uri /api/csp"
+      ],
+      "cspReportOnly": [],
+      "setsCookies": false,
+      "redirects": []
+    },
+    {
+      "url": "https://webcam.valtline.it/api/webcam/grosio-paese/latest",
+      "kind": "image",
+      "providers": [
+        "webcam.valtline.it"
+      ],
+      "cameras": [
+        "discovery-c9cdc7c0857c0031"
+      ],
+      "rights": [
+        "yellow"
+      ],
+      "checkedAt": "2026-12-01T12:12:34.353967+00:00",
+      "status": "not-applicable",
+      "reason": "XFO/frame-ancestors do not govern image hotlinking; review rights and browser loading separately.",
+      "httpStatus": 200,
+      "finalUrl": "https://webcam.valtline.it/api/webcam/grosio-paese/latest",
+      "xFrameOptions": [
+        "SAMEORIGIN"
+      ],
+      "csp": [
+        "object-src 'none'; base-uri 'self'; frame-ancestors 'self'; report-uri /api/csp"
+      ],
+      "cspReportOnly": [],
+      "setsCookies": false,
+      "redirects": []
+    },
+    {
+      "url": "https://webcam.valtline.it/api/webcam/val-gerola/latest",
+      "kind": "image",
+      "providers": [
+        "webcam.valtline.it"
+      ],
+      "cameras": [
+        "discovery-15b060f030b21915"
+      ],
+      "rights": [
+        "yellow"
+      ],
+      "checkedAt": "2026-12-01T12:12:34.408081+00:00",
+      "status": "not-applicable",
+      "reason": "XFO/frame-ancestors do not govern image hotlinking; review rights and browser loading separately.",
+      "httpStatus": 200,
+      "finalUrl": "https://webcam.valtline.it/api/webcam/val-gerola/latest",
+      "xFrameOptions": [
+        "SAMEORIGIN"
+      ],
+      "csp": [
+        "object-src 'none'; base-uri 'self'; frame-ancestors 'self'; report-uri /api/csp"
+      ],
+      "cspReportOnly": [],
+      "setsCookies": false,
+      "redirects": []
+    },
+    {
+      "url": "https://webcam.valtline.it/api/webcam/trivigno/latest",
+      "kind": "image",
+      "providers": [
+        "webcam.valtline.it"
+      ],
+      "cameras": [
+        "discovery-a08f8ca9db3f3e16"
+      ],
+      "rights": [
+        "yellow"
+      ],
+      "checkedAt": "2026-12-01T12:12:34.429482+00:00",
+      "status": "not-applicable",
+      "reason": "XFO/frame-ancestors do not govern image hotlinking; review rights and browser loading separately.",
+      "httpStatus": 200,
+      "finalUrl": "https://webcam.valtline.it/api/webcam/trivigno/latest",
+      "xFrameOptions": [
+        "SAMEORIGIN"
+      ],
+      "csp": [
+        "object-src 'none'; base-uri 'self'; frame-ancestors 'self'; report-uri /api/csp"
+      ],
+      "cspReportOnly": [],
+      "setsCookies": false,
+      "redirects": []
+    },
+    {
+      "url": "https://webcam.valtline.it/api/webcam/oga/latest",
+      "kind": "image",
+      "providers": [
+        "webcam.valtline.it"
+      ],
+      "cameras": [
+        "discovery-bc03a5491de4c216"
+      ],
+      "rights": [
+        "yellow"
+      ],
+      "checkedAt": "2026-12-01T12:12:34.441913+00:00",
+      "status": "not-applicable",
+      "reason": "XFO/frame-ancestors do not govern image hotlinking; review rights and browser loading separately.",
+      "httpStatus": 200,
+      "finalUrl": "https://webcam.valtline.it/api/webcam/oga/latest",
+      "xFrameOptions": [
+        "SAMEORIGIN"
+      ],
+      "csp": [
+        "object-src 'none'; base-uri 'self'; frame-ancestors 'self'; report-uri /api/csp"
+      ],
+      "cspReportOnly": [],
+      "setsCookies": false,
+      "redirects": []
+    },
+    {
+      "url": "https://webcam.valtline.it/api/webcam/piateda/latest",
+      "kind": "image",
+      "providers": [
+        "webcam.valtline.it"
+      ],
+      "cameras": [
+        "discovery-8e0331caa500e082"
+      ],
+      "rights": [
+        "yellow"
+      ],
+      "checkedAt": "2026-12-01T12:12:34.457852+00:00",
+      "status": "not-applicable",
+      "reason": "XFO/frame-ancestors do not govern image hotlinking; review rights and browser loading separately.",
+      "httpStatus": 200,
+      "finalUrl": "https://webcam.valtline.it/api/webcam/piateda/latest",
+      "xFrameOptions": [
+        "SAMEORIGIN"
+      ],
+      "csp": [
+        "object-src 'none'; base-uri 'self'; frame-ancestors 'self'; report-uri /api/csp"
+      ],
+      "cspReportOnly": [],
+      "setsCookies": false,
+      "redirects": []
+    },
+    {
+      "url": "https://webcam.valtline.it/api/webcam/rifugio-marco-e-rosa/latest",
+      "kind": "image",
+      "providers": [
+        "webcam.valtline.it"
+      ],
+      "cameras": [
+        "discovery-0c4817299153288f"
+      ],
+      "rights": [
+        "yellow"
+      ],
+      "checkedAt": "2026-12-01T12:12:34.487649+00:00",
+      "status": "not-applicable",
+      "reason": "XFO/frame-ancestors do not govern image hotlinking; review rights and browser loading separately.",
+      "httpStatus": 200,
+      "finalUrl": "https://webcam.valtline.it/api/webcam/rifugio-marco-e-rosa/latest",
+      "xFrameOptions": [
+        "SAMEORIGIN"
+      ],
+      "csp": [
+        "object-src 'none'; base-uri 'self'; frame-ancestors 'self'; report-uri /api/csp"
+      ],
+      "cspReportOnly": [],
+      "setsCookies": false,
+      "redirects": []
+    },
+    {
+      "url": "https://webcam.valtline.it/api/webcam/passo-di-foscagno/latest",
+      "kind": "image",
+      "providers": [
+        "webcam.valtline.it"
+      ],
+      "cameras": [
+        "discovery-497289db6a00020e"
+      ],
+      "rights": [
+        "yellow"
+      ],
+      "checkedAt": "2026-12-01T12:12:34.496757+00:00",
+      "status": "not-applicable",
+      "reason": "XFO/frame-ancestors do not govern image hotlinking; review rights and browser loading separately.",
+      "httpStatus": 200,
+      "finalUrl": "https://webcam.valtline.it/api/webcam/passo-di-foscagno/latest",
+      "xFrameOptions": [
+        "SAMEORIGIN"
+      ],
+      "csp": [
+        "object-src 'none'; base-uri 'self'; frame-ancestors 'self'; report-uri /api/csp"
+      ],
+      "cspReportOnly": [],
+      "setsCookies": false,
+      "redirects": []
+    },
+    {
+      "url": "https://webcam.valtline.it/api/webcam/forcola-la-brace/latest",
+      "kind": "image",
+      "providers": [
+        "webcam.valtline.it"
+      ],
+      "cameras": [
+        "discovery-1ca51817fa105762"
+      ],
+      "rights": [
+        "yellow"
+      ],
+      "checkedAt": "2026-12-01T12:12:34.531140+00:00",
+      "status": "not-applicable",
+      "reason": "XFO/frame-ancestors do not govern image hotlinking; review rights and browser loading separately.",
+      "httpStatus": 200,
+      "finalUrl": "https://webcam.valtline.it/api/webcam/forcola-la-brace/latest",
+      "xFrameOptions": [
+        "SAMEORIGIN"
+      ],
+      "csp": [
+        "object-src 'none'; base-uri 'self'; frame-ancestors 'self'; report-uri /api/csp"
+      ],
+      "cspReportOnly": [],
+      "setsCookies": false,
+      "redirects": []
+    },
+    {
+      "url": "https://webcam.valtline.it/api/webcam/como/latest",
+      "kind": "image",
+      "providers": [
+        "webcam.valtline.it"
+      ],
+      "cameras": [
+        "discovery-5341cd68400ac0b2"
+      ],
+      "rights": [
+        "yellow"
+      ],
+      "checkedAt": "2026-12-01T12:12:34.544640+00:00",
+      "status": "not-applicable",
+      "reason": "XFO/frame-ancestors do not govern image hotlinking; review rights and browser loading separately.",
+      "httpStatus": 200,
+      "finalUrl": "https://webcam.valtline.it/api/webcam/como/latest",
+      "xFrameOptions": [
+        "SAMEORIGIN"
+      ],
+      "csp": [
+        "object-src 'none'; base-uri 'self'; frame-ancestors 'self'; report-uri /api/csp"
+      ],
+      "cspReportOnly": [],
+      "setsCookies": false,
+      "redirects": []
+    },
+    {
+      "url": "https://webcam.valtline.it/api/webcam/passo-d-eira/latest",
+      "kind": "image",
+      "providers": [
+        "webcam.valtline.it"
+      ],
+      "cameras": [
+        "discovery-5be84c2402e7c1c1"
+      ],
+      "rights": [
+        "yellow"
+      ],
+      "checkedAt": "2026-12-01T12:12:34.545475+00:00",
+      "status": "not-applicable",
+      "reason": "XFO/frame-ancestors do not govern image hotlinking; review rights and browser loading separately.",
+      "httpStatus": 200,
+      "finalUrl": "https://webcam.valtline.it/api/webcam/passo-d-eira/latest",
+      "xFrameOptions": [
+        "SAMEORIGIN"
+      ],
+      "csp": [
+        "object-src 'none'; base-uri 'self'; frame-ancestors 'self'; report-uri /api/csp"
+      ],
+      "cspReportOnly": [],
+      "setsCookies": false,
+      "redirects": []
+    },
+    {
+      "url": "https://webcam.valtline.it/api/webcam/varenna/latest",
+      "kind": "image",
+      "providers": [
+        "webcam.valtline.it"
+      ],
+      "cameras": [
+        "discovery-03d5ee9f68c35dcc"
+      ],
+      "rights": [
+        "yellow"
+      ],
+      "checkedAt": "2026-12-01T12:12:34.573492+00:00",
+      "status": "not-applicable",
+      "reason": "XFO/frame-ancestors do not govern image hotlinking; review rights and browser loading separately.",
+      "httpStatus": 200,
+      "finalUrl": "https://webcam.valtline.it/api/webcam/varenna/latest",
+      "xFrameOptions": [
+        "SAMEORIGIN"
+      ],
+      "csp": [
+        "object-src 'none'; base-uri 'self'; frame-ancestors 'self'; report-uri /api/csp"
+      ],
+      "cspReportOnly": [],
+      "setsCookies": false,
+      "redirects": []
+    },
+    {
+      "url": "https://webcam.valtline.it/api/webcam/colico/latest",
+      "kind": "image",
+      "providers": [
+        "webcam.valtline.it"
+      ],
+      "cameras": [
+        "discovery-1f3116869d89296b"
+      ],
+      "rights": [
+        "yellow"
+      ],
+      "checkedAt": "2026-12-01T12:12:34.603843+00:00",
+      "status": "not-applicable",
+      "reason": "XFO/frame-ancestors do not govern image hotlinking; review rights and browser loading separately.",
+      "httpStatus": 200,
+      "finalUrl": "https://webcam.valtline.it/api/webcam/colico/latest",
+      "xFrameOptions": [
+        "SAMEORIGIN"
+      ],
+      "csp": [
+        "object-src 'none'; base-uri 'self'; frame-ancestors 'self'; report-uri /api/csp"
+      ],
+      "cspReportOnly": [],
+      "setsCookies": false,
+      "redirects": []
+    },
+    {
+      "url": "https://webcam.valtline.it/api/webcam/lenno/latest",
+      "kind": "image",
+      "providers": [
+        "webcam.valtline.it"
+      ],
+      "cameras": [
+        "discovery-4e6e6b514b96e32c"
+      ],
+      "rights": [
+        "yellow"
+      ],
+      "checkedAt": "2026-12-01T12:12:34.620911+00:00",
+      "status": "not-applicable",
+      "reason": "XFO/frame-ancestors do not govern image hotlinking; review rights and browser loading separately.",
+      "httpStatus": 200,
+      "finalUrl": "https://webcam.valtline.it/api/webcam/lenno/latest",
+      "xFrameOptions": [
+        "SAMEORIGIN"
+      ],
+      "csp": [
+        "object-src 'none'; base-uri 'self'; frame-ancestors 'self'; report-uri /api/csp"
+      ],
+      "cspReportOnly": [],
+      "setsCookies": false,
+      "redirects": []
+    },
+    {
+      "url": "https://webcam.valtline.it/api/webcam/bellano/latest",
+      "kind": "image",
+      "providers": [
+        "webcam.valtline.it"
+      ],
+      "cameras": [
+        "discovery-d1e98dfd718d82c8"
+      ],
+      "rights": [
+        "yellow"
+      ],
+      "checkedAt": "2026-12-01T12:12:34.641467+00:00",
+      "status": "not-applicable",
+      "reason": "XFO/frame-ancestors do not govern image hotlinking; review rights and browser loading separately.",
+      "httpStatus": 200,
+      "finalUrl": "https://webcam.valtline.it/api/webcam/bellano/latest",
+      "xFrameOptions": [
+        "SAMEORIGIN"
+      ],
+      "csp": [
+        "object-src 'none'; base-uri 'self'; frame-ancestors 'self'; report-uri /api/csp"
+      ],
+      "cspReportOnly": [],
+      "setsCookies": false,
+      "redirects": []
+    },
+    {
+      "url": "https://webcam.valtline.it/api/webcam/domaso/latest",
+      "kind": "image",
+      "providers": [
+        "webcam.valtline.it"
+      ],
+      "cameras": [
+        "discovery-6b1bbb12c5a43a5c"
+      ],
+      "rights": [
+        "yellow"
+      ],
+      "checkedAt": "2026-12-01T12:12:34.667499+00:00",
+      "status": "not-applicable",
+      "reason": "XFO/frame-ancestors do not govern image hotlinking; review rights and browser loading separately.",
+      "httpStatus": 200,
+      "finalUrl": "https://webcam.valtline.it/api/webcam/domaso/latest",
+      "xFrameOptions": [
+        "SAMEORIGIN"
+      ],
+      "csp": [
+        "object-src 'none'; base-uri 'self'; frame-ancestors 'self'; report-uri /api/csp"
+      ],
+      "cspReportOnly": [],
+      "setsCookies": false,
+      "redirects": []
+    },
+    {
+      "url": "https://webcam.valtline.it/api/webcam/sala-comacina/latest",
+      "kind": "image",
+      "providers": [
+        "webcam.valtline.it"
+      ],
+      "cameras": [
+        "discovery-fff387d35ecbd28a"
+      ],
+      "rights": [
+        "yellow"
+      ],
+      "checkedAt": "2026-12-01T12:12:34.683527+00:00",
+      "status": "not-applicable",
+      "reason": "XFO/frame-ancestors do not govern image hotlinking; review rights and browser loading separately.",
+      "httpStatus": 200,
+      "finalUrl": "https://webcam.valtline.it/api/webcam/sala-comacina/latest",
+      "xFrameOptions": [
+        "SAMEORIGIN"
+      ],
+      "csp": [
+        "object-src 'none'; base-uri 'self'; frame-ancestors 'self'; report-uri /api/csp"
+      ],
+      "cspReportOnly": [],
+      "setsCookies": false,
+      "redirects": []
+    },
+    {
+      "url": "https://webcam.valtline.it/api/webcam/montespluga/latest",
+      "kind": "image",
+      "providers": [
+        "webcam.valtline.it"
+      ],
+      "cameras": [
+        "discovery-ab39538cdbcca09d"
+      ],
+      "rights": [
+        "yellow"
+      ],
+      "checkedAt": "2026-12-01T12:12:34.701346+00:00",
+      "status": "not-applicable",
+      "reason": "XFO/frame-ancestors do not govern image hotlinking; review rights and browser loading separately.",
+      "httpStatus": 200,
+      "finalUrl": "https://webcam.valtline.it/api/webcam/montespluga/latest",
+      "xFrameOptions": [
+        "SAMEORIGIN"
+      ],
+      "csp": [
+        "object-src 'none'; base-uri 'self'; frame-ancestors 'self'; report-uri /api/csp"
+      ],
+      "cspReportOnly": [],
+      "setsCookies": false,
+      "redirects": []
+    },
+    {
+      "url": "https://webcam.valtline.it/api/webcam/campodolcino/latest",
+      "kind": "image",
+      "providers": [
+        "webcam.valtline.it"
+      ],
+      "cameras": [
+        "discovery-ec38577134a05c39"
+      ],
+      "rights": [
+        "yellow"
+      ],
+      "checkedAt": "2026-12-01T12:12:34.701346+00:00",
+      "status": "not-applicable",
+      "reason": "XFO/frame-ancestors do not govern image hotlinking; review rights and browser loading separately.",
+      "httpStatus": 200,
+      "finalUrl": "https://webcam.valtline.it/api/webcam/campodolcino/latest",
+      "xFrameOptions": [
+        "SAMEORIGIN"
+      ],
+      "csp": [
+        "object-src 'none'; base-uri 'self'; frame-ancestors 'self'; report-uri /api/csp"
+      ],
+      "cspReportOnly": [],
+      "setsCookies": false,
+      "redirects": []
+    },
+    {
+      "url": "https://webcam.valtline.it/api/webcam/tremezzo/latest",
+      "kind": "image",
+      "providers": [
+        "webcam.valtline.it"
+      ],
+      "cameras": [
+        "discovery-751c8a9cfd71ff41"
+      ],
+      "rights": [
+        "yellow"
+      ],
+      "checkedAt": "2026-12-01T12:12:34.720210+00:00",
+      "status": "not-applicable",
+      "reason": "XFO/frame-ancestors do not govern image hotlinking; review rights and browser loading separately.",
+      "httpStatus": 200,
+      "finalUrl": "https://webcam.valtline.it/api/webcam/tremezzo/latest",
+      "xFrameOptions": [
+        "SAMEORIGIN"
+      ],
+      "csp": [
+        "object-src 'none'; base-uri 'self'; frame-ancestors 'self'; report-uri /api/csp"
+      ],
+      "cspReportOnly": [],
+      "setsCookies": false,
+      "redirects": []
+    },
+    {
+      "url": "https://webcam.valtline.it/api/webcam/soglio/latest",
+      "kind": "image",
+      "providers": [
+        "webcam.valtline.it"
+      ],
+      "cameras": [
+        "discovery-41535017e41df6b4"
+      ],
+      "rights": [
+        "yellow"
+      ],
+      "checkedAt": "2026-12-01T12:12:34.752604+00:00",
+      "status": "not-applicable",
+      "reason": "XFO/frame-ancestors do not govern image hotlinking; review rights and browser loading separately.",
+      "httpStatus": 200,
+      "finalUrl": "https://webcam.valtline.it/api/webcam/soglio/latest",
+      "xFrameOptions": [
+        "SAMEORIGIN"
+      ],
+      "csp": [
+        "object-src 'none'; base-uri 'self'; frame-ancestors 'self'; report-uri /api/csp"
+      ],
+      "cspReportOnly": [],
+      "setsCookies": false,
+      "redirects": []
+    },
+    {
+      "url": "https://webcam.valtline.it/api/webcam/malles/latest",
+      "kind": "image",
+      "providers": [
+        "webcam.valtline.it"
+      ],
+      "cameras": [
+        "discovery-547345b3cc2d03b3"
+      ],
+      "rights": [
+        "yellow"
+      ],
+      "checkedAt": "2026-12-01T12:12:34.753737+00:00",
+      "status": "not-applicable",
+      "reason": "XFO/frame-ancestors do not govern image hotlinking; review rights and browser loading separately.",
+      "httpStatus": 200,
+      "finalUrl": "https://webcam.valtline.it/api/webcam/malles/latest",
+      "xFrameOptions": [
+        "SAMEORIGIN"
+      ],
+      "csp": [
+        "object-src 'none'; base-uri 'self'; frame-ancestors 'self'; report-uri /api/csp"
+      ],
+      "cspReportOnly": [],
+      "setsCookies": false,
+      "redirects": []
+    },
+    {
+      "url": "https://webcam.valtline.it/api/webcam/trafoi/latest",
+      "kind": "image",
+      "providers": [
+        "webcam.valtline.it"
+      ],
+      "cameras": [
+        "discovery-513dcfdc9bf934af"
+      ],
+      "rights": [
+        "yellow"
+      ],
+      "checkedAt": "2026-12-01T12:12:34.789010+00:00",
+      "status": "not-applicable",
+      "reason": "XFO/frame-ancestors do not govern image hotlinking; review rights and browser loading separately.",
+      "httpStatus": 200,
+      "finalUrl": "https://webcam.valtline.it/api/webcam/trafoi/latest",
+      "xFrameOptions": [
+        "SAMEORIGIN"
+      ],
+      "csp": [
+        "object-src 'none'; base-uri 'self'; frame-ancestors 'self'; report-uri /api/csp"
+      ],
+      "cspReportOnly": [],
+      "setsCookies": false,
+      "redirects": []
+    },
+    {
+      "url": "https://webcam.valtline.it/api/webcam/madesimo/latest",
+      "kind": "image",
+      "providers": [
+        "webcam.valtline.it"
+      ],
+      "cameras": [
+        "discovery-2b8ce49ff51daef3"
+      ],
+      "rights": [
+        "yellow"
+      ],
+      "checkedAt": "2026-12-01T12:12:34.812703+00:00",
+      "status": "not-applicable",
+      "reason": "XFO/frame-ancestors do not govern image hotlinking; review rights and browser loading separately.",
+      "httpStatus": 200,
+      "finalUrl": "https://webcam.valtline.it/api/webcam/madesimo/latest",
+      "xFrameOptions": [
+        "SAMEORIGIN"
+      ],
+      "csp": [
+        "object-src 'none'; base-uri 'self'; frame-ancestors 'self'; report-uri /api/csp"
+      ],
+      "cspReportOnly": [],
+      "setsCookies": false,
+      "redirects": []
+    },
+    {
+      "url": "https://webcam.valtline.it/api/webcam/chiavenna/latest",
+      "kind": "image",
+      "providers": [
+        "webcam.valtline.it"
+      ],
+      "cameras": [
+        "discovery-64f710e999fa1296"
+      ],
+      "rights": [
+        "yellow"
+      ],
+      "checkedAt": "2026-12-01T12:12:34.845934+00:00",
+      "status": "not-applicable",
+      "reason": "XFO/frame-ancestors do not govern image hotlinking; review rights and browser loading separately.",
+      "httpStatus": 200,
+      "finalUrl": "https://webcam.valtline.it/api/webcam/chiavenna/latest",
+      "xFrameOptions": [
+        "SAMEORIGIN"
+      ],
+      "csp": [
+        "object-src 'none'; base-uri 'self'; frame-ancestors 'self'; report-uri /api/csp"
+      ],
+      "cspReportOnly": [],
+      "setsCookies": false,
+      "redirects": []
+    },
+    {
+      "url": "https://webcam.valtline.it/api/webcam/solda/latest",
+      "kind": "image",
+      "providers": [
+        "webcam.valtline.it"
+      ],
+      "cameras": [
+        "discovery-2d4f3a96b7fff437"
+      ],
+      "rights": [
+        "yellow"
+      ],
+      "checkedAt": "2026-12-01T12:12:34.862111+00:00",
+      "status": "not-applicable",
+      "reason": "XFO/frame-ancestors do not govern image hotlinking; review rights and browser loading separately.",
+      "httpStatus": 200,
+      "finalUrl": "https://webcam.valtline.it/api/webcam/solda/latest",
+      "xFrameOptions": [
+        "SAMEORIGIN"
+      ],
+      "csp": [
+        "object-src 'none'; base-uri 'self'; frame-ancestors 'self'; report-uri /api/csp"
+      ],
+      "cspReportOnly": [],
+      "setsCookies": false,
+      "redirects": []
+    },
+    {
+      "url": "https://webcam.valtline.it/api/webcam/prato-allo-stelvio/latest",
+      "kind": "image",
+      "providers": [
+        "webcam.valtline.it"
+      ],
+      "cameras": [
+        "discovery-b5375e83dc4bc9a5"
+      ],
+      "rights": [
+        "yellow"
+      ],
+      "checkedAt": "2026-12-01T12:12:34.864119+00:00",
+      "status": "not-applicable",
+      "reason": "XFO/frame-ancestors do not govern image hotlinking; review rights and browser loading separately.",
+      "httpStatus": 200,
+      "finalUrl": "https://webcam.valtline.it/api/webcam/prato-allo-stelvio/latest",
+      "xFrameOptions": [
+        "SAMEORIGIN"
+      ],
+      "csp": [
+        "object-src 'none'; base-uri 'self'; frame-ancestors 'self'; report-uri /api/csp"
+      ],
+      "cspReportOnly": [],
+      "setsCookies": false,
+      "redirects": []
+    },
+    {
+      "url": "https://webcam.valtline.it/api/webcam/ponte-di-legno/latest",
+      "kind": "image",
+      "providers": [
+        "webcam.valtline.it"
+      ],
+      "cameras": [
+        "discovery-70d57268df9899c5"
+      ],
+      "rights": [
+        "yellow"
+      ],
+      "checkedAt": "2026-12-01T12:12:34.864330+00:00",
+      "status": "not-applicable",
+      "reason": "XFO/frame-ancestors do not govern image hotlinking; review rights and browser loading separately.",
+      "httpStatus": 200,
+      "finalUrl": "https://webcam.valtline.it/api/webcam/ponte-di-legno/latest",
+      "xFrameOptions": [
+        "SAMEORIGIN"
+      ],
+      "csp": [
+        "object-src 'none'; base-uri 'self'; frame-ancestors 'self'; report-uri /api/csp"
+      ],
+      "cspReportOnly": [],
+      "setsCookies": false,
+      "redirects": []
+    },
+    {
+      "url": "https://webcam.valtline.it/api/webcam/passo-del-tonale/latest",
+      "kind": "image",
+      "providers": [
+        "webcam.valtline.it"
+      ],
+      "cameras": [
+        "discovery-0cb58b9de5526ff4"
+      ],
+      "rights": [
+        "yellow"
+      ],
+      "checkedAt": "2026-12-01T12:12:34.912638+00:00",
+      "status": "not-applicable",
+      "reason": "XFO/frame-ancestors do not govern image hotlinking; review rights and browser loading separately.",
+      "httpStatus": 200,
+      "finalUrl": "https://webcam.valtline.it/api/webcam/passo-del-tonale/latest",
+      "xFrameOptions": [
+        "SAMEORIGIN"
+      ],
+      "csp": [
+        "object-src 'none'; base-uri 'self'; frame-ancestors 'self'; report-uri /api/csp"
+      ],
+      "cspReportOnly": [],
+      "setsCookies": false,
+      "redirects": []
+    },
+    {
+      "url": "https://webcam.valtline.it/api/webcam/sasso-remenno/latest",
+      "kind": "image",
+      "providers": [
+        "webcam.valtline.it"
+      ],
+      "cameras": [
+        "discovery-9348b72d896f91a2"
+      ],
+      "rights": [
+        "yellow"
+      ],
+      "checkedAt": "2026-12-01T12:12:34.912638+00:00",
+      "status": "not-applicable",
+      "reason": "XFO/frame-ancestors do not govern image hotlinking; review rights and browser loading separately.",
+      "httpStatus": 200,
+      "finalUrl": "https://webcam.valtline.it/api/webcam/sasso-remenno/latest",
+      "xFrameOptions": [
+        "SAMEORIGIN"
+      ],
+      "csp": [
+        "object-src 'none'; base-uri 'self'; frame-ancestors 'self'; report-uri /api/csp"
+      ],
+      "cspReportOnly": [],
+      "setsCookies": false,
+      "redirects": []
+    },
+    {
+      "url": "https://webcam.valtline.it/api/webcam/abetone/latest",
+      "kind": "image",
+      "providers": [
+        "webcam.valtline.it"
+      ],
+      "cameras": [
+        "discovery-cffe9546d17cc6b5"
+      ],
+      "rights": [
+        "yellow"
+      ],
+      "checkedAt": "2026-12-01T12:12:34.962637+00:00",
+      "status": "not-applicable",
+      "reason": "XFO/frame-ancestors do not govern image hotlinking; review rights and browser loading separately.",
+      "httpStatus": 200,
+      "finalUrl": "https://webcam.valtline.it/api/webcam/abetone/latest",
+      "xFrameOptions": [
+        "SAMEORIGIN"
+      ],
+      "csp": [
+        "object-src 'none'; base-uri 'self'; frame-ancestors 'self'; report-uri /api/csp"
+      ],
+      "cspReportOnly": [],
+      "setsCookies": false,
+      "redirects": []
+    },
+    {
+      "url": "https://webcam.valtline.it/api/webcam/campo-imperatore/latest",
+      "kind": "image",
+      "providers": [
+        "webcam.valtline.it"
+      ],
+      "cameras": [
+        "discovery-a4e602e23e4d4cec"
+      ],
+      "rights": [
+        "yellow"
+      ],
+      "checkedAt": "2026-12-01T12:12:34.983368+00:00",
+      "status": "not-applicable",
+      "reason": "XFO/frame-ancestors do not govern image hotlinking; review rights and browser loading separately.",
+      "httpStatus": 200,
+      "finalUrl": "https://webcam.valtline.it/api/webcam/campo-imperatore/latest",
+      "xFrameOptions": [
+        "SAMEORIGIN"
+      ],
+      "csp": [
+        "object-src 'none'; base-uri 'self'; frame-ancestors 'self'; report-uri /api/csp"
+      ],
+      "cspReportOnly": [],
+      "setsCookies": false,
+      "redirects": []
+    },
+    {
+      "url": "https://webcam.valtline.it/api/webcam/monte-cimone/latest",
+      "kind": "image",
+      "providers": [
+        "webcam.valtline.it"
+      ],
+      "cameras": [
+        "discovery-31ff7b9aa43623a1"
+      ],
+      "rights": [
+        "yellow"
+      ],
+      "checkedAt": "2026-12-01T12:12:34.997453+00:00",
+      "status": "not-applicable",
+      "reason": "XFO/frame-ancestors do not govern image hotlinking; review rights and browser loading separately.",
+      "httpStatus": 200,
+      "finalUrl": "https://webcam.valtline.it/api/webcam/monte-cimone/latest",
+      "xFrameOptions": [
+        "SAMEORIGIN"
+      ],
+      "csp": [
+        "object-src 'none'; base-uri 'self'; frame-ancestors 'self'; report-uri /api/csp"
+      ],
+      "cspReportOnly": [],
+      "setsCookies": false,
+      "redirects": []
+    },
+    {
+      "url": "https://webcam.valtline.it/api/webcam/campo-felice/latest",
+      "kind": "image",
+      "providers": [
+        "webcam.valtline.it"
+      ],
+      "cameras": [
+        "discovery-51d1c74a2510bb35"
+      ],
+      "rights": [
+        "yellow"
+      ],
+      "checkedAt": "2026-12-01T12:12:34.999452+00:00",
+      "status": "not-applicable",
+      "reason": "XFO/frame-ancestors do not govern image hotlinking; review rights and browser loading separately.",
+      "httpStatus": 200,
+      "finalUrl": "https://webcam.valtline.it/api/webcam/campo-felice/latest",
+      "xFrameOptions": [
+        "SAMEORIGIN"
+      ],
+      "csp": [
+        "object-src 'none'; base-uri 'self'; frame-ancestors 'self'; report-uri /api/csp"
+      ],
+      "cspReportOnly": [],
+      "setsCookies": false,
+      "redirects": []
+    },
+    {
+      "url": "https://webcam.valtline.it/api/webcam/cerreto-laghi/latest",
+      "kind": "image",
+      "providers": [
+        "webcam.valtline.it"
+      ],
+      "cameras": [
+        "discovery-bcbb9a9c49936f50"
+      ],
+      "rights": [
+        "yellow"
+      ],
+      "checkedAt": "2026-12-01T12:12:35.029708+00:00",
+      "status": "not-applicable",
+      "reason": "XFO/frame-ancestors do not govern image hotlinking; review rights and browser loading separately.",
+      "httpStatus": 200,
+      "finalUrl": "https://webcam.valtline.it/api/webcam/cerreto-laghi/latest",
+      "xFrameOptions": [
+        "SAMEORIGIN"
+      ],
+      "csp": [
+        "object-src 'none'; base-uri 'self'; frame-ancestors 'self'; report-uri /api/csp"
+      ],
+      "cspReportOnly": [],
+      "setsCookies": false,
+      "redirects": []
+    },
+    {
+      "url": "https://webcam.valtline.it/api/webcam/st-moritz/latest",
+      "kind": "image",
+      "providers": [
+        "webcam.valtline.it"
+      ],
+      "cameras": [
+        "discovery-b4aed609b9caafae"
+      ],
+      "rights": [
+        "yellow"
+      ],
+      "checkedAt": "2026-12-01T12:12:35.044290+00:00",
+      "status": "not-applicable",
+      "reason": "XFO/frame-ancestors do not govern image hotlinking; review rights and browser loading separately.",
+      "httpStatus": 200,
+      "finalUrl": "https://webcam.valtline.it/api/webcam/st-moritz/latest",
+      "xFrameOptions": [
+        "SAMEORIGIN"
+      ],
+      "csp": [
+        "object-src 'none'; base-uri 'self'; frame-ancestors 'self'; report-uri /api/csp"
+      ],
+      "cspReportOnly": [],
+      "setsCookies": false,
+      "redirects": []
+    },
+    {
+      "url": "https://webcam.valtline.it/api/webcam/sestola/latest",
+      "kind": "image",
+      "providers": [
+        "webcam.valtline.it"
+      ],
+      "cameras": [
+        "discovery-d78bf429dd02c92f"
+      ],
+      "rights": [
+        "yellow"
+      ],
+      "checkedAt": "2026-12-01T12:12:35.062644+00:00",
+      "status": "not-applicable",
+      "reason": "XFO/frame-ancestors do not govern image hotlinking; review rights and browser loading separately.",
+      "httpStatus": 200,
+      "finalUrl": "https://webcam.valtline.it/api/webcam/sestola/latest",
+      "xFrameOptions": [
+        "SAMEORIGIN"
+      ],
+      "csp": [
+        "object-src 'none'; base-uri 'self'; frame-ancestors 'self'; report-uri /api/csp"
+      ],
+      "cspReportOnly": [],
+      "setsCookies": false,
+      "redirects": []
+    },
+    {
+      "url": "https://webcam.valtline.it/api/webcam/scuol/latest",
+      "kind": "image",
+      "providers": [
+        "webcam.valtline.it"
+      ],
+      "cameras": [
+        "discovery-356abf8209cacee9"
+      ],
+      "rights": [
+        "yellow"
+      ],
+      "checkedAt": "2026-12-01T12:12:35.079440+00:00",
+      "status": "not-applicable",
+      "reason": "XFO/frame-ancestors do not govern image hotlinking; review rights and browser loading separately.",
+      "httpStatus": 200,
+      "finalUrl": "https://webcam.valtline.it/api/webcam/scuol/latest",
+      "xFrameOptions": [
+        "SAMEORIGIN"
+      ],
+      "csp": [
+        "object-src 'none'; base-uri 'self'; frame-ancestors 'self'; report-uri /api/csp"
+      ],
+      "cspReportOnly": [],
+      "setsCookies": false,
+      "redirects": []
+    },
+    {
+      "url": "https://webcam.valtline.it/api/webcam/pontresina/latest",
+      "kind": "image",
+      "providers": [
+        "webcam.valtline.it"
+      ],
+      "cameras": [
+        "discovery-7e082e25d58f5396"
+      ],
+      "rights": [
+        "yellow"
+      ],
+      "checkedAt": "2026-12-01T12:12:35.104060+00:00",
+      "status": "not-applicable",
+      "reason": "XFO/frame-ancestors do not govern image hotlinking; review rights and browser loading separately.",
+      "httpStatus": 200,
+      "finalUrl": "https://webcam.valtline.it/api/webcam/pontresina/latest",
+      "xFrameOptions": [
+        "SAMEORIGIN"
+      ],
+      "csp": [
+        "object-src 'none'; base-uri 'self'; frame-ancestors 'self'; report-uri /api/csp"
+      ],
+      "cspReportOnly": [],
+      "setsCookies": false,
+      "redirects": []
+    },
+    {
+      "url": "https://webcam.valtline.it/api/webcam/samedan/latest",
+      "kind": "image",
+      "providers": [
+        "webcam.valtline.it"
+      ],
+      "cameras": [
+        "discovery-c4d2768aebbd5f36"
+      ],
+      "rights": [
+        "yellow"
+      ],
+      "checkedAt": "2026-12-01T12:12:35.129371+00:00",
+      "status": "not-applicable",
+      "reason": "XFO/frame-ancestors do not govern image hotlinking; review rights and browser loading separately.",
+      "httpStatus": 200,
+      "finalUrl": "https://webcam.valtline.it/api/webcam/samedan/latest",
+      "xFrameOptions": [
+        "SAMEORIGIN"
+      ],
+      "csp": [
+        "object-src 'none'; base-uri 'self'; frame-ancestors 'self'; report-uri /api/csp"
+      ],
+      "cspReportOnly": [],
+      "setsCookies": false,
+      "redirects": []
+    },
+    {
+      "url": "https://webcam.valtline.it/api/webcam/silvaplana/latest",
+      "kind": "image",
+      "providers": [
+        "webcam.valtline.it"
+      ],
+      "cameras": [
+        "discovery-63bca7e40ddd04cf"
+      ],
+      "rights": [
+        "yellow"
+      ],
+      "checkedAt": "2026-12-01T12:12:35.129371+00:00",
+      "status": "not-applicable",
+      "reason": "XFO/frame-ancestors do not govern image hotlinking; review rights and browser loading separately.",
+      "httpStatus": 200,
+      "finalUrl": "https://webcam.valtline.it/api/webcam/silvaplana/latest",
+      "xFrameOptions": [
+        "SAMEORIGIN"
+      ],
+      "csp": [
+        "object-src 'none'; base-uri 'self'; frame-ancestors 'self'; report-uri /api/csp"
+      ],
+      "cspReportOnly": [],
+      "setsCookies": false,
+      "redirects": []
+    },
+    {
+      "url": "https://webcam.valtline.it/api/webcam/celerina/latest",
+      "kind": "image",
+      "providers": [
+        "webcam.valtline.it"
+      ],
+      "cameras": [
+        "discovery-2bb341f83f8af84c"
+      ],
+      "rights": [
+        "yellow"
+      ],
+      "checkedAt": "2026-12-01T12:12:35.160491+00:00",
+      "status": "not-applicable",
+      "reason": "XFO/frame-ancestors do not govern image hotlinking; review rights and browser loading separately.",
+      "httpStatus": 200,
+      "finalUrl": "https://webcam.valtline.it/api/webcam/celerina/latest",
+      "xFrameOptions": [
+        "SAMEORIGIN"
+      ],
+      "csp": [
+        "object-src 'none'; base-uri 'self'; frame-ancestors 'self'; report-uri /api/csp"
+      ],
+      "cspReportOnly": [],
+      "setsCookies": false,
+      "redirects": []
+    },
+    {
+      "url": "https://webcam.valtline.it/api/webcam/sils-maria/latest",
+      "kind": "image",
+      "providers": [
+        "webcam.valtline.it"
+      ],
+      "cameras": [
+        "discovery-bcdfac674f72ffcd"
+      ],
+      "rights": [
+        "yellow"
+      ],
+      "checkedAt": "2026-12-01T12:12:35.161492+00:00",
+      "status": "not-applicable",
+      "reason": "XFO/frame-ancestors do not govern image hotlinking; review rights and browser loading separately.",
+      "httpStatus": 200,
+      "finalUrl": "https://webcam.valtline.it/api/webcam/sils-maria/latest",
+      "xFrameOptions": [
+        "SAMEORIGIN"
+      ],
+      "csp": [
+        "object-src 'none'; base-uri 'self'; frame-ancestors 'self'; report-uri /api/csp"
+      ],
+      "cspReportOnly": [],
+      "setsCookies": false,
+      "redirects": []
+    },
+    {
+      "url": "https://webcam.valtline.it/api/webcam/zuoz/latest",
+      "kind": "image",
+      "providers": [
+        "webcam.valtline.it"
+      ],
+      "cameras": [
+        "discovery-6a5bdb313f8198c6"
+      ],
+      "rights": [
+        "yellow"
+      ],
+      "checkedAt": "2026-12-01T12:12:35.185675+00:00",
+      "status": "not-applicable",
+      "reason": "XFO/frame-ancestors do not govern image hotlinking; review rights and browser loading separately.",
+      "httpStatus": 200,
+      "finalUrl": "https://webcam.valtline.it/api/webcam/zuoz/latest",
+      "xFrameOptions": [
+        "SAMEORIGIN"
+      ],
+      "csp": [
+        "object-src 'none'; base-uri 'self'; frame-ancestors 'self'; report-uri /api/csp"
+      ],
+      "cspReportOnly": [],
+      "setsCookies": false,
+      "redirects": []
+    },
+    {
+      "url": "https://webcam.valtline.it/api/webcam/maloja/latest",
+      "kind": "image",
+      "providers": [
+        "webcam.valtline.it"
+      ],
+      "cameras": [
+        "discovery-6d87860ebeb8a0c0"
+      ],
+      "rights": [
+        "yellow"
+      ],
+      "checkedAt": "2026-12-01T12:12:35.195871+00:00",
+      "status": "not-applicable",
+      "reason": "XFO/frame-ancestors do not govern image hotlinking; review rights and browser loading separately.",
+      "httpStatus": 200,
+      "finalUrl": "https://webcam.valtline.it/api/webcam/maloja/latest",
+      "xFrameOptions": [
+        "SAMEORIGIN"
+      ],
+      "csp": [
+        "object-src 'none'; base-uri 'self'; frame-ancestors 'self'; report-uri /api/csp"
+      ],
+      "cspReportOnly": [],
+      "setsCookies": false,
+      "redirects": []
+    },
+    {
+      "url": "https://webcam.valtline.it/api/webcam/corvatsch/latest",
+      "kind": "image",
+      "providers": [
+        "webcam.valtline.it"
+      ],
+      "cameras": [
+        "discovery-2b56c15cc0e16835"
+      ],
+      "rights": [
+        "yellow"
+      ],
+      "checkedAt": "2026-12-01T12:12:35.220896+00:00",
+      "status": "not-applicable",
+      "reason": "XFO/frame-ancestors do not govern image hotlinking; review rights and browser loading separately.",
+      "httpStatus": 200,
+      "finalUrl": "https://webcam.valtline.it/api/webcam/corvatsch/latest",
+      "xFrameOptions": [
+        "SAMEORIGIN"
+      ],
+      "csp": [
+        "object-src 'none'; base-uri 'self'; frame-ancestors 'self'; report-uri /api/csp"
+      ],
+      "cspReportOnly": [],
+      "setsCookies": false,
+      "redirects": []
+    },
+    {
+      "url": "https://webcam.valtline.it/api/webcam/diavolezza/latest",
+      "kind": "image",
+      "providers": [
+        "webcam.valtline.it"
+      ],
+      "cameras": [
+        "discovery-fffd56dfc26ecf6d"
+      ],
+      "rights": [
+        "yellow"
+      ],
+      "checkedAt": "2026-12-01T12:12:35.229696+00:00",
+      "status": "not-applicable",
+      "reason": "XFO/frame-ancestors do not govern image hotlinking; review rights and browser loading separately.",
+      "httpStatus": 200,
+      "finalUrl": "https://webcam.valtline.it/api/webcam/diavolezza/latest",
+      "xFrameOptions": [
+        "SAMEORIGIN"
+      ],
+      "csp": [
+        "object-src 'none'; base-uri 'self'; frame-ancestors 'self'; report-uri /api/csp"
+      ],
+      "cspReportOnly": [],
+      "setsCookies": false,
+      "redirects": []
+    },
+    {
+      "url": "https://webcam.valtline.it/api/webcam/zernez/latest",
+      "kind": "image",
+      "providers": [
+        "webcam.valtline.it"
+      ],
+      "cameras": [
+        "discovery-56f6d9fdc13e2a19"
+      ],
+      "rights": [
+        "yellow"
+      ],
+      "checkedAt": "2026-12-01T12:12:35.246051+00:00",
+      "status": "not-applicable",
+      "reason": "XFO/frame-ancestors do not govern image hotlinking; review rights and browser loading separately.",
+      "httpStatus": 200,
+      "finalUrl": "https://webcam.valtline.it/api/webcam/zernez/latest",
+      "xFrameOptions": [
+        "SAMEORIGIN"
+      ],
+      "csp": [
+        "object-src 'none'; base-uri 'self'; frame-ancestors 'self'; report-uri /api/csp"
+      ],
+      "cspReportOnly": [],
+      "setsCookies": false,
+      "redirects": []
+    },
+    {
+      "url": "https://webcam.valtline.it/api/webcam/samnaun/latest",
+      "kind": "image",
+      "providers": [
+        "webcam.valtline.it"
+      ],
+      "cameras": [
+        "discovery-048322da5598295b"
+      ],
+      "rights": [
+        "yellow"
+      ],
+      "checkedAt": "2026-12-01T12:12:35.268407+00:00",
+      "status": "not-applicable",
+      "reason": "XFO/frame-ancestors do not govern image hotlinking; review rights and browser loading separately.",
+      "httpStatus": 200,
+      "finalUrl": "https://webcam.valtline.it/api/webcam/samnaun/latest",
+      "xFrameOptions": [
+        "SAMEORIGIN"
+      ],
+      "csp": [
+        "object-src 'none'; base-uri 'self'; frame-ancestors 'self'; report-uri /api/csp"
+      ],
+      "cspReportOnly": [],
+      "setsCookies": false,
+      "redirects": []
+    },
+    {
+      "url": "https://webcam.valtline.it/api/webcam/lagalb/latest",
+      "kind": "image",
+      "providers": [
+        "webcam.valtline.it"
+      ],
+      "cameras": [
+        "discovery-73067dcb0b6884a1"
+      ],
+      "rights": [
+        "yellow"
+      ],
+      "checkedAt": "2026-12-01T12:12:35.268407+00:00",
+      "status": "not-applicable",
+      "reason": "XFO/frame-ancestors do not govern image hotlinking; review rights and browser loading separately.",
+      "httpStatus": 200,
+      "finalUrl": "https://webcam.valtline.it/api/webcam/lagalb/latest",
+      "xFrameOptions": [
+        "SAMEORIGIN"
+      ],
+      "csp": [
+        "object-src 'none'; base-uri 'self'; frame-ancestors 'self'; report-uri /api/csp"
+      ],
+      "cspReportOnly": [],
+      "setsCookies": false,
+      "redirects": []
+    },
+    {
+      "url": "https://webcam.valtline.it/api/webcam/muottas-muragl/latest",
+      "kind": "image",
+      "providers": [
+        "webcam.valtline.it"
+      ],
+      "cameras": [
+        "discovery-da68f8b5c933a0ec"
+      ],
+      "rights": [
+        "yellow"
+      ],
+      "checkedAt": "2026-12-01T12:12:35.296019+00:00",
+      "status": "not-applicable",
+      "reason": "XFO/frame-ancestors do not govern image hotlinking; review rights and browser loading separately.",
+      "httpStatus": 200,
+      "finalUrl": "https://webcam.valtline.it/api/webcam/muottas-muragl/latest",
+      "xFrameOptions": [
+        "SAMEORIGIN"
+      ],
+      "csp": [
+        "object-src 'none'; base-uri 'self'; frame-ancestors 'self'; report-uri /api/csp"
+      ],
+      "cspReportOnly": [],
+      "setsCookies": false,
+      "redirects": []
+    },
+    {
+      "url": "https://webcam.valtline.it/api/webcam/passo-del-fluela/latest",
+      "kind": "image",
+      "providers": [
+        "webcam.valtline.it"
+      ],
+      "cameras": [
+        "discovery-baddd4dbd3247086"
+      ],
+      "rights": [
+        "yellow"
+      ],
+      "checkedAt": "2026-12-01T12:12:35.320193+00:00",
+      "status": "not-applicable",
+      "reason": "XFO/frame-ancestors do not govern image hotlinking; review rights and browser loading separately.",
+      "httpStatus": 200,
+      "finalUrl": "https://webcam.valtline.it/api/webcam/passo-del-fluela/latest",
+      "xFrameOptions": [
+        "SAMEORIGIN"
+      ],
+      "csp": [
+        "object-src 'none'; base-uri 'self'; frame-ancestors 'self'; report-uri /api/csp"
+      ],
+      "cspReportOnly": [],
+      "setsCookies": false,
+      "redirects": []
+    },
+    {
+      "url": "https://webcam.valtline.it/api/webcam/la-punt-chamues-ch/latest",
+      "kind": "image",
+      "providers": [
+        "webcam.valtline.it"
+      ],
+      "cameras": [
+        "discovery-788d7995ee9456e2"
+      ],
+      "rights": [
+        "yellow"
+      ],
+      "checkedAt": "2026-12-01T12:12:35.329249+00:00",
+      "status": "not-applicable",
+      "reason": "XFO/frame-ancestors do not govern image hotlinking; review rights and browser loading separately.",
+      "httpStatus": 200,
+      "finalUrl": "https://webcam.valtline.it/api/webcam/la-punt-chamues-ch/latest",
+      "xFrameOptions": [
+        "SAMEORIGIN"
+      ],
+      "csp": [
+        "object-src 'none'; base-uri 'self'; frame-ancestors 'self'; report-uri /api/csp"
+      ],
+      "cspReportOnly": [],
+      "setsCookies": false,
+      "redirects": []
+    },
+    {
+      "url": "https://webcam.valtline.it/api/webcam/ardez/latest",
+      "kind": "image",
+      "providers": [
+        "webcam.valtline.it"
+      ],
+      "cameras": [
+        "discovery-0959a2146834eef2"
+      ],
+      "rights": [
+        "yellow"
+      ],
+      "checkedAt": "2026-12-01T12:12:35.346407+00:00",
+      "status": "not-applicable",
+      "reason": "XFO/frame-ancestors do not govern image hotlinking; review rights and browser loading separately.",
+      "httpStatus": 200,
+      "finalUrl": "https://webcam.valtline.it/api/webcam/ardez/latest",
+      "xFrameOptions": [
+        "SAMEORIGIN"
+      ],
+      "csp": [
+        "object-src 'none'; base-uri 'self'; frame-ancestors 'self'; report-uri /api/csp"
+      ],
+      "cspReportOnly": [],
+      "setsCookies": false,
+      "redirects": []
+    },
+    {
+      "url": "https://webcam.valtline.it/api/webcam/passo-del-bernina/latest",
+      "kind": "image",
+      "providers": [
+        "webcam.valtline.it"
+      ],
+      "cameras": [
+        "discovery-a76e1d7cf2e8aa2a"
+      ],
+      "rights": [
+        "yellow"
+      ],
+      "checkedAt": "2026-12-01T12:12:35.370777+00:00",
+      "status": "not-applicable",
+      "reason": "XFO/frame-ancestors do not govern image hotlinking; review rights and browser loading separately.",
+      "httpStatus": 200,
+      "finalUrl": "https://webcam.valtline.it/api/webcam/passo-del-bernina/latest",
+      "xFrameOptions": [
+        "SAMEORIGIN"
+      ],
+      "csp": [
+        "object-src 'none'; base-uri 'self'; frame-ancestors 'self'; report-uri /api/csp"
+      ],
+      "cspReportOnly": [],
+      "setsCookies": false,
+      "redirects": []
+    },
+    {
+      "url": "https://webcam.valtline.it/api/webcam/brusio/latest",
+      "kind": "image",
+      "providers": [
+        "webcam.valtline.it"
+      ],
+      "cameras": [
+        "discovery-5795b1d7bdee2580"
+      ],
+      "rights": [
+        "yellow"
+      ],
+      "checkedAt": "2026-12-01T12:12:35.385076+00:00",
+      "status": "not-applicable",
+      "reason": "XFO/frame-ancestors do not govern image hotlinking; review rights and browser loading separately.",
+      "httpStatus": 200,
+      "finalUrl": "https://webcam.valtline.it/api/webcam/brusio/latest",
+      "xFrameOptions": [
+        "SAMEORIGIN"
+      ],
+      "csp": [
+        "object-src 'none'; base-uri 'self'; frame-ancestors 'self'; report-uri /api/csp"
+      ],
+      "cspReportOnly": [],
+      "setsCookies": false,
+      "redirects": []
+    },
+    {
+      "url": "https://webcam.valtline.it/api/webcam/bormio-pista-stelvio/latest",
+      "kind": "image",
+      "providers": [
+        "webcam.valtline.it"
+      ],
+      "cameras": [
+        "discovery-9b89242bd8d978e1"
+      ],
+      "rights": [
+        "yellow"
+      ],
+      "checkedAt": "2026-12-01T12:12:35.385076+00:00",
+      "status": "not-applicable",
+      "reason": "XFO/frame-ancestors do not govern image hotlinking; review rights and browser loading separately.",
+      "httpStatus": 200,
+      "finalUrl": "https://webcam.valtline.it/api/webcam/bormio-pista-stelvio/latest",
+      "xFrameOptions": [
+        "SAMEORIGIN"
+      ],
+      "csp": [
+        "object-src 'none'; base-uri 'self'; frame-ancestors 'self'; report-uri /api/csp"
+      ],
+      "cspReportOnly": [],
+      "setsCookies": false,
+      "redirects": []
+    },
+    {
+      "url": "https://webcam.valtline.it/api/webcam/livigno-carosello-3000/latest",
+      "kind": "image",
+      "providers": [
+        "webcam.valtline.it"
+      ],
+      "cameras": [
+        "discovery-7da95cb1a8b405b2"
+      ],
+      "rights": [
+        "yellow"
+      ],
+      "checkedAt": "2026-12-01T12:12:35.412391+00:00",
+      "status": "not-applicable",
+      "reason": "XFO/frame-ancestors do not govern image hotlinking; review rights and browser loading separately.",
+      "httpStatus": 200,
+      "finalUrl": "https://webcam.valtline.it/api/webcam/livigno-carosello-3000/latest",
+      "xFrameOptions": [
+        "SAMEORIGIN"
+      ],
+      "csp": [
+        "object-src 'none'; base-uri 'self'; frame-ancestors 'self'; report-uri /api/csp"
+      ],
+      "cspReportOnly": [],
+      "setsCookies": false,
+      "redirects": []
+    },
+    {
+      "url": "https://webcam.valtline.it/api/webcam/bait-da-miguel/latest",
+      "kind": "image",
+      "providers": [
+        "webcam.valtline.it"
+      ],
+      "cameras": [
+        "discovery-314c51cb8e798a9f"
+      ],
+      "rights": [
+        "yellow"
+      ],
+      "checkedAt": "2026-12-01T12:12:35.429143+00:00",
+      "status": "not-applicable",
+      "reason": "XFO/frame-ancestors do not govern image hotlinking; review rights and browser loading separately.",
+      "httpStatus": 200,
+      "finalUrl": "https://webcam.valtline.it/api/webcam/bait-da-miguel/latest",
+      "xFrameOptions": [
+        "SAMEORIGIN"
+      ],
+      "csp": [
+        "object-src 'none'; base-uri 'self'; frame-ancestors 'self'; report-uri /api/csp"
+      ],
+      "cspReportOnly": [],
+      "setsCookies": false,
+      "redirects": []
+    },
+    {
+      "url": "https://webcam.valtline.it/api/webcam/livigno-mottolino/latest",
+      "kind": "image",
+      "providers": [
+        "webcam.valtline.it"
+      ],
+      "cameras": [
+        "discovery-1b7926a3eff2fc9f"
+      ],
+      "rights": [
+        "yellow"
+      ],
+      "checkedAt": "2026-12-01T12:12:35.443181+00:00",
+      "status": "not-applicable",
+      "reason": "XFO/frame-ancestors do not govern image hotlinking; review rights and browser loading separately.",
+      "httpStatus": 200,
+      "finalUrl": "https://webcam.valtline.it/api/webcam/livigno-mottolino/latest",
+      "xFrameOptions": [
+        "SAMEORIGIN"
+      ],
+      "csp": [
+        "object-src 'none'; base-uri 'self'; frame-ancestors 'self'; report-uri /api/csp"
+      ],
+      "cspReportOnly": [],
+      "setsCookies": false,
+      "redirects": []
+    },
+    {
+      "url": "https://webcam.valtline.it/api/webcam/livigno-paese/latest",
+      "kind": "image",
+      "providers": [
+        "webcam.valtline.it"
+      ],
+      "cameras": [
+        "discovery-ad13f22fb588b0e2"
+      ],
+      "rights": [
+        "yellow"
+      ],
+      "checkedAt": "2026-12-01T12:12:35.467293+00:00",
+      "status": "not-applicable",
+      "reason": "XFO/frame-ancestors do not govern image hotlinking; review rights and browser loading separately.",
+      "httpStatus": 200,
+      "finalUrl": "https://webcam.valtline.it/api/webcam/livigno-paese/latest",
+      "xFrameOptions": [
+        "SAMEORIGIN"
+      ],
+      "csp": [
+        "object-src 'none'; base-uri 'self'; frame-ancestors 'self'; report-uri /api/csp"
+      ],
+      "cspReportOnly": [],
+      "setsCookies": false,
+      "redirects": []
+    },
+    {
+      "url": "https://webcam.valtline.it/api/webcam/trepalle/latest",
+      "kind": "image",
+      "providers": [
+        "webcam.valtline.it"
+      ],
+      "cameras": [
+        "discovery-8a8ff287bb55248f"
+      ],
+      "rights": [
+        "yellow"
+      ],
+      "checkedAt": "2026-12-01T12:12:35.485284+00:00",
+      "status": "not-applicable",
+      "reason": "XFO/frame-ancestors do not govern image hotlinking; review rights and browser loading separately.",
+      "httpStatus": 200,
+      "finalUrl": "https://webcam.valtline.it/api/webcam/trepalle/latest",
+      "xFrameOptions": [
+        "SAMEORIGIN"
+      ],
+      "csp": [
+        "object-src 'none'; base-uri 'self'; frame-ancestors 'self'; report-uri /api/csp"
+      ],
+      "cspReportOnly": [],
+      "setsCookies": false,
+      "redirects": []
+    },
+    {
+      "url": "https://webcam.valtline.it/api/webcam/stelvio/latest",
+      "kind": "image",
+      "providers": [
+        "webcam.valtline.it"
+      ],
+      "cameras": [
+        "discovery-f723ebb56d8662e9"
+      ],
+      "rights": [
+        "yellow"
+      ],
+      "checkedAt": "2026-12-01T12:12:35.520952+00:00",
+      "status": "not-applicable",
+      "reason": "XFO/frame-ancestors do not govern image hotlinking; review rights and browser loading separately.",
+      "httpStatus": 200,
+      "finalUrl": "https://webcam.valtline.it/api/webcam/stelvio/latest",
+      "xFrameOptions": [
+        "SAMEORIGIN"
+      ],
+      "csp": [
+        "object-src 'none'; base-uri 'self'; frame-ancestors 'self'; report-uri /api/csp"
+      ],
+      "cspReportOnly": [],
+      "setsCookies": false,
+      "redirects": []
+    },
+    {
+      "url": "https://webcam.valtline.it/api/webcam/san-nicolo-valfurva/latest",
+      "kind": "image",
+      "providers": [
+        "webcam.valtline.it"
+      ],
+      "cameras": [
+        "discovery-a717571b4019e95b"
+      ],
+      "rights": [
+        "yellow"
+      ],
+      "checkedAt": "2026-12-01T12:12:35.537608+00:00",
+      "status": "not-applicable",
+      "reason": "XFO/frame-ancestors do not govern image hotlinking; review rights and browser loading separately.",
+      "httpStatus": 200,
+      "finalUrl": "https://webcam.valtline.it/api/webcam/san-nicolo-valfurva/latest",
+      "xFrameOptions": [
+        "SAMEORIGIN"
+      ],
+      "csp": [
+        "object-src 'none'; base-uri 'self'; frame-ancestors 'self'; report-uri /api/csp"
+      ],
+      "cspReportOnly": [],
+      "setsCookies": false,
+      "redirects": []
+    },
+    {
+      "url": "https://webcam.valtline.it/api/webcam/santa-caterina-valfurva/latest",
+      "kind": "image",
+      "providers": [
+        "webcam.valtline.it"
+      ],
+      "cameras": [
+        "discovery-8bf9fb513757652c"
+      ],
+      "rights": [
+        "yellow"
+      ],
+      "checkedAt": "2026-12-01T12:12:35.538116+00:00",
+      "status": "not-applicable",
+      "reason": "XFO/frame-ancestors do not govern image hotlinking; review rights and browser loading separately.",
+      "httpStatus": 200,
+      "finalUrl": "https://webcam.valtline.it/api/webcam/santa-caterina-valfurva/latest",
+      "xFrameOptions": [
+        "SAMEORIGIN"
+      ],
+      "csp": [
+        "object-src 'none'; base-uri 'self'; frame-ancestors 'self'; report-uri /api/csp"
+      ],
+      "cspReportOnly": [],
+      "setsCookies": false,
+      "redirects": []
+    },
+    {
+      "url": "https://webcam.valtline.it/api/webcam/sunny-valley/latest",
+      "kind": "image",
+      "providers": [
+        "webcam.valtline.it"
+      ],
+      "cameras": [
+        "discovery-39d07361fb2d6db8"
+      ],
+      "rights": [
+        "yellow"
+      ],
+      "checkedAt": "2026-12-01T12:12:35.538116+00:00",
+      "status": "not-applicable",
+      "reason": "XFO/frame-ancestors do not govern image hotlinking; review rights and browser loading separately.",
+      "httpStatus": 200,
+      "finalUrl": "https://webcam.valtline.it/api/webcam/sunny-valley/latest",
+      "xFrameOptions": [
+        "SAMEORIGIN"
+      ],
+      "csp": [
+        "object-src 'none'; base-uri 'self'; frame-ancestors 'self'; report-uri /api/csp"
+      ],
+      "cspReportOnly": [],
+      "setsCookies": false,
+      "redirects": []
+    },
+    {
+      "url": "https://webcam.valtline.it/api/webcam/isolaccia-valdidentro/latest",
+      "kind": "image",
+      "providers": [
+        "webcam.valtline.it"
+      ],
+      "cameras": [
+        "discovery-ecab11ea0bb16e35"
+      ],
+      "rights": [
+        "yellow"
+      ],
+      "checkedAt": "2026-12-01T12:12:35.577688+00:00",
+      "status": "not-applicable",
+      "reason": "XFO/frame-ancestors do not govern image hotlinking; review rights and browser loading separately.",
+      "httpStatus": 200,
+      "finalUrl": "https://webcam.valtline.it/api/webcam/isolaccia-valdidentro/latest",
+      "xFrameOptions": [
+        "SAMEORIGIN"
+      ],
+      "csp": [
+        "object-src 'none'; base-uri 'self'; frame-ancestors 'self'; report-uri /api/csp"
+      ],
+      "cspReportOnly": [],
+      "setsCookies": false,
+      "redirects": []
+    },
+    {
+      "url": "https://webcam.valtline.it/api/webcam/grosotto/latest",
+      "kind": "image",
+      "providers": [
+        "webcam.valtline.it"
+      ],
+      "cameras": [
+        "discovery-d12ab28cc06ff0d4"
+      ],
+      "rights": [
+        "yellow"
+      ],
+      "checkedAt": "2026-12-01T12:12:35.578606+00:00",
+      "status": "not-applicable",
+      "reason": "XFO/frame-ancestors do not govern image hotlinking; review rights and browser loading separately.",
+      "httpStatus": 200,
+      "finalUrl": "https://webcam.valtline.it/api/webcam/grosotto/latest",
+      "xFrameOptions": [
+        "SAMEORIGIN"
+      ],
+      "csp": [
+        "object-src 'none'; base-uri 'self'; frame-ancestors 'self'; report-uri /api/csp"
+      ],
+      "cspReportOnly": [],
+      "setsCookies": false,
+      "redirects": []
+    },
+    {
+      "url": "https://webcam.valtline.it/api/webcam/malghera/latest",
+      "kind": "image",
+      "providers": [
+        "webcam.valtline.it"
+      ],
+      "cameras": [
+        "discovery-14f2e399bcdf656f"
+      ],
+      "rights": [
+        "yellow"
+      ],
+      "checkedAt": "2026-12-01T12:12:35.644224+00:00",
+      "status": "not-applicable",
+      "reason": "XFO/frame-ancestors do not govern image hotlinking; review rights and browser loading separately.",
+      "httpStatus": 200,
+      "finalUrl": "https://webcam.valtline.it/api/webcam/malghera/latest",
+      "xFrameOptions": [
+        "SAMEORIGIN"
+      ],
+      "csp": [
+        "object-src 'none'; base-uri 'self'; frame-ancestors 'self'; report-uri /api/csp"
+      ],
+      "cspReportOnly": [],
+      "setsCookies": false,
+      "redirects": []
+    },
+    {
+      "url": "https://webcam.valtline.it/api/webcam/mustair-panorama/latest",
+      "kind": "image",
+      "providers": [
+        "webcam.valtline.it"
+      ],
+      "cameras": [
+        "discovery-3e6f015cd286b3c5"
+      ],
+      "rights": [
+        "yellow"
+      ],
+      "checkedAt": "2026-12-01T12:12:35.645222+00:00",
+      "status": "not-applicable",
+      "reason": "XFO/frame-ancestors do not govern image hotlinking; review rights and browser loading separately.",
+      "httpStatus": 200,
+      "finalUrl": "https://webcam.valtline.it/api/webcam/mustair-panorama/latest",
+      "xFrameOptions": [
+        "SAMEORIGIN"
+      ],
+      "csp": [
+        "object-src 'none'; base-uri 'self'; frame-ancestors 'self'; report-uri /api/csp"
+      ],
+      "cspReportOnly": [],
+      "setsCookies": false,
+      "redirects": []
+    },
+    {
+      "url": "https://webcam.valtline.it/api/webcam/passo-del-forno/latest",
+      "kind": "image",
+      "providers": [
+        "webcam.valtline.it"
+      ],
+      "cameras": [
+        "discovery-94f93c4c6cd59641"
+      ],
+      "rights": [
+        "yellow"
+      ],
+      "checkedAt": "2026-12-01T12:12:35.645222+00:00",
+      "status": "not-applicable",
+      "reason": "XFO/frame-ancestors do not govern image hotlinking; review rights and browser loading separately.",
+      "httpStatus": 200,
+      "finalUrl": "https://webcam.valtline.it/api/webcam/passo-del-forno/latest",
+      "xFrameOptions": [
+        "SAMEORIGIN"
+      ],
+      "csp": [
+        "object-src 'none'; base-uri 'self'; frame-ancestors 'self'; report-uri /api/csp"
+      ],
+      "cspReportOnly": [],
+      "setsCookies": false,
+      "redirects": []
+    },
+    {
+      "url": "https://www.lavalsassina.com/meteo/biandino2.jpg",
+      "kind": "image",
+      "providers": [
+        "www.lavalsassina.com"
+      ],
+      "cameras": [
+        "discovery-fb58a1f468f31748"
+      ],
+      "rights": [
+        "yellow"
+      ],
+      "checkedAt": "2026-12-01T12:12:35.660901+00:00",
+      "status": "not-applicable",
+      "reason": "XFO/frame-ancestors do not govern image hotlinking; review rights and browser loading separately.",
+      "httpStatus": 200,
+      "finalUrl": "https://www.lavalsassina.com/meteo/biandino2.jpg",
+      "xFrameOptions": [],
+      "csp": [],
+      "cspReportOnly": [],
+      "setsCookies": false,
+      "redirects": []
+    },
+    {
+      "url": "https://www.lavalsassina.com/images/stories/webcam/funivia1_800.jpg",
+      "kind": "image",
+      "providers": [
+        "www.lavalsassina.com"
+      ],
+      "cameras": [
+        "discovery-69e40a5f96d0be56"
+      ],
+      "rights": [
+        "yellow"
+      ],
+      "checkedAt": "2026-12-01T12:12:35.720055+00:00",
+      "status": "not-applicable",
+      "reason": "XFO/frame-ancestors do not govern image hotlinking; review rights and browser loading separately.",
+      "httpStatus": 200,
+      "finalUrl": "https://www.lavalsassina.com/images/stories/webcam/funivia1_800.jpg",
+      "xFrameOptions": [],
+      "csp": [],
+      "cspReportOnly": [],
+      "setsCookies": false,
+      "redirects": []
+    },
+    {
+      "url": "https://www.lavalsassina.com/webcam/webcam_php.jpg",
+      "kind": "image",
+      "providers": [
+        "www.lavalsassina.com"
+      ],
+      "cameras": [
+        "discovery-128050cd11c12865"
+      ],
+      "rights": [
+        "yellow"
+      ],
+      "checkedAt": "2026-12-01T12:12:35.720055+00:00",
+      "status": "not-applicable",
+      "reason": "XFO/frame-ancestors do not govern image hotlinking; review rights and browser loading separately.",
+      "httpStatus": 200,
+      "finalUrl": "https://www.lavalsassina.com/webcam/webcam_php.jpg",
+      "xFrameOptions": [],
+      "csp": [],
+      "cspReportOnly": [],
+      "setsCookies": false,
+      "redirects": []
+    },
+    {
+      "url": "https://www.lavalsassina.com/images/stories/webcam/erna1_800.jpg",
+      "kind": "image",
+      "providers": [
+        "www.lavalsassina.com"
+      ],
+      "cameras": [
+        "discovery-d8efb847332a1343"
+      ],
+      "rights": [
+        "yellow"
+      ],
+      "checkedAt": "2026-12-01T12:12:35.787621+00:00",
+      "status": "not-applicable",
+      "reason": "XFO/frame-ancestors do not govern image hotlinking; review rights and browser loading separately.",
+      "httpStatus": 200,
+      "finalUrl": "https://www.lavalsassina.com/images/stories/webcam/erna1_800.jpg",
+      "xFrameOptions": [],
+      "csp": [],
+      "cspReportOnly": [],
+      "setsCookies": false,
+      "redirects": []
+    },
+    {
+      "url": "https://www.lavalsassina.com/images/stories/webcam/artavaggio1_800.jpg",
+      "kind": "image",
+      "providers": [
+        "www.lavalsassina.com"
+      ],
+      "cameras": [
+        "discovery-7ea8ac54d1f2262e"
+      ],
+      "rights": [
+        "yellow"
+      ],
+      "checkedAt": "2026-12-01T12:12:35.804877+00:00",
+      "status": "not-applicable",
+      "reason": "XFO/frame-ancestors do not govern image hotlinking; review rights and browser loading separately.",
+      "httpStatus": 200,
+      "finalUrl": "https://www.lavalsassina.com/images/stories/webcam/artavaggio1_800.jpg",
+      "xFrameOptions": [],
+      "csp": [],
+      "cspReportOnly": [],
+      "setsCookies": false,
+      "redirects": []
+    },
+    {
+      "url": "https://www.lavalsassina.com/webcam/webcam_moggio_centro.jpg",
+      "kind": "image",
+      "providers": [
+        "www.lavalsassina.com"
+      ],
+      "cameras": [
+        "discovery-652085c2e42010be"
+      ],
+      "rights": [
+        "yellow"
+      ],
+      "checkedAt": "2026-12-01T12:12:35.820091+00:00",
+      "status": "not-applicable",
+      "reason": "XFO/frame-ancestors do not govern image hotlinking; review rights and browser loading separately.",
+      "httpStatus": 200,
+      "finalUrl": "https://www.lavalsassina.com/webcam/webcam_moggio_centro.jpg",
+      "xFrameOptions": [],
+      "csp": [],
+      "cspReportOnly": [],
+      "setsCookies": false,
+      "redirects": []
+    },
+    {
+      "url": "https://www.lavalsassina.com/webcam/webcam_moggio_panoramica.jpg",
+      "kind": "image",
+      "providers": [
+        "www.lavalsassina.com"
+      ],
+      "cameras": [
+        "discovery-fdc266ea3fb19cf4"
+      ],
+      "rights": [
+        "yellow"
+      ],
+      "checkedAt": "2026-12-01T12:12:35.820091+00:00",
+      "status": "not-applicable",
+      "reason": "XFO/frame-ancestors do not govern image hotlinking; review rights and browser loading separately.",
+      "httpStatus": 200,
+      "finalUrl": "https://www.lavalsassina.com/webcam/webcam_moggio_panoramica.jpg",
+      "xFrameOptions": [],
+      "csp": [],
+      "cspReportOnly": [],
+      "setsCookies": false,
+      "redirects": []
+    },
+    {
+      "url": "https://www.lavalsassina.com/php/webcamhd_php.jpg",
+      "kind": "image",
+      "providers": [
+        "www.lavalsassina.com"
+      ],
+      "cameras": [
+        "discovery-e108381d8f2d069d"
+      ],
+      "rights": [
+        "yellow"
+      ],
+      "checkedAt": "2026-12-01T12:12:35.823789+00:00",
+      "status": "not-applicable",
+      "reason": "XFO/frame-ancestors do not govern image hotlinking; review rights and browser loading separately.",
+      "httpStatus": 200,
+      "finalUrl": "https://www.lavalsassina.com/php/webcamhd_php.jpg",
+      "xFrameOptions": [],
+      "csp": [],
+      "cspReportOnly": [],
+      "setsCookies": false,
+      "redirects": []
+    },
+    {
+      "url": "https://www.lavalsassina.com/meteo/webcam-nicola.jpg",
+      "kind": "image",
+      "providers": [
+        "www.lavalsassina.com"
+      ],
+      "cameras": [
+        "discovery-af15bf43b0d130f6"
+      ],
+      "rights": [
+        "yellow"
+      ],
+      "checkedAt": "2026-12-01T12:12:35.862002+00:00",
+      "status": "not-applicable",
+      "reason": "XFO/frame-ancestors do not govern image hotlinking; review rights and browser loading separately.",
+      "httpStatus": 200,
+      "finalUrl": "https://www.lavalsassina.com/meteo/webcam-nicola.jpg",
+      "xFrameOptions": [],
+      "csp": [],
+      "cspReportOnly": [],
+      "setsCookies": false,
+      "redirects": []
+    },
+    {
+      "url": "https://www.lavalsassina.com/cams/1390/grignone.jpg",
+      "kind": "image",
+      "providers": [
+        "www.lavalsassina.com"
+      ],
+      "cameras": [
+        "discovery-ade19f4560fb4645"
+      ],
+      "rights": [
+        "yellow"
+      ],
+      "checkedAt": "2026-12-01T12:12:35.888121+00:00",
+      "status": "not-applicable",
+      "reason": "XFO/frame-ancestors do not govern image hotlinking; review rights and browser loading separately.",
+      "httpStatus": 200,
+      "finalUrl": "https://www.lavalsassina.com/cams/1390/grignone.jpg",
+      "xFrameOptions": [],
+      "csp": [],
+      "cspReportOnly": [],
+      "setsCookies": false,
+      "redirects": []
+    },
+    {
+      "url": "https://www.lavalsassina.com/cams/1390/grigne.jpg",
+      "kind": "image",
+      "providers": [
+        "www.lavalsassina.com"
+      ],
+      "cameras": [
+        "discovery-264a634a6e928909"
+      ],
+      "rights": [
+        "yellow"
+      ],
+      "checkedAt": "2026-12-01T12:12:35.904889+00:00",
+      "status": "not-applicable",
+      "reason": "XFO/frame-ancestors do not govern image hotlinking; review rights and browser loading separately.",
+      "httpStatus": 200,
+      "finalUrl": "https://www.lavalsassina.com/cams/1390/grigne.jpg",
+      "xFrameOptions": [],
+      "csp": [],
+      "cspReportOnly": [],
+      "setsCookies": false,
+      "redirects": []
+    },
+    {
+      "url": "https://www.webcam.valtline.it/bormio.jpg",
+      "kind": "image",
+      "providers": [
+        "www.webcam.valtline.it"
+      ],
+      "cameras": [
+        "discovery-2ea70a499832ff3f"
+      ],
+      "rights": [
+        "yellow"
+      ],
+      "checkedAt": "2026-12-01T12:12:35.920498+00:00",
+      "status": "not-applicable",
+      "reason": "XFO/frame-ancestors do not govern image hotlinking; review rights and browser loading separately.",
+      "httpStatus": 200,
+      "finalUrl": "https://webcam.valtline.it/webcam-bormio?utm_source=webcam-picture&utm_medium=picture-click&utm_campaign=embed-bormio",
+      "xFrameOptions": [
+        "SAMEORIGIN"
+      ],
+      "csp": [
+        "object-src 'none'; base-uri 'self'; frame-ancestors 'self'; report-uri /api/csp"
+      ],
+      "cspReportOnly": [],
+      "setsCookies": false,
+      "redirects": [
+        {
+          "url": "https://www.webcam.valtline.it/bormio.jpg",
+          "status": 301,
+          "location": "https://webcam.valtline.it/bormio.jpg"
+        },
+        {
+          "url": "https://webcam.valtline.it/bormio.jpg",
+          "status": 302,
+          "location": "https://webcam.valtline.it/webcam-bormio?utm_source=webcam-picture&utm_medium=picture-click&utm_campaign=embed-bormio"
+        }
+      ]
+    },
+    {
+      "url": "https://www.webcam.valtline.it/bormiocent.jpg",
+      "kind": "image",
+      "providers": [
+        "www.webcam.valtline.it"
+      ],
+      "cameras": [
+        "discovery-376028661832a0bb"
+      ],
+      "rights": [
+        "yellow"
+      ],
+      "checkedAt": "2026-12-01T12:12:35.962245+00:00",
+      "status": "unverified",
+      "reason": "HTTP 404; no successful representation audited.",
+      "httpStatus": 404,
+      "finalUrl": "https://webcam.valtline.it/bormiocent.jpg",
+      "xFrameOptions": [
+        "SAMEORIGIN"
+      ],
+      "csp": [
+        "object-src 'none'; base-uri 'self'; frame-ancestors 'self'; report-uri /api/csp"
+      ],
+      "cspReportOnly": [],
+      "setsCookies": false,
+      "redirects": [
+        {
+          "url": "https://www.webcam.valtline.it/bormiocent.jpg",
+          "status": 301,
+          "location": "https://webcam.valtline.it/bormiocent.jpg"
+        }
+      ]
+    },
+    {
+      "url": "https://webtv.feratel.com/webtv/?design=v3&pg=B876F31A-799F-4DE1-8C8B-F04F4435AF4A&cam=6220&lg=it",
+      "kind": "webcam",
+      "providers": [
+        "webtv.feratel.com"
+      ],
+      "cameras": [
+        "discovery-954f8acad7605cb7"
+      ],
+      "rights": [
+        "yellow"
+      ],
+      "checkedAt": "2026-12-01T12:12:35.978781+00:00",
+      "status": "no-block-observed",
+      "reason": "No applicable header block observed; this is not legal clearance or proof the frame works.",
+      "httpStatus": 200,
+      "finalUrl": "https://webtv.feratel.com/webtv/?design=v3&pg=B876F31A-799F-4DE1-8C8B-F04F4435AF4A&cam=6220&lg=it",
+      "xFrameOptions": [],
+      "csp": [],
+      "cspReportOnly": [],
+      "setsCookies": true,
+      "redirects": []
+    },
+    {
+      "url": "https://webtv.feratel.com/webtv/?design=v3&pg=B876F31A-799F-4DE1-8C8B-F04F4435AF4A&cam=6221",
+      "kind": "webcam",
+      "providers": [
+        "webtv.feratel.com"
+      ],
+      "cameras": [
+        "discovery-06a37ac1f36a69d6"
+      ],
+      "rights": [
+        "yellow"
+      ],
+      "checkedAt": "2026-12-01T12:12:35.987800+00:00",
+      "status": "no-block-observed",
+      "reason": "No applicable header block observed; this is not legal clearance or proof the frame works.",
+      "httpStatus": 200,
+      "finalUrl": "https://webtv.feratel.com/webtv/?design=v3&pg=B876F31A-799F-4DE1-8C8B-F04F4435AF4A&cam=6221",
+      "xFrameOptions": [],
+      "csp": [],
+      "cspReportOnly": [],
+      "setsCookies": true,
+      "redirects": []
+    },
+    {
+      "url": "https://www.lavalsassina.com/cams/1390/legnone.jpg",
+      "kind": "image",
+      "providers": [
+        "www.lavalsassina.com"
+      ],
+      "cameras": [
+        "discovery-1204c7775ded6bfa"
+      ],
+      "rights": [
+        "yellow"
+      ],
+      "checkedAt": "2026-12-01T12:12:35.987800+00:00",
+      "status": "not-applicable",
+      "reason": "XFO/frame-ancestors do not govern image hotlinking; review rights and browser loading separately.",
+      "httpStatus": 200,
+      "finalUrl": "https://www.lavalsassina.com/cams/1390/legnone.jpg",
+      "xFrameOptions": [],
+      "csp": [],
+      "cspReportOnly": [],
+      "setsCookies": false,
+      "redirects": []
+    },
+    {
+      "url": "https://www.lavalsassina.com/cams/1390/pizzo.jpg",
+      "kind": "image",
+      "providers": [
+        "www.lavalsassina.com"
+      ],
+      "cameras": [
+        "discovery-4898bb5b127f0575"
+      ],
+      "rights": [
+        "yellow"
+      ],
+      "checkedAt": "2026-12-01T12:12:36.029179+00:00",
+      "status": "not-applicable",
+      "reason": "XFO/frame-ancestors do not govern image hotlinking; review rights and browser loading separately.",
+      "httpStatus": 200,
+      "finalUrl": "https://www.lavalsassina.com/cams/1390/pizzo.jpg",
+      "xFrameOptions": [],
+      "csp": [],
+      "cspReportOnly": [],
+      "setsCookies": false,
+      "redirects": []
+    },
+    {
+      "url": "https://www.lavalsassina.com/cams/1390/campelli.jpg",
+      "kind": "image",
+      "providers": [
+        "www.lavalsassina.com"
+      ],
+      "cameras": [
+        "discovery-4fb0c8c459d6d840"
+      ],
+      "rights": [
+        "yellow"
+      ],
+      "checkedAt": "2026-12-01T12:12:36.105528+00:00",
+      "status": "not-applicable",
+      "reason": "XFO/frame-ancestors do not govern image hotlinking; review rights and browser loading separately.",
+      "httpStatus": 200,
+      "finalUrl": "https://www.lavalsassina.com/cams/1390/campelli.jpg",
+      "xFrameOptions": [],
+      "csp": [],
+      "cspReportOnly": [],
+      "setsCookies": false,
+      "redirects": []
+    },
+    {
+      "url": "https://www.oga.so.it/ogalivenew.jpg",
+      "kind": "image",
+      "providers": [
+        "www.oga.so.it"
+      ],
+      "cameras": [
+        "discovery-470e9762a548765a"
+      ],
+      "rights": [
+        "yellow"
+      ],
+      "checkedAt": "2026-12-01T12:12:36.120215+00:00",
+      "status": "unverified",
+      "reason": "HTTP 404; no successful representation audited.",
+      "httpStatus": 404,
+      "finalUrl": "https://www.oga.so.it/ogalivenew.jpg",
+      "xFrameOptions": [],
+      "csp": [],
+      "cspReportOnly": [],
+      "setsCookies": false,
+      "redirects": []
+    },
+    {
+      "url": "https://www.clan2cdm.it/public_html/webcam_clan2.jpg",
+      "kind": "image",
+      "providers": [
+        "www.clan2cdm.it"
+      ],
+      "cameras": [
+        "discovery-e85d09d65fad8975"
+      ],
+      "rights": [
+        "yellow"
+      ],
+      "checkedAt": "2026-12-01T12:12:36.120215+00:00",
+      "status": "not-applicable",
+      "reason": "XFO/frame-ancestors do not govern image hotlinking; review rights and browser loading separately.",
+      "httpStatus": 200,
+      "finalUrl": "https://www.clan2cdm.it/public_html/webcam_clan2.jpg",
+      "xFrameOptions": [],
+      "csp": [],
+      "cspReportOnly": [],
+      "setsCookies": false,
+      "redirects": []
+    },
+    {
+      "url": "https://residencek2.com/webcam/Webcam-foppolo-k2.jpg",
+      "kind": "image",
+      "providers": [
+        "residencek2.com"
+      ],
+      "cameras": [
+        "discovery-e85d09d65fad8975"
+      ],
+      "rights": [
+        "yellow"
+      ],
+      "checkedAt": "2026-12-01T12:12:36.207723+00:00",
+      "status": "not-applicable",
+      "reason": "XFO/frame-ancestors do not govern image hotlinking; review rights and browser loading separately.",
+      "httpStatus": 200,
+      "finalUrl": "https://residencek2.com/webcam/Webcam-foppolo-k2.jpg",
+      "xFrameOptions": [],
+      "csp": [],
+      "cspReportOnly": [],
+      "setsCookies": false,
+      "redirects": []
+    },
+    {
+      "url": "https://residencek2.com/webcam/MB-001.jpg",
+      "kind": "image",
+      "providers": [
+        "residencek2.com"
+      ],
+      "cameras": [
+        "discovery-e85d09d65fad8975"
+      ],
+      "rights": [
+        "yellow"
+      ],
+      "checkedAt": "2026-12-01T12:12:36.445198+00:00",
+      "status": "not-applicable",
+      "reason": "XFO/frame-ancestors do not govern image hotlinking; review rights and browser loading separately.",
+      "httpStatus": 200,
+      "finalUrl": "https://residencek2.com/webcam/MB-001.jpg",
+      "xFrameOptions": [],
+      "csp": [],
+      "cspReportOnly": [],
+      "setsCookies": false,
+      "redirects": []
+    },
+    {
+      "url": "https://residencek2.com/webcam/MB-002.jpg",
+      "kind": "image",
+      "providers": [
+        "residencek2.com"
+      ],
+      "cameras": [
+        "discovery-e85d09d65fad8975"
+      ],
+      "rights": [
+        "yellow"
+      ],
+      "checkedAt": "2026-12-01T12:12:36.488570+00:00",
+      "status": "not-applicable",
+      "reason": "XFO/frame-ancestors do not govern image hotlinking; review rights and browser loading separately.",
+      "httpStatus": 200,
+      "finalUrl": "https://residencek2.com/webcam/MB-002.jpg",
+      "xFrameOptions": [],
+      "csp": [],
+      "cspReportOnly": [],
+      "setsCookies": false,
+      "redirects": []
+    },
+    {
+      "url": "https://residencek2.com/webcam/MB-003.jpg",
+      "kind": "image",
+      "providers": [
+        "residencek2.com"
+      ],
+      "cameras": [
+        "discovery-e85d09d65fad8975"
+      ],
+      "rights": [
+        "yellow"
+      ],
+      "checkedAt": "2026-12-01T12:12:36.575494+00:00",
+      "status": "not-applicable",
+      "reason": "XFO/frame-ancestors do not govern image hotlinking; review rights and browser loading separately.",
+      "httpStatus": 200,
+      "finalUrl": "https://residencek2.com/webcam/MB-003.jpg",
+      "xFrameOptions": [],
+      "csp": [],
+      "cspReportOnly": [],
+      "setsCookies": false,
+      "redirects": []
+    },
+    {
+      "url": "https://residencek2.com/webcam/MB-004.jpg",
+      "kind": "image",
+      "providers": [
+        "residencek2.com"
+      ],
+      "cameras": [
+        "discovery-e85d09d65fad8975"
+      ],
+      "rights": [
+        "yellow"
+      ],
+      "checkedAt": "2026-12-01T12:12:36.595714+00:00",
+      "status": "not-applicable",
+      "reason": "XFO/frame-ancestors do not govern image hotlinking; review rights and browser loading separately.",
+      "httpStatus": 200,
+      "finalUrl": "https://residencek2.com/webcam/MB-004.jpg",
+      "xFrameOptions": [],
+      "csp": [],
+      "cspReportOnly": [],
+      "setsCookies": false,
+      "redirects": []
+    },
+    {
+      "url": "https://residencek2.com/webcam/MB-005.jpg",
+      "kind": "image",
+      "providers": [
+        "residencek2.com"
+      ],
+      "cameras": [
+        "discovery-e85d09d65fad8975"
+      ],
+      "rights": [
+        "yellow"
+      ],
+      "checkedAt": "2026-12-01T12:12:36.612442+00:00",
+      "status": "not-applicable",
+      "reason": "XFO/frame-ancestors do not govern image hotlinking; review rights and browser loading separately.",
+      "httpStatus": 200,
+      "finalUrl": "https://residencek2.com/webcam/MB-005.jpg",
+      "xFrameOptions": [],
+      "csp": [],
+      "cspReportOnly": [],
+      "setsCookies": false,
+      "redirects": []
+    },
+    {
+      "url": "https://residencek2.com/webcam/MB-006.jpg",
+      "kind": "image",
+      "providers": [
+        "residencek2.com"
+      ],
+      "cameras": [
+        "discovery-e85d09d65fad8975"
+      ],
+      "rights": [
+        "yellow"
+      ],
+      "checkedAt": "2026-12-01T12:12:36.612442+00:00",
+      "status": "not-applicable",
+      "reason": "XFO/frame-ancestors do not govern image hotlinking; review rights and browser loading separately.",
+      "httpStatus": 200,
+      "finalUrl": "https://residencek2.com/webcam/MB-006.jpg",
+      "xFrameOptions": [],
+      "csp": [],
+      "cspReportOnly": [],
+      "setsCookies": false,
+      "redirects": []
+    },
+    {
+      "url": "https://residencek2.com/webcam/MB-007.jpg",
+      "kind": "image",
+      "providers": [
+        "residencek2.com"
+      ],
+      "cameras": [
+        "discovery-e85d09d65fad8975"
+      ],
+      "rights": [
+        "yellow"
+      ],
+      "checkedAt": "2026-12-01T12:12:36.689829+00:00",
+      "status": "not-applicable",
+      "reason": "XFO/frame-ancestors do not govern image hotlinking; review rights and browser loading separately.",
+      "httpStatus": 200,
+      "finalUrl": "https://residencek2.com/webcam/MB-007.jpg",
+      "xFrameOptions": [],
+      "csp": [],
+      "cspReportOnly": [],
+      "setsCookies": false,
+      "redirects": []
+    },
+    {
+      "url": "https://residencek2.com/webcam/MB-008.jpg",
+      "kind": "image",
+      "providers": [
+        "residencek2.com"
+      ],
+      "cameras": [
+        "discovery-e85d09d65fad8975"
+      ],
+      "rights": [
+        "yellow"
+      ],
+      "checkedAt": "2026-12-01T12:12:36.711839+00:00",
+      "status": "not-applicable",
+      "reason": "XFO/frame-ancestors do not govern image hotlinking; review rights and browser loading separately.",
+      "httpStatus": 200,
+      "finalUrl": "https://residencek2.com/webcam/MB-008.jpg",
+      "xFrameOptions": [],
+      "csp": [],
+      "cspReportOnly": [],
+      "setsCookies": false,
+      "redirects": []
+    },
+    {
+      "url": "https://residencek2.com/webcam/MB-009.jpg",
+      "kind": "image",
+      "providers": [
+        "residencek2.com"
+      ],
+      "cameras": [
+        "discovery-e85d09d65fad8975"
+      ],
+      "rights": [
+        "yellow"
+      ],
+      "checkedAt": "2026-12-01T12:12:36.753704+00:00",
+      "status": "not-applicable",
+      "reason": "XFO/frame-ancestors do not govern image hotlinking; review rights and browser loading separately.",
+      "httpStatus": 200,
+      "finalUrl": "https://residencek2.com/webcam/MB-009.jpg",
+      "xFrameOptions": [],
+      "csp": [],
+      "cspReportOnly": [],
+      "setsCookies": false,
+      "redirects": []
+    },
+    {
+      "url": "https://residencek2.com/webcam/MB-010.jpg",
+      "kind": "image",
+      "providers": [
+        "residencek2.com"
+      ],
+      "cameras": [
+        "discovery-e85d09d65fad8975"
+      ],
+      "rights": [
+        "yellow"
+      ],
+      "checkedAt": "2026-12-01T12:12:36.774256+00:00",
+      "status": "not-applicable",
+      "reason": "XFO/frame-ancestors do not govern image hotlinking; review rights and browser loading separately.",
+      "httpStatus": 200,
+      "finalUrl": "https://residencek2.com/webcam/MB-010.jpg",
+      "xFrameOptions": [],
+      "csp": [],
+      "cspReportOnly": [],
+      "setsCookies": false,
+      "redirects": []
+    },
+    {
+      "url": "https://residencek2.com/webcam/MB-011.jpg",
+      "kind": "image",
+      "providers": [
+        "residencek2.com"
+      ],
+      "cameras": [
+        "discovery-e85d09d65fad8975"
+      ],
+      "rights": [
+        "yellow"
+      ],
+      "checkedAt": "2026-12-01T12:12:36.820816+00:00",
+      "status": "not-applicable",
+      "reason": "XFO/frame-ancestors do not govern image hotlinking; review rights and browser loading separately.",
+      "httpStatus": 200,
+      "finalUrl": "https://residencek2.com/webcam/MB-011.jpg",
+      "xFrameOptions": [],
+      "csp": [],
+      "cspReportOnly": [],
+      "setsCookies": false,
+      "redirects": []
+    },
+    {
+      "url": "https://residencek2.com/webcam/MB-012.jpg",
+      "kind": "image",
+      "providers": [
+        "residencek2.com"
+      ],
+      "cameras": [
+        "discovery-e85d09d65fad8975"
+      ],
+      "rights": [
+        "yellow"
+      ],
+      "checkedAt": "2026-12-01T12:12:36.843270+00:00",
+      "status": "not-applicable",
+      "reason": "XFO/frame-ancestors do not govern image hotlinking; review rights and browser loading separately.",
+      "httpStatus": 200,
+      "finalUrl": "https://residencek2.com/webcam/MB-012.jpg",
+      "xFrameOptions": [],
+      "csp": [],
+      "cspReportOnly": [],
+      "setsCookies": false,
+      "redirects": []
+    },
+    {
+      "url": "https://residencek2.com/webcam/MB-013.jpg",
+      "kind": "image",
+      "providers": [
+        "residencek2.com"
+      ],
+      "cameras": [
+        "discovery-e85d09d65fad8975"
+      ],
+      "rights": [
+        "yellow"
+      ],
+      "checkedAt": "2026-12-01T12:12:36.881786+00:00",
+      "status": "not-applicable",
+      "reason": "XFO/frame-ancestors do not govern image hotlinking; review rights and browser loading separately.",
+      "httpStatus": 200,
+      "finalUrl": "https://residencek2.com/webcam/MB-013.jpg",
+      "xFrameOptions": [],
+      "csp": [],
+      "cspReportOnly": [],
+      "setsCookies": false,
+      "redirects": []
+    },
+    {
+      "url": "https://residencek2.com/webcam/MB-014.jpg",
+      "kind": "image",
+      "providers": [
+        "residencek2.com"
+      ],
+      "cameras": [
+        "discovery-e85d09d65fad8975"
+      ],
+      "rights": [
+        "yellow"
+      ],
+      "checkedAt": "2026-12-01T12:12:36.881786+00:00",
+      "status": "not-applicable",
+      "reason": "XFO/frame-ancestors do not govern image hotlinking; review rights and browser loading separately.",
+      "httpStatus": 200,
+      "finalUrl": "https://residencek2.com/webcam/MB-014.jpg",
+      "xFrameOptions": [],
+      "csp": [],
+      "cspReportOnly": [],
+      "setsCookies": false,
+      "redirects": []
+    },
+    {
+      "url": "https://residencek2.com/webcam/MB-015.jpg",
+      "kind": "image",
+      "providers": [
+        "residencek2.com"
+      ],
+      "cameras": [
+        "discovery-e85d09d65fad8975"
+      ],
+      "rights": [
+        "yellow"
+      ],
+      "checkedAt": "2026-12-01T12:12:36.945321+00:00",
+      "status": "not-applicable",
+      "reason": "XFO/frame-ancestors do not govern image hotlinking; review rights and browser loading separately.",
+      "httpStatus": 200,
+      "finalUrl": "https://residencek2.com/webcam/MB-015.jpg",
+      "xFrameOptions": [],
+      "csp": [],
+      "cspReportOnly": [],
+      "setsCookies": false,
+      "redirects": []
+    },
+    {
+      "url": "https://stream.orobiemeteo.com/e2a50e5f-ef4e-421b-bf39-13bf3d66f29c.html?autoplay=1&mute=1",
+      "kind": "webcam",
+      "providers": [
+        "stream.orobiemeteo.com"
+      ],
+      "cameras": [
+        "discovery-e85d09d65fad8975"
+      ],
+      "rights": [
+        "yellow"
+      ],
+      "checkedAt": "2026-12-01T12:12:36.945321+00:00",
+      "status": "no-block-observed",
+      "reason": "No applicable header block observed; this is not legal clearance or proof the frame works.",
+      "httpStatus": 200,
+      "finalUrl": "https://stream.orobiemeteo.com/e2a50e5f-ef4e-421b-bf39-13bf3d66f29c.html?autoplay=1&mute=1",
+      "xFrameOptions": [],
+      "csp": [],
+      "cspReportOnly": [],
+      "setsCookies": false,
+      "redirects": []
+    },
+    {
+      "url": "https://www.relivecam.com/it/webcam/Italia/Lombardia/Lecco/Margno/Pian-delle-Betulle.html",
+      "kind": "source-page",
+      "providers": [
+        "www.relivecam.com"
+      ],
+      "cameras": [
+        "discovery-0906b2232c612823"
+      ],
+      "rights": [
+        "yellow"
+      ],
+      "checkedAt": "2026-12-01T12:12:37.028939+00:00",
+      "status": "no-block-observed",
+      "reason": "No applicable header block observed; this is not legal clearance or proof the frame works.",
+      "httpStatus": 200,
+      "finalUrl": "https://www.relivecam.com/it/webcam/Italia/Lombardia/Lecco/Margno/Pian-delle-Betulle.html",
+      "xFrameOptions": [],
+      "csp": [],
+      "cspReportOnly": [],
+      "setsCookies": true,
+      "redirects": []
+    },
+    {
+      "url": "https://www.oga.so.it/alfortelive.jpg",
+      "kind": "image",
+      "providers": [
+        "www.oga.so.it"
+      ],
+      "cameras": [
+        "discovery-aae1d8fb98c11977"
+      ],
+      "rights": [
+        "yellow"
+      ],
+      "checkedAt": "2026-12-01T12:12:37.041718+00:00",
+      "status": "unverified",
+      "reason": "HTTP 404; no successful representation audited.",
+      "httpStatus": 404,
+      "finalUrl": "https://www.oga.so.it/alfortelive.jpg",
+      "xFrameOptions": [],
+      "csp": [],
+      "cspReportOnly": [],
+      "setsCookies": false,
+      "redirects": []
+    },
+    {
+      "url": "https://www.furaco.it/webcam/colere/polzone/polzone.jpg",
+      "kind": "image",
+      "providers": [
+        "www.furaco.it"
+      ],
+      "cameras": [
+        "census-italy-colere-presolana"
+      ],
+      "rights": [
+        "yellow"
+      ],
+      "checkedAt": "2026-12-01T12:12:37.095725+00:00",
+      "status": "not-applicable",
+      "reason": "XFO/frame-ancestors do not govern image hotlinking; review rights and browser loading separately.",
+      "httpStatus": 200,
+      "finalUrl": "https://www.furaco.it/webcam/colere/polzone/polzone.jpg",
+      "xFrameOptions": [
+        "SAMEORIGIN"
+      ],
+      "csp": [
+        "upgrade-insecure-requests"
+      ],
+      "cspReportOnly": [],
+      "setsCookies": false,
+      "redirects": []
+    },
+    {
+      "url": "https://www.furaco.it/webcam/colere/ferrantino/ferrantino.jpg",
+      "kind": "image",
+      "providers": [
+        "www.furaco.it"
+      ],
+      "cameras": [
+        "census-italy-colere-presolana"
+      ],
+      "rights": [
+        "yellow"
+      ],
+      "checkedAt": "2026-12-01T12:12:37.272912+00:00",
+      "status": "not-applicable",
+      "reason": "XFO/frame-ancestors do not govern image hotlinking; review rights and browser loading separately.",
+      "httpStatus": 200,
+      "finalUrl": "https://www.furaco.it/webcam/colere/ferrantino/ferrantino.jpg",
+      "xFrameOptions": [
+        "SAMEORIGIN"
+      ],
+      "csp": [
+        "upgrade-insecure-requests"
+      ],
+      "cspReportOnly": [],
+      "setsCookies": false,
+      "redirects": []
+    },
+    {
+      "url": "https://www.furaco.it/webcam/colere/cimabianca/cimabianca.jpg",
+      "kind": "image",
+      "providers": [
+        "www.furaco.it"
+      ],
+      "cameras": [
+        "census-italy-colere-presolana"
+      ],
+      "rights": [
+        "yellow"
+      ],
+      "checkedAt": "2026-12-01T12:12:37.339102+00:00",
+      "status": "not-applicable",
+      "reason": "XFO/frame-ancestors do not govern image hotlinking; review rights and browser loading separately.",
+      "httpStatus": 200,
+      "finalUrl": "https://www.furaco.it/webcam/colere/cimabianca/cimabianca.jpg",
+      "xFrameOptions": [
+        "SAMEORIGIN"
+      ],
+      "csp": [
+        "upgrade-insecure-requests"
+      ],
+      "cspReportOnly": [],
+      "setsCookies": false,
+      "redirects": []
+    }
+  ],
+  "legalClearance": false
+}

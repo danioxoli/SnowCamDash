@@ -1,6 +1,6 @@
 {
   "name": "snowcamdash",
-  "version": "0.1.0",
+  "version": "1.0.0-beta",
   "private": true,
   "type": "module",
   "description": "Less scrolling. More mountain time. Your mountain webcam dashboard. Plan your next adventure.",

@@ -5,7 +5,7 @@ const canonical=value=>{const u=new URL(value);u.hash='';u.searchParams.delete('
 const checkMap=new Map(checks.flatMap(c=>[[canonical(c.url),c],[c.url,c]]));
 function technical(url,kind){
  const c=checkMap.get(url);
- if(!c||c.error)return {status:'unreachable',reason:c?.error||'Not checked',checkedAt:date};
+ if(!c||c.error)return {status:'unreachable',reason:c?.error||'Not checked',httpStatus:c?.status,checkedAt:c?.checkedAt||date};
  let reason=null;
  if(c.status<200||c.status>=300)reason=`HTTP ${c.status}`;
  const ancestors=c.csp?.match(/(?:^|;)\s*frame-ancestors\s+([^;]+)/i)?.[1];
@@ -20,7 +20,7 @@ for(const cam of cameras){
  cam.views=assignments[cam.id].map(v=>({...v,provider:provider(v.url),technical:technical(v.url,v.kind)})).sort((a,b)=>(a.kind==='source-page')-(b.kind==='source-page'));
  const available=cam.views.filter(v=>v.technical.status==='available');
  const preferred=available.find(v=>v.kind!=='source-page')||available[0];
- cam.embedding={mode:'demo',rightsEnforced:false,status:preferred?'available':'unavailable',reason:preferred?null:cam.views.at(-1)?.technical.reason,checkedAt:date};
+ cam.embedding={mode:'demo',rightsEnforced:false,status:preferred?'available':'unavailable',reason:preferred?null:cam.views.at(-1)?.technical.reason,checkedAt:cam.views.map(v=>v.technical.checkedAt).sort().at(-1)||date};
  cam.type=preferred?'embed':'link';cam.embedUrl=preferred?.url||null;
  if(preferred&&!cam.importVersion){cam.provider=preferred.provider;cam.name=preferred.kind!=='source-page'?'Select a camera view':'Webcam source website';}
  cam.rights.demoOverride=true;
@@ -38,5 +38,6 @@ const imageOrigins=[...new Set(cameras.flatMap(c=>(c.views||[]).filter(v=>v.kind
 const index=fs.readFileSync('index.html','utf8').replace(/frame-src [^;]+;/,`frame-src ${origins.join(' ')};`).replace(/img-src [^;]+;/,`img-src 'self' data: ${imageOrigins.join(' ')};`);
 fs.writeFileSync('index.html',index);
 fs.writeFileSync('data/cameras.json',JSON.stringify(cameras,null,2)+'\n');
-fs.writeFileSync('data/embed-audit.json',JSON.stringify({checkedAt:date,checks:checks.map(c=>({url:c.url,...technical(c.url)}))},null,2)+'\n');
+const kinds=new Map(Object.values(assignments).flat().map(v=>[v.url,v.kind]));
+fs.writeFileSync('data/embed-audit.json',JSON.stringify({checkedAt:date,note:'Each endpoint has its own check date. Framing headers do not govern image hotlinking.',checks:checks.map(c=>({url:c.url,kind:kinds.get(c.url)||'webcam',...technical(c.url,kinds.get(c.url))}))},null,2)+'\n');
 console.log(JSON.stringify({sources:cameras.length,inPage:cameras.filter(c=>c.embedUrl).length,direct:cameras.filter(c=>c.views?.some(v=>v.kind!=='source-page'&&v.technical.status==='available')).length,uniqueEndpoints:endpoints.length,blockedSources:cameras.filter(c=>!c.embedUrl).map(c=>c.location)},null,2));

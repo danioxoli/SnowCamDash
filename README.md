@@ -23,7 +23,8 @@ Serve over HTTP: opening index.html directly with file:// is not supported becau
 - **Empty on first visit:** each panel says “Select a webcam”, with no image, provider, camera status or source credit until a camera is chosen.
 - Selecting an in-page camera reveals its details and a local illustrated preview. Source-only entries show an external link and their activation limitation. Its external provider loads only after clicking **Enable webcam**.
 - Three desktop columns, two on tablet and one on phones. Six panels add space for three more independent choices.
-- Search by place, camera, region, country or provider, with country, provider and viewing-mode filters.
+- Browse sources grouped by location; search names and aliases, with country, region, provider and viewing-mode filters. Results load in batches of 80 locations.
+- Locations without an integrated webcam remain selectable and shareable, with an explicit empty placeholder and a location reference.
 - Layout and selections are saved locally. Returning visitors keep their choices, including hidden panels. Missing or removed IDs become empty panels.
 - Shared URLs preserve selected and empty panels in their original positions.
 - Stop individual providers or all providers, reload and expand. Reducing the layout stops hidden providers without reloading visible ones.
@@ -33,7 +34,9 @@ Serve over HTTP: opening index.html directly with file:// is not supported becau
 
 ## Webcam sources and camera status
 
-The catalog contains 218 selectable resort and webcam sources. The technical demo enables 191 in-page entries: 129 imported entries offer camera views or photographs, 56 show the source website inside the panel, and six retain the initial embeds. The remaining 27 entries have no usable endpoint from this check and retain external links with a reason.
+As of 1 December 2026, the dashboard lists **1,285 locations across 38 countries**: 405 have integrated sources and 880 are labelled as locations without an integrated webcam. The list combines the existing censuses and 651 unique places observed across all 33 Skipedia Europe pages. It is not an exhaustive inventory of mountain places; differently named areas may overlap.
+
+There are **464 selectable webcam sources**. The technical demo enables 434 in-page entries: 378 offer camera views or photographs and 56 show a source website. The remaining 30 retain external links. Each endpoint has its own check date; these totals do not mean every existing source was rechecked on 1 December. The latest discovery added 103 sources (100 in-page, three failed endpoints), plus three direct photographs for the existing Colere entry. See the [discovery report](reports/discovery-2026-12-01/README.md).
 
 Use **Camera view** inside a panel to switch between individual viewpoints. Sources include feratel, Panomax, Skaping, Webcam HD, Roundshot and YouTube. Explicit activation is still required. Public photographs load directly from their source, retain their aspect ratio, and are not downloaded or rehosted by the application.
 
@@ -91,6 +94,7 @@ src/state.js               Preferences, search, sharing and status
 src/styles.css             Responsive layout and empty panels
 src/theme.css              Colours
 data/cameras.json          Catalog and source reviews
+data/locations.json        Places, source associations and discovery references
 assets/                    Favicon and original SVG illustrations
 scripts/                   Build, server, source checks and art generator
 tests/                     Unit and browser tests
@@ -100,6 +104,8 @@ docs/SOURCES.md             Source verification and limitations
 ## Adding a webcam
 
 Add a stable ID, accurate place and region, official HTTPS embed URL, source, clickable credit and documented permissions. Update the build allowlist, tests and CSP when adding a provider. Do not accept arbitrary visitor-supplied URLs. The current build requires at least six catalog entries; it does not preselect them. Run tests, build and browser checks before pushing.
+
+After changing source records, run `node scripts/build-locations.mjs` to regenerate the location/source associations. The build rejects missing or duplicate associations. The [discovery report](reports/discovery-2026-12-01/README.md) includes commands to refresh this batch without importing third-party photographs or descriptions into the repository.
 
 ## Before a wider public launch
 

@@ -1,0 +1,53 @@
+{
+  "checkedAt": "2026-12-01T12:23:09.489Z",
+  "results": [
+    {
+      "id": "census-italy-colere-presolana",
+      "location": "Colere (Presolana)",
+      "source": "https://www.colere.it/webcam",
+      "loaded": true,
+      "image": {
+        "url": "https://www.furaco.it/webcam/colere/polzone/polzone.jpg",
+        "width": 3840,
+        "height": 2160
+      },
+      "note": "One browser load, not a check of freshness, permission or all viewpoints."
+    },
+    {
+      "id": "discovery-d6896b2ae53c00cd",
+      "location": "Livigno",
+      "source": "https://webcam.valtline.it/webcam-livigno",
+      "loaded": true,
+      "image": {
+        "url": "https://webcam.valtline.it/api/webcam/livigno-via-plan/latest",
+        "width": 1920,
+        "height": 1080
+      },
+      "note": "One browser load, not a check of freshness, permission or all viewpoints."
+    },
+    {
+      "id": "discovery-fb58a1f468f31748",
+      "location": "Val Biandino",
+      "source": "https://www.lavalsassina.com/webcam_id-10.html",
+      "loaded": true,
+      "image": {
+        "url": "https://www.lavalsassina.com/meteo/biandino2.jpg",
+        "width": 3840,
+        "height": 2160
+      },
+      "note": "One browser load, not a check of freshness, permission or all viewpoints."
+    },
+    {
+      "id": "discovery-e85d09d65fad8975",
+      "location": "Foppolo",
+      "source": "https://foppolowebcam.com/",
+      "loaded": true,
+      "image": {
+        "url": "https://www.clan2cdm.it/public_html/webcam_clan2.jpg",
+        "width": 1280,
+        "height": 960
+      },
+      "note": "One browser load, not a check of freshness, permission or all viewpoints."
+    }
+  ]
+}

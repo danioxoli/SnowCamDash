@@ -1,0 +1,1887 @@
+{
+  "checkedAt": "2026-12-01",
+  "entries": [
+    {
+      "id": "discovery-d6896b2ae53c00cd",
+      "country": "Italy",
+      "region": "Valtellina",
+      "location": "Livigno",
+      "name": "Webcam Livigno",
+      "sourceUrl": "https://webcam.valtline.it/webcam-livigno",
+      "credit": "Valtline · Valtline Webcam",
+      "views": [
+        {
+          "url": "https://webcam.valtline.it/api/webcam/livigno-via-plan/latest",
+          "label": "Livigno — latest image",
+          "kind": "image",
+          "discoveredOn": "https://webcam.valtline.it/webcam-livigno"
+        }
+      ]
+    },
+    {
+      "id": "discovery-0b98ebfcd9dc44ab",
+      "country": "Italy",
+      "region": "Valtellina",
+      "location": "Bormio",
+      "name": "Webcam Bormio",
+      "sourceUrl": "https://webcam.valtline.it/webcam-bormio",
+      "credit": "Valtline · Valtline Webcam",
+      "views": [
+        {
+          "url": "https://webcam.valtline.it/api/webcam/bormio-paese/latest",
+          "label": "Bormio — latest image",
+          "kind": "image",
+          "discoveredOn": "https://webcam.valtline.it/webcam-bormio"
+        }
+      ]
+    },
+    {
+      "id": "discovery-6340d271893ff091",
+      "country": "Italy",
+      "region": "Valtellina",
+      "location": "Tirano",
+      "name": "Webcam Tirano",
+      "sourceUrl": "https://webcam.valtline.it/webcam-tirano",
+      "credit": "Valtline · rhb.ch",
+      "views": [
+        {
+          "url": "https://webcam.valtline.it/api/webcam/tirano/latest",
+          "label": "Tirano — latest image",
+          "kind": "image",
+          "discoveredOn": "https://webcam.valtline.it/webcam-tirano"
+        }
+      ]
+    },
+    {
+      "id": "discovery-5e23f4508c5acab4",
+      "country": "Italy",
+      "region": "Valtellina",
+      "location": "Passo dello Stelvio",
+      "name": "Webcam Passo dello Stelvio",
+      "sourceUrl": "https://webcam.valtline.it/webcam-passo-dello-stelvio",
+      "credit": "Valtline · passostelvio.webcam",
+      "views": [
+        {
+          "url": "https://webcam.valtline.it/api/webcam/passo-dello-stelvio-valico/latest",
+          "label": "Passo dello Stelvio — latest image",
+          "kind": "image",
+          "discoveredOn": "https://webcam.valtline.it/webcam-passo-dello-stelvio"
+        }
+      ]
+    },
+    {
+      "id": "discovery-fe304823de0ab4d3",
+      "country": "Italy",
+      "region": "Valtellina",
+      "location": "Morbegno",
+      "name": "Webcam Morbegno",
+      "sourceUrl": "https://webcam.valtline.it/webcam-morbegno",
+      "credit": "Valtline · inossidabile.biz",
+      "views": [
+        {
+          "url": "https://webcam.valtline.it/api/webcam/morbegno/latest",
+          "label": "Morbegno — latest image",
+          "kind": "image",
+          "discoveredOn": "https://webcam.valtline.it/webcam-morbegno"
+        }
+      ]
+    },
+    {
+      "id": "discovery-141c333cb98f5f58",
+      "country": "Italy",
+      "region": "Valtellina",
+      "location": "Aprica",
+      "name": "Webcam Aprica",
+      "sourceUrl": "https://webcam.valtline.it/webcam-aprica",
+      "credit": "Valtline · apricaonline.com",
+      "views": [
+        {
+          "url": "https://webcam.valtline.it/api/webcam/aprica/latest",
+          "label": "Aprica — latest image",
+          "kind": "image",
+          "discoveredOn": "https://webcam.valtline.it/webcam-aprica"
+        }
+      ]
+    },
+    {
+      "id": "discovery-12e88f19026a680f",
+      "country": "Italy",
+      "region": "Valtellina",
+      "location": "Passo Gavia",
+      "name": "Webcam Passo Gavia",
+      "sourceUrl": "https://webcam.valtline.it/webcam-passo-gavia",
+      "credit": "Valtline · scenaridigitali.com",
+      "views": [
+        {
+          "url": "https://webcam.valtline.it/api/webcam/passo-gavia/latest",
+          "label": "Passo Gavia — latest image",
+          "kind": "image",
+          "discoveredOn": "https://webcam.valtline.it/webcam-passo-gavia"
+        }
+      ]
+    },
+    {
+      "id": "discovery-19ade6c5d6a4064c",
+      "country": "Italy",
+      "region": "Valtellina",
+      "location": "Valmalenco",
+      "name": "Webcam Valmalenco",
+      "sourceUrl": "https://webcam.valtline.it/webcam-valmalenco",
+      "credit": "Valtline · sondrioevalmalenco.it",
+      "views": [
+        {
+          "url": "https://webcam.valtline.it/api/webcam/valmalenco/latest",
+          "label": "Valmalenco — latest image",
+          "kind": "image",
+          "discoveredOn": "https://webcam.valtline.it/webcam-valmalenco"
+        }
+      ]
+    },
+    {
+      "id": "discovery-bd6058bcba8df589",
+      "country": "Italy",
+      "region": "Valtellina",
+      "location": "Valdidentro",
+      "name": "Webcam Valdidentro",
+      "sourceUrl": "https://webcam.valtline.it/webcam-valdidentro",
+      "credit": "Valtline · webtv.feratel.com",
+      "views": [
+        {
+          "url": "https://webcam.valtline.it/api/webcam/cima-piazzi/latest",
+          "label": "Valdidentro — latest image",
+          "kind": "image",
+          "discoveredOn": "https://webcam.valtline.it/webcam-valdidentro"
+        }
+      ]
+    },
+    {
+      "id": "discovery-ae4f54b1c1041e73",
+      "country": "Italy",
+      "region": "Valtellina",
+      "location": "Valfurva",
+      "name": "Webcam Valfurva",
+      "sourceUrl": "https://webcam.valtline.it/webcam-valfurva",
+      "credit": "Valtline · webtv.feratel.com",
+      "views": [
+        {
+          "url": "https://webcam.valtline.it/api/webcam/ghiacciaio-dei-forni/latest",
+          "label": "Valfurva — latest image",
+          "kind": "image",
+          "discoveredOn": "https://webcam.valtline.it/webcam-valfurva"
+        }
+      ]
+    },
+    {
+      "id": "discovery-df201d1ae2920785",
+      "country": "Italy",
+      "region": "Valtellina",
+      "location": "Sondalo: Val di Rezzalo",
+      "name": "Webcam Sondalo: Val di Rezzalo",
+      "sourceUrl": "https://webcam.valtline.it/webcam-val-di-rezzalo",
+      "credit": "Valtline · 3bmeteo.com",
+      "views": [
+        {
+          "url": "https://webcam.valtline.it/api/webcam/val-di-rezzalo/latest",
+          "label": "Sondalo: Val di Rezzalo — latest image",
+          "kind": "image",
+          "discoveredOn": "https://webcam.valtline.it/webcam-val-di-rezzalo"
+        }
+      ]
+    },
+    {
+      "id": "discovery-c9cdc7c0857c0031",
+      "country": "Italy",
+      "region": "Valtellina",
+      "location": "Grosio",
+      "name": "Webcam Grosio",
+      "sourceUrl": "https://webcam.valtline.it/webcam-grosio",
+      "credit": "Valtline · comune.grosio.so.it",
+      "views": [
+        {
+          "url": "https://webcam.valtline.it/api/webcam/grosio-paese/latest",
+          "label": "Grosio — latest image",
+          "kind": "image",
+          "discoveredOn": "https://webcam.valtline.it/webcam-grosio"
+        }
+      ]
+    },
+    {
+      "id": "discovery-15b060f030b21915",
+      "country": "Italy",
+      "region": "Valtellina",
+      "location": "Val Gerola (Pescegallo)",
+      "name": "Webcam Val Gerola (Pescegallo)",
+      "sourceUrl": "https://webcam.valtline.it/webcam-val-gerola",
+      "credit": "Valtline · pescegallovalgerola.it",
+      "views": [
+        {
+          "url": "https://webcam.valtline.it/api/webcam/val-gerola/latest",
+          "label": "Val Gerola (Pescegallo) — latest image",
+          "kind": "image",
+          "discoveredOn": "https://webcam.valtline.it/webcam-val-gerola"
+        }
+      ]
+    },
+    {
+      "id": "discovery-a08f8ca9db3f3e16",
+      "country": "Italy",
+      "region": "Valtellina",
+      "location": "Trivigno",
+      "name": "Webcam Trivigno",
+      "sourceUrl": "https://webcam.valtline.it/webcam-trivigno",
+      "credit": "Valtline · meteotrivigno.it",
+      "views": [
+        {
+          "url": "https://webcam.valtline.it/api/webcam/trivigno/latest",
+          "label": "Trivigno — latest image",
+          "kind": "image",
+          "discoveredOn": "https://webcam.valtline.it/webcam-trivigno"
+        }
+      ]
+    },
+    {
+      "id": "discovery-bc03a5491de4c216",
+      "country": "Italy",
+      "region": "Valtellina",
+      "location": "Oga",
+      "name": "Webcam Oga",
+      "sourceUrl": "https://webcam.valtline.it/webcam-oga",
+      "credit": "Valtline · webtv.feratel.com",
+      "views": [
+        {
+          "url": "https://webcam.valtline.it/api/webcam/oga/latest",
+          "label": "Oga — latest image",
+          "kind": "image",
+          "discoveredOn": "https://webcam.valtline.it/webcam-oga"
+        }
+      ]
+    },
+    {
+      "id": "discovery-8e0331caa500e082",
+      "country": "Italy",
+      "region": "Valtellina",
+      "location": "Piateda",
+      "name": "Webcam Piateda",
+      "sourceUrl": "https://webcam.valtline.it/webcam-piateda",
+      "credit": "Valtline · valtellinameteo.it",
+      "views": [
+        {
+          "url": "https://webcam.valtline.it/api/webcam/piateda/latest",
+          "label": "Piateda — latest image",
+          "kind": "image",
+          "discoveredOn": "https://webcam.valtline.it/webcam-piateda"
+        }
+      ]
+    },
+    {
+      "id": "discovery-0c4817299153288f",
+      "country": "Italy",
+      "region": "Valtellina",
+      "location": "Rifugio Marco e Rosa",
+      "name": "Webcam Rifugio Marco e Rosa",
+      "sourceUrl": "https://webcam.valtline.it/webcam-rifugio-marco-e-rosa",
+      "credit": "Valtline · meteoproject.it",
+      "views": [
+        {
+          "url": "https://webcam.valtline.it/api/webcam/rifugio-marco-e-rosa/latest",
+          "label": "Rifugio Marco e Rosa — latest image",
+          "kind": "image",
+          "discoveredOn": "https://webcam.valtline.it/webcam-rifugio-marco-e-rosa"
+        }
+      ]
+    },
+    {
+      "id": "discovery-497289db6a00020e",
+      "country": "Italy",
+      "region": "Valtellina",
+      "location": "Passo del Foscagno",
+      "name": "Webcam Passo del Foscagno",
+      "sourceUrl": "https://webcam.valtline.it/webcam-passo-di-foscagno",
+      "credit": "Valtline · livigno.eu",
+      "views": [
+        {
+          "url": "https://webcam.valtline.it/api/webcam/passo-di-foscagno/latest",
+          "label": "Passo del Foscagno — latest image",
+          "kind": "image",
+          "discoveredOn": "https://webcam.valtline.it/webcam-passo-di-foscagno"
+        }
+      ]
+    },
+    {
+      "id": "discovery-1ca51817fa105762",
+      "country": "Italy",
+      "region": "Valtellina",
+      "location": "Forcola La Brace",
+      "name": "Webcam Forcola La Brace",
+      "sourceUrl": "https://webcam.valtline.it/webcam-forcola-la-brace",
+      "credit": "Valtline · Valtline Webcam",
+      "views": [
+        {
+          "url": "https://webcam.valtline.it/api/webcam/forcola-la-brace/latest",
+          "label": "Forcola La Brace — latest image",
+          "kind": "image",
+          "discoveredOn": "https://webcam.valtline.it/webcam-forcola-la-brace"
+        }
+      ]
+    },
+    {
+      "id": "discovery-5341cd68400ac0b2",
+      "country": "Italy",
+      "region": "Lago di Como",
+      "location": "Como",
+      "name": "Webcam Como",
+      "sourceUrl": "https://webcam.valtline.it/webcam-como",
+      "credit": "Valtline · weathercam.it",
+      "views": [
+        {
+          "url": "https://webcam.valtline.it/api/webcam/como/latest",
+          "label": "Como — latest image",
+          "kind": "image",
+          "discoveredOn": "https://webcam.valtline.it/webcam-como"
+        }
+      ]
+    },
+    {
+      "id": "discovery-5be84c2402e7c1c1",
+      "country": "Italy",
+      "region": "Valtellina",
+      "location": "Passo d'Eira",
+      "name": "Webcam Passo d'Eira",
+      "sourceUrl": "https://webcam.valtline.it/webcam-passo-d-eira",
+      "credit": "Valtline · livigno.eu",
+      "views": [
+        {
+          "url": "https://webcam.valtline.it/api/webcam/passo-d-eira/latest",
+          "label": "Passo d'Eira — latest image",
+          "kind": "image",
+          "discoveredOn": "https://webcam.valtline.it/webcam-passo-d-eira"
+        }
+      ]
+    },
+    {
+      "id": "discovery-03d5ee9f68c35dcc",
+      "country": "Italy",
+      "region": "Lago di Como",
+      "location": "Varenna",
+      "name": "Webcam Varenna",
+      "sourceUrl": "https://webcam.valtline.it/webcam-varenna",
+      "credit": "Valtline · tlmservice.it",
+      "views": [
+        {
+          "url": "https://webcam.valtline.it/api/webcam/varenna/latest",
+          "label": "Varenna — latest image",
+          "kind": "image",
+          "discoveredOn": "https://webcam.valtline.it/webcam-varenna"
+        }
+      ]
+    },
+    {
+      "id": "discovery-1f3116869d89296b",
+      "country": "Italy",
+      "region": "Lago di Como",
+      "location": "Colico",
+      "name": "Webcam Colico",
+      "sourceUrl": "https://webcam.valtline.it/webcam-colico",
+      "credit": "Valtline · weathercam.it",
+      "views": [
+        {
+          "url": "https://webcam.valtline.it/api/webcam/colico/latest",
+          "label": "Colico — latest image",
+          "kind": "image",
+          "discoveredOn": "https://webcam.valtline.it/webcam-colico"
+        }
+      ]
+    },
+    {
+      "id": "discovery-4e6e6b514b96e32c",
+      "country": "Italy",
+      "region": "Lago di Como",
+      "location": "Lenno",
+      "name": "Webcam Lenno",
+      "sourceUrl": "https://webcam.valtline.it/webcam-lenno",
+      "credit": "Valtline · weathercam.it",
+      "views": [
+        {
+          "url": "https://webcam.valtline.it/api/webcam/lenno/latest",
+          "label": "Lenno — latest image",
+          "kind": "image",
+          "discoveredOn": "https://webcam.valtline.it/webcam-lenno"
+        }
+      ]
+    },
+    {
+      "id": "discovery-d1e98dfd718d82c8",
+      "country": "Italy",
+      "region": "Lago di Como",
+      "location": "Bellano",
+      "name": "Webcam Bellano",
+      "sourceUrl": "https://webcam.valtline.it/webcam-bellano",
+      "credit": "Valtline · villalarissa.net",
+      "views": [
+        {
+          "url": "https://webcam.valtline.it/api/webcam/bellano/latest",
+          "label": "Bellano — latest image",
+          "kind": "image",
+          "discoveredOn": "https://webcam.valtline.it/webcam-bellano"
+        }
+      ]
+    },
+    {
+      "id": "discovery-6b1bbb12c5a43a5c",
+      "country": "Italy",
+      "region": "Lago di Como",
+      "location": "Domaso",
+      "name": "Webcam Domaso",
+      "sourceUrl": "https://webcam.valtline.it/webcam-domaso",
+      "credit": "Valtline · domasocamping.com",
+      "views": [
+        {
+          "url": "https://webcam.valtline.it/api/webcam/domaso/latest",
+          "label": "Domaso — latest image",
+          "kind": "image",
+          "discoveredOn": "https://webcam.valtline.it/webcam-domaso"
+        }
+      ]
+    },
+    {
+      "id": "discovery-fff387d35ecbd28a",
+      "country": "Italy",
+      "region": "Lago di Como",
+      "location": "Sala Comacina",
+      "name": "Webcam Sala Comacina",
+      "sourceUrl": "https://webcam.valtline.it/webcam-sala-comacina",
+      "credit": "Valtline · villamolli.it",
+      "views": [
+        {
+          "url": "https://webcam.valtline.it/api/webcam/sala-comacina/latest",
+          "label": "Sala Comacina — latest image",
+          "kind": "image",
+          "discoveredOn": "https://webcam.valtline.it/webcam-sala-comacina"
+        }
+      ]
+    },
+    {
+      "id": "discovery-ab39538cdbcca09d",
+      "country": "Italy",
+      "region": "Valchiavenna",
+      "location": "Montespluga",
+      "name": "Webcam Montespluga",
+      "sourceUrl": "https://webcam.valtline.it/webcam-montespluga",
+      "credit": "Valtline · montespluga.panomax.com",
+      "views": [
+        {
+          "url": "https://webcam.valtline.it/api/webcam/montespluga/latest",
+          "label": "Montespluga — latest image",
+          "kind": "image",
+          "discoveredOn": "https://webcam.valtline.it/webcam-montespluga"
+        }
+      ]
+    },
+    {
+      "id": "discovery-ec38577134a05c39",
+      "country": "Italy",
+      "region": "Valchiavenna",
+      "location": "Campodolcino (Motta)",
+      "name": "Webcam Campodolcino (Motta)",
+      "sourceUrl": "https://webcam.valtline.it/webcam-campodolcino",
+      "credit": "Valtline · dropedia.it",
+      "views": [
+        {
+          "url": "https://webcam.valtline.it/api/webcam/campodolcino/latest",
+          "label": "Campodolcino (Motta) — latest image",
+          "kind": "image",
+          "discoveredOn": "https://webcam.valtline.it/webcam-campodolcino"
+        }
+      ]
+    },
+    {
+      "id": "discovery-751c8a9cfd71ff41",
+      "country": "Italy",
+      "region": "Lago di Como",
+      "location": "Tremezzo",
+      "name": "Webcam Tremezzo",
+      "sourceUrl": "https://webcam.valtline.it/webcam-tremezzo",
+      "credit": "Valtline · ladarsena.it",
+      "views": [
+        {
+          "url": "https://webcam.valtline.it/api/webcam/tremezzo/latest",
+          "label": "Tremezzo — latest image",
+          "kind": "image",
+          "discoveredOn": "https://webcam.valtline.it/webcam-tremezzo"
+        }
+      ]
+    },
+    {
+      "id": "discovery-41535017e41df6b4",
+      "country": "Switzerland",
+      "region": "Valchiavenna",
+      "location": "Soglio",
+      "name": "Webcam Soglio",
+      "sourceUrl": "https://webcam.valtline.it/webcam-soglio",
+      "credit": "Valtline · bregagliaturismo.roundshot.com",
+      "views": [
+        {
+          "url": "https://webcam.valtline.it/api/webcam/soglio/latest",
+          "label": "Soglio — latest image",
+          "kind": "image",
+          "discoveredOn": "https://webcam.valtline.it/webcam-soglio"
+        }
+      ]
+    },
+    {
+      "id": "discovery-547345b3cc2d03b3",
+      "country": "Italy",
+      "region": "Val Venosta",
+      "location": "Malles (Mals)",
+      "name": "Webcam Malles (Mals)",
+      "sourceUrl": "https://webcam.valtline.it/webcam-malles",
+      "credit": "Valtline · foto-webcam.eu",
+      "views": [
+        {
+          "url": "https://webcam.valtline.it/api/webcam/malles/latest",
+          "label": "Malles (Mals) — latest image",
+          "kind": "image",
+          "discoveredOn": "https://webcam.valtline.it/webcam-malles"
+        }
+      ]
+    },
+    {
+      "id": "discovery-513dcfdc9bf934af",
+      "country": "Italy",
+      "region": "Val Venosta",
+      "location": "Trafoi",
+      "name": "Webcam Trafoi",
+      "sourceUrl": "https://webcam.valtline.it/webcam-trafoi",
+      "credit": "Valtline · foto-webcam.eu",
+      "views": [
+        {
+          "url": "https://webcam.valtline.it/api/webcam/trafoi/latest",
+          "label": "Trafoi — latest image",
+          "kind": "image",
+          "discoveredOn": "https://webcam.valtline.it/webcam-trafoi"
+        }
+      ]
+    },
+    {
+      "id": "discovery-2b8ce49ff51daef3",
+      "country": "Italy",
+      "region": "Valchiavenna",
+      "location": "Madesimo",
+      "name": "Webcam Madesimo",
+      "sourceUrl": "https://webcam.valtline.it/webcam-madesimo",
+      "credit": "Valtline · madesimo.panomax.com",
+      "views": [
+        {
+          "url": "https://webcam.valtline.it/api/webcam/madesimo/latest",
+          "label": "Madesimo — latest image",
+          "kind": "image",
+          "discoveredOn": "https://webcam.valtline.it/webcam-madesimo"
+        }
+      ]
+    },
+    {
+      "id": "discovery-64f710e999fa1296",
+      "country": "Italy",
+      "region": "Valchiavenna",
+      "location": "Chiavenna",
+      "name": "Webcam Chiavenna",
+      "sourceUrl": "https://webcam.valtline.it/webcam-chiavenna",
+      "credit": "Valtline · valchiavenna.com",
+      "views": [
+        {
+          "url": "https://webcam.valtline.it/api/webcam/chiavenna/latest",
+          "label": "Chiavenna — latest image",
+          "kind": "image",
+          "discoveredOn": "https://webcam.valtline.it/webcam-chiavenna"
+        }
+      ]
+    },
+    {
+      "id": "discovery-2d4f3a96b7fff437",
+      "country": "Italy",
+      "region": "Val Venosta",
+      "location": "Solda",
+      "name": "Webcam Solda",
+      "sourceUrl": "https://webcam.valtline.it/webcam-solda",
+      "credit": "Valtline · webcam.myortler.it",
+      "views": [
+        {
+          "url": "https://webcam.valtline.it/api/webcam/solda/latest",
+          "label": "Solda — latest image",
+          "kind": "image",
+          "discoveredOn": "https://webcam.valtline.it/webcam-solda"
+        }
+      ]
+    },
+    {
+      "id": "discovery-b5375e83dc4bc9a5",
+      "country": "Italy",
+      "region": "Val Venosta",
+      "location": "Prato allo Stelvio",
+      "name": "Webcam Prato allo Stelvio",
+      "sourceUrl": "https://webcam.valtline.it/webcam-prato-allo-stelvio",
+      "credit": "Valtline · prad.it-wms.com",
+      "views": [
+        {
+          "url": "https://webcam.valtline.it/api/webcam/prato-allo-stelvio/latest",
+          "label": "Prato allo Stelvio — latest image",
+          "kind": "image",
+          "discoveredOn": "https://webcam.valtline.it/webcam-prato-allo-stelvio"
+        }
+      ]
+    },
+    {
+      "id": "discovery-70d57268df9899c5",
+      "country": "Italy",
+      "region": "Val Camonica",
+      "location": "Ponte di Legno",
+      "name": "Webcam Ponte di Legno",
+      "sourceUrl": "https://webcam.valtline.it/webcam-ponte-di-legno",
+      "credit": "Valtline · ponte-di-legno.panomax.com",
+      "views": [
+        {
+          "url": "https://webcam.valtline.it/api/webcam/ponte-di-legno/latest",
+          "label": "Ponte di Legno — latest image",
+          "kind": "image",
+          "discoveredOn": "https://webcam.valtline.it/webcam-ponte-di-legno"
+        }
+      ]
+    },
+    {
+      "id": "discovery-0cb58b9de5526ff4",
+      "country": "Italy",
+      "region": "Val Camonica",
+      "location": "Passo del Tonale",
+      "name": "Webcam Passo del Tonale",
+      "sourceUrl": "https://webcam.valtline.it/webcam-passo-del-tonale",
+      "credit": "Valtline · pontedilegnotonale.panomax.com",
+      "views": [
+        {
+          "url": "https://webcam.valtline.it/api/webcam/passo-del-tonale/latest",
+          "label": "Passo del Tonale — latest image",
+          "kind": "image",
+          "discoveredOn": "https://webcam.valtline.it/webcam-passo-del-tonale"
+        }
+      ]
+    },
+    {
+      "id": "discovery-9348b72d896f91a2",
+      "country": "Italy",
+      "region": "Valmasino",
+      "location": "Sasso Remenno",
+      "name": "Webcam Sasso Remenno",
+      "sourceUrl": "https://webcam.valtline.it/webcam-sasso-remenno",
+      "credit": "Valtline · Valtline Webcam",
+      "views": [
+        {
+          "url": "https://webcam.valtline.it/api/webcam/sasso-remenno/latest",
+          "label": "Sasso Remenno — latest image",
+          "kind": "image",
+          "discoveredOn": "https://webcam.valtline.it/webcam-sasso-remenno"
+        }
+      ]
+    },
+    {
+      "id": "discovery-cffe9546d17cc6b5",
+      "country": "Italy",
+      "region": "Appennino",
+      "location": "Abetone",
+      "name": "Webcam Abetone",
+      "sourceUrl": "https://webcam.valtline.it/webcam-abetone",
+      "credit": "Valtline · abetonemeteo.it",
+      "views": [
+        {
+          "url": "https://webcam.valtline.it/api/webcam/abetone/latest",
+          "label": "Abetone — latest image",
+          "kind": "image",
+          "discoveredOn": "https://webcam.valtline.it/webcam-abetone"
+        }
+      ]
+    },
+    {
+      "id": "discovery-a4e602e23e4d4cec",
+      "country": "Italy",
+      "region": "Appennino",
+      "location": "Campo Imperatore",
+      "name": "Webcam Campo Imperatore",
+      "sourceUrl": "https://webcam.valtline.it/webcam-campo-imperatore",
+      "credit": "Valtline · ilgransasso.it",
+      "views": [
+        {
+          "url": "https://webcam.valtline.it/api/webcam/campo-imperatore/latest",
+          "label": "Campo Imperatore — latest image",
+          "kind": "image",
+          "discoveredOn": "https://webcam.valtline.it/webcam-campo-imperatore"
+        }
+      ]
+    },
+    {
+      "id": "discovery-31ff7b9aa43623a1",
+      "country": "Italy",
+      "region": "Appennino",
+      "location": "Monte Cimone",
+      "name": "Webcam Monte Cimone",
+      "sourceUrl": "https://webcam.valtline.it/webcam-monte-cimone",
+      "credit": "Valtline · cimonesci.it",
+      "views": [
+        {
+          "url": "https://webcam.valtline.it/api/webcam/monte-cimone/latest",
+          "label": "Monte Cimone — latest image",
+          "kind": "image",
+          "discoveredOn": "https://webcam.valtline.it/webcam-monte-cimone"
+        }
+      ]
+    },
+    {
+      "id": "discovery-51d1c74a2510bb35",
+      "country": "Italy",
+      "region": "Appennino",
+      "location": "Campo Felice",
+      "name": "Webcam Campo Felice",
+      "sourceUrl": "https://webcam.valtline.it/webcam-campo-felice",
+      "credit": "Valtline · webtv.feratel.com",
+      "views": [
+        {
+          "url": "https://webcam.valtline.it/api/webcam/campo-felice/latest",
+          "label": "Campo Felice — latest image",
+          "kind": "image",
+          "discoveredOn": "https://webcam.valtline.it/webcam-campo-felice"
+        }
+      ]
+    },
+    {
+      "id": "discovery-bcbb9a9c49936f50",
+      "country": "Italy",
+      "region": "Appennino",
+      "location": "Cerreto Laghi",
+      "name": "Webcam Cerreto Laghi",
+      "sourceUrl": "https://webcam.valtline.it/webcam-cerreto-laghi",
+      "credit": "Valtline · cerretolaghi.info",
+      "views": [
+        {
+          "url": "https://webcam.valtline.it/api/webcam/cerreto-laghi/latest",
+          "label": "Cerreto Laghi — latest image",
+          "kind": "image",
+          "discoveredOn": "https://webcam.valtline.it/webcam-cerreto-laghi"
+        }
+      ]
+    },
+    {
+      "id": "discovery-b4aed609b9caafae",
+      "country": "Switzerland",
+      "region": "Engadina",
+      "location": "St. Moritz",
+      "name": "Webcam St. Moritz",
+      "sourceUrl": "https://webcam.valtline.it/webcam-st-moritz",
+      "credit": "Valtline · stmoritz.com",
+      "views": [
+        {
+          "url": "https://webcam.valtline.it/api/webcam/st-moritz/latest",
+          "label": "St. Moritz — latest image",
+          "kind": "image",
+          "discoveredOn": "https://webcam.valtline.it/webcam-st-moritz"
+        }
+      ]
+    },
+    {
+      "id": "discovery-d78bf429dd02c92f",
+      "country": "Italy",
+      "region": "Appennino",
+      "location": "Sestola",
+      "name": "Webcam Sestola",
+      "sourceUrl": "https://webcam.valtline.it/webcam-sestola",
+      "credit": "Valtline · meteosestola.it",
+      "views": [
+        {
+          "url": "https://webcam.valtline.it/api/webcam/sestola/latest",
+          "label": "Sestola — latest image",
+          "kind": "image",
+          "discoveredOn": "https://webcam.valtline.it/webcam-sestola"
+        }
+      ]
+    },
+    {
+      "id": "discovery-356abf8209cacee9",
+      "country": "Switzerland",
+      "region": "Engadina",
+      "location": "Scuol",
+      "name": "Webcam Scuol",
+      "sourceUrl": "https://webcam.valtline.it/webcam-scuol",
+      "credit": "Valtline · belvedere.roundshot.com",
+      "views": [
+        {
+          "url": "https://webcam.valtline.it/api/webcam/scuol/latest",
+          "label": "Scuol — latest image",
+          "kind": "image",
+          "discoveredOn": "https://webcam.valtline.it/webcam-scuol"
+        }
+      ]
+    },
+    {
+      "id": "discovery-7e082e25d58f5396",
+      "country": "Switzerland",
+      "region": "Engadina",
+      "location": "Pontresina",
+      "name": "Webcam Pontresina",
+      "sourceUrl": "https://webcam.valtline.it/webcam-pontresina",
+      "credit": "Valtline · engadin.ch",
+      "views": [
+        {
+          "url": "https://webcam.valtline.it/api/webcam/pontresina/latest",
+          "label": "Pontresina — latest image",
+          "kind": "image",
+          "discoveredOn": "https://webcam.valtline.it/webcam-pontresina"
+        }
+      ]
+    },
+    {
+      "id": "discovery-c4d2768aebbd5f36",
+      "country": "Switzerland",
+      "region": "Engadina",
+      "location": "Samedan",
+      "name": "Webcam Samedan",
+      "sourceUrl": "https://webcam.valtline.it/webcam-samedan",
+      "credit": "Valtline · engadin.ch",
+      "views": [
+        {
+          "url": "https://webcam.valtline.it/api/webcam/samedan/latest",
+          "label": "Samedan — latest image",
+          "kind": "image",
+          "discoveredOn": "https://webcam.valtline.it/webcam-samedan"
+        }
+      ]
+    },
+    {
+      "id": "discovery-63bca7e40ddd04cf",
+      "country": "Switzerland",
+      "region": "Engadina",
+      "location": "Silvaplana",
+      "name": "Webcam Silvaplana",
+      "sourceUrl": "https://webcam.valtline.it/webcam-silvaplana",
+      "credit": "Valtline · webtv.feratel.com",
+      "views": [
+        {
+          "url": "https://webcam.valtline.it/api/webcam/silvaplana/latest",
+          "label": "Silvaplana — latest image",
+          "kind": "image",
+          "discoveredOn": "https://webcam.valtline.it/webcam-silvaplana"
+        }
+      ]
+    },
+    {
+      "id": "discovery-2bb341f83f8af84c",
+      "country": "Switzerland",
+      "region": "Engadina",
+      "location": "Celerina",
+      "name": "Webcam Celerina",
+      "sourceUrl": "https://webcam.valtline.it/webcam-celerina",
+      "credit": "Valtline · celerina.roundshot.com",
+      "views": [
+        {
+          "url": "https://webcam.valtline.it/api/webcam/celerina/latest",
+          "label": "Celerina — latest image",
+          "kind": "image",
+          "discoveredOn": "https://webcam.valtline.it/webcam-celerina"
+        }
+      ]
+    },
+    {
+      "id": "discovery-bcdfac674f72ffcd",
+      "country": "Switzerland",
+      "region": "Engadina",
+      "location": "Sils Maria",
+      "name": "Webcam Sils Maria",
+      "sourceUrl": "https://webcam.valtline.it/webcam-sils-maria",
+      "credit": "Valtline · sils.roundshot.com",
+      "views": [
+        {
+          "url": "https://webcam.valtline.it/api/webcam/sils-maria/latest",
+          "label": "Sils Maria — latest image",
+          "kind": "image",
+          "discoveredOn": "https://webcam.valtline.it/webcam-sils-maria"
+        }
+      ]
+    },
+    {
+      "id": "discovery-6a5bdb313f8198c6",
+      "country": "Switzerland",
+      "region": "Engadina",
+      "location": "Zuoz",
+      "name": "Webcam Zuoz",
+      "sourceUrl": "https://webcam.valtline.it/webcam-zuoz",
+      "credit": "Valtline · zuozgemeinde.roundshot.com",
+      "views": [
+        {
+          "url": "https://webcam.valtline.it/api/webcam/zuoz/latest",
+          "label": "Zuoz — latest image",
+          "kind": "image",
+          "discoveredOn": "https://webcam.valtline.it/webcam-zuoz"
+        }
+      ]
+    },
+    {
+      "id": "discovery-6d87860ebeb8a0c0",
+      "country": "Switzerland",
+      "region": "Engadina",
+      "location": "Passo del Maloja",
+      "name": "Webcam Passo del Maloja",
+      "sourceUrl": "https://webcam.valtline.it/webcam-maloja",
+      "credit": "Valtline · Valtline Webcam",
+      "views": [
+        {
+          "url": "https://webcam.valtline.it/api/webcam/maloja/latest",
+          "label": "Passo del Maloja — latest image",
+          "kind": "image",
+          "discoveredOn": "https://webcam.valtline.it/webcam-maloja"
+        }
+      ]
+    },
+    {
+      "id": "discovery-2b56c15cc0e16835",
+      "country": "Switzerland",
+      "region": "Engadina",
+      "location": "Corvatsch",
+      "name": "Webcam Corvatsch",
+      "sourceUrl": "https://webcam.valtline.it/webcam-corvatsch",
+      "credit": "Valtline · webtv.feratel.com",
+      "views": [
+        {
+          "url": "https://webcam.valtline.it/api/webcam/corvatsch/latest",
+          "label": "Corvatsch — latest image",
+          "kind": "image",
+          "discoveredOn": "https://webcam.valtline.it/webcam-corvatsch"
+        }
+      ]
+    },
+    {
+      "id": "discovery-fffd56dfc26ecf6d",
+      "country": "Switzerland",
+      "region": "Engadina",
+      "location": "Diavolezza",
+      "name": "Webcam Diavolezza",
+      "sourceUrl": "https://webcam.valtline.it/webcam-diavolezza",
+      "credit": "Valtline · webtv.feratel.com",
+      "views": [
+        {
+          "url": "https://webcam.valtline.it/api/webcam/diavolezza/latest",
+          "label": "Diavolezza — latest image",
+          "kind": "image",
+          "discoveredOn": "https://webcam.valtline.it/webcam-diavolezza"
+        }
+      ]
+    },
+    {
+      "id": "discovery-56f6d9fdc13e2a19",
+      "country": "Switzerland",
+      "region": "Engadina",
+      "location": "Zernez",
+      "name": "Webcam Zernez",
+      "sourceUrl": "https://webcam.valtline.it/webcam-zernez",
+      "credit": "Valtline · webcam.nationalpark.ch",
+      "views": [
+        {
+          "url": "https://webcam.valtline.it/api/webcam/zernez/latest",
+          "label": "Zernez — latest image",
+          "kind": "image",
+          "discoveredOn": "https://webcam.valtline.it/webcam-zernez"
+        }
+      ]
+    },
+    {
+      "id": "discovery-048322da5598295b",
+      "country": "Switzerland",
+      "region": "Engadina",
+      "location": "Samnaun",
+      "name": "Webcam Samnaun",
+      "sourceUrl": "https://webcam.valtline.it/webcam-samnaun",
+      "credit": "Valtline · samnaun.panomax.com",
+      "views": [
+        {
+          "url": "https://webcam.valtline.it/api/webcam/samnaun/latest",
+          "label": "Samnaun — latest image",
+          "kind": "image",
+          "discoveredOn": "https://webcam.valtline.it/webcam-samnaun"
+        }
+      ]
+    },
+    {
+      "id": "discovery-73067dcb0b6884a1",
+      "country": "Switzerland",
+      "region": "Engadina",
+      "location": "Lagalb",
+      "name": "Webcam Lagalb",
+      "sourceUrl": "https://webcam.valtline.it/webcam-lagalb",
+      "credit": "Valtline · webtv.feratel.com",
+      "views": [
+        {
+          "url": "https://webcam.valtline.it/api/webcam/lagalb/latest",
+          "label": "Lagalb — latest image",
+          "kind": "image",
+          "discoveredOn": "https://webcam.valtline.it/webcam-lagalb"
+        }
+      ]
+    },
+    {
+      "id": "discovery-da68f8b5c933a0ec",
+      "country": "Switzerland",
+      "region": "Engadina",
+      "location": "Muottas Muragl",
+      "name": "Webcam Muottas Muragl",
+      "sourceUrl": "https://webcam.valtline.it/webcam-muottas-muragl",
+      "credit": "Valtline · webtv.feratel.com",
+      "views": [
+        {
+          "url": "https://webcam.valtline.it/api/webcam/muottas-muragl/latest",
+          "label": "Muottas Muragl — latest image",
+          "kind": "image",
+          "discoveredOn": "https://webcam.valtline.it/webcam-muottas-muragl"
+        }
+      ]
+    },
+    {
+      "id": "discovery-baddd4dbd3247086",
+      "country": "Switzerland",
+      "region": "Engadina",
+      "location": "Passo del Flüela",
+      "name": "Webcam Passo del Flüela",
+      "sourceUrl": "https://webcam.valtline.it/webcam-passo-del-fluela",
+      "credit": "Valtline · meteoschweiz.roundshot.com",
+      "views": [
+        {
+          "url": "https://webcam.valtline.it/api/webcam/passo-del-fluela/latest",
+          "label": "Passo del Flüela — latest image",
+          "kind": "image",
+          "discoveredOn": "https://webcam.valtline.it/webcam-passo-del-fluela"
+        }
+      ]
+    },
+    {
+      "id": "discovery-788d7995ee9456e2",
+      "country": "Switzerland",
+      "region": "Engadina",
+      "location": "La Punt Chamues-ch",
+      "name": "Webcam La Punt Chamues-ch",
+      "sourceUrl": "https://webcam.valtline.it/webcam-la-punt-chamues-ch",
+      "credit": "Valtline · webtv.feratel.com",
+      "views": [
+        {
+          "url": "https://webcam.valtline.it/api/webcam/la-punt-chamues-ch/latest",
+          "label": "La Punt Chamues-ch — latest image",
+          "kind": "image",
+          "discoveredOn": "https://webcam.valtline.it/webcam-la-punt-chamues-ch"
+        }
+      ]
+    },
+    {
+      "id": "discovery-0959a2146834eef2",
+      "country": "Switzerland",
+      "region": "Engadina",
+      "location": "Ardez",
+      "name": "Webcam Ardez",
+      "sourceUrl": "https://webcam.valtline.it/webcam-ardez",
+      "credit": "Valtline · engadin.ch",
+      "views": [
+        {
+          "url": "https://webcam.valtline.it/api/webcam/ardez/latest",
+          "label": "Ardez — latest image",
+          "kind": "image",
+          "discoveredOn": "https://webcam.valtline.it/webcam-ardez"
+        }
+      ]
+    },
+    {
+      "id": "discovery-a76e1d7cf2e8aa2a",
+      "country": "Switzerland",
+      "region": "Valposchiavo",
+      "location": "Passo del Bernina",
+      "name": "Webcam Passo del Bernina",
+      "sourceUrl": "https://webcam.valtline.it/webcam-passo-del-bernina",
+      "credit": "Valtline · Valtline Webcam",
+      "views": [
+        {
+          "url": "https://webcam.valtline.it/api/webcam/passo-del-bernina/latest",
+          "label": "Passo del Bernina — latest image",
+          "kind": "image",
+          "discoveredOn": "https://webcam.valtline.it/webcam-passo-del-bernina"
+        }
+      ]
+    },
+    {
+      "id": "discovery-5795b1d7bdee2580",
+      "country": "Switzerland",
+      "region": "Valposchiavo",
+      "location": "Brusio",
+      "name": "Webcam Brusio",
+      "sourceUrl": "https://webcam.valtline.it/webcam-brusio",
+      "credit": "Valtline · Valtline Webcam",
+      "views": [
+        {
+          "url": "https://webcam.valtline.it/api/webcam/brusio/latest",
+          "label": "Brusio — latest image",
+          "kind": "image",
+          "discoveredOn": "https://webcam.valtline.it/webcam-brusio"
+        }
+      ]
+    },
+    {
+      "id": "discovery-9b89242bd8d978e1",
+      "country": "Italy",
+      "region": "Valtellina",
+      "location": "Pista Stelvio Bormio",
+      "name": "Webcam Pista Stelvio Bormio",
+      "sourceUrl": "https://webcam.valtline.it/webcam-bormio-pista-stelvio",
+      "credit": "Valtline · Valtline Webcam",
+      "views": [
+        {
+          "url": "https://webcam.valtline.it/api/webcam/bormio-pista-stelvio/latest",
+          "label": "Pista Stelvio Bormio — latest image",
+          "kind": "image",
+          "discoveredOn": "https://webcam.valtline.it/webcam-bormio-pista-stelvio"
+        }
+      ]
+    },
+    {
+      "id": "discovery-7da95cb1a8b405b2",
+      "country": "Italy",
+      "region": "Valtellina",
+      "location": "Livigno Carosello 3000",
+      "name": "Webcam Livigno Carosello 3000",
+      "sourceUrl": "https://webcam.valtline.it/webcam-livigno-carosello-3000",
+      "credit": "Valtline · webtv.feratel.com",
+      "views": [
+        {
+          "url": "https://webcam.valtline.it/api/webcam/livigno-carosello-3000/latest",
+          "label": "Livigno Carosello 3000 — latest image",
+          "kind": "image",
+          "discoveredOn": "https://webcam.valtline.it/webcam-livigno-carosello-3000"
+        }
+      ]
+    },
+    {
+      "id": "discovery-314c51cb8e798a9f",
+      "country": "Italy",
+      "region": "Valtellina",
+      "location": "Bormio: Bait da Mighel",
+      "name": "Webcam Bormio: Bait da Mighel",
+      "sourceUrl": "https://webcam.valtline.it/webcam-bait-da-miguel",
+      "credit": "Valtline · Valtline Webcam",
+      "views": [
+        {
+          "url": "https://webcam.valtline.it/api/webcam/bait-da-miguel/latest",
+          "label": "Bormio: Bait da Mighel — latest image",
+          "kind": "image",
+          "discoveredOn": "https://webcam.valtline.it/webcam-bait-da-miguel"
+        }
+      ]
+    },
+    {
+      "id": "discovery-1b7926a3eff2fc9f",
+      "country": "Italy",
+      "region": "Valtellina",
+      "location": "Livigno Mottolino",
+      "name": "Webcam Livigno Mottolino",
+      "sourceUrl": "https://webcam.valtline.it/webcam-livigno-mottolino",
+      "credit": "Valtline · webtv.feratel.com",
+      "views": [
+        {
+          "url": "https://webcam.valtline.it/api/webcam/livigno-mottolino/latest",
+          "label": "Livigno Mottolino — latest image",
+          "kind": "image",
+          "discoveredOn": "https://webcam.valtline.it/webcam-livigno-mottolino"
+        }
+      ]
+    },
+    {
+      "id": "discovery-ad13f22fb588b0e2",
+      "country": "Italy",
+      "region": "Valtellina",
+      "location": "Livigno paese",
+      "name": "Webcam Livigno paese",
+      "sourceUrl": "https://webcam.valtline.it/webcam-livigno-paese",
+      "credit": "Valtline · Valtline Webcam",
+      "views": [
+        {
+          "url": "https://webcam.valtline.it/api/webcam/livigno-paese/latest",
+          "label": "Livigno paese — latest image",
+          "kind": "image",
+          "discoveredOn": "https://webcam.valtline.it/webcam-livigno-paese"
+        }
+      ]
+    },
+    {
+      "id": "discovery-8a8ff287bb55248f",
+      "country": "Italy",
+      "region": "Valtellina",
+      "location": "Livigno: Trepalle",
+      "name": "Webcam Livigno: Trepalle",
+      "sourceUrl": "https://webcam.valtline.it/webcam-trepalle",
+      "credit": "Valtline · paesaggidigitali.it",
+      "views": [
+        {
+          "url": "https://webcam.valtline.it/api/webcam/trepalle/latest",
+          "label": "Livigno: Trepalle — latest image",
+          "kind": "image",
+          "discoveredOn": "https://webcam.valtline.it/webcam-trepalle"
+        }
+      ]
+    },
+    {
+      "id": "discovery-f723ebb56d8662e9",
+      "country": "Italy",
+      "region": "Valtellina",
+      "location": "Piste del ghiacciaio dello Stelvio",
+      "name": "Webcam Piste del ghiacciaio dello Stelvio",
+      "sourceUrl": "https://webcam.valtline.it/webcam-stelvio",
+      "credit": "Valtline · pirovano.it",
+      "views": [
+        {
+          "url": "https://webcam.valtline.it/api/webcam/stelvio/latest",
+          "label": "Piste del ghiacciaio dello Stelvio — latest image",
+          "kind": "image",
+          "discoveredOn": "https://webcam.valtline.it/webcam-stelvio"
+        }
+      ]
+    },
+    {
+      "id": "discovery-a717571b4019e95b",
+      "country": "Italy",
+      "region": "Valtellina",
+      "location": "San Nicolò Valfurva",
+      "name": "Webcam San Nicolò Valfurva",
+      "sourceUrl": "https://webcam.valtline.it/webcam-san-nicolo-valfurva",
+      "credit": "Valtline · dropedia.it",
+      "views": [
+        {
+          "url": "https://webcam.valtline.it/api/webcam/san-nicolo-valfurva/latest",
+          "label": "San Nicolò Valfurva — latest image",
+          "kind": "image",
+          "discoveredOn": "https://webcam.valtline.it/webcam-san-nicolo-valfurva"
+        }
+      ]
+    },
+    {
+      "id": "discovery-8bf9fb513757652c",
+      "country": "Italy",
+      "region": "Valtellina",
+      "location": "Santa Caterina Valfurva",
+      "name": "Webcam Santa Caterina Valfurva",
+      "sourceUrl": "https://webcam.valtline.it/webcam-santa-caterina-valfurva",
+      "credit": "Valtline · santacaterina.it",
+      "views": [
+        {
+          "url": "https://webcam.valtline.it/api/webcam/santa-caterina-valfurva/latest",
+          "label": "Santa Caterina Valfurva — latest image",
+          "kind": "image",
+          "discoveredOn": "https://webcam.valtline.it/webcam-santa-caterina-valfurva"
+        }
+      ]
+    },
+    {
+      "id": "discovery-39d07361fb2d6db8",
+      "country": "Italy",
+      "region": "Valtellina",
+      "location": "Valfurva: Sunny Valley",
+      "name": "Webcam Valfurva: Sunny Valley",
+      "sourceUrl": "https://webcam.valtline.it/webcam-sunny-valley",
+      "credit": "Valtline · sunnyvalley.panomax.com",
+      "views": [
+        {
+          "url": "https://webcam.valtline.it/api/webcam/sunny-valley/latest",
+          "label": "Valfurva: Sunny Valley — latest image",
+          "kind": "image",
+          "discoveredOn": "https://webcam.valtline.it/webcam-sunny-valley"
+        }
+      ]
+    },
+    {
+      "id": "discovery-ecab11ea0bb16e35",
+      "country": "Italy",
+      "region": "Valtellina",
+      "location": "Isolaccia Valdidentro",
+      "name": "Webcam Isolaccia Valdidentro",
+      "sourceUrl": "https://webcam.valtline.it/webcam-isolaccia-valdidentro",
+      "credit": "Valtline · skiareavalalpisella.it",
+      "views": [
+        {
+          "url": "https://webcam.valtline.it/api/webcam/isolaccia-valdidentro/latest",
+          "label": "Isolaccia Valdidentro — latest image",
+          "kind": "image",
+          "discoveredOn": "https://webcam.valtline.it/webcam-isolaccia-valdidentro"
+        }
+      ]
+    },
+    {
+      "id": "discovery-d12ab28cc06ff0d4",
+      "country": "Italy",
+      "region": "Valtellina",
+      "location": "Grosio: Grosotto",
+      "name": "Webcam Grosio: Grosotto",
+      "sourceUrl": "https://webcam.valtline.it/webcam-grosotto",
+      "credit": "Valtline · laghettogrosotto.fish",
+      "views": [
+        {
+          "url": "https://webcam.valtline.it/api/webcam/grosotto/latest",
+          "label": "Grosio: Grosotto — latest image",
+          "kind": "image",
+          "discoveredOn": "https://webcam.valtline.it/webcam-grosotto"
+        }
+      ]
+    },
+    {
+      "id": "discovery-14f2e399bcdf656f",
+      "country": "Italy",
+      "region": "Valtellina",
+      "location": "Grosio: Malghera",
+      "name": "Webcam Grosio: Malghera",
+      "sourceUrl": "https://webcam.valtline.it/webcam-malghera",
+      "credit": "Valtline · rifugiomalghera.it",
+      "views": [
+        {
+          "url": "https://webcam.valtline.it/api/webcam/malghera/latest",
+          "label": "Grosio: Malghera — latest image",
+          "kind": "image",
+          "discoveredOn": "https://webcam.valtline.it/webcam-malghera"
+        }
+      ]
+    },
+    {
+      "id": "discovery-3e6f015cd286b3c5",
+      "country": "Switzerland",
+      "region": "Val Müstair",
+      "location": "Müstair panorama",
+      "name": "Webcam Müstair panorama",
+      "sourceUrl": "https://webcam.valtline.it/webcam-mustair-panorama",
+      "credit": "Valtline · val-muestair.ch",
+      "views": [
+        {
+          "url": "https://webcam.valtline.it/api/webcam/mustair-panorama/latest",
+          "label": "Müstair panorama — latest image",
+          "kind": "image",
+          "discoveredOn": "https://webcam.valtline.it/webcam-mustair-panorama"
+        }
+      ]
+    },
+    {
+      "id": "discovery-94f93c4c6cd59641",
+      "country": "Switzerland",
+      "region": "Val Müstair",
+      "location": "Müstair: Passo del Forno",
+      "name": "Webcam Müstair: Passo del Forno",
+      "sourceUrl": "https://webcam.valtline.it/webcam-passo-del-forno",
+      "credit": "Valtline · val-muestair.ch",
+      "views": [
+        {
+          "url": "https://webcam.valtline.it/api/webcam/passo-del-forno/latest",
+          "label": "Müstair: Passo del Forno — latest image",
+          "kind": "image",
+          "discoveredOn": "https://webcam.valtline.it/webcam-passo-del-forno"
+        }
+      ]
+    },
+    {
+      "id": "discovery-fb58a1f468f31748",
+      "country": "Italy",
+      "region": "Valsassina",
+      "location": "Val Biandino",
+      "name": "Val Biandino",
+      "sourceUrl": "https://www.lavalsassina.com/webcam_id-10.html",
+      "credit": "www.lavalsassina.com",
+      "views": [
+        {
+          "url": "https://www.lavalsassina.com/meteo/biandino2.jpg",
+          "label": "Val Biandino",
+          "kind": "image",
+          "discoveredOn": "https://www.lavalsassina.com/webcam_id-10.html"
+        }
+      ]
+    },
+    {
+      "id": "discovery-69e40a5f96d0be56",
+      "country": "Italy",
+      "region": "Valsassina",
+      "location": "Piani di Bobbio",
+      "name": "Piani di Bobbio: Arrivo cabinovia",
+      "sourceUrl": "https://www.lavalsassina.com/webcam_id-4.html",
+      "credit": "www.lavalsassina.com",
+      "views": [
+        {
+          "url": "https://www.lavalsassina.com/images/stories/webcam/funivia1_800.jpg",
+          "label": "Piani di Bobbio: Arrivo cabinovia",
+          "kind": "image",
+          "discoveredOn": "https://www.lavalsassina.com/webcam_id-4.html"
+        }
+      ]
+    },
+    {
+      "id": "discovery-128050cd11c12865",
+      "country": "Italy",
+      "region": "Valsassina",
+      "location": "Barzio",
+      "name": "Vista sulla Grigna da Barzio",
+      "sourceUrl": "https://www.lavalsassina.com/webcam_id-7.html",
+      "credit": "www.lavalsassina.com",
+      "views": [
+        {
+          "url": "https://www.lavalsassina.com/webcam/webcam_php.jpg",
+          "label": "Vista sulla Grigna da Barzio",
+          "kind": "image",
+          "discoveredOn": "https://www.lavalsassina.com/webcam_id-7.html"
+        }
+      ]
+    },
+    {
+      "id": "discovery-d8efb847332a1343",
+      "country": "Italy",
+      "region": "Valsassina",
+      "location": "Piani d'Erna",
+      "name": "Piani d'Erna: Vista su Lecco",
+      "sourceUrl": "https://www.lavalsassina.com/webcam_id-12.html",
+      "credit": "www.lavalsassina.com",
+      "views": [
+        {
+          "url": "https://www.lavalsassina.com/images/stories/webcam/erna1_800.jpg",
+          "label": "Piani d'Erna: Vista su Lecco",
+          "kind": "image",
+          "discoveredOn": "https://www.lavalsassina.com/webcam_id-12.html"
+        }
+      ]
+    },
+    {
+      "id": "discovery-7ea8ac54d1f2262e",
+      "country": "Italy",
+      "region": "Valsassina",
+      "location": "Piani di Artavaggio",
+      "name": "Piani di Artavaggio",
+      "sourceUrl": "https://www.lavalsassina.com/webcam_id-13.html",
+      "credit": "www.lavalsassina.com",
+      "views": [
+        {
+          "url": "https://www.lavalsassina.com/images/stories/webcam/artavaggio1_800.jpg",
+          "label": "Piani di Artavaggio",
+          "kind": "image",
+          "discoveredOn": "https://www.lavalsassina.com/webcam_id-13.html"
+        }
+      ]
+    },
+    {
+      "id": "discovery-652085c2e42010be",
+      "country": "Italy",
+      "region": "Valsassina",
+      "location": "Moggio",
+      "name": "Centro di Moggio",
+      "sourceUrl": "https://www.lavalsassina.com/webcam_id-18.html",
+      "credit": "www.lavalsassina.com",
+      "views": [
+        {
+          "url": "https://www.lavalsassina.com/webcam/webcam_moggio_centro.jpg",
+          "label": "Centro di Moggio",
+          "kind": "image",
+          "discoveredOn": "https://www.lavalsassina.com/webcam_id-18.html"
+        }
+      ]
+    },
+    {
+      "id": "discovery-fdc266ea3fb19cf4",
+      "country": "Italy",
+      "region": "Valsassina",
+      "location": "Moggio",
+      "name": "Panoramica su Moggio",
+      "sourceUrl": "https://www.lavalsassina.com/webcam_id-20.html",
+      "credit": "www.lavalsassina.com",
+      "views": [
+        {
+          "url": "https://www.lavalsassina.com/webcam/webcam_moggio_panoramica.jpg",
+          "label": "Panoramica su Moggio",
+          "kind": "image",
+          "discoveredOn": "https://www.lavalsassina.com/webcam_id-20.html"
+        }
+      ]
+    },
+    {
+      "id": "discovery-e108381d8f2d069d",
+      "country": "Italy",
+      "region": "Valsassina",
+      "location": "Mandello del Lario",
+      "name": "Mandello del Lario verso la Grigna",
+      "sourceUrl": "https://www.lavalsassina.com/webcam_id-24.html",
+      "credit": "www.lavalsassina.com",
+      "views": [
+        {
+          "url": "https://www.lavalsassina.com/php/webcamhd_php.jpg",
+          "label": "Mandello del Lario verso la Grigna",
+          "kind": "image",
+          "discoveredOn": "https://www.lavalsassina.com/webcam_id-24.html"
+        }
+      ]
+    },
+    {
+      "id": "discovery-af15bf43b0d130f6",
+      "country": "Italy",
+      "region": "Valsassina",
+      "location": "Rifugio Nicola",
+      "name": "Vista dal Rifugio Nicola",
+      "sourceUrl": "https://www.lavalsassina.com/webcam_id-28.html",
+      "credit": "www.lavalsassina.com",
+      "views": [
+        {
+          "url": "https://www.lavalsassina.com/meteo/webcam-nicola.jpg",
+          "label": "Vista dal Rifugio Nicola",
+          "kind": "image",
+          "discoveredOn": "https://www.lavalsassina.com/webcam_id-28.html"
+        }
+      ]
+    },
+    {
+      "id": "discovery-ade19f4560fb4645",
+      "country": "Italy",
+      "region": "Valsassina",
+      "location": "Grignone",
+      "name": "Grignone",
+      "sourceUrl": "https://www.lavalsassina.com/webcam_id-30.html",
+      "credit": "www.lavalsassina.com",
+      "views": [
+        {
+          "url": "https://www.lavalsassina.com/cams/1390/grignone.jpg",
+          "label": "Grignone",
+          "kind": "image",
+          "discoveredOn": "https://www.lavalsassina.com/webcam_id-30.html"
+        }
+      ]
+    },
+    {
+      "id": "discovery-264a634a6e928909",
+      "country": "Italy",
+      "region": "Valsassina",
+      "location": "Grigne",
+      "name": "Grigne",
+      "sourceUrl": "https://www.lavalsassina.com/webcam_id-31.html",
+      "credit": "www.lavalsassina.com",
+      "views": [
+        {
+          "url": "https://www.lavalsassina.com/cams/1390/grigne.jpg",
+          "label": "Grigne",
+          "kind": "image",
+          "discoveredOn": "https://www.lavalsassina.com/webcam_id-31.html"
+        }
+      ]
+    },
+    {
+      "id": "discovery-2ea70a499832ff3f",
+      "country": "Italy",
+      "region": "Lombardia",
+      "location": "Bormio",
+      "name": "Webcam Bormio",
+      "sourceUrl": "https://www.mtbi.it/bike/bormio/webcam/bormio-panorama",
+      "credit": "Camera owner credited by MTBi",
+      "views": [
+        {
+          "url": "https://www.webcam.valtline.it/bormio.jpg",
+          "label": "Webcam Bormio",
+          "kind": "image",
+          "discoveredOn": "https://www.mtbi.it/bike/bormio/webcam/bormio-panorama"
+        }
+      ]
+    },
+    {
+      "id": "discovery-376028661832a0bb",
+      "country": "Italy",
+      "region": "Lombardia",
+      "location": "Bormio",
+      "name": "Webcam Bormio Centro via Roma",
+      "sourceUrl": "https://www.mtbi.it/bike/bormio/webcam/bormio-centro-via-roma",
+      "credit": "Camera owner credited by MTBi",
+      "views": [
+        {
+          "url": "https://www.webcam.valtline.it/bormiocent.jpg",
+          "label": "Centro via Roma",
+          "kind": "image",
+          "discoveredOn": "https://www.mtbi.it/bike/bormio/webcam/bormio-centro-via-roma"
+        }
+      ]
+    },
+    {
+      "id": "discovery-954f8acad7605cb7",
+      "country": "Italy",
+      "region": "Lombardia",
+      "location": "Bormio",
+      "name": "Webcam Bormio Cima Bianca",
+      "sourceUrl": "https://www.mtbi.it/bike/bormio/webcam/bormio-cima-bianca",
+      "credit": "Camera owner credited by MTBi",
+      "views": [
+        {
+          "url": "https://webtv.feratel.com/webtv/?design=v3&pg=B876F31A-799F-4DE1-8C8B-F04F4435AF4A&cam=6220&lg=it",
+          "label": "Webcam Bormio Cima Bianca",
+          "kind": "webcam",
+          "discoveredOn": "https://www.mtbi.it/bike/bormio/webcam/bormio-cima-bianca"
+        }
+      ]
+    },
+    {
+      "id": "discovery-06a37ac1f36a69d6",
+      "country": "Italy",
+      "region": "Lombardia",
+      "location": "Bormio",
+      "name": "Webcam Bormio 2000",
+      "sourceUrl": "https://www.mtbi.it/bike/bormio/webcam/bormio-2000",
+      "credit": "Camera owner credited by MTBi",
+      "views": [
+        {
+          "url": "https://webtv.feratel.com/webtv/?design=v3&pg=B876F31A-799F-4DE1-8C8B-F04F4435AF4A&cam=6221",
+          "label": "Webcam Bormio 2000",
+          "kind": "webcam",
+          "discoveredOn": "https://www.mtbi.it/bike/bormio/webcam/bormio-2000"
+        }
+      ]
+    },
+    {
+      "id": "discovery-1204c7775ded6bfa",
+      "country": "Italy",
+      "region": "Valsassina",
+      "location": "Monte Legnone",
+      "name": "Monte Legnone",
+      "sourceUrl": "https://www.lavalsassina.com/webcam_id-32.html",
+      "credit": "www.lavalsassina.com",
+      "views": [
+        {
+          "url": "https://www.lavalsassina.com/cams/1390/legnone.jpg",
+          "label": "Monte Legnone",
+          "kind": "image",
+          "discoveredOn": "https://www.lavalsassina.com/webcam_id-32.html"
+        }
+      ]
+    },
+    {
+      "id": "discovery-4898bb5b127f0575",
+      "country": "Italy",
+      "region": "Valsassina",
+      "location": "Pizzo Tre Signori",
+      "name": "Pizzo Tre Signori",
+      "sourceUrl": "https://www.lavalsassina.com/webcam_id-33.html",
+      "credit": "www.lavalsassina.com",
+      "views": [
+        {
+          "url": "https://www.lavalsassina.com/cams/1390/pizzo.jpg",
+          "label": "Pizzo Tre Signori",
+          "kind": "image",
+          "discoveredOn": "https://www.lavalsassina.com/webcam_id-33.html"
+        }
+      ]
+    },
+    {
+      "id": "discovery-4fb0c8c459d6d840",
+      "country": "Italy",
+      "region": "Valsassina",
+      "location": "Monte Orscellera",
+      "name": "Zuccone Campelli dal Monte Orscellera",
+      "sourceUrl": "https://www.lavalsassina.com/webcam_id-34.html",
+      "credit": "www.lavalsassina.com",
+      "views": [
+        {
+          "url": "https://www.lavalsassina.com/cams/1390/campelli.jpg",
+          "label": "Zuccone Campelli dal Monte Orscellera",
+          "kind": "image",
+          "discoveredOn": "https://www.lavalsassina.com/webcam_id-34.html"
+        }
+      ]
+    },
+    {
+      "id": "discovery-470e9762a548765a",
+      "country": "Italy",
+      "region": "Lombardia",
+      "location": "Oga",
+      "name": "Webcam Bormio Oga San Colombano m. 2400",
+      "sourceUrl": "https://www.mtbi.it/bike/bormio/webcam/oga-san-colombano-m-2400",
+      "credit": "Camera owner credited by MTBi",
+      "views": [
+        {
+          "url": "https://www.oga.so.it/ogalivenew.jpg",
+          "label": "Oga San Colombano m. 2400",
+          "kind": "image",
+          "discoveredOn": "https://www.mtbi.it/bike/bormio/webcam/oga-san-colombano-m-2400"
+        }
+      ]
+    },
+    {
+      "id": "discovery-e85d09d65fad8975",
+      "country": "Italy",
+      "region": "Lombardia",
+      "location": "Foppolo",
+      "name": "Foppolo and Rifugio Montebello",
+      "sourceUrl": "https://foppolowebcam.com/",
+      "credit": "Camera owners credited by Foppolo Webcam",
+      "views": [
+        {
+          "url": "https://www.clan2cdm.it/public_html/webcam_clan2.jpg",
+          "label": "Foppolo — webcam_clan2",
+          "kind": "image",
+          "discoveredOn": "https://foppolowebcam.com/"
+        },
+        {
+          "url": "https://residencek2.com/webcam/Webcam-foppolo-k2.jpg",
+          "label": "Foppolo — Webcam-foppolo-k2",
+          "kind": "image",
+          "discoveredOn": "https://foppolowebcam.com/"
+        },
+        {
+          "url": "https://residencek2.com/webcam/MB-001.jpg",
+          "label": "Monte Corno Stella",
+          "kind": "image",
+          "discoveredOn": "https://foppolowebcam.com/"
+        },
+        {
+          "url": "https://residencek2.com/webcam/MB-002.jpg",
+          "label": "Terrazza Salomon, Rifugio Montebello",
+          "kind": "image",
+          "discoveredOn": "https://foppolowebcam.com/"
+        },
+        {
+          "url": "https://residencek2.com/webcam/MB-003.jpg",
+          "label": "Monte Pegherolo e arrivo impianti di Foppolo",
+          "kind": "image",
+          "discoveredOn": "https://foppolowebcam.com/"
+        },
+        {
+          "url": "https://residencek2.com/webcam/MB-004.jpg",
+          "label": "Valgussera",
+          "kind": "image",
+          "discoveredOn": "https://foppolowebcam.com/"
+        },
+        {
+          "url": "https://residencek2.com/webcam/MB-005.jpg",
+          "label": "Cima Monte Pegherolo",
+          "kind": "image",
+          "discoveredOn": "https://foppolowebcam.com/"
+        },
+        {
+          "url": "https://residencek2.com/webcam/MB-006.jpg",
+          "label": "San Simone",
+          "kind": "image",
+          "discoveredOn": "https://foppolowebcam.com/"
+        },
+        {
+          "url": "https://residencek2.com/webcam/MB-007.jpg",
+          "label": "Monte Cavallo",
+          "kind": "image",
+          "discoveredOn": "https://foppolowebcam.com/"
+        },
+        {
+          "url": "https://residencek2.com/webcam/MB-008.jpg",
+          "label": "Pizzo dell’Orto e Lago Marcio",
+          "kind": "image",
+          "discoveredOn": "https://foppolowebcam.com/"
+        },
+        {
+          "url": "https://residencek2.com/webcam/MB-009.jpg",
+          "label": "Pizzo Arera",
+          "kind": "image",
+          "discoveredOn": "https://foppolowebcam.com/"
+        },
+        {
+          "url": "https://residencek2.com/webcam/MB-010.jpg",
+          "label": "Pizzo Torretta e Corne di Sardegnana",
+          "kind": "image",
+          "discoveredOn": "https://foppolowebcam.com/"
+        },
+        {
+          "url": "https://residencek2.com/webcam/MB-011.jpg",
+          "label": "Monte Toro",
+          "kind": "image",
+          "discoveredOn": "https://foppolowebcam.com/"
+        },
+        {
+          "url": "https://residencek2.com/webcam/MB-012.jpg",
+          "label": "Monte Cadelle",
+          "kind": "image",
+          "discoveredOn": "https://foppolowebcam.com/"
+        },
+        {
+          "url": "https://residencek2.com/webcam/MB-013.jpg",
+          "label": "Vista Ovest",
+          "kind": "image",
+          "discoveredOn": "https://foppolowebcam.com/"
+        },
+        {
+          "url": "https://residencek2.com/webcam/MB-014.jpg",
+          "label": "Visuale Tramonto",
+          "kind": "image",
+          "discoveredOn": "https://foppolowebcam.com/"
+        },
+        {
+          "url": "https://residencek2.com/webcam/MB-015.jpg",
+          "label": "Foppolo",
+          "kind": "image",
+          "discoveredOn": "https://foppolowebcam.com/"
+        },
+        {
+          "url": "https://stream.orobiemeteo.com/e2a50e5f-ef4e-421b-bf39-13bf3d66f29c.html?autoplay=1&mute=1",
+          "label": "Foppolo — provider stream",
+          "kind": "webcam",
+          "discoveredOn": "https://foppolowebcam.com/"
+        }
+      ]
+    },
+    {
+      "id": "discovery-0906b2232c612823",
+      "country": "Italy",
+      "region": "Lombardia",
+      "location": "Pian delle Betulle - Alpe di Paglio",
+      "name": "Pian delle Betulle — provider website",
+      "sourceUrl": "https://www.relivecam.com/it/webcam/Italia/Lombardia/Lecco/Margno/Pian-delle-Betulle.html",
+      "credit": "ReLiveCam",
+      "views": [
+        {
+          "url": "https://www.relivecam.com/it/webcam/Italia/Lombardia/Lecco/Margno/Pian-delle-Betulle.html",
+          "label": "Pian delle Betulle — ReLiveCam",
+          "kind": "source-page",
+          "discoveredOn": "https://www.relivecam.com/it/webcam/Italia/Lombardia/Lecco/Margno/Pian-delle-Betulle.html"
+        }
+      ]
+    },
+    {
+      "id": "discovery-aae1d8fb98c11977",
+      "country": "Italy",
+      "region": "Lombardia",
+      "location": "Oga",
+      "name": "Webcam Bormio Oga dall'Albergo al forte",
+      "sourceUrl": "https://www.mtbi.it/bike/bormio/webcam/oga-dallalbergo-al-forte",
+      "credit": "Camera owner credited by MTBi",
+      "views": [
+        {
+          "url": "https://www.oga.so.it/alfortelive.jpg",
+          "label": "Oga — Albergo al Forte",
+          "kind": "image",
+          "discoveredOn": "https://www.mtbi.it/bike/bormio/webcam/oga-dallalbergo-al-forte"
+        }
+      ]
+    },
+    {
+      "id": "census-italy-colere-presolana",
+      "country": "Italy",
+      "region": "Lombardia",
+      "location": "Colere (Presolana)",
+      "name": "Colere — camera views",
+      "sourceUrl": "https://www.colere.it/webcam",
+      "credit": "Colere Infinite Mountain / Furaco",
+      "views": [
+        {
+          "url": "https://www.furaco.it/webcam/colere/polzone/polzone.jpg",
+          "label": "Malga Polzone",
+          "kind": "image",
+          "discoveredOn": "https://www.colere.it/webcam"
+        },
+        {
+          "url": "https://www.furaco.it/webcam/colere/ferrantino/ferrantino.jpg",
+          "label": "Ferrantino",
+          "kind": "image",
+          "discoveredOn": "https://www.colere.it/webcam"
+        },
+        {
+          "url": "https://www.furaco.it/webcam/colere/cimabianca/cimabianca.jpg",
+          "label": "Cima Bianca",
+          "kind": "image",
+          "discoveredOn": "https://www.colere.it/webcam"
+        }
+      ]
+    }
+  ]
+}

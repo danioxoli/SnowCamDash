@@ -1,9 +1,10 @@
 import { canEmbed, accessLabel, availableViews, cameraProviders } from './providers.js';
 import { STORAGE_KEY, normalizeState, stateFromHash, shareHash, filterCameras, cameraStatus } from './state.js';
+import { withLocations, matchesAccess, groupLocations, providerMatches } from './locations.js';
 
 const $ = selector => document.querySelector(selector);
 const grid = $('#camera-grid');
-let cameras = [], state, selectedSlot = 0, country = 'All', provider = 'All', access = 'all', toastTimer;
+let cameras = [], state, selectedSlot = 0, country = 'All', region = 'All', provider = 'All', access = 'all', resultLimit = 80, toastTimer;
 let canStore = true;
 const active = new Map();
 const viewSelections = new Map();
@@ -36,6 +37,11 @@ function card(cam,index) {
   if (!cam) {
     article.classList.add('empty-card');
     article.innerHTML=`<div class="empty-top"><span>YOUR NEXT VIEW</span><span class="slot-number">0${index+1}</span></div><button class="empty-select" data-action="choose" aria-label="Select a webcam for panel ${index+1}"><span class="empty-plus" aria-hidden="true">+</span><span class="empty-title" id="camera-title-${index}">Select a webcam</span><span>Pick a mountain. Make it your view.</span></button><p class="empty-footnote">Your mountain day starts here.</p>`;
+    return article;
+  }
+  if (cam.type === 'location') {
+    article.classList.add('location-card');
+    article.innerHTML=`<div class="card-top"><div class="card-country"><span>${esc(cam.country)} / ${esc(cam.region)}</span><span class="slot-number">0${index+1}</span></div><div class="card-title-row"><h3 id="camera-title-${index}">${esc(cam.location)}</h3><button class="change-button" data-action="choose" aria-label="Change webcam ${index+1}: ${esc(cam.location)}" title="Select another location">${arrow}</button></div></div><div class="provider-area"><div class="source-preview"><span class="source-symbol" aria-hidden="true">⌁</span><strong>No webcam available yet</strong><p>This place is listed for planning. No webcam source has been integrated for it.</p><button class="button" data-action="choose">Choose another place</button></div></div>${cam.sourceUrl?`<div class="card-bottom"><div class="credits">${external(cam.sourceUrl,'Location reference ↗')}</div></div>`:''}`;
     return article;
   }
   article.innerHTML=`<div class="card-top"><div class="card-country"><span>${esc(cam.country)} / ${esc(cam.region)}</span><span class="slot-number">0${index+1}</span></div><div class="card-title-row"><h3 id="camera-title-${index}">${esc(cam.location)}</h3><button class="change-button" data-action="choose" aria-label="Change webcam ${index+1}: ${esc(cam.location)}" title="Select another webcam">${arrow}</button></div><p class="card-subtitle">${esc(cam.name)}</p><p class="provider-label">Provider: <span class="provider-name">${esc(selectedView(cam,index)?.provider||cam.provider)}</span></p>${availableViews(cam).length>1?`<label class="view-select-label">Camera view<select class="view-select" aria-label="Camera view for panel ${index+1}">${availableViews(cam).map((v,i)=>`<option value="${i}" ${i===(viewSelections.get(index)||0)?'selected':''}>${esc(v.label)}${v.kind==='source-page'?' (website)':''}</option>`).join('')}</select></label>`:''}</div><div class="provider-area">${placeholder(cam)}</div><div class="card-bottom"><div class="status-line">${statusMarkup(cam)}<span class="provider-message">${canEmbed(cam)?'Provider paused':'External source'}</span></div><div class="credits">${external(cam.creditUrl,esc(cam.credit))}${external(cam.sourceUrl,'Original source ↗')}</div><div class="provider-tools" hidden><button class="text-button" data-action="stop">Stop</button><button class="text-button" data-action="reload">Reload provider</button><button class="text-button" data-action="expand">Expand</button></div></div>`;
@@ -94,7 +100,7 @@ function stop(index, focus=false) {
   const entry=active.get(index); if(entry)clearTimeout(entry.timer);active.delete(index);
   const element=grid.querySelector(`[data-slot="${index}"]`);if(!element)return;
   const cam=cameras.find(c=>c.id===state.cameras[index]);
-  if(!cam){updateControls();return;}
+  if(!cam || cam.type==='location'){updateControls();return;}
   element.querySelector('.provider-area').innerHTML=placeholder(cam);
   element.querySelector('.provider-message').textContent='Provider paused';
   element.querySelector('.provider-tools').hidden=true;
@@ -102,21 +108,31 @@ function stop(index, focus=false) {
 }
 function stopAll() { for(const index of [...active.keys()])stop(index);toast('All providers have been stopped.'); }
 
-function renderResults() {
-  const results=filterCameras(cameras,$('#search').value,country).filter(cam => (provider==='All'||cameraProviders(cam).includes(provider)) && (access==='all'||(access==='embed'?canEmbed(cam):!canEmbed(cam))));
-  $('#result-count').textContent=`${results.length} webcam sources`;
-  $('#camera-results').innerHTML=results.length?results.map(cam=>`<button class="camera-option" data-camera="${esc(cam.id)}"><img src="./assets/${esc(cam.art)}" alt="" width="68" height="51"><span><strong>${esc(cam.location)}</strong><small>${esc(cam.country)} · ${esc(cam.provider)}</small><small>${esc(accessLabel(cam))}</small></span><span aria-label="${state.cameras[selectedSlot]===cam.id?'Selected':'Select'}">${state.cameras[selectedSlot]===cam.id?'✓':'↗'}</span></button>`).join(''):'<p class="empty-results">No webcams found. Try another place or choose “All”.</p>';
+function renderResults(reset = true) {
+  if (reset) resultLimit=80;
+  const results=filterCameras(cameras,$('#search').value,country).filter(cam => (region==='All'||cam.region===region) && providerMatches(cam,provider) && matchesAccess(cam,access));
+  const groups=groupLocations(results);
+  const sourceCount=results.filter(c=>c.type!=='location').length;
+  $('#result-count').textContent=`${groups.length} ${groups.length===1?'location':'locations'} · ${sourceCount} webcam ${sourceCount===1?'source':'sources'}`;
+  $('#camera-results').innerHTML=groups.length?groups.slice(0,resultLimit).map(group=>`<section class="location-group"><h3>${esc(group.name)}<small>${esc(group.country)}${group.region!==group.country?' · '+esc(group.region):''}</small></h3>${group.cameras.map(cam=>`<button class="camera-option" data-camera="${esc(cam.id)}">${cam.type==='location'?'<span class="location-symbol" aria-hidden="true">⌁</span>':`<img src="./assets/${esc(cam.art)}" alt="" width="68" height="51" loading="lazy">`}<span><strong>${esc(cam.name)}</strong>${cam.type==='location'?'<small>Location only · no webcam integrated</small>':`<small>${esc(cam.provider)}</small><small>${esc(accessLabel(cam))}</small>`}</span><span aria-label="${state.cameras[selectedSlot]===cam.id?'Selected':'Select'}">${state.cameras[selectedSlot]===cam.id?'✓':'↗'}</span></button>`).join('')}</section>`).join('')+(groups.length>resultLimit?'<button class="button more-locations" id="more-locations">Show more locations</button>':''):'<p class="empty-results">No matching places. Try another search or change the filters.</p>';
+  if(reset) $('#camera-results').scrollTop=0;
+}
+function updateRegions() {
+  region='All';
+  const regions=[...new Set(cameras.filter(c=>country==='All'||c.country===country).map(c=>c.region))].sort((a,b)=>a.localeCompare(b,'en'));
+  $('#region-filter').innerHTML='<option value="All">All regions</option>'+regions.map(name=>`<option value="${esc(name)}">${esc(name)}</option>`).join('');
 }
 function openPicker(index) {
   selectedSlot=index;country='All';provider='All';access='all';$('#search').value='';$('#access-filter').value='all';$('#provider-filter').innerHTML=['All',...new Set(cameras.flatMap(cameraProviders))].sort((a,b)=>a==='All'?-1:b==='All'?1:a.localeCompare(b)).map(name=>`<option value="${esc(name)}">${esc(name==='All'?'All providers':name)}</option>`).join('');
-  $('#country-filters').innerHTML=['All',...new Set(cameras.map(c=>c.country))].map(name=>`<button data-country="${esc(name)}" aria-pressed="${name===country}">${esc(name)}</button>`).join('');
+  $('#country-filters').innerHTML=['All',...[...new Set(cameras.map(c=>c.country))].sort((a,b)=>a.localeCompare(b,'en'))].map(name=>`<button data-country="${esc(name)}" aria-pressed="${name===country}">${esc(name)}</button>`).join('');
+  updateRegions();
   renderResults();$('#picker').showModal();$('#search').focus();
 }
 const demoContact = '<h3>Rights & privacy contact</h3><p><code>rights@snowcamdash.example</code> — demo placeholder only. This address is not active and cannot receive requests. A working public contact must be configured before launch.</p><p>For a future request, include the webcam or page URL, your relationship to the content, and the correction, removal or privacy action requested. Do not include sensitive documents in an initial enquiry.</p>';
 const info = {
   about: {
     title: 'Less scrolling. More mountain time.',
-    body: '<p>Your mountain webcam dashboard. Compare mountain places that matter to you, side by side. Plan your next adventure. Start with three or six empty panels, select a webcam for each, and return to your saved view next time.</p><h3>A first look</h3><p>This demo includes individual webcams and resort webcam directories, no account, and no advertising or analytics added by SnowCamDash. After you select a webcam, its preview is an original illustration, not a photograph of the location.</p><p>Mountain conditions change quickly. Always check official forecasts and safety bulletins before heading out.</p>',
+    body: '<p>Your mountain webcam dashboard. Compare mountain places that matter to you, side by side. Plan your next adventure. Start with three or six empty panels, select a webcam for each, and return to your saved view next time.</p><h3>A first look</h3><p>This demo includes individual webcams, resort webcam directories and locations without an integrated webcam. These locations are labelled explicitly. There is no account, and no advertising or analytics added by SnowCamDash. After you select a webcam, its preview is an original illustration, not a photograph of the location.</p><p>Mountain conditions change quickly. Always check official forecasts and safety bulletins before heading out.</p>',
   },
   status: {
     title: 'Know what each status means.',
@@ -137,7 +153,7 @@ function showInfo(key) {
   const content = info[key];
   if (!content) return;
   $('#info-title').textContent = content.title;
-  $('#info-content').innerHTML = key === 'sources' ? `<p>This demo loads public camera embeds and source websites inside frames when no technical framing block was found. Technical availability does not establish reuse permission. Some sources retain unverified or restrictive rights; these are flagged in the source records for production review. We do not download, record or re-stream videos. Source references and terms are documented in the source records. Foto-Webcam.eu providers show periodically updated photographs rather than continuous video.</p><ul>${cameras.map(cam => `<li>${external(cam.sourceUrl, esc(`${cam.location} — ${cam.name}`))}<br>${esc(cam.credit)} · ${cam.rights.termsUrl?external(cam.rights.termsUrl, 'Provider terms'):'Embed permission not verified'} · ${esc(accessLabel(cam))}</li>`).join('')}</ul><p>Last source review: 22 November 2026. Availability may change. Content rights remain with their respective owners.</p><p>Valtline-issued embeds still require a site-specific code. Where available, this demo instead uses public endpoints found on the resort website; the actual provider is shown on each panel. Workbook openness colours describe reuse evidence, independently of camera uptime. Resort and discovery links do not grant permission to copy images.</p>${demoContact}` : content.body;
+  $('#info-content').innerHTML = key === 'sources' ? `<p>This demo loads public camera embeds and source websites inside frames when no technical framing block was found. Technical availability does not establish reuse permission. Some sources retain unverified or restrictive rights; these are flagged in the source records for production review. We do not download, record or re-stream videos. Source references and terms are documented in the source records. Foto-Webcam.eu providers show periodically updated photographs rather than continuous video.</p><ul>${cameras.filter(cam=>cam.type!=='location').map(cam => `<li>${external(cam.sourceUrl, esc(`${cam.location} — ${cam.name}`))}<br>${esc(cam.credit)} · ${cam.rights.termsUrl?external(cam.rights.termsUrl, 'Provider terms'):'Embed permission not verified'} · ${esc(accessLabel(cam))}</li>`).join('')}</ul><p>Source checks are dated individually in the source records. Availability may change. Content rights remain with their respective owners.</p><p>Valtline-issued embeds still require a site-specific code. Some demo photographs use public image endpoints. This does not constitute registration or permission to use an official widget; the actual provider is shown on each panel. Workbook openness colours describe reuse evidence, independently of camera uptime. Resort and discovery links do not grant permission to copy images.</p>${demoContact}` : content.body;
   $('#info-dialog').showModal();
 }
 
@@ -146,7 +162,8 @@ document.addEventListener('click', async event=>{
   if(button.hasAttribute('data-close')){button.closest('dialog').close();return;}
   if(button.dataset.info){showInfo(button.dataset.info);return;}
   if(button.dataset.layout){state.layout=Number(button.dataset.layout);persist();renderGrid();return;}
-  if(button.dataset.country){country=button.dataset.country;document.querySelectorAll('[data-country]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.country===country));renderResults();return;}
+  if(button.dataset.country){country=button.dataset.country;document.querySelectorAll('[data-country]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.country===country));updateRegions();renderResults();return;}
+  if(button.id==='more-locations'){resultLimit+=80;renderResults(false);$('#more-locations')?.focus();return;}
   if(button.dataset.camera){stop(selectedSlot);state.cameras[selectedSlot]=button.dataset.camera;persist();renderGrid();$('#picker').close();grid.querySelector(`[data-slot="${selectedSlot}"] [data-action="choose"]`).focus();toast('A new perspective. Your view has been updated.');return;}
   if(button.dataset.action){
     const index=Number(button.closest('[data-slot]').dataset.slot);
@@ -174,6 +191,7 @@ document.addEventListener('change',event=>{
 });
 $('#search').addEventListener('input',renderResults);
 $('#provider-filter').addEventListener('change',event=>{provider=event.target.value;renderResults();});
+$('#region-filter').addEventListener('change',event=>{region=event.target.value;renderResults();});
 $('#access-filter').addEventListener('change',event=>{access=event.target.value;renderResults();});
 $('#pause-all').addEventListener('click',stopAll);
 $('#share').addEventListener('click',async()=>{
@@ -187,9 +205,13 @@ window.addEventListener('hashchange',()=>{const shared=stateFromHash(location.ha
 
 async function init(){
   try{
-    const response=await fetch(new URL('../data/cameras.json',import.meta.url));if(!response.ok)throw new Error('Catalog unavailable');
-    cameras=await response.json();
-    if(!Array.isArray(cameras)||cameras.length<6)throw new Error('Invalid catalog');
+    const [sources,places]=await Promise.all(['cameras','locations'].map(async name=>{
+      const response=await fetch(new URL(`../data/${name}.json`,import.meta.url));
+      if(!response.ok)throw new Error('Sources unavailable');
+      return response.json();
+    }));
+    if(!Array.isArray(sources)||sources.length<6||!Array.isArray(places.entries))throw new Error('Invalid sources');
+    cameras=withLocations(sources,places.entries);
     let saved=null;try{saved=JSON.parse(localStorage.getItem(STORAGE_KEY));}catch{canStore=false;}
     state=stateFromHash(location.hash,cameras)||normalizeState(saved,cameras);persist();renderGrid();
   }catch{

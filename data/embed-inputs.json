@@ -897,6 +897,24 @@
         "label": "Resort webcam page",
         "kind": "source-page",
         "discoveredOn": "https://www.colere.it/webcam"
+      },
+      {
+        "url": "https://www.furaco.it/webcam/colere/polzone/polzone.jpg",
+        "label": "Malga Polzone",
+        "kind": "image",
+        "discoveredOn": "https://www.colere.it/webcam"
+      },
+      {
+        "url": "https://www.furaco.it/webcam/colere/ferrantino/ferrantino.jpg",
+        "label": "Ferrantino",
+        "kind": "image",
+        "discoveredOn": "https://www.colere.it/webcam"
+      },
+      {
+        "url": "https://www.furaco.it/webcam/colere/cimabianca/cimabianca.jpg",
+        "label": "Cima Bianca",
+        "kind": "image",
+        "discoveredOn": "https://www.colere.it/webcam"
       }
     ],
     "census-italy-maniva-ski": [
@@ -9824,6 +9842,932 @@
         "kind": "image",
         "discoveredOn": "https://www.foto-webcam.eu/webcam/gnesau/"
       }
+    ],
+    "discovery-d6896b2ae53c00cd": [
+      {
+        "url": "https://webcam.valtline.it/api/webcam/livigno-via-plan/latest",
+        "label": "Livigno — latest image",
+        "kind": "image",
+        "discoveredOn": "https://webcam.valtline.it/webcam-livigno"
+      }
+    ],
+    "discovery-0b98ebfcd9dc44ab": [
+      {
+        "url": "https://webcam.valtline.it/api/webcam/bormio-paese/latest",
+        "label": "Bormio — latest image",
+        "kind": "image",
+        "discoveredOn": "https://webcam.valtline.it/webcam-bormio"
+      }
+    ],
+    "discovery-6340d271893ff091": [
+      {
+        "url": "https://webcam.valtline.it/api/webcam/tirano/latest",
+        "label": "Tirano — latest image",
+        "kind": "image",
+        "discoveredOn": "https://webcam.valtline.it/webcam-tirano"
+      }
+    ],
+    "discovery-5e23f4508c5acab4": [
+      {
+        "url": "https://webcam.valtline.it/api/webcam/passo-dello-stelvio-valico/latest",
+        "label": "Passo dello Stelvio — latest image",
+        "kind": "image",
+        "discoveredOn": "https://webcam.valtline.it/webcam-passo-dello-stelvio"
+      }
+    ],
+    "discovery-fe304823de0ab4d3": [
+      {
+        "url": "https://webcam.valtline.it/api/webcam/morbegno/latest",
+        "label": "Morbegno — latest image",
+        "kind": "image",
+        "discoveredOn": "https://webcam.valtline.it/webcam-morbegno"
+      }
+    ],
+    "discovery-141c333cb98f5f58": [
+      {
+        "url": "https://webcam.valtline.it/api/webcam/aprica/latest",
+        "label": "Aprica — latest image",
+        "kind": "image",
+        "discoveredOn": "https://webcam.valtline.it/webcam-aprica"
+      }
+    ],
+    "discovery-12e88f19026a680f": [
+      {
+        "url": "https://webcam.valtline.it/api/webcam/passo-gavia/latest",
+        "label": "Passo Gavia — latest image",
+        "kind": "image",
+        "discoveredOn": "https://webcam.valtline.it/webcam-passo-gavia"
+      }
+    ],
+    "discovery-19ade6c5d6a4064c": [
+      {
+        "url": "https://webcam.valtline.it/api/webcam/valmalenco/latest",
+        "label": "Valmalenco — latest image",
+        "kind": "image",
+        "discoveredOn": "https://webcam.valtline.it/webcam-valmalenco"
+      }
+    ],
+    "discovery-bd6058bcba8df589": [
+      {
+        "url": "https://webcam.valtline.it/api/webcam/cima-piazzi/latest",
+        "label": "Valdidentro — latest image",
+        "kind": "image",
+        "discoveredOn": "https://webcam.valtline.it/webcam-valdidentro"
+      }
+    ],
+    "discovery-ae4f54b1c1041e73": [
+      {
+        "url": "https://webcam.valtline.it/api/webcam/ghiacciaio-dei-forni/latest",
+        "label": "Valfurva — latest image",
+        "kind": "image",
+        "discoveredOn": "https://webcam.valtline.it/webcam-valfurva"
+      }
+    ],
+    "discovery-df201d1ae2920785": [
+      {
+        "url": "https://webcam.valtline.it/api/webcam/val-di-rezzalo/latest",
+        "label": "Sondalo: Val di Rezzalo — latest image",
+        "kind": "image",
+        "discoveredOn": "https://webcam.valtline.it/webcam-val-di-rezzalo"
+      }
+    ],
+    "discovery-c9cdc7c0857c0031": [
+      {
+        "url": "https://webcam.valtline.it/api/webcam/grosio-paese/latest",
+        "label": "Grosio — latest image",
+        "kind": "image",
+        "discoveredOn": "https://webcam.valtline.it/webcam-grosio"
+      }
+    ],
+    "discovery-15b060f030b21915": [
+      {
+        "url": "https://webcam.valtline.it/api/webcam/val-gerola/latest",
+        "label": "Val Gerola (Pescegallo) — latest image",
+        "kind": "image",
+        "discoveredOn": "https://webcam.valtline.it/webcam-val-gerola"
+      }
+    ],
+    "discovery-a08f8ca9db3f3e16": [
+      {
+        "url": "https://webcam.valtline.it/api/webcam/trivigno/latest",
+        "label": "Trivigno — latest image",
+        "kind": "image",
+        "discoveredOn": "https://webcam.valtline.it/webcam-trivigno"
+      }
+    ],
+    "discovery-bc03a5491de4c216": [
+      {
+        "url": "https://webcam.valtline.it/api/webcam/oga/latest",
+        "label": "Oga — latest image",
+        "kind": "image",
+        "discoveredOn": "https://webcam.valtline.it/webcam-oga"
+      }
+    ],
+    "discovery-8e0331caa500e082": [
+      {
+        "url": "https://webcam.valtline.it/api/webcam/piateda/latest",
+        "label": "Piateda — latest image",
+        "kind": "image",
+        "discoveredOn": "https://webcam.valtline.it/webcam-piateda"
+      }
+    ],
+    "discovery-0c4817299153288f": [
+      {
+        "url": "https://webcam.valtline.it/api/webcam/rifugio-marco-e-rosa/latest",
+        "label": "Rifugio Marco e Rosa — latest image",
+        "kind": "image",
+        "discoveredOn": "https://webcam.valtline.it/webcam-rifugio-marco-e-rosa"
+      }
+    ],
+    "discovery-497289db6a00020e": [
+      {
+        "url": "https://webcam.valtline.it/api/webcam/passo-di-foscagno/latest",
+        "label": "Passo del Foscagno — latest image",
+        "kind": "image",
+        "discoveredOn": "https://webcam.valtline.it/webcam-passo-di-foscagno"
+      }
+    ],
+    "discovery-1ca51817fa105762": [
+      {
+        "url": "https://webcam.valtline.it/api/webcam/forcola-la-brace/latest",
+        "label": "Forcola La Brace — latest image",
+        "kind": "image",
+        "discoveredOn": "https://webcam.valtline.it/webcam-forcola-la-brace"
+      }
+    ],
+    "discovery-5341cd68400ac0b2": [
+      {
+        "url": "https://webcam.valtline.it/api/webcam/como/latest",
+        "label": "Como — latest image",
+        "kind": "image",
+        "discoveredOn": "https://webcam.valtline.it/webcam-como"
+      }
+    ],
+    "discovery-5be84c2402e7c1c1": [
+      {
+        "url": "https://webcam.valtline.it/api/webcam/passo-d-eira/latest",
+        "label": "Passo d'Eira — latest image",
+        "kind": "image",
+        "discoveredOn": "https://webcam.valtline.it/webcam-passo-d-eira"
+      }
+    ],
+    "discovery-03d5ee9f68c35dcc": [
+      {
+        "url": "https://webcam.valtline.it/api/webcam/varenna/latest",
+        "label": "Varenna — latest image",
+        "kind": "image",
+        "discoveredOn": "https://webcam.valtline.it/webcam-varenna"
+      }
+    ],
+    "discovery-1f3116869d89296b": [
+      {
+        "url": "https://webcam.valtline.it/api/webcam/colico/latest",
+        "label": "Colico — latest image",
+        "kind": "image",
+        "discoveredOn": "https://webcam.valtline.it/webcam-colico"
+      }
+    ],
+    "discovery-4e6e6b514b96e32c": [
+      {
+        "url": "https://webcam.valtline.it/api/webcam/lenno/latest",
+        "label": "Lenno — latest image",
+        "kind": "image",
+        "discoveredOn": "https://webcam.valtline.it/webcam-lenno"
+      }
+    ],
+    "discovery-d1e98dfd718d82c8": [
+      {
+        "url": "https://webcam.valtline.it/api/webcam/bellano/latest",
+        "label": "Bellano — latest image",
+        "kind": "image",
+        "discoveredOn": "https://webcam.valtline.it/webcam-bellano"
+      }
+    ],
+    "discovery-6b1bbb12c5a43a5c": [
+      {
+        "url": "https://webcam.valtline.it/api/webcam/domaso/latest",
+        "label": "Domaso — latest image",
+        "kind": "image",
+        "discoveredOn": "https://webcam.valtline.it/webcam-domaso"
+      }
+    ],
+    "discovery-fff387d35ecbd28a": [
+      {
+        "url": "https://webcam.valtline.it/api/webcam/sala-comacina/latest",
+        "label": "Sala Comacina — latest image",
+        "kind": "image",
+        "discoveredOn": "https://webcam.valtline.it/webcam-sala-comacina"
+      }
+    ],
+    "discovery-ab39538cdbcca09d": [
+      {
+        "url": "https://webcam.valtline.it/api/webcam/montespluga/latest",
+        "label": "Montespluga — latest image",
+        "kind": "image",
+        "discoveredOn": "https://webcam.valtline.it/webcam-montespluga"
+      }
+    ],
+    "discovery-ec38577134a05c39": [
+      {
+        "url": "https://webcam.valtline.it/api/webcam/campodolcino/latest",
+        "label": "Campodolcino (Motta) — latest image",
+        "kind": "image",
+        "discoveredOn": "https://webcam.valtline.it/webcam-campodolcino"
+      }
+    ],
+    "discovery-751c8a9cfd71ff41": [
+      {
+        "url": "https://webcam.valtline.it/api/webcam/tremezzo/latest",
+        "label": "Tremezzo — latest image",
+        "kind": "image",
+        "discoveredOn": "https://webcam.valtline.it/webcam-tremezzo"
+      }
+    ],
+    "discovery-41535017e41df6b4": [
+      {
+        "url": "https://webcam.valtline.it/api/webcam/soglio/latest",
+        "label": "Soglio — latest image",
+        "kind": "image",
+        "discoveredOn": "https://webcam.valtline.it/webcam-soglio"
+      }
+    ],
+    "discovery-547345b3cc2d03b3": [
+      {
+        "url": "https://webcam.valtline.it/api/webcam/malles/latest",
+        "label": "Malles (Mals) — latest image",
+        "kind": "image",
+        "discoveredOn": "https://webcam.valtline.it/webcam-malles"
+      }
+    ],
+    "discovery-513dcfdc9bf934af": [
+      {
+        "url": "https://webcam.valtline.it/api/webcam/trafoi/latest",
+        "label": "Trafoi — latest image",
+        "kind": "image",
+        "discoveredOn": "https://webcam.valtline.it/webcam-trafoi"
+      }
+    ],
+    "discovery-2b8ce49ff51daef3": [
+      {
+        "url": "https://webcam.valtline.it/api/webcam/madesimo/latest",
+        "label": "Madesimo — latest image",
+        "kind": "image",
+        "discoveredOn": "https://webcam.valtline.it/webcam-madesimo"
+      }
+    ],
+    "discovery-64f710e999fa1296": [
+      {
+        "url": "https://webcam.valtline.it/api/webcam/chiavenna/latest",
+        "label": "Chiavenna — latest image",
+        "kind": "image",
+        "discoveredOn": "https://webcam.valtline.it/webcam-chiavenna"
+      }
+    ],
+    "discovery-2d4f3a96b7fff437": [
+      {
+        "url": "https://webcam.valtline.it/api/webcam/solda/latest",
+        "label": "Solda — latest image",
+        "kind": "image",
+        "discoveredOn": "https://webcam.valtline.it/webcam-solda"
+      }
+    ],
+    "discovery-b5375e83dc4bc9a5": [
+      {
+        "url": "https://webcam.valtline.it/api/webcam/prato-allo-stelvio/latest",
+        "label": "Prato allo Stelvio — latest image",
+        "kind": "image",
+        "discoveredOn": "https://webcam.valtline.it/webcam-prato-allo-stelvio"
+      }
+    ],
+    "discovery-70d57268df9899c5": [
+      {
+        "url": "https://webcam.valtline.it/api/webcam/ponte-di-legno/latest",
+        "label": "Ponte di Legno — latest image",
+        "kind": "image",
+        "discoveredOn": "https://webcam.valtline.it/webcam-ponte-di-legno"
+      }
+    ],
+    "discovery-0cb58b9de5526ff4": [
+      {
+        "url": "https://webcam.valtline.it/api/webcam/passo-del-tonale/latest",
+        "label": "Passo del Tonale — latest image",
+        "kind": "image",
+        "discoveredOn": "https://webcam.valtline.it/webcam-passo-del-tonale"
+      }
+    ],
+    "discovery-9348b72d896f91a2": [
+      {
+        "url": "https://webcam.valtline.it/api/webcam/sasso-remenno/latest",
+        "label": "Sasso Remenno — latest image",
+        "kind": "image",
+        "discoveredOn": "https://webcam.valtline.it/webcam-sasso-remenno"
+      }
+    ],
+    "discovery-cffe9546d17cc6b5": [
+      {
+        "url": "https://webcam.valtline.it/api/webcam/abetone/latest",
+        "label": "Abetone — latest image",
+        "kind": "image",
+        "discoveredOn": "https://webcam.valtline.it/webcam-abetone"
+      }
+    ],
+    "discovery-a4e602e23e4d4cec": [
+      {
+        "url": "https://webcam.valtline.it/api/webcam/campo-imperatore/latest",
+        "label": "Campo Imperatore — latest image",
+        "kind": "image",
+        "discoveredOn": "https://webcam.valtline.it/webcam-campo-imperatore"
+      }
+    ],
+    "discovery-31ff7b9aa43623a1": [
+      {
+        "url": "https://webcam.valtline.it/api/webcam/monte-cimone/latest",
+        "label": "Monte Cimone — latest image",
+        "kind": "image",
+        "discoveredOn": "https://webcam.valtline.it/webcam-monte-cimone"
+      }
+    ],
+    "discovery-51d1c74a2510bb35": [
+      {
+        "url": "https://webcam.valtline.it/api/webcam/campo-felice/latest",
+        "label": "Campo Felice — latest image",
+        "kind": "image",
+        "discoveredOn": "https://webcam.valtline.it/webcam-campo-felice"
+      }
+    ],
+    "discovery-bcbb9a9c49936f50": [
+      {
+        "url": "https://webcam.valtline.it/api/webcam/cerreto-laghi/latest",
+        "label": "Cerreto Laghi — latest image",
+        "kind": "image",
+        "discoveredOn": "https://webcam.valtline.it/webcam-cerreto-laghi"
+      }
+    ],
+    "discovery-b4aed609b9caafae": [
+      {
+        "url": "https://webcam.valtline.it/api/webcam/st-moritz/latest",
+        "label": "St. Moritz — latest image",
+        "kind": "image",
+        "discoveredOn": "https://webcam.valtline.it/webcam-st-moritz"
+      }
+    ],
+    "discovery-d78bf429dd02c92f": [
+      {
+        "url": "https://webcam.valtline.it/api/webcam/sestola/latest",
+        "label": "Sestola — latest image",
+        "kind": "image",
+        "discoveredOn": "https://webcam.valtline.it/webcam-sestola"
+      }
+    ],
+    "discovery-356abf8209cacee9": [
+      {
+        "url": "https://webcam.valtline.it/api/webcam/scuol/latest",
+        "label": "Scuol — latest image",
+        "kind": "image",
+        "discoveredOn": "https://webcam.valtline.it/webcam-scuol"
+      }
+    ],
+    "discovery-7e082e25d58f5396": [
+      {
+        "url": "https://webcam.valtline.it/api/webcam/pontresina/latest",
+        "label": "Pontresina — latest image",
+        "kind": "image",
+        "discoveredOn": "https://webcam.valtline.it/webcam-pontresina"
+      }
+    ],
+    "discovery-c4d2768aebbd5f36": [
+      {
+        "url": "https://webcam.valtline.it/api/webcam/samedan/latest",
+        "label": "Samedan — latest image",
+        "kind": "image",
+        "discoveredOn": "https://webcam.valtline.it/webcam-samedan"
+      }
+    ],
+    "discovery-63bca7e40ddd04cf": [
+      {
+        "url": "https://webcam.valtline.it/api/webcam/silvaplana/latest",
+        "label": "Silvaplana — latest image",
+        "kind": "image",
+        "discoveredOn": "https://webcam.valtline.it/webcam-silvaplana"
+      }
+    ],
+    "discovery-2bb341f83f8af84c": [
+      {
+        "url": "https://webcam.valtline.it/api/webcam/celerina/latest",
+        "label": "Celerina — latest image",
+        "kind": "image",
+        "discoveredOn": "https://webcam.valtline.it/webcam-celerina"
+      }
+    ],
+    "discovery-bcdfac674f72ffcd": [
+      {
+        "url": "https://webcam.valtline.it/api/webcam/sils-maria/latest",
+        "label": "Sils Maria — latest image",
+        "kind": "image",
+        "discoveredOn": "https://webcam.valtline.it/webcam-sils-maria"
+      }
+    ],
+    "discovery-6a5bdb313f8198c6": [
+      {
+        "url": "https://webcam.valtline.it/api/webcam/zuoz/latest",
+        "label": "Zuoz — latest image",
+        "kind": "image",
+        "discoveredOn": "https://webcam.valtline.it/webcam-zuoz"
+      }
+    ],
+    "discovery-6d87860ebeb8a0c0": [
+      {
+        "url": "https://webcam.valtline.it/api/webcam/maloja/latest",
+        "label": "Passo del Maloja — latest image",
+        "kind": "image",
+        "discoveredOn": "https://webcam.valtline.it/webcam-maloja"
+      }
+    ],
+    "discovery-2b56c15cc0e16835": [
+      {
+        "url": "https://webcam.valtline.it/api/webcam/corvatsch/latest",
+        "label": "Corvatsch — latest image",
+        "kind": "image",
+        "discoveredOn": "https://webcam.valtline.it/webcam-corvatsch"
+      }
+    ],
+    "discovery-fffd56dfc26ecf6d": [
+      {
+        "url": "https://webcam.valtline.it/api/webcam/diavolezza/latest",
+        "label": "Diavolezza — latest image",
+        "kind": "image",
+        "discoveredOn": "https://webcam.valtline.it/webcam-diavolezza"
+      }
+    ],
+    "discovery-56f6d9fdc13e2a19": [
+      {
+        "url": "https://webcam.valtline.it/api/webcam/zernez/latest",
+        "label": "Zernez — latest image",
+        "kind": "image",
+        "discoveredOn": "https://webcam.valtline.it/webcam-zernez"
+      }
+    ],
+    "discovery-048322da5598295b": [
+      {
+        "url": "https://webcam.valtline.it/api/webcam/samnaun/latest",
+        "label": "Samnaun — latest image",
+        "kind": "image",
+        "discoveredOn": "https://webcam.valtline.it/webcam-samnaun"
+      }
+    ],
+    "discovery-73067dcb0b6884a1": [
+      {
+        "url": "https://webcam.valtline.it/api/webcam/lagalb/latest",
+        "label": "Lagalb — latest image",
+        "kind": "image",
+        "discoveredOn": "https://webcam.valtline.it/webcam-lagalb"
+      }
+    ],
+    "discovery-da68f8b5c933a0ec": [
+      {
+        "url": "https://webcam.valtline.it/api/webcam/muottas-muragl/latest",
+        "label": "Muottas Muragl — latest image",
+        "kind": "image",
+        "discoveredOn": "https://webcam.valtline.it/webcam-muottas-muragl"
+      }
+    ],
+    "discovery-baddd4dbd3247086": [
+      {
+        "url": "https://webcam.valtline.it/api/webcam/passo-del-fluela/latest",
+        "label": "Passo del Flüela — latest image",
+        "kind": "image",
+        "discoveredOn": "https://webcam.valtline.it/webcam-passo-del-fluela"
+      }
+    ],
+    "discovery-788d7995ee9456e2": [
+      {
+        "url": "https://webcam.valtline.it/api/webcam/la-punt-chamues-ch/latest",
+        "label": "La Punt Chamues-ch — latest image",
+        "kind": "image",
+        "discoveredOn": "https://webcam.valtline.it/webcam-la-punt-chamues-ch"
+      }
+    ],
+    "discovery-0959a2146834eef2": [
+      {
+        "url": "https://webcam.valtline.it/api/webcam/ardez/latest",
+        "label": "Ardez — latest image",
+        "kind": "image",
+        "discoveredOn": "https://webcam.valtline.it/webcam-ardez"
+      }
+    ],
+    "discovery-a76e1d7cf2e8aa2a": [
+      {
+        "url": "https://webcam.valtline.it/api/webcam/passo-del-bernina/latest",
+        "label": "Passo del Bernina — latest image",
+        "kind": "image",
+        "discoveredOn": "https://webcam.valtline.it/webcam-passo-del-bernina"
+      }
+    ],
+    "discovery-5795b1d7bdee2580": [
+      {
+        "url": "https://webcam.valtline.it/api/webcam/brusio/latest",
+        "label": "Brusio — latest image",
+        "kind": "image",
+        "discoveredOn": "https://webcam.valtline.it/webcam-brusio"
+      }
+    ],
+    "discovery-9b89242bd8d978e1": [
+      {
+        "url": "https://webcam.valtline.it/api/webcam/bormio-pista-stelvio/latest",
+        "label": "Pista Stelvio Bormio — latest image",
+        "kind": "image",
+        "discoveredOn": "https://webcam.valtline.it/webcam-bormio-pista-stelvio"
+      }
+    ],
+    "discovery-7da95cb1a8b405b2": [
+      {
+        "url": "https://webcam.valtline.it/api/webcam/livigno-carosello-3000/latest",
+        "label": "Livigno Carosello 3000 — latest image",
+        "kind": "image",
+        "discoveredOn": "https://webcam.valtline.it/webcam-livigno-carosello-3000"
+      }
+    ],
+    "discovery-314c51cb8e798a9f": [
+      {
+        "url": "https://webcam.valtline.it/api/webcam/bait-da-miguel/latest",
+        "label": "Bormio: Bait da Mighel — latest image",
+        "kind": "image",
+        "discoveredOn": "https://webcam.valtline.it/webcam-bait-da-miguel"
+      }
+    ],
+    "discovery-1b7926a3eff2fc9f": [
+      {
+        "url": "https://webcam.valtline.it/api/webcam/livigno-mottolino/latest",
+        "label": "Livigno Mottolino — latest image",
+        "kind": "image",
+        "discoveredOn": "https://webcam.valtline.it/webcam-livigno-mottolino"
+      }
+    ],
+    "discovery-ad13f22fb588b0e2": [
+      {
+        "url": "https://webcam.valtline.it/api/webcam/livigno-paese/latest",
+        "label": "Livigno paese — latest image",
+        "kind": "image",
+        "discoveredOn": "https://webcam.valtline.it/webcam-livigno-paese"
+      }
+    ],
+    "discovery-8a8ff287bb55248f": [
+      {
+        "url": "https://webcam.valtline.it/api/webcam/trepalle/latest",
+        "label": "Livigno: Trepalle — latest image",
+        "kind": "image",
+        "discoveredOn": "https://webcam.valtline.it/webcam-trepalle"
+      }
+    ],
+    "discovery-f723ebb56d8662e9": [
+      {
+        "url": "https://webcam.valtline.it/api/webcam/stelvio/latest",
+        "label": "Piste del ghiacciaio dello Stelvio — latest image",
+        "kind": "image",
+        "discoveredOn": "https://webcam.valtline.it/webcam-stelvio"
+      }
+    ],
+    "discovery-a717571b4019e95b": [
+      {
+        "url": "https://webcam.valtline.it/api/webcam/san-nicolo-valfurva/latest",
+        "label": "San Nicolò Valfurva — latest image",
+        "kind": "image",
+        "discoveredOn": "https://webcam.valtline.it/webcam-san-nicolo-valfurva"
+      }
+    ],
+    "discovery-8bf9fb513757652c": [
+      {
+        "url": "https://webcam.valtline.it/api/webcam/santa-caterina-valfurva/latest",
+        "label": "Santa Caterina Valfurva — latest image",
+        "kind": "image",
+        "discoveredOn": "https://webcam.valtline.it/webcam-santa-caterina-valfurva"
+      }
+    ],
+    "discovery-39d07361fb2d6db8": [
+      {
+        "url": "https://webcam.valtline.it/api/webcam/sunny-valley/latest",
+        "label": "Valfurva: Sunny Valley — latest image",
+        "kind": "image",
+        "discoveredOn": "https://webcam.valtline.it/webcam-sunny-valley"
+      }
+    ],
+    "discovery-ecab11ea0bb16e35": [
+      {
+        "url": "https://webcam.valtline.it/api/webcam/isolaccia-valdidentro/latest",
+        "label": "Isolaccia Valdidentro — latest image",
+        "kind": "image",
+        "discoveredOn": "https://webcam.valtline.it/webcam-isolaccia-valdidentro"
+      }
+    ],
+    "discovery-d12ab28cc06ff0d4": [
+      {
+        "url": "https://webcam.valtline.it/api/webcam/grosotto/latest",
+        "label": "Grosio: Grosotto — latest image",
+        "kind": "image",
+        "discoveredOn": "https://webcam.valtline.it/webcam-grosotto"
+      }
+    ],
+    "discovery-14f2e399bcdf656f": [
+      {
+        "url": "https://webcam.valtline.it/api/webcam/malghera/latest",
+        "label": "Grosio: Malghera — latest image",
+        "kind": "image",
+        "discoveredOn": "https://webcam.valtline.it/webcam-malghera"
+      }
+    ],
+    "discovery-3e6f015cd286b3c5": [
+      {
+        "url": "https://webcam.valtline.it/api/webcam/mustair-panorama/latest",
+        "label": "Müstair panorama — latest image",
+        "kind": "image",
+        "discoveredOn": "https://webcam.valtline.it/webcam-mustair-panorama"
+      }
+    ],
+    "discovery-94f93c4c6cd59641": [
+      {
+        "url": "https://webcam.valtline.it/api/webcam/passo-del-forno/latest",
+        "label": "Müstair: Passo del Forno — latest image",
+        "kind": "image",
+        "discoveredOn": "https://webcam.valtline.it/webcam-passo-del-forno"
+      }
+    ],
+    "discovery-fb58a1f468f31748": [
+      {
+        "url": "https://www.lavalsassina.com/meteo/biandino2.jpg",
+        "label": "Val Biandino",
+        "kind": "image",
+        "discoveredOn": "https://www.lavalsassina.com/webcam_id-10.html"
+      }
+    ],
+    "discovery-69e40a5f96d0be56": [
+      {
+        "url": "https://www.lavalsassina.com/images/stories/webcam/funivia1_800.jpg",
+        "label": "Piani di Bobbio: Arrivo cabinovia",
+        "kind": "image",
+        "discoveredOn": "https://www.lavalsassina.com/webcam_id-4.html"
+      }
+    ],
+    "discovery-128050cd11c12865": [
+      {
+        "url": "https://www.lavalsassina.com/webcam/webcam_php.jpg",
+        "label": "Vista sulla Grigna da Barzio",
+        "kind": "image",
+        "discoveredOn": "https://www.lavalsassina.com/webcam_id-7.html"
+      }
+    ],
+    "discovery-d8efb847332a1343": [
+      {
+        "url": "https://www.lavalsassina.com/images/stories/webcam/erna1_800.jpg",
+        "label": "Piani d'Erna: Vista su Lecco",
+        "kind": "image",
+        "discoveredOn": "https://www.lavalsassina.com/webcam_id-12.html"
+      }
+    ],
+    "discovery-7ea8ac54d1f2262e": [
+      {
+        "url": "https://www.lavalsassina.com/images/stories/webcam/artavaggio1_800.jpg",
+        "label": "Piani di Artavaggio",
+        "kind": "image",
+        "discoveredOn": "https://www.lavalsassina.com/webcam_id-13.html"
+      }
+    ],
+    "discovery-652085c2e42010be": [
+      {
+        "url": "https://www.lavalsassina.com/webcam/webcam_moggio_centro.jpg",
+        "label": "Centro di Moggio",
+        "kind": "image",
+        "discoveredOn": "https://www.lavalsassina.com/webcam_id-18.html"
+      }
+    ],
+    "discovery-fdc266ea3fb19cf4": [
+      {
+        "url": "https://www.lavalsassina.com/webcam/webcam_moggio_panoramica.jpg",
+        "label": "Panoramica su Moggio",
+        "kind": "image",
+        "discoveredOn": "https://www.lavalsassina.com/webcam_id-20.html"
+      }
+    ],
+    "discovery-e108381d8f2d069d": [
+      {
+        "url": "https://www.lavalsassina.com/php/webcamhd_php.jpg",
+        "label": "Mandello del Lario verso la Grigna",
+        "kind": "image",
+        "discoveredOn": "https://www.lavalsassina.com/webcam_id-24.html"
+      }
+    ],
+    "discovery-af15bf43b0d130f6": [
+      {
+        "url": "https://www.lavalsassina.com/meteo/webcam-nicola.jpg",
+        "label": "Vista dal Rifugio Nicola",
+        "kind": "image",
+        "discoveredOn": "https://www.lavalsassina.com/webcam_id-28.html"
+      }
+    ],
+    "discovery-ade19f4560fb4645": [
+      {
+        "url": "https://www.lavalsassina.com/cams/1390/grignone.jpg",
+        "label": "Grignone",
+        "kind": "image",
+        "discoveredOn": "https://www.lavalsassina.com/webcam_id-30.html"
+      }
+    ],
+    "discovery-264a634a6e928909": [
+      {
+        "url": "https://www.lavalsassina.com/cams/1390/grigne.jpg",
+        "label": "Grigne",
+        "kind": "image",
+        "discoveredOn": "https://www.lavalsassina.com/webcam_id-31.html"
+      }
+    ],
+    "discovery-2ea70a499832ff3f": [
+      {
+        "url": "https://www.webcam.valtline.it/bormio.jpg",
+        "label": "Webcam Bormio",
+        "kind": "image",
+        "discoveredOn": "https://www.mtbi.it/bike/bormio/webcam/bormio-panorama"
+      }
+    ],
+    "discovery-376028661832a0bb": [
+      {
+        "url": "https://www.webcam.valtline.it/bormiocent.jpg",
+        "label": "Centro via Roma",
+        "kind": "image",
+        "discoveredOn": "https://www.mtbi.it/bike/bormio/webcam/bormio-centro-via-roma"
+      }
+    ],
+    "discovery-954f8acad7605cb7": [
+      {
+        "url": "https://webtv.feratel.com/webtv/?design=v3&pg=B876F31A-799F-4DE1-8C8B-F04F4435AF4A&cam=6220&lg=it",
+        "label": "Webcam Bormio Cima Bianca",
+        "kind": "webcam",
+        "discoveredOn": "https://www.mtbi.it/bike/bormio/webcam/bormio-cima-bianca"
+      }
+    ],
+    "discovery-06a37ac1f36a69d6": [
+      {
+        "url": "https://webtv.feratel.com/webtv/?design=v3&pg=B876F31A-799F-4DE1-8C8B-F04F4435AF4A&cam=6221",
+        "label": "Webcam Bormio 2000",
+        "kind": "webcam",
+        "discoveredOn": "https://www.mtbi.it/bike/bormio/webcam/bormio-2000"
+      }
+    ],
+    "discovery-1204c7775ded6bfa": [
+      {
+        "url": "https://www.lavalsassina.com/cams/1390/legnone.jpg",
+        "label": "Monte Legnone",
+        "kind": "image",
+        "discoveredOn": "https://www.lavalsassina.com/webcam_id-32.html"
+      }
+    ],
+    "discovery-4898bb5b127f0575": [
+      {
+        "url": "https://www.lavalsassina.com/cams/1390/pizzo.jpg",
+        "label": "Pizzo Tre Signori",
+        "kind": "image",
+        "discoveredOn": "https://www.lavalsassina.com/webcam_id-33.html"
+      }
+    ],
+    "discovery-4fb0c8c459d6d840": [
+      {
+        "url": "https://www.lavalsassina.com/cams/1390/campelli.jpg",
+        "label": "Zuccone Campelli dal Monte Orscellera",
+        "kind": "image",
+        "discoveredOn": "https://www.lavalsassina.com/webcam_id-34.html"
+      }
+    ],
+    "discovery-470e9762a548765a": [
+      {
+        "url": "https://www.oga.so.it/ogalivenew.jpg",
+        "label": "Oga San Colombano m. 2400",
+        "kind": "image",
+        "discoveredOn": "https://www.mtbi.it/bike/bormio/webcam/oga-san-colombano-m-2400"
+      }
+    ],
+    "discovery-e85d09d65fad8975": [
+      {
+        "url": "https://www.clan2cdm.it/public_html/webcam_clan2.jpg",
+        "label": "Foppolo — webcam_clan2",
+        "kind": "image",
+        "discoveredOn": "https://foppolowebcam.com/"
+      },
+      {
+        "url": "https://residencek2.com/webcam/Webcam-foppolo-k2.jpg",
+        "label": "Foppolo — Webcam-foppolo-k2",
+        "kind": "image",
+        "discoveredOn": "https://foppolowebcam.com/"
+      },
+      {
+        "url": "https://residencek2.com/webcam/MB-001.jpg",
+        "label": "Monte Corno Stella",
+        "kind": "image",
+        "discoveredOn": "https://foppolowebcam.com/"
+      },
+      {
+        "url": "https://residencek2.com/webcam/MB-002.jpg",
+        "label": "Terrazza Salomon, Rifugio Montebello",
+        "kind": "image",
+        "discoveredOn": "https://foppolowebcam.com/"
+      },
+      {
+        "url": "https://residencek2.com/webcam/MB-003.jpg",
+        "label": "Monte Pegherolo e arrivo impianti di Foppolo",
+        "kind": "image",
+        "discoveredOn": "https://foppolowebcam.com/"
+      },
+      {
+        "url": "https://residencek2.com/webcam/MB-004.jpg",
+        "label": "Valgussera",
+        "kind": "image",
+        "discoveredOn": "https://foppolowebcam.com/"
+      },
+      {
+        "url": "https://residencek2.com/webcam/MB-005.jpg",
+        "label": "Cima Monte Pegherolo",
+        "kind": "image",
+        "discoveredOn": "https://foppolowebcam.com/"
+      },
+      {
+        "url": "https://residencek2.com/webcam/MB-006.jpg",
+        "label": "San Simone",
+        "kind": "image",
+        "discoveredOn": "https://foppolowebcam.com/"
+      },
+      {
+        "url": "https://residencek2.com/webcam/MB-007.jpg",
+        "label": "Monte Cavallo",
+        "kind": "image",
+        "discoveredOn": "https://foppolowebcam.com/"
+      },
+      {
+        "url": "https://residencek2.com/webcam/MB-008.jpg",
+        "label": "Pizzo dell’Orto e Lago Marcio",
+        "kind": "image",
+        "discoveredOn": "https://foppolowebcam.com/"
+      },
+      {
+        "url": "https://residencek2.com/webcam/MB-009.jpg",
+        "label": "Pizzo Arera",
+        "kind": "image",
+        "discoveredOn": "https://foppolowebcam.com/"
+      },
+      {
+        "url": "https://residencek2.com/webcam/MB-010.jpg",
+        "label": "Pizzo Torretta e Corne di Sardegnana",
+        "kind": "image",
+        "discoveredOn": "https://foppolowebcam.com/"
+      },
+      {
+        "url": "https://residencek2.com/webcam/MB-011.jpg",
+        "label": "Monte Toro",
+        "kind": "image",
+        "discoveredOn": "https://foppolowebcam.com/"
+      },
+      {
+        "url": "https://residencek2.com/webcam/MB-012.jpg",
+        "label": "Monte Cadelle",
+        "kind": "image",
+        "discoveredOn": "https://foppolowebcam.com/"
+      },
+      {
+        "url": "https://residencek2.com/webcam/MB-013.jpg",
+        "label": "Vista Ovest",
+        "kind": "image",
+        "discoveredOn": "https://foppolowebcam.com/"
+      },
+      {
+        "url": "https://residencek2.com/webcam/MB-014.jpg",
+        "label": "Visuale Tramonto",
+        "kind": "image",
+        "discoveredOn": "https://foppolowebcam.com/"
+      },
+      {
+        "url": "https://residencek2.com/webcam/MB-015.jpg",
+        "label": "Foppolo",
+        "kind": "image",
+        "discoveredOn": "https://foppolowebcam.com/"
+      },
+      {
+        "url": "https://stream.orobiemeteo.com/e2a50e5f-ef4e-421b-bf39-13bf3d66f29c.html?autoplay=1&mute=1",
+        "label": "Foppolo — provider stream",
+        "kind": "webcam",
+        "discoveredOn": "https://foppolowebcam.com/"
+      }
+    ],
+    "discovery-0906b2232c612823": [
+      {
+        "url": "https://www.relivecam.com/it/webcam/Italia/Lombardia/Lecco/Margno/Pian-delle-Betulle.html",
+        "label": "Pian delle Betulle — ReLiveCam",
+        "kind": "source-page",
+        "discoveredOn": "https://www.relivecam.com/it/webcam/Italia/Lombardia/Lecco/Margno/Pian-delle-Betulle.html"
+      }
+    ],
+    "discovery-aae1d8fb98c11977": [
+      {
+        "url": "https://www.oga.so.it/alfortelive.jpg",
+        "label": "Oga — Albergo al Forte",
+        "kind": "image",
+        "discoveredOn": "https://www.mtbi.it/bike/bormio/webcam/oga-dallalbergo-al-forte"
+      }
     ]
   },
   "checks": [
@@ -17940,6 +18884,993 @@
       "finalUrl": "https://www.foto-webcam.eu/webcam/gnesau/current/640.jpg",
       "xFrameOptions": null,
       "csp": null
+    },
+    {
+      "url": "https://webcam.valtline.it/api/webcam/livigno-via-plan/latest",
+      "status": 200,
+      "finalUrl": "https://webcam.valtline.it/api/webcam/livigno-via-plan/latest",
+      "xFrameOptions": "SAMEORIGIN",
+      "csp": "object-src 'none'; base-uri 'self'; frame-ancestors 'self'; report-uri /api/csp",
+      "checkedAt": "2026-12-01T12:12:34.083326+00:00"
+    },
+    {
+      "url": "https://webcam.valtline.it/api/webcam/bormio-paese/latest",
+      "status": 200,
+      "finalUrl": "https://webcam.valtline.it/api/webcam/bormio-paese/latest",
+      "xFrameOptions": "SAMEORIGIN",
+      "csp": "object-src 'none'; base-uri 'self'; frame-ancestors 'self'; report-uri /api/csp",
+      "checkedAt": "2026-12-01T12:12:34.087877+00:00"
+    },
+    {
+      "url": "https://webcam.valtline.it/api/webcam/tirano/latest",
+      "status": 200,
+      "finalUrl": "https://webcam.valtline.it/api/webcam/tirano/latest",
+      "xFrameOptions": "SAMEORIGIN",
+      "csp": "object-src 'none'; base-uri 'self'; frame-ancestors 'self'; report-uri /api/csp",
+      "checkedAt": "2026-12-01T12:12:34.087877+00:00"
+    },
+    {
+      "url": "https://webcam.valtline.it/api/webcam/passo-dello-stelvio-valico/latest",
+      "status": 200,
+      "finalUrl": "https://webcam.valtline.it/api/webcam/passo-dello-stelvio-valico/latest",
+      "xFrameOptions": "SAMEORIGIN",
+      "csp": "object-src 'none'; base-uri 'self'; frame-ancestors 'self'; report-uri /api/csp",
+      "checkedAt": "2026-12-01T12:12:34.087877+00:00"
+    },
+    {
+      "url": "https://webcam.valtline.it/api/webcam/morbegno/latest",
+      "status": 200,
+      "finalUrl": "https://webcam.valtline.it/api/webcam/morbegno/latest",
+      "xFrameOptions": "SAMEORIGIN",
+      "csp": "object-src 'none'; base-uri 'self'; frame-ancestors 'self'; report-uri /api/csp",
+      "checkedAt": "2026-12-01T12:12:34.087877+00:00"
+    },
+    {
+      "url": "https://webcam.valtline.it/api/webcam/aprica/latest",
+      "status": 200,
+      "finalUrl": "https://webcam.valtline.it/api/webcam/aprica/latest",
+      "xFrameOptions": "SAMEORIGIN",
+      "csp": "object-src 'none'; base-uri 'self'; frame-ancestors 'self'; report-uri /api/csp",
+      "checkedAt": "2026-12-01T12:12:34.087877+00:00"
+    },
+    {
+      "url": "https://webcam.valtline.it/api/webcam/passo-gavia/latest",
+      "status": 200,
+      "finalUrl": "https://webcam.valtline.it/api/webcam/passo-gavia/latest",
+      "xFrameOptions": "SAMEORIGIN",
+      "csp": "object-src 'none'; base-uri 'self'; frame-ancestors 'self'; report-uri /api/csp",
+      "checkedAt": "2026-12-01T12:12:34.300875+00:00"
+    },
+    {
+      "url": "https://webcam.valtline.it/api/webcam/valmalenco/latest",
+      "status": 200,
+      "finalUrl": "https://webcam.valtline.it/api/webcam/valmalenco/latest",
+      "xFrameOptions": "SAMEORIGIN",
+      "csp": "object-src 'none'; base-uri 'self'; frame-ancestors 'self'; report-uri /api/csp",
+      "checkedAt": "2026-12-01T12:12:34.317540+00:00"
+    },
+    {
+      "url": "https://webcam.valtline.it/api/webcam/cima-piazzi/latest",
+      "status": 200,
+      "finalUrl": "https://webcam.valtline.it/api/webcam/cima-piazzi/latest",
+      "xFrameOptions": "SAMEORIGIN",
+      "csp": "object-src 'none'; base-uri 'self'; frame-ancestors 'self'; report-uri /api/csp",
+      "checkedAt": "2026-12-01T12:12:34.318545+00:00"
+    },
+    {
+      "url": "https://webcam.valtline.it/api/webcam/ghiacciaio-dei-forni/latest",
+      "status": 200,
+      "finalUrl": "https://webcam.valtline.it/api/webcam/ghiacciaio-dei-forni/latest",
+      "xFrameOptions": "SAMEORIGIN",
+      "csp": "object-src 'none'; base-uri 'self'; frame-ancestors 'self'; report-uri /api/csp",
+      "checkedAt": "2026-12-01T12:12:34.318545+00:00"
+    },
+    {
+      "url": "https://webcam.valtline.it/api/webcam/val-di-rezzalo/latest",
+      "status": 200,
+      "finalUrl": "https://webcam.valtline.it/api/webcam/val-di-rezzalo/latest",
+      "xFrameOptions": "SAMEORIGIN",
+      "csp": "object-src 'none'; base-uri 'self'; frame-ancestors 'self'; report-uri /api/csp",
+      "checkedAt": "2026-12-01T12:12:34.341301+00:00"
+    },
+    {
+      "url": "https://webcam.valtline.it/api/webcam/grosio-paese/latest",
+      "status": 200,
+      "finalUrl": "https://webcam.valtline.it/api/webcam/grosio-paese/latest",
+      "xFrameOptions": "SAMEORIGIN",
+      "csp": "object-src 'none'; base-uri 'self'; frame-ancestors 'self'; report-uri /api/csp",
+      "checkedAt": "2026-12-01T12:12:34.353967+00:00"
+    },
+    {
+      "url": "https://webcam.valtline.it/api/webcam/val-gerola/latest",
+      "status": 200,
+      "finalUrl": "https://webcam.valtline.it/api/webcam/val-gerola/latest",
+      "xFrameOptions": "SAMEORIGIN",
+      "csp": "object-src 'none'; base-uri 'self'; frame-ancestors 'self'; report-uri /api/csp",
+      "checkedAt": "2026-12-01T12:12:34.408081+00:00"
+    },
+    {
+      "url": "https://webcam.valtline.it/api/webcam/trivigno/latest",
+      "status": 200,
+      "finalUrl": "https://webcam.valtline.it/api/webcam/trivigno/latest",
+      "xFrameOptions": "SAMEORIGIN",
+      "csp": "object-src 'none'; base-uri 'self'; frame-ancestors 'self'; report-uri /api/csp",
+      "checkedAt": "2026-12-01T12:12:34.429482+00:00"
+    },
+    {
+      "url": "https://webcam.valtline.it/api/webcam/oga/latest",
+      "status": 200,
+      "finalUrl": "https://webcam.valtline.it/api/webcam/oga/latest",
+      "xFrameOptions": "SAMEORIGIN",
+      "csp": "object-src 'none'; base-uri 'self'; frame-ancestors 'self'; report-uri /api/csp",
+      "checkedAt": "2026-12-01T12:12:34.441913+00:00"
+    },
+    {
+      "url": "https://webcam.valtline.it/api/webcam/piateda/latest",
+      "status": 200,
+      "finalUrl": "https://webcam.valtline.it/api/webcam/piateda/latest",
+      "xFrameOptions": "SAMEORIGIN",
+      "csp": "object-src 'none'; base-uri 'self'; frame-ancestors 'self'; report-uri /api/csp",
+      "checkedAt": "2026-12-01T12:12:34.457852+00:00"
+    },
+    {
+      "url": "https://webcam.valtline.it/api/webcam/rifugio-marco-e-rosa/latest",
+      "status": 200,
+      "finalUrl": "https://webcam.valtline.it/api/webcam/rifugio-marco-e-rosa/latest",
+      "xFrameOptions": "SAMEORIGIN",
+      "csp": "object-src 'none'; base-uri 'self'; frame-ancestors 'self'; report-uri /api/csp",
+      "checkedAt": "2026-12-01T12:12:34.487649+00:00"
+    },
+    {
+      "url": "https://webcam.valtline.it/api/webcam/passo-di-foscagno/latest",
+      "status": 200,
+      "finalUrl": "https://webcam.valtline.it/api/webcam/passo-di-foscagno/latest",
+      "xFrameOptions": "SAMEORIGIN",
+      "csp": "object-src 'none'; base-uri 'self'; frame-ancestors 'self'; report-uri /api/csp",
+      "checkedAt": "2026-12-01T12:12:34.496757+00:00"
+    },
+    {
+      "url": "https://webcam.valtline.it/api/webcam/forcola-la-brace/latest",
+      "status": 200,
+      "finalUrl": "https://webcam.valtline.it/api/webcam/forcola-la-brace/latest",
+      "xFrameOptions": "SAMEORIGIN",
+      "csp": "object-src 'none'; base-uri 'self'; frame-ancestors 'self'; report-uri /api/csp",
+      "checkedAt": "2026-12-01T12:12:34.531140+00:00"
+    },
+    {
+      "url": "https://webcam.valtline.it/api/webcam/como/latest",
+      "status": 200,
+      "finalUrl": "https://webcam.valtline.it/api/webcam/como/latest",
+      "xFrameOptions": "SAMEORIGIN",
+      "csp": "object-src 'none'; base-uri 'self'; frame-ancestors 'self'; report-uri /api/csp",
+      "checkedAt": "2026-12-01T12:12:34.544640+00:00"
+    },
+    {
+      "url": "https://webcam.valtline.it/api/webcam/passo-d-eira/latest",
+      "status": 200,
+      "finalUrl": "https://webcam.valtline.it/api/webcam/passo-d-eira/latest",
+      "xFrameOptions": "SAMEORIGIN",
+      "csp": "object-src 'none'; base-uri 'self'; frame-ancestors 'self'; report-uri /api/csp",
+      "checkedAt": "2026-12-01T12:12:34.545475+00:00"
+    },
+    {
+      "url": "https://webcam.valtline.it/api/webcam/varenna/latest",
+      "status": 200,
+      "finalUrl": "https://webcam.valtline.it/api/webcam/varenna/latest",
+      "xFrameOptions": "SAMEORIGIN",
+      "csp": "object-src 'none'; base-uri 'self'; frame-ancestors 'self'; report-uri /api/csp",
+      "checkedAt": "2026-12-01T12:12:34.573492+00:00"
+    },
+    {
+      "url": "https://webcam.valtline.it/api/webcam/colico/latest",
+      "status": 200,
+      "finalUrl": "https://webcam.valtline.it/api/webcam/colico/latest",
+      "xFrameOptions": "SAMEORIGIN",
+      "csp": "object-src 'none'; base-uri 'self'; frame-ancestors 'self'; report-uri /api/csp",
+      "checkedAt": "2026-12-01T12:12:34.603843+00:00"
+    },
+    {
+      "url": "https://webcam.valtline.it/api/webcam/lenno/latest",
+      "status": 200,
+      "finalUrl": "https://webcam.valtline.it/api/webcam/lenno/latest",
+      "xFrameOptions": "SAMEORIGIN",
+      "csp": "object-src 'none'; base-uri 'self'; frame-ancestors 'self'; report-uri /api/csp",
+      "checkedAt": "2026-12-01T12:12:34.620911+00:00"
+    },
+    {
+      "url": "https://webcam.valtline.it/api/webcam/bellano/latest",
+      "status": 200,
+      "finalUrl": "https://webcam.valtline.it/api/webcam/bellano/latest",
+      "xFrameOptions": "SAMEORIGIN",
+      "csp": "object-src 'none'; base-uri 'self'; frame-ancestors 'self'; report-uri /api/csp",
+      "checkedAt": "2026-12-01T12:12:34.641467+00:00"
+    },
+    {
+      "url": "https://webcam.valtline.it/api/webcam/domaso/latest",
+      "status": 200,
+      "finalUrl": "https://webcam.valtline.it/api/webcam/domaso/latest",
+      "xFrameOptions": "SAMEORIGIN",
+      "csp": "object-src 'none'; base-uri 'self'; frame-ancestors 'self'; report-uri /api/csp",
+      "checkedAt": "2026-12-01T12:12:34.667499+00:00"
+    },
+    {
+      "url": "https://webcam.valtline.it/api/webcam/sala-comacina/latest",
+      "status": 200,
+      "finalUrl": "https://webcam.valtline.it/api/webcam/sala-comacina/latest",
+      "xFrameOptions": "SAMEORIGIN",
+      "csp": "object-src 'none'; base-uri 'self'; frame-ancestors 'self'; report-uri /api/csp",
+      "checkedAt": "2026-12-01T12:12:34.683527+00:00"
+    },
+    {
+      "url": "https://webcam.valtline.it/api/webcam/montespluga/latest",
+      "status": 200,
+      "finalUrl": "https://webcam.valtline.it/api/webcam/montespluga/latest",
+      "xFrameOptions": "SAMEORIGIN",
+      "csp": "object-src 'none'; base-uri 'self'; frame-ancestors 'self'; report-uri /api/csp",
+      "checkedAt": "2026-12-01T12:12:34.701346+00:00"
+    },
+    {
+      "url": "https://webcam.valtline.it/api/webcam/campodolcino/latest",
+      "status": 200,
+      "finalUrl": "https://webcam.valtline.it/api/webcam/campodolcino/latest",
+      "xFrameOptions": "SAMEORIGIN",
+      "csp": "object-src 'none'; base-uri 'self'; frame-ancestors 'self'; report-uri /api/csp",
+      "checkedAt": "2026-12-01T12:12:34.701346+00:00"
+    },
+    {
+      "url": "https://webcam.valtline.it/api/webcam/tremezzo/latest",
+      "status": 200,
+      "finalUrl": "https://webcam.valtline.it/api/webcam/tremezzo/latest",
+      "xFrameOptions": "SAMEORIGIN",
+      "csp": "object-src 'none'; base-uri 'self'; frame-ancestors 'self'; report-uri /api/csp",
+      "checkedAt": "2026-12-01T12:12:34.720210+00:00"
+    },
+    {
+      "url": "https://webcam.valtline.it/api/webcam/soglio/latest",
+      "status": 200,
+      "finalUrl": "https://webcam.valtline.it/api/webcam/soglio/latest",
+      "xFrameOptions": "SAMEORIGIN",
+      "csp": "object-src 'none'; base-uri 'self'; frame-ancestors 'self'; report-uri /api/csp",
+      "checkedAt": "2026-12-01T12:12:34.752604+00:00"
+    },
+    {
+      "url": "https://webcam.valtline.it/api/webcam/malles/latest",
+      "status": 200,
+      "finalUrl": "https://webcam.valtline.it/api/webcam/malles/latest",
+      "xFrameOptions": "SAMEORIGIN",
+      "csp": "object-src 'none'; base-uri 'self'; frame-ancestors 'self'; report-uri /api/csp",
+      "checkedAt": "2026-12-01T12:12:34.753737+00:00"
+    },
+    {
+      "url": "https://webcam.valtline.it/api/webcam/trafoi/latest",
+      "status": 200,
+      "finalUrl": "https://webcam.valtline.it/api/webcam/trafoi/latest",
+      "xFrameOptions": "SAMEORIGIN",
+      "csp": "object-src 'none'; base-uri 'self'; frame-ancestors 'self'; report-uri /api/csp",
+      "checkedAt": "2026-12-01T12:12:34.789010+00:00"
+    },
+    {
+      "url": "https://webcam.valtline.it/api/webcam/madesimo/latest",
+      "status": 200,
+      "finalUrl": "https://webcam.valtline.it/api/webcam/madesimo/latest",
+      "xFrameOptions": "SAMEORIGIN",
+      "csp": "object-src 'none'; base-uri 'self'; frame-ancestors 'self'; report-uri /api/csp",
+      "checkedAt": "2026-12-01T12:12:34.812703+00:00"
+    },
+    {
+      "url": "https://webcam.valtline.it/api/webcam/chiavenna/latest",
+      "status": 200,
+      "finalUrl": "https://webcam.valtline.it/api/webcam/chiavenna/latest",
+      "xFrameOptions": "SAMEORIGIN",
+      "csp": "object-src 'none'; base-uri 'self'; frame-ancestors 'self'; report-uri /api/csp",
+      "checkedAt": "2026-12-01T12:12:34.845934+00:00"
+    },
+    {
+      "url": "https://webcam.valtline.it/api/webcam/solda/latest",
+      "status": 200,
+      "finalUrl": "https://webcam.valtline.it/api/webcam/solda/latest",
+      "xFrameOptions": "SAMEORIGIN",
+      "csp": "object-src 'none'; base-uri 'self'; frame-ancestors 'self'; report-uri /api/csp",
+      "checkedAt": "2026-12-01T12:12:34.862111+00:00"
+    },
+    {
+      "url": "https://webcam.valtline.it/api/webcam/prato-allo-stelvio/latest",
+      "status": 200,
+      "finalUrl": "https://webcam.valtline.it/api/webcam/prato-allo-stelvio/latest",
+      "xFrameOptions": "SAMEORIGIN",
+      "csp": "object-src 'none'; base-uri 'self'; frame-ancestors 'self'; report-uri /api/csp",
+      "checkedAt": "2026-12-01T12:12:34.864119+00:00"
+    },
+    {
+      "url": "https://webcam.valtline.it/api/webcam/ponte-di-legno/latest",
+      "status": 200,
+      "finalUrl": "https://webcam.valtline.it/api/webcam/ponte-di-legno/latest",
+      "xFrameOptions": "SAMEORIGIN",
+      "csp": "object-src 'none'; base-uri 'self'; frame-ancestors 'self'; report-uri /api/csp",
+      "checkedAt": "2026-12-01T12:12:34.864330+00:00"
+    },
+    {
+      "url": "https://webcam.valtline.it/api/webcam/passo-del-tonale/latest",
+      "status": 200,
+      "finalUrl": "https://webcam.valtline.it/api/webcam/passo-del-tonale/latest",
+      "xFrameOptions": "SAMEORIGIN",
+      "csp": "object-src 'none'; base-uri 'self'; frame-ancestors 'self'; report-uri /api/csp",
+      "checkedAt": "2026-12-01T12:12:34.912638+00:00"
+    },
+    {
+      "url": "https://webcam.valtline.it/api/webcam/sasso-remenno/latest",
+      "status": 200,
+      "finalUrl": "https://webcam.valtline.it/api/webcam/sasso-remenno/latest",
+      "xFrameOptions": "SAMEORIGIN",
+      "csp": "object-src 'none'; base-uri 'self'; frame-ancestors 'self'; report-uri /api/csp",
+      "checkedAt": "2026-12-01T12:12:34.912638+00:00"
+    },
+    {
+      "url": "https://webcam.valtline.it/api/webcam/abetone/latest",
+      "status": 200,
+      "finalUrl": "https://webcam.valtline.it/api/webcam/abetone/latest",
+      "xFrameOptions": "SAMEORIGIN",
+      "csp": "object-src 'none'; base-uri 'self'; frame-ancestors 'self'; report-uri /api/csp",
+      "checkedAt": "2026-12-01T12:12:34.962637+00:00"
+    },
+    {
+      "url": "https://webcam.valtline.it/api/webcam/campo-imperatore/latest",
+      "status": 200,
+      "finalUrl": "https://webcam.valtline.it/api/webcam/campo-imperatore/latest",
+      "xFrameOptions": "SAMEORIGIN",
+      "csp": "object-src 'none'; base-uri 'self'; frame-ancestors 'self'; report-uri /api/csp",
+      "checkedAt": "2026-12-01T12:12:34.983368+00:00"
+    },
+    {
+      "url": "https://webcam.valtline.it/api/webcam/monte-cimone/latest",
+      "status": 200,
+      "finalUrl": "https://webcam.valtline.it/api/webcam/monte-cimone/latest",
+      "xFrameOptions": "SAMEORIGIN",
+      "csp": "object-src 'none'; base-uri 'self'; frame-ancestors 'self'; report-uri /api/csp",
+      "checkedAt": "2026-12-01T12:12:34.997453+00:00"
+    },
+    {
+      "url": "https://webcam.valtline.it/api/webcam/campo-felice/latest",
+      "status": 200,
+      "finalUrl": "https://webcam.valtline.it/api/webcam/campo-felice/latest",
+      "xFrameOptions": "SAMEORIGIN",
+      "csp": "object-src 'none'; base-uri 'self'; frame-ancestors 'self'; report-uri /api/csp",
+      "checkedAt": "2026-12-01T12:12:34.999452+00:00"
+    },
+    {
+      "url": "https://webcam.valtline.it/api/webcam/cerreto-laghi/latest",
+      "status": 200,
+      "finalUrl": "https://webcam.valtline.it/api/webcam/cerreto-laghi/latest",
+      "xFrameOptions": "SAMEORIGIN",
+      "csp": "object-src 'none'; base-uri 'self'; frame-ancestors 'self'; report-uri /api/csp",
+      "checkedAt": "2026-12-01T12:12:35.029708+00:00"
+    },
+    {
+      "url": "https://webcam.valtline.it/api/webcam/st-moritz/latest",
+      "status": 200,
+      "finalUrl": "https://webcam.valtline.it/api/webcam/st-moritz/latest",
+      "xFrameOptions": "SAMEORIGIN",
+      "csp": "object-src 'none'; base-uri 'self'; frame-ancestors 'self'; report-uri /api/csp",
+      "checkedAt": "2026-12-01T12:12:35.044290+00:00"
+    },
+    {
+      "url": "https://webcam.valtline.it/api/webcam/sestola/latest",
+      "status": 200,
+      "finalUrl": "https://webcam.valtline.it/api/webcam/sestola/latest",
+      "xFrameOptions": "SAMEORIGIN",
+      "csp": "object-src 'none'; base-uri 'self'; frame-ancestors 'self'; report-uri /api/csp",
+      "checkedAt": "2026-12-01T12:12:35.062644+00:00"
+    },
+    {
+      "url": "https://webcam.valtline.it/api/webcam/scuol/latest",
+      "status": 200,
+      "finalUrl": "https://webcam.valtline.it/api/webcam/scuol/latest",
+      "xFrameOptions": "SAMEORIGIN",
+      "csp": "object-src 'none'; base-uri 'self'; frame-ancestors 'self'; report-uri /api/csp",
+      "checkedAt": "2026-12-01T12:12:35.079440+00:00"
+    },
+    {
+      "url": "https://webcam.valtline.it/api/webcam/pontresina/latest",
+      "status": 200,
+      "finalUrl": "https://webcam.valtline.it/api/webcam/pontresina/latest",
+      "xFrameOptions": "SAMEORIGIN",
+      "csp": "object-src 'none'; base-uri 'self'; frame-ancestors 'self'; report-uri /api/csp",
+      "checkedAt": "2026-12-01T12:12:35.104060+00:00"
+    },
+    {
+      "url": "https://webcam.valtline.it/api/webcam/samedan/latest",
+      "status": 200,
+      "finalUrl": "https://webcam.valtline.it/api/webcam/samedan/latest",
+      "xFrameOptions": "SAMEORIGIN",
+      "csp": "object-src 'none'; base-uri 'self'; frame-ancestors 'self'; report-uri /api/csp",
+      "checkedAt": "2026-12-01T12:12:35.129371+00:00"
+    },
+    {
+      "url": "https://webcam.valtline.it/api/webcam/silvaplana/latest",
+      "status": 200,
+      "finalUrl": "https://webcam.valtline.it/api/webcam/silvaplana/latest",
+      "xFrameOptions": "SAMEORIGIN",
+      "csp": "object-src 'none'; base-uri 'self'; frame-ancestors 'self'; report-uri /api/csp",
+      "checkedAt": "2026-12-01T12:12:35.129371+00:00"
+    },
+    {
+      "url": "https://webcam.valtline.it/api/webcam/celerina/latest",
+      "status": 200,
+      "finalUrl": "https://webcam.valtline.it/api/webcam/celerina/latest",
+      "xFrameOptions": "SAMEORIGIN",
+      "csp": "object-src 'none'; base-uri 'self'; frame-ancestors 'self'; report-uri /api/csp",
+      "checkedAt": "2026-12-01T12:12:35.160491+00:00"
+    },
+    {
+      "url": "https://webcam.valtline.it/api/webcam/sils-maria/latest",
+      "status": 200,
+      "finalUrl": "https://webcam.valtline.it/api/webcam/sils-maria/latest",
+      "xFrameOptions": "SAMEORIGIN",
+      "csp": "object-src 'none'; base-uri 'self'; frame-ancestors 'self'; report-uri /api/csp",
+      "checkedAt": "2026-12-01T12:12:35.161492+00:00"
+    },
+    {
+      "url": "https://webcam.valtline.it/api/webcam/zuoz/latest",
+      "status": 200,
+      "finalUrl": "https://webcam.valtline.it/api/webcam/zuoz/latest",
+      "xFrameOptions": "SAMEORIGIN",
+      "csp": "object-src 'none'; base-uri 'self'; frame-ancestors 'self'; report-uri /api/csp",
+      "checkedAt": "2026-12-01T12:12:35.185675+00:00"
+    },
+    {
+      "url": "https://webcam.valtline.it/api/webcam/maloja/latest",
+      "status": 200,
+      "finalUrl": "https://webcam.valtline.it/api/webcam/maloja/latest",
+      "xFrameOptions": "SAMEORIGIN",
+      "csp": "object-src 'none'; base-uri 'self'; frame-ancestors 'self'; report-uri /api/csp",
+      "checkedAt": "2026-12-01T12:12:35.195871+00:00"
+    },
+    {
+      "url": "https://webcam.valtline.it/api/webcam/corvatsch/latest",
+      "status": 200,
+      "finalUrl": "https://webcam.valtline.it/api/webcam/corvatsch/latest",
+      "xFrameOptions": "SAMEORIGIN",
+      "csp": "object-src 'none'; base-uri 'self'; frame-ancestors 'self'; report-uri /api/csp",
+      "checkedAt": "2026-12-01T12:12:35.220896+00:00"
+    },
+    {
+      "url": "https://webcam.valtline.it/api/webcam/diavolezza/latest",
+      "status": 200,
+      "finalUrl": "https://webcam.valtline.it/api/webcam/diavolezza/latest",
+      "xFrameOptions": "SAMEORIGIN",
+      "csp": "object-src 'none'; base-uri 'self'; frame-ancestors 'self'; report-uri /api/csp",
+      "checkedAt": "2026-12-01T12:12:35.229696+00:00"
+    },
+    {
+      "url": "https://webcam.valtline.it/api/webcam/zernez/latest",
+      "status": 200,
+      "finalUrl": "https://webcam.valtline.it/api/webcam/zernez/latest",
+      "xFrameOptions": "SAMEORIGIN",
+      "csp": "object-src 'none'; base-uri 'self'; frame-ancestors 'self'; report-uri /api/csp",
+      "checkedAt": "2026-12-01T12:12:35.246051+00:00"
+    },
+    {
+      "url": "https://webcam.valtline.it/api/webcam/samnaun/latest",
+      "status": 200,
+      "finalUrl": "https://webcam.valtline.it/api/webcam/samnaun/latest",
+      "xFrameOptions": "SAMEORIGIN",
+      "csp": "object-src 'none'; base-uri 'self'; frame-ancestors 'self'; report-uri /api/csp",
+      "checkedAt": "2026-12-01T12:12:35.268407+00:00"
+    },
+    {
+      "url": "https://webcam.valtline.it/api/webcam/lagalb/latest",
+      "status": 200,
+      "finalUrl": "https://webcam.valtline.it/api/webcam/lagalb/latest",
+      "xFrameOptions": "SAMEORIGIN",
+      "csp": "object-src 'none'; base-uri 'self'; frame-ancestors 'self'; report-uri /api/csp",
+      "checkedAt": "2026-12-01T12:12:35.268407+00:00"
+    },
+    {
+      "url": "https://webcam.valtline.it/api/webcam/muottas-muragl/latest",
+      "status": 200,
+      "finalUrl": "https://webcam.valtline.it/api/webcam/muottas-muragl/latest",
+      "xFrameOptions": "SAMEORIGIN",
+      "csp": "object-src 'none'; base-uri 'self'; frame-ancestors 'self'; report-uri /api/csp",
+      "checkedAt": "2026-12-01T12:12:35.296019+00:00"
+    },
+    {
+      "url": "https://webcam.valtline.it/api/webcam/passo-del-fluela/latest",
+      "status": 200,
+      "finalUrl": "https://webcam.valtline.it/api/webcam/passo-del-fluela/latest",
+      "xFrameOptions": "SAMEORIGIN",
+      "csp": "object-src 'none'; base-uri 'self'; frame-ancestors 'self'; report-uri /api/csp",
+      "checkedAt": "2026-12-01T12:12:35.320193+00:00"
+    },
+    {
+      "url": "https://webcam.valtline.it/api/webcam/la-punt-chamues-ch/latest",
+      "status": 200,
+      "finalUrl": "https://webcam.valtline.it/api/webcam/la-punt-chamues-ch/latest",
+      "xFrameOptions": "SAMEORIGIN",
+      "csp": "object-src 'none'; base-uri 'self'; frame-ancestors 'self'; report-uri /api/csp",
+      "checkedAt": "2026-12-01T12:12:35.329249+00:00"
+    },
+    {
+      "url": "https://webcam.valtline.it/api/webcam/ardez/latest",
+      "status": 200,
+      "finalUrl": "https://webcam.valtline.it/api/webcam/ardez/latest",
+      "xFrameOptions": "SAMEORIGIN",
+      "csp": "object-src 'none'; base-uri 'self'; frame-ancestors 'self'; report-uri /api/csp",
+      "checkedAt": "2026-12-01T12:12:35.346407+00:00"
+    },
+    {
+      "url": "https://webcam.valtline.it/api/webcam/passo-del-bernina/latest",
+      "status": 200,
+      "finalUrl": "https://webcam.valtline.it/api/webcam/passo-del-bernina/latest",
+      "xFrameOptions": "SAMEORIGIN",
+      "csp": "object-src 'none'; base-uri 'self'; frame-ancestors 'self'; report-uri /api/csp",
+      "checkedAt": "2026-12-01T12:12:35.370777+00:00"
+    },
+    {
+      "url": "https://webcam.valtline.it/api/webcam/brusio/latest",
+      "status": 200,
+      "finalUrl": "https://webcam.valtline.it/api/webcam/brusio/latest",
+      "xFrameOptions": "SAMEORIGIN",
+      "csp": "object-src 'none'; base-uri 'self'; frame-ancestors 'self'; report-uri /api/csp",
+      "checkedAt": "2026-12-01T12:12:35.385076+00:00"
+    },
+    {
+      "url": "https://webcam.valtline.it/api/webcam/bormio-pista-stelvio/latest",
+      "status": 200,
+      "finalUrl": "https://webcam.valtline.it/api/webcam/bormio-pista-stelvio/latest",
+      "xFrameOptions": "SAMEORIGIN",
+      "csp": "object-src 'none'; base-uri 'self'; frame-ancestors 'self'; report-uri /api/csp",
+      "checkedAt": "2026-12-01T12:12:35.385076+00:00"
+    },
+    {
+      "url": "https://webcam.valtline.it/api/webcam/livigno-carosello-3000/latest",
+      "status": 200,
+      "finalUrl": "https://webcam.valtline.it/api/webcam/livigno-carosello-3000/latest",
+      "xFrameOptions": "SAMEORIGIN",
+      "csp": "object-src 'none'; base-uri 'self'; frame-ancestors 'self'; report-uri /api/csp",
+      "checkedAt": "2026-12-01T12:12:35.412391+00:00"
+    },
+    {
+      "url": "https://webcam.valtline.it/api/webcam/bait-da-miguel/latest",
+      "status": 200,
+      "finalUrl": "https://webcam.valtline.it/api/webcam/bait-da-miguel/latest",
+      "xFrameOptions": "SAMEORIGIN",
+      "csp": "object-src 'none'; base-uri 'self'; frame-ancestors 'self'; report-uri /api/csp",
+      "checkedAt": "2026-12-01T12:12:35.429143+00:00"
+    },
+    {
+      "url": "https://webcam.valtline.it/api/webcam/livigno-mottolino/latest",
+      "status": 200,
+      "finalUrl": "https://webcam.valtline.it/api/webcam/livigno-mottolino/latest",
+      "xFrameOptions": "SAMEORIGIN",
+      "csp": "object-src 'none'; base-uri 'self'; frame-ancestors 'self'; report-uri /api/csp",
+      "checkedAt": "2026-12-01T12:12:35.443181+00:00"
+    },
+    {
+      "url": "https://webcam.valtline.it/api/webcam/livigno-paese/latest",
+      "status": 200,
+      "finalUrl": "https://webcam.valtline.it/api/webcam/livigno-paese/latest",
+      "xFrameOptions": "SAMEORIGIN",
+      "csp": "object-src 'none'; base-uri 'self'; frame-ancestors 'self'; report-uri /api/csp",
+      "checkedAt": "2026-12-01T12:12:35.467293+00:00"
+    },
+    {
+      "url": "https://webcam.valtline.it/api/webcam/trepalle/latest",
+      "status": 200,
+      "finalUrl": "https://webcam.valtline.it/api/webcam/trepalle/latest",
+      "xFrameOptions": "SAMEORIGIN",
+      "csp": "object-src 'none'; base-uri 'self'; frame-ancestors 'self'; report-uri /api/csp",
+      "checkedAt": "2026-12-01T12:12:35.485284+00:00"
+    },
+    {
+      "url": "https://webcam.valtline.it/api/webcam/stelvio/latest",
+      "status": 200,
+      "finalUrl": "https://webcam.valtline.it/api/webcam/stelvio/latest",
+      "xFrameOptions": "SAMEORIGIN",
+      "csp": "object-src 'none'; base-uri 'self'; frame-ancestors 'self'; report-uri /api/csp",
+      "checkedAt": "2026-12-01T12:12:35.520952+00:00"
+    },
+    {
+      "url": "https://webcam.valtline.it/api/webcam/san-nicolo-valfurva/latest",
+      "status": 200,
+      "finalUrl": "https://webcam.valtline.it/api/webcam/san-nicolo-valfurva/latest",
+      "xFrameOptions": "SAMEORIGIN",
+      "csp": "object-src 'none'; base-uri 'self'; frame-ancestors 'self'; report-uri /api/csp",
+      "checkedAt": "2026-12-01T12:12:35.537608+00:00"
+    },
+    {
+      "url": "https://webcam.valtline.it/api/webcam/santa-caterina-valfurva/latest",
+      "status": 200,
+      "finalUrl": "https://webcam.valtline.it/api/webcam/santa-caterina-valfurva/latest",
+      "xFrameOptions": "SAMEORIGIN",
+      "csp": "object-src 'none'; base-uri 'self'; frame-ancestors 'self'; report-uri /api/csp",
+      "checkedAt": "2026-12-01T12:12:35.538116+00:00"
+    },
+    {
+      "url": "https://webcam.valtline.it/api/webcam/sunny-valley/latest",
+      "status": 200,
+      "finalUrl": "https://webcam.valtline.it/api/webcam/sunny-valley/latest",
+      "xFrameOptions": "SAMEORIGIN",
+      "csp": "object-src 'none'; base-uri 'self'; frame-ancestors 'self'; report-uri /api/csp",
+      "checkedAt": "2026-12-01T12:12:35.538116+00:00"
+    },
+    {
+      "url": "https://webcam.valtline.it/api/webcam/isolaccia-valdidentro/latest",
+      "status": 200,
+      "finalUrl": "https://webcam.valtline.it/api/webcam/isolaccia-valdidentro/latest",
+      "xFrameOptions": "SAMEORIGIN",
+      "csp": "object-src 'none'; base-uri 'self'; frame-ancestors 'self'; report-uri /api/csp",
+      "checkedAt": "2026-12-01T12:12:35.577688+00:00"
+    },
+    {
+      "url": "https://webcam.valtline.it/api/webcam/grosotto/latest",
+      "status": 200,
+      "finalUrl": "https://webcam.valtline.it/api/webcam/grosotto/latest",
+      "xFrameOptions": "SAMEORIGIN",
+      "csp": "object-src 'none'; base-uri 'self'; frame-ancestors 'self'; report-uri /api/csp",
+      "checkedAt": "2026-12-01T12:12:35.578606+00:00"
+    },
+    {
+      "url": "https://webcam.valtline.it/api/webcam/malghera/latest",
+      "status": 200,
+      "finalUrl": "https://webcam.valtline.it/api/webcam/malghera/latest",
+      "xFrameOptions": "SAMEORIGIN",
+      "csp": "object-src 'none'; base-uri 'self'; frame-ancestors 'self'; report-uri /api/csp",
+      "checkedAt": "2026-12-01T12:12:35.644224+00:00"
+    },
+    {
+      "url": "https://webcam.valtline.it/api/webcam/mustair-panorama/latest",
+      "status": 200,
+      "finalUrl": "https://webcam.valtline.it/api/webcam/mustair-panorama/latest",
+      "xFrameOptions": "SAMEORIGIN",
+      "csp": "object-src 'none'; base-uri 'self'; frame-ancestors 'self'; report-uri /api/csp",
+      "checkedAt": "2026-12-01T12:12:35.645222+00:00"
+    },
+    {
+      "url": "https://webcam.valtline.it/api/webcam/passo-del-forno/latest",
+      "status": 200,
+      "finalUrl": "https://webcam.valtline.it/api/webcam/passo-del-forno/latest",
+      "xFrameOptions": "SAMEORIGIN",
+      "csp": "object-src 'none'; base-uri 'self'; frame-ancestors 'self'; report-uri /api/csp",
+      "checkedAt": "2026-12-01T12:12:35.645222+00:00"
+    },
+    {
+      "url": "https://www.lavalsassina.com/meteo/biandino2.jpg",
+      "status": 200,
+      "finalUrl": "https://www.lavalsassina.com/meteo/biandino2.jpg",
+      "xFrameOptions": "",
+      "csp": "",
+      "checkedAt": "2026-12-01T12:12:35.660901+00:00"
+    },
+    {
+      "url": "https://www.lavalsassina.com/images/stories/webcam/funivia1_800.jpg",
+      "status": 200,
+      "finalUrl": "https://www.lavalsassina.com/images/stories/webcam/funivia1_800.jpg",
+      "xFrameOptions": "",
+      "csp": "",
+      "checkedAt": "2026-12-01T12:12:35.720055+00:00"
+    },
+    {
+      "url": "https://www.lavalsassina.com/webcam/webcam_php.jpg",
+      "status": 200,
+      "finalUrl": "https://www.lavalsassina.com/webcam/webcam_php.jpg",
+      "xFrameOptions": "",
+      "csp": "",
+      "checkedAt": "2026-12-01T12:12:35.720055+00:00"
+    },
+    {
+      "url": "https://www.lavalsassina.com/images/stories/webcam/erna1_800.jpg",
+      "status": 200,
+      "finalUrl": "https://www.lavalsassina.com/images/stories/webcam/erna1_800.jpg",
+      "xFrameOptions": "",
+      "csp": "",
+      "checkedAt": "2026-12-01T12:12:35.787621+00:00"
+    },
+    {
+      "url": "https://www.lavalsassina.com/images/stories/webcam/artavaggio1_800.jpg",
+      "status": 200,
+      "finalUrl": "https://www.lavalsassina.com/images/stories/webcam/artavaggio1_800.jpg",
+      "xFrameOptions": "",
+      "csp": "",
+      "checkedAt": "2026-12-01T12:12:35.804877+00:00"
+    },
+    {
+      "url": "https://www.lavalsassina.com/webcam/webcam_moggio_centro.jpg",
+      "status": 200,
+      "finalUrl": "https://www.lavalsassina.com/webcam/webcam_moggio_centro.jpg",
+      "xFrameOptions": "",
+      "csp": "",
+      "checkedAt": "2026-12-01T12:12:35.820091+00:00"
+    },
+    {
+      "url": "https://www.lavalsassina.com/webcam/webcam_moggio_panoramica.jpg",
+      "status": 200,
+      "finalUrl": "https://www.lavalsassina.com/webcam/webcam_moggio_panoramica.jpg",
+      "xFrameOptions": "",
+      "csp": "",
+      "checkedAt": "2026-12-01T12:12:35.820091+00:00"
+    },
+    {
+      "url": "https://www.lavalsassina.com/php/webcamhd_php.jpg",
+      "status": 200,
+      "finalUrl": "https://www.lavalsassina.com/php/webcamhd_php.jpg",
+      "xFrameOptions": "",
+      "csp": "",
+      "checkedAt": "2026-12-01T12:12:35.823789+00:00"
+    },
+    {
+      "url": "https://www.lavalsassina.com/meteo/webcam-nicola.jpg",
+      "status": 200,
+      "finalUrl": "https://www.lavalsassina.com/meteo/webcam-nicola.jpg",
+      "xFrameOptions": "",
+      "csp": "",
+      "checkedAt": "2026-12-01T12:12:35.862002+00:00"
+    },
+    {
+      "url": "https://www.lavalsassina.com/cams/1390/grignone.jpg",
+      "status": 200,
+      "finalUrl": "https://www.lavalsassina.com/cams/1390/grignone.jpg",
+      "xFrameOptions": "",
+      "csp": "",
+      "checkedAt": "2026-12-01T12:12:35.888121+00:00"
+    },
+    {
+      "url": "https://www.lavalsassina.com/cams/1390/grigne.jpg",
+      "status": 200,
+      "finalUrl": "https://www.lavalsassina.com/cams/1390/grigne.jpg",
+      "xFrameOptions": "",
+      "csp": "",
+      "checkedAt": "2026-12-01T12:12:35.904889+00:00"
+    },
+    {
+      "url": "https://www.webcam.valtline.it/bormio.jpg",
+      "status": 200,
+      "finalUrl": "https://webcam.valtline.it/webcam-bormio?utm_source=webcam-picture&utm_medium=picture-click&utm_campaign=embed-bormio",
+      "xFrameOptions": "SAMEORIGIN",
+      "csp": "object-src 'none'; base-uri 'self'; frame-ancestors 'self'; report-uri /api/csp",
+      "checkedAt": "2026-12-01T12:12:35.920498+00:00"
+    },
+    {
+      "url": "https://www.webcam.valtline.it/bormiocent.jpg",
+      "status": 404,
+      "finalUrl": "https://webcam.valtline.it/bormiocent.jpg",
+      "xFrameOptions": "SAMEORIGIN",
+      "csp": "object-src 'none'; base-uri 'self'; frame-ancestors 'self'; report-uri /api/csp",
+      "checkedAt": "2026-12-01T12:12:35.962245+00:00",
+      "error": "HTTP 404; no successful representation audited."
+    },
+    {
+      "url": "https://webtv.feratel.com/webtv/?design=v3&pg=B876F31A-799F-4DE1-8C8B-F04F4435AF4A&cam=6220&lg=it",
+      "status": 200,
+      "finalUrl": "https://webtv.feratel.com/webtv/?design=v3&pg=B876F31A-799F-4DE1-8C8B-F04F4435AF4A&cam=6220&lg=it",
+      "xFrameOptions": "",
+      "csp": "",
+      "checkedAt": "2026-12-01T12:12:35.978781+00:00"
+    },
+    {
+      "url": "https://webtv.feratel.com/webtv/?design=v3&pg=B876F31A-799F-4DE1-8C8B-F04F4435AF4A&cam=6221",
+      "status": 200,
+      "finalUrl": "https://webtv.feratel.com/webtv/?design=v3&pg=B876F31A-799F-4DE1-8C8B-F04F4435AF4A&cam=6221",
+      "xFrameOptions": "",
+      "csp": "",
+      "checkedAt": "2026-12-01T12:12:35.987800+00:00"
+    },
+    {
+      "url": "https://www.lavalsassina.com/cams/1390/legnone.jpg",
+      "status": 200,
+      "finalUrl": "https://www.lavalsassina.com/cams/1390/legnone.jpg",
+      "xFrameOptions": "",
+      "csp": "",
+      "checkedAt": "2026-12-01T12:12:35.987800+00:00"
+    },
+    {
+      "url": "https://www.lavalsassina.com/cams/1390/pizzo.jpg",
+      "status": 200,
+      "finalUrl": "https://www.lavalsassina.com/cams/1390/pizzo.jpg",
+      "xFrameOptions": "",
+      "csp": "",
+      "checkedAt": "2026-12-01T12:12:36.029179+00:00"
+    },
+    {
+      "url": "https://www.lavalsassina.com/cams/1390/campelli.jpg",
+      "status": 200,
+      "finalUrl": "https://www.lavalsassina.com/cams/1390/campelli.jpg",
+      "xFrameOptions": "",
+      "csp": "",
+      "checkedAt": "2026-12-01T12:12:36.105528+00:00"
+    },
+    {
+      "url": "https://www.oga.so.it/ogalivenew.jpg",
+      "status": 404,
+      "finalUrl": "https://www.oga.so.it/ogalivenew.jpg",
+      "xFrameOptions": "",
+      "csp": "",
+      "checkedAt": "2026-12-01T12:12:36.120215+00:00",
+      "error": "HTTP 404; no successful representation audited."
+    },
+    {
+      "url": "https://www.clan2cdm.it/public_html/webcam_clan2.jpg",
+      "status": 200,
+      "finalUrl": "https://www.clan2cdm.it/public_html/webcam_clan2.jpg",
+      "xFrameOptions": "",
+      "csp": "",
+      "checkedAt": "2026-12-01T12:12:36.120215+00:00"
+    },
+    {
+      "url": "https://residencek2.com/webcam/Webcam-foppolo-k2.jpg",
+      "status": 200,
+      "finalUrl": "https://residencek2.com/webcam/Webcam-foppolo-k2.jpg",
+      "xFrameOptions": "",
+      "csp": "",
+      "checkedAt": "2026-12-01T12:12:36.207723+00:00"
+    },
+    {
+      "url": "https://residencek2.com/webcam/MB-001.jpg",
+      "status": 200,
+      "finalUrl": "https://residencek2.com/webcam/MB-001.jpg",
+      "xFrameOptions": "",
+      "csp": "",
+      "checkedAt": "2026-12-01T12:12:36.445198+00:00"
+    },
+    {
+      "url": "https://residencek2.com/webcam/MB-002.jpg",
+      "status": 200,
+      "finalUrl": "https://residencek2.com/webcam/MB-002.jpg",
+      "xFrameOptions": "",
+      "csp": "",
+      "checkedAt": "2026-12-01T12:12:36.488570+00:00"
+    },
+    {
+      "url": "https://residencek2.com/webcam/MB-003.jpg",
+      "status": 200,
+      "finalUrl": "https://residencek2.com/webcam/MB-003.jpg",
+      "xFrameOptions": "",
+      "csp": "",
+      "checkedAt": "2026-12-01T12:12:36.575494+00:00"
+    },
+    {
+      "url": "https://residencek2.com/webcam/MB-004.jpg",
+      "status": 200,
+      "finalUrl": "https://residencek2.com/webcam/MB-004.jpg",
+      "xFrameOptions": "",
+      "csp": "",
+      "checkedAt": "2026-12-01T12:12:36.595714+00:00"
+    },
+    {
+      "url": "https://residencek2.com/webcam/MB-005.jpg",
+      "status": 200,
+      "finalUrl": "https://residencek2.com/webcam/MB-005.jpg",
+      "xFrameOptions": "",
+      "csp": "",
+      "checkedAt": "2026-12-01T12:12:36.612442+00:00"
+    },
+    {
+      "url": "https://residencek2.com/webcam/MB-006.jpg",
+      "status": 200,
+      "finalUrl": "https://residencek2.com/webcam/MB-006.jpg",
+      "xFrameOptions": "",
+      "csp": "",
+      "checkedAt": "2026-12-01T12:12:36.612442+00:00"
+    },
+    {
+      "url": "https://residencek2.com/webcam/MB-007.jpg",
+      "status": 200,
+      "finalUrl": "https://residencek2.com/webcam/MB-007.jpg",
+      "xFrameOptions": "",
+      "csp": "",
+      "checkedAt": "2026-12-01T12:12:36.689829+00:00"
+    },
+    {
+      "url": "https://residencek2.com/webcam/MB-008.jpg",
+      "status": 200,
+      "finalUrl": "https://residencek2.com/webcam/MB-008.jpg",
+      "xFrameOptions": "",
+      "csp": "",
+      "checkedAt": "2026-12-01T12:12:36.711839+00:00"
+    },
+    {
+      "url": "https://residencek2.com/webcam/MB-009.jpg",
+      "status": 200,
+      "finalUrl": "https://residencek2.com/webcam/MB-009.jpg",
+      "xFrameOptions": "",
+      "csp": "",
+      "checkedAt": "2026-12-01T12:12:36.753704+00:00"
+    },
+    {
+      "url": "https://residencek2.com/webcam/MB-010.jpg",
+      "status": 200,
+      "finalUrl": "https://residencek2.com/webcam/MB-010.jpg",
+      "xFrameOptions": "",
+      "csp": "",
+      "checkedAt": "2026-12-01T12:12:36.774256+00:00"
+    },
+    {
+      "url": "https://residencek2.com/webcam/MB-011.jpg",
+      "status": 200,
+      "finalUrl": "https://residencek2.com/webcam/MB-011.jpg",
+      "xFrameOptions": "",
+      "csp": "",
+      "checkedAt": "2026-12-01T12:12:36.820816+00:00"
+    },
+    {
+      "url": "https://residencek2.com/webcam/MB-012.jpg",
+      "status": 200,
+      "finalUrl": "https://residencek2.com/webcam/MB-012.jpg",
+      "xFrameOptions": "",
+      "csp": "",
+      "checkedAt": "2026-12-01T12:12:36.843270+00:00"
+    },
+    {
+      "url": "https://residencek2.com/webcam/MB-013.jpg",
+      "status": 200,
+      "finalUrl": "https://residencek2.com/webcam/MB-013.jpg",
+      "xFrameOptions": "",
+      "csp": "",
+      "checkedAt": "2026-12-01T12:12:36.881786+00:00"
+    },
+    {
+      "url": "https://residencek2.com/webcam/MB-014.jpg",
+      "status": 200,
+      "finalUrl": "https://residencek2.com/webcam/MB-014.jpg",
+      "xFrameOptions": "",
+      "csp": "",
+      "checkedAt": "2026-12-01T12:12:36.881786+00:00"
+    },
+    {
+      "url": "https://residencek2.com/webcam/MB-015.jpg",
+      "status": 200,
+      "finalUrl": "https://residencek2.com/webcam/MB-015.jpg",
+      "xFrameOptions": "",
+      "csp": "",
+      "checkedAt": "2026-12-01T12:12:36.945321+00:00"
+    },
+    {
+      "url": "https://stream.orobiemeteo.com/e2a50e5f-ef4e-421b-bf39-13bf3d66f29c.html?autoplay=1&mute=1",
+      "status": 200,
+      "finalUrl": "https://stream.orobiemeteo.com/e2a50e5f-ef4e-421b-bf39-13bf3d66f29c.html?autoplay=1&mute=1",
+      "xFrameOptions": "",
+      "csp": "",
+      "checkedAt": "2026-12-01T12:12:36.945321+00:00"
+    },
+    {
+      "url": "https://www.relivecam.com/it/webcam/Italia/Lombardia/Lecco/Margno/Pian-delle-Betulle.html",
+      "status": 200,
+      "finalUrl": "https://www.relivecam.com/it/webcam/Italia/Lombardia/Lecco/Margno/Pian-delle-Betulle.html",
+      "xFrameOptions": "",
+      "csp": "",
+      "checkedAt": "2026-12-01T12:12:37.028939+00:00"
+    },
+    {
+      "url": "https://www.oga.so.it/alfortelive.jpg",
+      "status": 404,
+      "finalUrl": "https://www.oga.so.it/alfortelive.jpg",
+      "xFrameOptions": "",
+      "csp": "",
+      "checkedAt": "2026-12-01T12:12:37.041718+00:00",
+      "error": "HTTP 404; no successful representation audited."
+    },
+    {
+      "url": "https://www.furaco.it/webcam/colere/polzone/polzone.jpg",
+      "status": 200,
+      "finalUrl": "https://www.furaco.it/webcam/colere/polzone/polzone.jpg",
+      "xFrameOptions": "SAMEORIGIN",
+      "csp": "upgrade-insecure-requests",
+      "checkedAt": "2026-12-01T12:12:37.095725+00:00"
+    },
+    {
+      "url": "https://www.furaco.it/webcam/colere/ferrantino/ferrantino.jpg",
+      "status": 200,
+      "finalUrl": "https://www.furaco.it/webcam/colere/ferrantino/ferrantino.jpg",
+      "xFrameOptions": "SAMEORIGIN",
+      "csp": "upgrade-insecure-requests",
+      "checkedAt": "2026-12-01T12:12:37.272912+00:00"
+    },
+    {
+      "url": "https://www.furaco.it/webcam/colere/cimabianca/cimabianca.jpg",
+      "status": 200,
+      "finalUrl": "https://www.furaco.it/webcam/colere/cimabianca/cimabianca.jpg",
+      "xFrameOptions": "SAMEORIGIN",
+      "csp": "upgrade-insecure-requests",
+      "checkedAt": "2026-12-01T12:12:37.339102+00:00"
     }
   ]
 }

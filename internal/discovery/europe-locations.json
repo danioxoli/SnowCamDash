@@ -1,0 +1,4702 @@
+{
+  "source": "https://skipedia.org/it/europe",
+  "checkedAt": "2026-12-01T12:23:59.413753+00:00",
+  "pages": [
+    {
+      "url": "https://skipedia.org/it/europe?page=1",
+      "records": 20
+    },
+    {
+      "url": "https://skipedia.org/it/europe?page=2",
+      "records": 20
+    },
+    {
+      "url": "https://skipedia.org/it/europe?page=3",
+      "records": 20
+    },
+    {
+      "url": "https://skipedia.org/it/europe?page=4",
+      "records": 20
+    },
+    {
+      "url": "https://skipedia.org/it/europe?page=5",
+      "records": 20
+    },
+    {
+      "url": "https://skipedia.org/it/europe?page=6",
+      "records": 20
+    },
+    {
+      "url": "https://skipedia.org/it/europe?page=7",
+      "records": 20
+    },
+    {
+      "url": "https://skipedia.org/it/europe?page=8",
+      "records": 20
+    },
+    {
+      "url": "https://skipedia.org/it/europe?page=9",
+      "records": 20
+    },
+    {
+      "url": "https://skipedia.org/it/europe?page=10",
+      "records": 20
+    },
+    {
+      "url": "https://skipedia.org/it/europe?page=11",
+      "records": 20
+    },
+    {
+      "url": "https://skipedia.org/it/europe?page=12",
+      "records": 20
+    },
+    {
+      "url": "https://skipedia.org/it/europe?page=13",
+      "records": 20
+    },
+    {
+      "url": "https://skipedia.org/it/europe?page=14",
+      "records": 20
+    },
+    {
+      "url": "https://skipedia.org/it/europe?page=15",
+      "records": 20
+    },
+    {
+      "url": "https://skipedia.org/it/europe?page=16",
+      "records": 20
+    },
+    {
+      "url": "https://skipedia.org/it/europe?page=17",
+      "records": 20
+    },
+    {
+      "url": "https://skipedia.org/it/europe?page=18",
+      "records": 20
+    },
+    {
+      "url": "https://skipedia.org/it/europe?page=19",
+      "records": 20
+    },
+    {
+      "url": "https://skipedia.org/it/europe?page=20",
+      "records": 20
+    },
+    {
+      "url": "https://skipedia.org/it/europe?page=21",
+      "records": 20
+    },
+    {
+      "url": "https://skipedia.org/it/europe?page=22",
+      "records": 20
+    },
+    {
+      "url": "https://skipedia.org/it/europe?page=23",
+      "records": 20
+    },
+    {
+      "url": "https://skipedia.org/it/europe?page=24",
+      "records": 20
+    },
+    {
+      "url": "https://skipedia.org/it/europe?page=25",
+      "records": 20
+    },
+    {
+      "url": "https://skipedia.org/it/europe?page=26",
+      "records": 20
+    },
+    {
+      "url": "https://skipedia.org/it/europe?page=27",
+      "records": 20
+    },
+    {
+      "url": "https://skipedia.org/it/europe?page=28",
+      "records": 20
+    },
+    {
+      "url": "https://skipedia.org/it/europe?page=29",
+      "records": 20
+    },
+    {
+      "url": "https://skipedia.org/it/europe?page=30",
+      "records": 20
+    },
+    {
+      "url": "https://skipedia.org/it/europe?page=31",
+      "records": 20
+    },
+    {
+      "url": "https://skipedia.org/it/europe?page=32",
+      "records": 20
+    },
+    {
+      "url": "https://skipedia.org/it/europe?page=33",
+      "records": 20
+    }
+  ],
+  "expectedCount": 660,
+  "count": 651,
+  "scope": "All observed European directory pages; not an exhaustive list of mountain places.",
+  "entries": [
+    {
+      "url": "https://skipedia.org/it/les-3-vallees-val-thorens-les-menuires-meribel-courchevel",
+      "name": "Les 3 Vallées - Val Thorens/Les Menuires/Méribel/Courchevel",
+      "country": "France",
+      "id": "place-66f83ab65d83c471",
+      "discoveredOn": "https://skipedia.org/it/europe?page=1"
+    },
+    {
+      "url": "https://skipedia.org/it/brides-les-bains",
+      "name": "Brides les Bains",
+      "country": "France",
+      "id": "place-69fd67b881c120f9",
+      "discoveredOn": "https://skipedia.org/it/europe?page=1"
+    },
+    {
+      "url": "https://skipedia.org/it/les-portes-du-soleil-morzine-avoriaz-les-gets-chatel-morgins-champery",
+      "name": "Les Portes du Soleil - Morzine/Avoriaz/Les Gets/Châtel/Morgins/Champéry",
+      "country": "France",
+      "id": "place-1c901933aa38f386",
+      "discoveredOn": "https://skipedia.org/it/europe?page=1"
+    },
+    {
+      "url": "https://skipedia.org/it/4-vallees-verbier-la-tzoumaz-nendaz-veysonnaz-thyon",
+      "name": "4 Vallées - Verbier/La Tzoumaz/Nendaz/Veysonnaz/Thyon",
+      "country": "Switzerland",
+      "id": "place-5711558db1bbf174",
+      "discoveredOn": "https://skipedia.org/it/europe?page=1"
+    },
+    {
+      "url": "https://skipedia.org/it/via-lattea-sestriere-sauze-doulx-san-sicario-claviere-montgenevre",
+      "name": "Via Lattea",
+      "country": "France",
+      "id": "place-af233d1e43772ad1",
+      "discoveredOn": "https://skipedia.org/it/europe?page=1"
+    },
+    {
+      "url": "https://skipedia.org/it/thyon-2000",
+      "name": "Thyon 2000",
+      "country": "Switzerland",
+      "id": "place-3aa16581eb3dc81b",
+      "discoveredOn": "https://skipedia.org/it/europe?page=1"
+    },
+    {
+      "url": "https://skipedia.org/it/zermatt-breuil-cervinia-valtournenche-matterhorn",
+      "name": "Zermatt/Breuil-Cervinia/Valtournenche - Matterhorn",
+      "country": "Switzerland",
+      "id": "place-5f49c876b3657442",
+      "discoveredOn": "https://skipedia.org/it/europe?page=1"
+    },
+    {
+      "url": "https://skipedia.org/it/st-anton-st-christoph-stuben-lech-zuers-warth-schroecken-ski-arlberg",
+      "name": "St. Anton/St. Christoph/Stuben/Lech/Zürs/Warth/Schröcken - Ski Arlberg",
+      "country": "Austria",
+      "id": "place-0df78886547f0e41",
+      "discoveredOn": "https://skipedia.org/it/europe?page=1"
+    },
+    {
+      "url": "https://skipedia.org/it/tignes-val-disere",
+      "name": "Tignes/Val d'Isère",
+      "country": "France",
+      "id": "place-362e710ba29a7626",
+      "discoveredOn": "https://skipedia.org/it/europe?page=1"
+    },
+    {
+      "url": "https://skipedia.org/it/les-sybelles-le-corbier-la-toussuire-les-bottieres-st-sorlin-st-jean-darves",
+      "name": "Les Sybelles - Le Corbier/La Toussuire/Les Bottières/St Sorlin/St Jean d'Arves",
+      "country": "France",
+      "id": "place-399d75f51456bfe6",
+      "discoveredOn": "https://skipedia.org/it/europe?page=1"
+    },
+    {
+      "url": "https://skipedia.org/it/hopfgarten-im-brixental-skiwelt",
+      "name": "SkiWelt Wilder Kaiser - Brixental",
+      "country": "Austria",
+      "id": "place-364b808908f52b35",
+      "discoveredOn": "https://skipedia.org/it/europe?page=1"
+    },
+    {
+      "url": "https://skipedia.org/it/saalbach-hinterglemm-leogang-fieberbrunn-skicircus",
+      "name": "Saalbach Hinterglemm Leogang Fieberbrunn (Skicircus)",
+      "country": "Austria",
+      "id": "place-f255e98731064fa8",
+      "discoveredOn": "https://skipedia.org/it/europe?page=1"
+    },
+    {
+      "url": "https://skipedia.org/it/le-grand-massif-flaine-les-carroz-morillon-samoens-sixt",
+      "name": "Le Grand Massif - Flaine/Les Carroz/Morillon/Samoëns/Sixt",
+      "country": "France",
+      "id": "place-44cafd493b61f4c9",
+      "discoveredOn": "https://skipedia.org/it/europe?page=1"
+    },
+    {
+      "url": "https://skipedia.org/it/serre-chevalier-briancon-chantemerle-villeneuve-la-salle-le-monetier-les-bains",
+      "name": "Serre Chevalier - Briançon/Chantemerle/Villeneuve-la-Salle/Le Monêtier-les-Bains",
+      "country": "France",
+      "id": "place-138f02a58d02a196",
+      "discoveredOn": "https://skipedia.org/it/europe?page=1"
+    },
+    {
+      "url": "https://skipedia.org/it/alpe-dhuez",
+      "name": "Alpe d'Huez",
+      "country": "France",
+      "id": "place-c064d5d8e685b4fc",
+      "discoveredOn": "https://skipedia.org/it/europe?page=1"
+    },
+    {
+      "url": "https://skipedia.org/it/oz-3300",
+      "name": "OZ 3300",
+      "country": "France",
+      "id": "place-cd4c641b7b865eb1",
+      "discoveredOn": "https://skipedia.org/it/europe?page=1"
+    },
+    {
+      "url": "https://skipedia.org/it/ischgl-samnaun-silvretta-arena",
+      "name": "Ischgl/Samnaun - Silvretta Arena",
+      "country": "Austria",
+      "id": "place-fae878dd328bd706",
+      "discoveredOn": "https://skipedia.org/it/europe?page=1"
+    },
+    {
+      "url": "https://skipedia.org/it/arosa-lenzerheide",
+      "name": "Arosa Lenzerheide",
+      "country": "Switzerland",
+      "id": "place-93dfdf6f940abee0",
+      "discoveredOn": "https://skipedia.org/it/europe?page=1"
+    },
+    {
+      "url": "https://skipedia.org/it/la-plagne-paradiski",
+      "name": "La Plagne (Paradiski)",
+      "country": "France",
+      "id": "place-7c196741ac7d76a2",
+      "discoveredOn": "https://skipedia.org/it/europe?page=1"
+    },
+    {
+      "url": "https://skipedia.org/it/les-2-alpes",
+      "name": "Les 2 Alpes",
+      "country": "France",
+      "id": "place-db898eaa06414065",
+      "discoveredOn": "https://skipedia.org/it/europe?page=1"
+    },
+    {
+      "url": "https://skipedia.org/it/grandvalira-pas-de-la-casa-grau-roig-soldeu-el-tarter-canillo-encamp",
+      "name": "Grandvalira - Pas de la Casa/Grau Roig/Soldeu/El Tarter/Canillo/Encamp",
+      "country": "Andorra",
+      "id": "place-72e450f4c7c96647",
+      "discoveredOn": "https://skipedia.org/it/europe?page=2"
+    },
+    {
+      "url": "https://skipedia.org/it/les-arcs-peisey-vallandry-paradiski",
+      "name": "Les Arcs/Peisey-Vallandry (Paradiski)",
+      "country": "France",
+      "id": "place-a88027011a286db1",
+      "discoveredOn": "https://skipedia.org/it/europe?page=2"
+    },
+    {
+      "url": "https://skipedia.org/it/les-arcs",
+      "name": "Les Arcs",
+      "country": "France",
+      "id": "place-e2f33345a209f9c6",
+      "discoveredOn": "https://skipedia.org/it/europe?page=2"
+    },
+    {
+      "url": "https://skipedia.org/it/espace-diamant-les-saisies-notre-dame-de-bellecombe-praz-sur-arly-flumet-crest-voland",
+      "name": "Espace Diamant - Les Saisies/Notre-Dame-de-Bellecombe/Praz sur Arly/Flumet/Crest-Voland",
+      "country": "France",
+      "id": "place-d98c52b7755f28a4",
+      "discoveredOn": "https://skipedia.org/it/europe?page=2"
+    },
+    {
+      "url": "https://skipedia.org/it/kitzski-kitzbuehel-kirchberg",
+      "name": "KitzSki - Kitzbühel/Kirchberg",
+      "country": "Austria",
+      "id": "place-ad96c038fe8d850a",
+      "discoveredOn": "https://skipedia.org/it/europe?page=2"
+    },
+    {
+      "url": "https://skipedia.org/it/serfaus-fiss-ladis",
+      "name": "Serfaus-Fiss-Ladis",
+      "country": "Austria",
+      "id": "place-3886f03372c73ddf",
+      "discoveredOn": "https://skipedia.org/it/europe?page=2"
+    },
+    {
+      "url": "https://skipedia.org/it/megeve-saint-gervais",
+      "name": "Megève/Saint-Gervais",
+      "country": "France",
+      "id": "place-1d8b4fc99c9455de",
+      "discoveredOn": "https://skipedia.org/it/europe?page=2"
+    },
+    {
+      "url": "https://skipedia.org/it/vars-risoul-la-foret-blanche",
+      "name": "Vars/Risoul - La Forêt Blanche",
+      "country": "France",
+      "id": "place-764300a6287d8e88",
+      "discoveredOn": "https://skipedia.org/it/europe?page=2"
+    },
+    {
+      "url": "https://skipedia.org/it/val-gardena-groeden",
+      "name": "Val Gardena (Gröden)",
+      "country": "Italy",
+      "id": "place-2481dd1e5258c99f",
+      "discoveredOn": "https://skipedia.org/it/europe?page=2"
+    },
+    {
+      "url": "https://skipedia.org/it/espace-lumiere-pra-loup-val-dallos",
+      "name": "Espace Lumière - Pra Loup/Val d'Allos",
+      "country": "France",
+      "id": "place-0c49011010ff69d7",
+      "discoveredOn": "https://skipedia.org/it/europe?page=2"
+    },
+    {
+      "url": "https://skipedia.org/it/laax-flims-falera",
+      "name": "Laax/Flims/Falera",
+      "country": "Switzerland",
+      "id": "place-1a4322f593217195",
+      "discoveredOn": "https://skipedia.org/it/europe?page=2"
+    },
+    {
+      "url": "https://skipedia.org/it/baqueira-beret",
+      "name": "Baqueira/Beret",
+      "country": "Spain",
+      "id": "place-5426a3ed32c1b214",
+      "discoveredOn": "https://skipedia.org/it/europe?page=2"
+    },
+    {
+      "url": "https://skipedia.org/it/le-grand-domaine-valmorel-doucy-celliers-st-francois-longchamp",
+      "name": "Le Grand Domaine - Valmorel/Doucy/Celliers/St François Longchamp",
+      "country": "France",
+      "id": "place-db7dbf092ccc642d",
+      "discoveredOn": "https://skipedia.org/it/europe?page=2"
+    },
+    {
+      "url": "https://skipedia.org/it/galibier-thabor-valmeinier-valloire",
+      "name": "Galibier Thabor - Valmeinier/Valloire",
+      "country": "France",
+      "id": "place-841c7e8f0ea6e9b8",
+      "discoveredOn": "https://skipedia.org/it/europe?page=2"
+    },
+    {
+      "url": "https://skipedia.org/it/saint-martin-de-belleville",
+      "name": "Saint Martin de Belleville",
+      "country": "France",
+      "id": "place-e6ebfea22f3221eb",
+      "discoveredOn": "https://skipedia.org/it/europe?page=2"
+    },
+    {
+      "url": "https://skipedia.org/it/madonna-di-campiglio-pinzolo-folgarida-marilleva",
+      "name": "Madonna di Campiglio/Pinzolo/Folgàrida/Marilleva",
+      "country": "Italy",
+      "id": "place-01372d49fa778221",
+      "discoveredOn": "https://skipedia.org/it/europe?page=2"
+    },
+    {
+      "url": "https://skipedia.org/it/st-moritz-corviglia",
+      "name": "St. Moritz - Corviglia",
+      "country": "Switzerland",
+      "id": "place-031cf1bc1742f60c",
+      "discoveredOn": "https://skipedia.org/it/europe?page=2"
+    },
+    {
+      "url": "https://skipedia.org/it/zillertal-arena-zell-am-ziller-gerlos-koenigsleiten-hochkrimml",
+      "name": "Zillertal Arena - Zell am Ziller/Gerlos/Königsleiten/Hochkrimml",
+      "country": "Austria",
+      "id": "place-0447daeb335ac490",
+      "discoveredOn": "https://skipedia.org/it/europe?page=2"
+    },
+    {
+      "url": "https://skipedia.org/it/la-tania",
+      "name": "La Tania",
+      "country": "France",
+      "id": "place-4de9c402c57203c1",
+      "discoveredOn": "https://skipedia.org/it/europe?page=2"
+    },
+    {
+      "url": "https://skipedia.org/it/soelden",
+      "name": "Sölden",
+      "country": "Austria",
+      "id": "place-2ae2c6d8e2c75aec",
+      "discoveredOn": "https://skipedia.org/it/europe?page=2"
+    },
+    {
+      "url": "https://skipedia.org/it/la-molina-masella-alp2500",
+      "name": "La Molina / Masella (Alp2500)",
+      "country": "Spain",
+      "id": "place-8b0c6267f0a46d14",
+      "discoveredOn": "https://skipedia.org/it/europe?page=3"
+    },
+    {
+      "url": "https://skipedia.org/it/tiroler-zugspitz-arena",
+      "name": "Tiroler Zugspitz Arena",
+      "country": "Austria",
+      "id": "place-f31c082bdd6cb869",
+      "discoveredOn": "https://skipedia.org/it/europe?page=3"
+    },
+    {
+      "url": "https://skipedia.org/it/espace-san-bernardo-la-rosiere-la-thuile",
+      "name": "Espace San Bernardo - La Rosière/La Thuile",
+      "country": "France",
+      "id": "place-43152d49079fda15",
+      "discoveredOn": "https://skipedia.org/it/europe?page=3"
+    },
+    {
+      "url": "https://skipedia.org/it/formigal",
+      "name": "Formigal",
+      "country": "Spain",
+      "id": "place-af465e4ebe6c7089",
+      "discoveredOn": "https://skipedia.org/it/europe?page=3"
+    },
+    {
+      "url": "https://skipedia.org/it/silvretta-montafon",
+      "name": "Silvretta Montafon",
+      "country": "Austria",
+      "id": "place-c2dab54b9da230ad",
+      "discoveredOn": "https://skipedia.org/it/europe?page=3"
+    },
+    {
+      "url": "https://skipedia.org/it/mayrhofen-penken-ahorn-rastkogel-eggalm-mountopolis",
+      "name": "Mayrhofen - Penken/Ahorn/Rastkogel/Eggalm (Mountopolis)",
+      "country": "Austria",
+      "id": "place-2d79c55a6a859a33",
+      "discoveredOn": "https://skipedia.org/it/europe?page=3"
+    },
+    {
+      "url": "https://skipedia.org/it/crans-montana",
+      "name": "Crans-Montana",
+      "country": "Switzerland",
+      "id": "place-00a5ac46ec9b5c39",
+      "discoveredOn": "https://skipedia.org/it/europe?page=3"
+    },
+    {
+      "url": "https://skipedia.org/it/auron-saint-etienne-de-tinee",
+      "name": "Auron (Saint-Etienne-de-Tinée)",
+      "country": "France",
+      "id": "place-15e8e0c70e548b60",
+      "discoveredOn": "https://skipedia.org/it/europe?page=3"
+    },
+    {
+      "url": "https://skipedia.org/it/alagna-valsesia-gressoney-la-trinite-champoluc-frachey-monterosa-ski",
+      "name": "Alagna Valsesia/Gressoney-La-Trinité/Champoluc/Frachey (Monterosa Ski)",
+      "country": "Italy",
+      "id": "place-81ca4190235bd7bd",
+      "discoveredOn": "https://skipedia.org/it/europe?page=3"
+    },
+    {
+      "url": "https://skipedia.org/it/alta-badia",
+      "name": "Alta Badia",
+      "country": "Italy",
+      "id": "place-7d7c0f79d9c4130e",
+      "discoveredOn": "https://skipedia.org/it/europe?page=3"
+    },
+    {
+      "url": "https://skipedia.org/it/kronplatz-plan-de-corones",
+      "name": "Kronplatz (Plan de Corones)",
+      "country": "Italy",
+      "id": "place-ab7368aa0556a5e6",
+      "discoveredOn": "https://skipedia.org/it/europe?page=3"
+    },
+    {
+      "url": "https://skipedia.org/it/val-cenis-lanslevillard-lanslebourg-termignon",
+      "name": "Val Cenis - Lanslevillard/Lanslebourg/Termignon",
+      "country": "France",
+      "id": "place-ce2ade71905329a9",
+      "discoveredOn": "https://skipedia.org/it/europe?page=3"
+    },
+    {
+      "url": "https://skipedia.org/it/la-clusaz-manigod",
+      "name": "La Clusaz/Manigod",
+      "country": "France",
+      "id": "place-076469018c49a071",
+      "discoveredOn": "https://skipedia.org/it/europe?page=3"
+    },
+    {
+      "url": "https://skipedia.org/it/espace-villard-correncon-villard-de-lans-correncon-en-vercors",
+      "name": "Espace Villard Corrençon - Villard-de-Lans/Corrençon-en-Vercors",
+      "country": "France",
+      "id": "place-62a3d1ecc67e9f60",
+      "discoveredOn": "https://skipedia.org/it/europe?page=3"
+    },
+    {
+      "url": "https://skipedia.org/it/schladming-planai-hochwurzen",
+      "name": "Schladming - Planai - Hochwurzen",
+      "country": "Austria",
+      "id": "place-741d1be0f223cbb2",
+      "discoveredOn": "https://skipedia.org/it/europe?page=3"
+    },
+    {
+      "url": "https://skipedia.org/it/hochkoenig-maria-alm-dienten-muehlbach",
+      "name": "Hochkönig - Maria Alm/Dienten/Mühlbach",
+      "country": "Austria",
+      "id": "place-8da4c9aec964b360",
+      "discoveredOn": "https://skipedia.org/it/europe?page=3"
+    },
+    {
+      "url": "https://skipedia.org/it/obersaxen-mundaun-val-lumnezia",
+      "name": "Obersaxen/Mundaun/Val Lumnezia",
+      "country": "Switzerland",
+      "id": "place-63a9c36ec64d5b28",
+      "discoveredOn": "https://skipedia.org/it/europe?page=3"
+    },
+    {
+      "url": "https://skipedia.org/it/cortina-dampezzo",
+      "name": "Cortina d'Ampezzo",
+      "country": "Italy",
+      "id": "place-bd5bb81ff9117914",
+      "discoveredOn": "https://skipedia.org/it/europe?page=3"
+    },
+    {
+      "url": "https://skipedia.org/it/corvatsch-furtschellas",
+      "name": "Corvatsch/Furtschellas",
+      "country": "Switzerland",
+      "id": "place-b80d1386c75ca16c",
+      "discoveredOn": "https://skipedia.org/it/europe?page=3"
+    },
+    {
+      "url": "https://skipedia.org/it/les-7-laux-prapoutel-le-pleynet-pipay",
+      "name": "Les 7 Laux - Prapoutel/Le Pleynet/Pipay",
+      "country": "France",
+      "id": "place-811084a0aa419383",
+      "discoveredOn": "https://skipedia.org/it/europe?page=4"
+    },
+    {
+      "url": "https://skipedia.org/it/isola-2000",
+      "name": "Isola 2000",
+      "country": "France",
+      "id": "place-8c20dc4e2c545946",
+      "discoveredOn": "https://skipedia.org/it/europe?page=4"
+    },
+    {
+      "url": "https://skipedia.org/it/st-johann-alpendorf",
+      "name": "St. Johann - Alpendorf",
+      "country": "Austria",
+      "id": "place-3d5f185aa12872f9",
+      "discoveredOn": "https://skipedia.org/it/europe?page=4"
+    },
+    {
+      "url": "https://skipedia.org/it/flachau",
+      "name": "Flachau",
+      "country": "Austria",
+      "id": "place-2ed0558f9240d20c",
+      "discoveredOn": "https://skipedia.org/it/europe?page=4"
+    },
+    {
+      "url": "https://skipedia.org/it/wagrain",
+      "name": "Wagrain",
+      "country": "Austria",
+      "id": "place-c4dc49dd9f7822c9",
+      "discoveredOn": "https://skipedia.org/it/europe?page=4"
+    },
+    {
+      "url": "https://skipedia.org/it/livigno",
+      "name": "Livigno",
+      "country": "Italy",
+      "id": "place-ac60f643721e668d",
+      "discoveredOn": "https://skipedia.org/it/europe?page=4"
+    },
+    {
+      "url": "https://skipedia.org/it/grimentz-zinal",
+      "name": "Grimentz/Zinal",
+      "country": "Switzerland",
+      "id": "place-ace6e8e893f79f60",
+      "discoveredOn": "https://skipedia.org/it/europe?page=4"
+    },
+    {
+      "url": "https://skipedia.org/it/sierra-nevada-pradollano",
+      "name": "Sierra Nevada - Pradollano",
+      "country": "Spain",
+      "id": "place-e43d43dbf0e5cf48",
+      "discoveredOn": "https://skipedia.org/it/europe?page=4"
+    },
+    {
+      "url": "https://skipedia.org/it/obergurgl-hochgurgl",
+      "name": "Obergurgl-Hochgurgl",
+      "country": "Austria",
+      "id": "place-cc2b4e36eba4afb2",
+      "discoveredOn": "https://skipedia.org/it/europe?page=4"
+    },
+    {
+      "url": "https://skipedia.org/it/nassfeld-hermagor",
+      "name": "Nassfeld Hermagor",
+      "country": "Austria",
+      "id": "place-cf74e02d1bd6af8a",
+      "discoveredOn": "https://skipedia.org/it/europe?page=4"
+    },
+    {
+      "url": "https://skipedia.org/it/saint-lary-soulan",
+      "name": "Saint-Lary-Soulan",
+      "country": "France",
+      "id": "place-54c19141ca422fea",
+      "discoveredOn": "https://skipedia.org/it/europe?page=4"
+    },
+    {
+      "url": "https://skipedia.org/it/artesina-mondole-ski",
+      "name": "Artesina - Mondolè ski",
+      "country": "Italy",
+      "id": "place-22c0d088416126dd",
+      "discoveredOn": "https://skipedia.org/it/europe?page=4"
+    },
+    {
+      "url": "https://skipedia.org/it/aletsch-arena-riederalp-bettmeralp-fiesch-eggishorn",
+      "name": "Aletsch Arena - Riederalp/Bettmeralp/Fiesch Eggishorn",
+      "country": "Switzerland",
+      "id": "place-4194b3c148b6e192",
+      "discoveredOn": "https://skipedia.org/it/europe?page=4"
+    },
+    {
+      "url": "https://skipedia.org/it/bad-kleinkirchheim",
+      "name": "Bad Kleinkirchheim",
+      "country": "Austria",
+      "id": "place-418c67e60feab0df",
+      "discoveredOn": "https://skipedia.org/it/europe?page=4"
+    },
+    {
+      "url": "https://skipedia.org/it/rosa-khutor",
+      "name": "Rosa Khutor",
+      "country": "Russia",
+      "id": "place-69f23f21ff0d4140",
+      "discoveredOn": "https://skipedia.org/it/europe?page=4"
+    },
+    {
+      "url": "https://skipedia.org/it/kleine-scheidegg-maennlichen-grindelwald-wengen",
+      "name": "Kleine Scheidegg/Männlichen - Grindelwald/Wengen",
+      "country": "Switzerland",
+      "id": "place-2ee897303ccce8bc",
+      "discoveredOn": "https://skipedia.org/it/europe?page=4"
+    },
+    {
+      "url": "https://skipedia.org/it/obertauern",
+      "name": "Obertauern",
+      "country": "Austria",
+      "id": "place-e32ccc51f6507bbc",
+      "discoveredOn": "https://skipedia.org/it/europe?page=4"
+    },
+    {
+      "url": "https://skipedia.org/it/ponte-di-legno-tonale-presena-glacier-temu-pontedilegno-tonale",
+      "name": "Ponte di Legno/Tonale/Presena Glacier/Temù (Pontedilegno-Tonale)",
+      "country": "Italy",
+      "id": "place-2bfb2dda4d2b1fa7",
+      "discoveredOn": "https://skipedia.org/it/europe?page=4"
+    },
+    {
+      "url": "https://skipedia.org/it/saas-fee",
+      "name": "Saas-Fee",
+      "country": "Switzerland",
+      "id": "place-abf5fdd5ea88ac6e",
+      "discoveredOn": "https://skipedia.org/it/europe?page=4"
+    },
+    {
+      "url": "https://skipedia.org/it/devoluy-superdevoluy-la-joue-du-loup",
+      "name": "Dévoluy - Superdévoluy/La Joue du Loup",
+      "country": "France",
+      "id": "place-aee93b07296c06d7",
+      "discoveredOn": "https://skipedia.org/it/europe?page=4"
+    },
+    {
+      "url": "https://skipedia.org/it/grand-tourmalet-pic-du-midi-la-mongie-bareges",
+      "name": "Grand Tourmalet/Pic du Midi - La Mongie/Barèges",
+      "country": "France",
+      "id": "place-b604d1fcf9a6d919",
+      "discoveredOn": "https://skipedia.org/it/europe?page=5"
+    },
+    {
+      "url": "https://skipedia.org/it/orcieres-merlette-1850",
+      "name": "Orcières Merlette 1850",
+      "country": "France",
+      "id": "place-15a845bd5bf82b90",
+      "discoveredOn": "https://skipedia.org/it/europe?page=5"
+    },
+    {
+      "url": "https://skipedia.org/it/les-orres",
+      "name": "Les Orres",
+      "country": "France",
+      "id": "place-f49ad54064c75efa",
+      "discoveredOn": "https://skipedia.org/it/europe?page=5"
+    },
+    {
+      "url": "https://skipedia.org/it/alpe-cimbra",
+      "name": "Alpe Cimbra",
+      "country": "Italy",
+      "id": "place-eadbcdf25dc8052d",
+      "discoveredOn": "https://skipedia.org/it/europe?page=5"
+    },
+    {
+      "url": "https://skipedia.org/it/bardonecchia",
+      "name": "Bardonecchia",
+      "country": "Italy",
+      "id": "place-53baba43334e1f71",
+      "discoveredOn": "https://skipedia.org/it/europe?page=5"
+    },
+    {
+      "url": "https://skipedia.org/it/ski-juwel-alpbachtal-wildschoenau",
+      "name": "Ski Juwel Alpbachtal Wildschönau",
+      "country": "Austria",
+      "id": "place-7686e8e2e5b6ca9b",
+      "discoveredOn": "https://skipedia.org/it/europe?page=5"
+    },
+    {
+      "url": "https://skipedia.org/it/parsenn-davos-klosters",
+      "name": "Parsenn (Davos Klosters)",
+      "country": "Switzerland",
+      "id": "place-c5bc2ebfc97b5c3b",
+      "discoveredOn": "https://skipedia.org/it/europe?page=5"
+    },
+    {
+      "url": "https://skipedia.org/it/doucy",
+      "name": "Doucy",
+      "country": "France",
+      "id": "place-8dbac70ecffc91c3",
+      "discoveredOn": "https://skipedia.org/it/europe?page=5"
+    },
+    {
+      "url": "https://skipedia.org/it/aare",
+      "name": "Åre",
+      "country": "Sweden",
+      "id": "place-f1c5e705fa496549",
+      "discoveredOn": "https://skipedia.org/it/europe?page=5"
+    },
+    {
+      "url": "https://skipedia.org/it/roccaraso-rivisondoli",
+      "name": "Roccaraso - Rivisondoli",
+      "country": "Italy",
+      "id": "place-6783319216069cbf",
+      "discoveredOn": "https://skipedia.org/it/europe?page=5"
+    },
+    {
+      "url": "https://skipedia.org/it/chamrousse",
+      "name": "Chamrousse",
+      "country": "France",
+      "id": "place-05f542c310141182",
+      "discoveredOn": "https://skipedia.org/it/europe?page=5"
+    },
+    {
+      "url": "https://skipedia.org/it/le-grand-bornand",
+      "name": "Le Grand Bornand",
+      "country": "France",
+      "id": "place-07cb286822479f39",
+      "discoveredOn": "https://skipedia.org/it/europe?page=5"
+    },
+    {
+      "url": "https://skipedia.org/it/beuil-les-launes",
+      "name": "Beuil les Launes",
+      "country": "France",
+      "id": "place-85cb2f8d818ac92f",
+      "discoveredOn": "https://skipedia.org/it/europe?page=5"
+    },
+    {
+      "url": "https://skipedia.org/it/kaltenbach-hochzillertal-hochfuegen-ski-optimal",
+      "name": "Kaltenbach - Hochzillertal/Hochfügen (SKi-optimal)",
+      "country": "Austria",
+      "id": "place-ab55f50defc2c77f",
+      "discoveredOn": "https://skipedia.org/it/europe?page=5"
+    },
+    {
+      "url": "https://skipedia.org/it/rinderberg-saanerslochgrat-horneggli-zweisimmen-saanenmoeser-schoenried-st-stephan",
+      "name": "Rinderberg/Saanerslochgrat/Horneggli - Zweisimmen/Saanenmöser/Schönried/St. Stephan",
+      "country": "Switzerland",
+      "id": "place-10d536dd59b2e562",
+      "discoveredOn": "https://skipedia.org/it/europe?page=5"
+    },
+    {
+      "url": "https://skipedia.org/it/villars-gryon-les-diablerets",
+      "name": "Villars/Gryon/Les Diablerets",
+      "country": "Switzerland",
+      "id": "place-e02175489a39d427",
+      "discoveredOn": "https://skipedia.org/it/europe?page=5"
+    },
+    {
+      "url": "https://skipedia.org/it/3-zinnen-dolomites-helm-stiergarten-rotwand-kreuzbergpass",
+      "name": "3 Zinnen Dolomites - Helm/Stiergarten/Rotwand/Kreuzbergpass",
+      "country": "Italy",
+      "id": "place-8769bf6259914e64",
+      "discoveredOn": "https://skipedia.org/it/europe?page=5"
+    },
+    {
+      "url": "https://skipedia.org/it/adelboden-lenk-chuenisbaergli-silleren-hahnenmoos-metsch",
+      "name": "Adelboden/Lenk - Chuenisbärgli/Silleren/Hahnenmoos/Metsch",
+      "country": "Switzerland",
+      "id": "place-51fe041953e3fc36",
+      "discoveredOn": "https://skipedia.org/it/europe?page=5"
+    },
+    {
+      "url": "https://skipedia.org/it/les-portes-du-mont-blanc-combloux-megeve-le-jaillet-la-giettaz",
+      "name": "Les Portes du Mont-Blanc - Combloux/Megève le Jaillet/La Giettaz",
+      "country": "France",
+      "id": "place-8ae9a10533a6c4c9",
+      "discoveredOn": "https://skipedia.org/it/europe?page=5"
+    },
+    {
+      "url": "https://skipedia.org/it/bad-gastein-bad-hofgastein-schlossalm-angertal-stubnerkogel",
+      "name": "Bad Gastein/Bad Hofgastein - Schlossalm/Angertal/Stubnerkogel",
+      "country": "Austria",
+      "id": "place-73e9f5261c81ba47",
+      "discoveredOn": "https://skipedia.org/it/europe?page=5"
+    },
+    {
+      "url": "https://skipedia.org/it/katschberg",
+      "name": "Katschberg",
+      "country": "Austria",
+      "id": "place-494666011663bd94",
+      "discoveredOn": "https://skipedia.org/it/europe?page=6"
+    },
+    {
+      "url": "https://skipedia.org/it/cerler",
+      "name": "Cerler",
+      "country": "Spain",
+      "id": "place-d2bcfa8ca60d5a4c",
+      "discoveredOn": "https://skipedia.org/it/europe?page=6"
+    },
+    {
+      "url": "https://skipedia.org/it/ax-3-domaines-ax-les-thermes",
+      "name": "Ax 3 Domaines - Ax-les-Thermes",
+      "country": "France",
+      "id": "place-4490976d3852bf26",
+      "discoveredOn": "https://skipedia.org/it/europe?page=6"
+    },
+    {
+      "url": "https://skipedia.org/it/limone-piemonte",
+      "name": "Limone Piemonte",
+      "country": "Italy",
+      "id": "place-8fd4e9168b8add96",
+      "discoveredOn": "https://skipedia.org/it/europe?page=6"
+    },
+    {
+      "url": "https://skipedia.org/it/see-im-paznauntal",
+      "name": "See im Paznauntal",
+      "country": "Austria",
+      "id": "place-e53db30abd359d8e",
+      "discoveredOn": "https://skipedia.org/it/europe?page=6"
+    },
+    {
+      "url": "https://skipedia.org/it/trysil",
+      "name": "Trysil",
+      "country": "Norway",
+      "id": "place-a6aed7591149735b",
+      "discoveredOn": "https://skipedia.org/it/europe?page=6"
+    },
+    {
+      "url": "https://skipedia.org/it/schmittenhoehe-zell-am-see",
+      "name": "Schmittenhöhe - Zell am See",
+      "country": "Austria",
+      "id": "place-7d33f6de4a02df5a",
+      "discoveredOn": "https://skipedia.org/it/europe?page=6"
+    },
+    {
+      "url": "https://skipedia.org/it/montriond",
+      "name": "Montriond",
+      "country": "France",
+      "id": "place-bda3db713030773c",
+      "discoveredOn": "https://skipedia.org/it/europe?page=6"
+    },
+    {
+      "url": "https://skipedia.org/it/damuels-mellau",
+      "name": "Damüls Mellau",
+      "country": "Austria",
+      "id": "place-6faad05f0e76a250",
+      "discoveredOn": "https://skipedia.org/it/europe?page=6"
+    },
+    {
+      "url": "https://skipedia.org/it/wildkogel-neukirchen-bramberg",
+      "name": "Wildkogel - Neukirchen/Bramberg",
+      "country": "Austria",
+      "id": "place-b1d70234b704513b",
+      "discoveredOn": "https://skipedia.org/it/europe?page=6"
+    },
+    {
+      "url": "https://skipedia.org/it/bansko",
+      "name": "Bansko",
+      "country": "Bulgaria",
+      "id": "place-008e773d68987086",
+      "discoveredOn": "https://skipedia.org/it/europe?page=6"
+    },
+    {
+      "url": "https://skipedia.org/it/puy-saint-vincent",
+      "name": "Puy-Saint-Vincent",
+      "country": "France",
+      "id": "place-fd3bf586256835fa",
+      "discoveredOn": "https://skipedia.org/it/europe?page=6"
+    },
+    {
+      "url": "https://skipedia.org/it/nauders",
+      "name": "Nauders",
+      "country": "Austria",
+      "id": "place-2d8c1cdaf28c5831",
+      "discoveredOn": "https://skipedia.org/it/europe?page=6"
+    },
+    {
+      "url": "https://skipedia.org/it/folgaria-fiorentini",
+      "name": "Folgaria/Fiorentini",
+      "country": "Italy",
+      "id": "place-28ab6f84b967fcc0",
+      "discoveredOn": "https://skipedia.org/it/europe?page=6"
+    },
+    {
+      "url": "https://skipedia.org/it/savognin",
+      "name": "Savognin",
+      "country": "Switzerland",
+      "id": "place-d9219512b62c1a89",
+      "discoveredOn": "https://skipedia.org/it/europe?page=6"
+    },
+    {
+      "url": "https://skipedia.org/it/alpe-di-siusi-seiser-alm",
+      "name": "Alpe di Siusi (Seiser Alm)",
+      "country": "Italy",
+      "id": "place-572af4253d155f70",
+      "discoveredOn": "https://skipedia.org/it/europe?page=6"
+    },
+    {
+      "url": "https://skipedia.org/it/civetta-alleghe-selva-di-cadore-palafavera-zoldo",
+      "name": "Civetta - Alleghe/Selva di Cadore/Palafavera/Zoldo",
+      "country": "Italy",
+      "id": "place-e2ef5b47882ce6a2",
+      "discoveredOn": "https://skipedia.org/it/europe?page=6"
+    },
+    {
+      "url": "https://skipedia.org/it/comprensorio-ski-civetta",
+      "name": "Comprensorio Ski Civetta",
+      "country": "Italy",
+      "id": "place-f15a0026c5dd5b92",
+      "discoveredOn": "https://skipedia.org/it/europe?page=6"
+    },
+    {
+      "url": "https://skipedia.org/it/praz-de-lys-sommand",
+      "name": "Praz de Lys Sommand",
+      "country": "France",
+      "id": "place-be8ce49db1b9ada5",
+      "discoveredOn": "https://skipedia.org/it/europe?page=6"
+    },
+    {
+      "url": "https://skipedia.org/it/andermatt-oberalp-sedrun",
+      "name": "Andermatt/Oberalp/Sedrun",
+      "country": "Switzerland",
+      "id": "place-cf13e29ac93ef808",
+      "discoveredOn": "https://skipedia.org/it/europe?page=6"
+    },
+    {
+      "url": "https://skipedia.org/it/titlis-engelberg",
+      "name": "Titlis - Engelberg",
+      "country": "Switzerland",
+      "id": "place-ee1264af4ff34bc5",
+      "discoveredOn": "https://skipedia.org/it/europe?page=7"
+    },
+    {
+      "url": "https://skipedia.org/it/scuol-motta-naluns",
+      "name": "Scuol - Motta Naluns",
+      "country": "Switzerland",
+      "id": "place-1f7da31ac1dff3eb",
+      "discoveredOn": "https://skipedia.org/it/europe?page=7"
+    },
+    {
+      "url": "https://skipedia.org/it/valfrejus",
+      "name": "Valfréjus",
+      "country": "France",
+      "id": "place-b4bdaec902f101d1",
+      "discoveredOn": "https://skipedia.org/it/europe?page=7"
+    },
+    {
+      "url": "https://skipedia.org/it/pila",
+      "name": "Pila",
+      "country": "Italy",
+      "id": "place-c540684dcdeb2570",
+      "discoveredOn": "https://skipedia.org/it/europe?page=7"
+    },
+    {
+      "url": "https://skipedia.org/it/passo-san-pellegrino-falcade",
+      "name": "Passo San Pellegrino/Falcade",
+      "country": "Italy",
+      "id": "place-e74fcb819a26f89f",
+      "discoveredOn": "https://skipedia.org/it/europe?page=7"
+    },
+    {
+      "url": "https://skipedia.org/it/dorfgastein-grossarltal",
+      "name": "Dorfgastein - Großarltal",
+      "country": "Austria",
+      "id": "place-08cbf9fe0c70cc6d",
+      "discoveredOn": "https://skipedia.org/it/europe?page=7"
+    },
+    {
+      "url": "https://skipedia.org/it/bukovel",
+      "name": "Bukovel",
+      "country": "Ukraine",
+      "id": "place-42715f28ddd95eb3",
+      "discoveredOn": "https://skipedia.org/it/europe?page=7"
+    },
+    {
+      "url": "https://skipedia.org/it/belpiano-schoeneben-malga-san-valentino-haideralm",
+      "name": "Belpiano (Schöneben)/Malga San Valentino (Haideralm)",
+      "country": "Italy",
+      "id": "place-61f997a86bc95410",
+      "discoveredOn": "https://skipedia.org/it/europe?page=7"
+    },
+    {
+      "url": "https://skipedia.org/it/flumserberg",
+      "name": "Flumserberg",
+      "country": "Switzerland",
+      "id": "place-e2d1f9bf05c92cbf",
+      "discoveredOn": "https://skipedia.org/it/europe?page=7"
+    },
+    {
+      "url": "https://skipedia.org/it/sauze-super-sauze",
+      "name": "Sauze Super Sauze",
+      "country": "France",
+      "id": "place-054841545ccae579",
+      "discoveredOn": "https://skipedia.org/it/europe?page=7"
+    },
+    {
+      "url": "https://skipedia.org/it/la-norma",
+      "name": "La Norma",
+      "country": "France",
+      "id": "place-912d1d185710df93",
+      "discoveredOn": "https://skipedia.org/it/europe?page=7"
+    },
+    {
+      "url": "https://skipedia.org/it/brandnertal",
+      "name": "Brandnertal",
+      "country": "Austria",
+      "id": "place-5f0d790e330ef220",
+      "discoveredOn": "https://skipedia.org/it/europe?page=7"
+    },
+    {
+      "url": "https://skipedia.org/it/stubaier-glacier",
+      "name": "Stubaier Glacier",
+      "country": "Austria",
+      "id": "place-25a6f0ba000436ed",
+      "discoveredOn": "https://skipedia.org/it/europe?page=7"
+    },
+    {
+      "url": "https://skipedia.org/it/hintertuxer-glacier",
+      "name": "Hintertuxer Glacier",
+      "country": "Austria",
+      "id": "place-4f63df6afe4ce2d4",
+      "discoveredOn": "https://skipedia.org/it/europe?page=7"
+    },
+    {
+      "url": "https://skipedia.org/it/arabba-marmolada",
+      "name": "Arabba/Marmolada",
+      "country": "Italy",
+      "id": "place-63aad017da9e30d1",
+      "discoveredOn": "https://skipedia.org/it/europe?page=7"
+    },
+    {
+      "url": "https://skipedia.org/it/pal-arinsal-la-massana",
+      "name": "Pal/Arinsal - La Massana",
+      "country": "Andorra",
+      "id": "place-a69ba6710741fbc7",
+      "discoveredOn": "https://skipedia.org/it/europe?page=7"
+    },
+    {
+      "url": "https://skipedia.org/it/macugnaga",
+      "name": "Macugnaga",
+      "country": "Italy",
+      "id": "place-392d96438047d236",
+      "discoveredOn": "https://skipedia.org/it/europe?page=7"
+    },
+    {
+      "url": "https://skipedia.org/it/kitzsteinhorn-maiskogel-kaprun",
+      "name": "Kitzsteinhorn/Maiskogel - Kaprun",
+      "country": "Austria",
+      "id": "place-296d2b1b7d309aec",
+      "discoveredOn": "https://skipedia.org/it/europe?page=7"
+    },
+    {
+      "url": "https://skipedia.org/it/asiago",
+      "name": "Asiago",
+      "country": "Italy",
+      "id": "place-e330b148d0ff2e9d",
+      "discoveredOn": "https://skipedia.org/it/europe?page=7"
+    },
+    {
+      "url": "https://skipedia.org/it/san-martino-di-castrozza",
+      "name": "San Martino di Castrozza",
+      "country": "Italy",
+      "id": "place-0977fa3148054b72",
+      "discoveredOn": "https://skipedia.org/it/europe?page=7"
+    },
+    {
+      "url": "https://skipedia.org/it/meiringen-hasliberg",
+      "name": "Meiringen-Hasliberg",
+      "country": "Switzerland",
+      "id": "place-281299a3d5956127",
+      "discoveredOn": "https://skipedia.org/it/europe?page=8"
+    },
+    {
+      "url": "https://skipedia.org/it/disentis",
+      "name": "Disentis",
+      "country": "Switzerland",
+      "id": "place-56d70011afdefd34",
+      "discoveredOn": "https://skipedia.org/it/europe?page=8"
+    },
+    {
+      "url": "https://skipedia.org/it/les-karellis",
+      "name": "Les Karellis",
+      "country": "France",
+      "id": "place-27d585f5e4f699f6",
+      "discoveredOn": "https://skipedia.org/it/europe?page=8"
+    },
+    {
+      "url": "https://skipedia.org/it/luz-ardiden",
+      "name": "Luz Ardiden",
+      "country": "France",
+      "id": "place-be226a7aa80bd1eb",
+      "discoveredOn": "https://skipedia.org/it/europe?page=8"
+    },
+    {
+      "url": "https://skipedia.org/it/le-lioran",
+      "name": "Le Lioran",
+      "country": "France",
+      "id": "place-e771eea20158bcfa",
+      "discoveredOn": "https://skipedia.org/it/europe?page=8"
+    },
+    {
+      "url": "https://skipedia.org/it/st-luc-chandolin",
+      "name": "St-Luc Chandolin",
+      "country": "Switzerland",
+      "id": "place-a905930255974721",
+      "discoveredOn": "https://skipedia.org/it/europe?page=8"
+    },
+    {
+      "url": "https://skipedia.org/it/borovets",
+      "name": "Borovets",
+      "country": "Bulgaria",
+      "id": "place-3cdb02cab8c51c43",
+      "discoveredOn": "https://skipedia.org/it/europe?page=8"
+    },
+    {
+      "url": "https://skipedia.org/it/anzere",
+      "name": "Anzère",
+      "country": "Switzerland",
+      "id": "place-d038c65957a93860",
+      "discoveredOn": "https://skipedia.org/it/europe?page=8"
+    },
+    {
+      "url": "https://skipedia.org/it/eggli-la-videmanette-gstaad-saanen-rougemont",
+      "name": "Eggli/La Videmanette - Gstaad/Saanen/Rougemont",
+      "country": "Switzerland",
+      "id": "place-039e7dcbb898fc18",
+      "discoveredOn": "https://skipedia.org/it/europe?page=8"
+    },
+    {
+      "url": "https://skipedia.org/it/bolquere-pyrenees-2000",
+      "name": "Bolquère - Pyrénées 2000",
+      "country": "France",
+      "id": "place-27e8a8b890117781",
+      "discoveredOn": "https://skipedia.org/it/europe?page=8"
+    },
+    {
+      "url": "https://skipedia.org/it/brevent-flegere-chamonix",
+      "name": "Brévent/Flégère (Chamonix)",
+      "country": "France",
+      "id": "place-99c330cd890df136",
+      "discoveredOn": "https://skipedia.org/it/europe?page=8"
+    },
+    {
+      "url": "https://skipedia.org/it/belvedere-col-rodella-ciampac-buffaure-canazei-campitello-alba-pozza-di-fassa",
+      "name": "Belvedere/Col Rodella/Ciampac/Buffaure - Canazei/Campitello/Alba/Pozza di Fassa",
+      "country": "Italy",
+      "id": "place-5024fe5ed1d75f81",
+      "discoveredOn": "https://skipedia.org/it/europe?page=8"
+    },
+    {
+      "url": "https://skipedia.org/it/gitschberg-jochtal",
+      "name": "Gitschberg Jochtal",
+      "country": "Italy",
+      "id": "place-6b5cf8b9d83af772",
+      "discoveredOn": "https://skipedia.org/it/europe?page=8"
+    },
+    {
+      "url": "https://skipedia.org/it/kopaonik",
+      "name": "Kopaonik",
+      "country": "Serbia",
+      "id": "place-866446ddf52559bf",
+      "discoveredOn": "https://skipedia.org/it/europe?page=8"
+    },
+    {
+      "url": "https://skipedia.org/it/les-houches-saint-gervais-prarion-bellevue-chamonix",
+      "name": "Les Houches/Saint-Gervais - Prarion/Bellevue (Chamonix)",
+      "country": "France",
+      "id": "place-45c04251499103f5",
+      "discoveredOn": "https://skipedia.org/it/europe?page=8"
+    },
+    {
+      "url": "https://skipedia.org/it/heiligenblut-grossglockner",
+      "name": "Heiligenblut - Grossglockner",
+      "country": "Austria",
+      "id": "place-5076185277d6f048",
+      "discoveredOn": "https://skipedia.org/it/europe?page=8"
+    },
+    {
+      "url": "https://skipedia.org/it/aussois",
+      "name": "Aussois",
+      "country": "France",
+      "id": "place-da79a18fc0b0657c",
+      "discoveredOn": "https://skipedia.org/it/europe?page=9"
+    },
+    {
+      "url": "https://skipedia.org/it/alpe-du-grand-serre",
+      "name": "Alpe du Grand Serre",
+      "country": "France",
+      "id": "place-c8c82411d9c23920",
+      "discoveredOn": "https://skipedia.org/it/europe?page=8"
+    },
+    {
+      "url": "https://skipedia.org/it/kaunertaler-glacier",
+      "name": "Kaunertaler Glacier",
+      "country": "Austria",
+      "id": "place-78127e77630d9d54",
+      "discoveredOn": "https://skipedia.org/it/europe?page=8"
+    },
+    {
+      "url": "https://skipedia.org/it/les-angles",
+      "name": "Les Angles",
+      "country": "France",
+      "id": "place-735abbc95f69af13",
+      "discoveredOn": "https://skipedia.org/it/europe?page=8"
+    },
+    {
+      "url": "https://skipedia.org/it/schilthorn-muerren-lauterbrunnen",
+      "name": "Schilthorn - Mürren/Lauterbrunnen",
+      "country": "Switzerland",
+      "id": "place-50c201ff7290983f",
+      "discoveredOn": "https://skipedia.org/it/europe?page=9"
+    },
+    {
+      "url": "https://skipedia.org/it/hochzeiger",
+      "name": "Hochzeiger",
+      "country": "Austria",
+      "id": "place-99d21ad1e9e861e9",
+      "discoveredOn": "https://skipedia.org/it/europe?page=9"
+    },
+    {
+      "url": "https://skipedia.org/it/la-tzoumaz-savoleyres",
+      "name": "La Tzoumaz - Savoleyres",
+      "country": "Switzerland",
+      "id": "place-7b26e94d6118ebbb",
+      "discoveredOn": "https://skipedia.org/it/europe?page=9"
+    },
+    {
+      "url": "https://skipedia.org/it/yllaes",
+      "name": "Ylläs",
+      "country": "Finland",
+      "id": "place-0771f99226f53b09",
+      "discoveredOn": "https://skipedia.org/it/europe?page=9"
+    },
+    {
+      "url": "https://skipedia.org/it/vaujany",
+      "name": "Vaujany",
+      "country": "France",
+      "id": "place-695b32e5a60a0c74",
+      "discoveredOn": "https://skipedia.org/it/europe?page=9"
+    },
+    {
+      "url": "https://skipedia.org/it/saint-gervais-mont-blanc",
+      "name": "Saint Gervais Mont-Blanc",
+      "country": "France",
+      "id": "place-256e0081bb6c9240",
+      "discoveredOn": "https://skipedia.org/it/europe?page=9"
+    },
+    {
+      "url": "https://skipedia.org/it/gazprom-mountain-resort",
+      "name": "Gazprom Mountain Resort",
+      "country": "Russia",
+      "id": "place-c943d989c67175bf",
+      "discoveredOn": "https://skipedia.org/it/europe?page=9"
+    },
+    {
+      "url": "https://skipedia.org/it/jasna-nizke-tatry-chopok",
+      "name": "Jasná Nízke Tatry - Chopok",
+      "country": "Slovakia",
+      "id": "place-c99200eb1c0818d7",
+      "discoveredOn": "https://skipedia.org/it/europe?page=9"
+    },
+    {
+      "url": "https://skipedia.org/it/jahorina",
+      "name": "Jahorina",
+      "country": "Bosnia and Herzegovina",
+      "id": "place-6630bf7f6a73af6d",
+      "discoveredOn": "https://skipedia.org/it/europe?page=9"
+    },
+    {
+      "url": "https://skipedia.org/it/dachstein-west",
+      "name": "Dachstein West",
+      "country": "Austria",
+      "id": "place-c0a618b3890774cb",
+      "discoveredOn": "https://skipedia.org/it/europe?page=9"
+    },
+    {
+      "url": "https://skipedia.org/it/hafjell",
+      "name": "Hafjell",
+      "country": "Norway",
+      "id": "place-386be53b23dffbe7",
+      "discoveredOn": "https://skipedia.org/it/europe?page=9"
+    },
+    {
+      "url": "https://skipedia.org/it/chaeserrugg-unterwasser-alt-st-johann-toggenburg",
+      "name": "Chäserrugg - Unterwasser/Alt St. Johann (Toggenburg)",
+      "country": "Switzerland",
+      "id": "place-1c01a88d53cde734",
+      "discoveredOn": "https://skipedia.org/it/europe?page=9"
+    },
+    {
+      "url": "https://skipedia.org/it/candanchu",
+      "name": "Candanchú",
+      "country": "Spain",
+      "id": "place-1ba991e212e97756",
+      "discoveredOn": "https://skipedia.org/it/europe?page=9"
+    },
+    {
+      "url": "https://skipedia.org/it/bormio",
+      "name": "Bormio",
+      "country": "Italy",
+      "id": "place-596a233565bd6fe4",
+      "discoveredOn": "https://skipedia.org/it/europe?page=9"
+    },
+    {
+      "url": "https://skipedia.org/it/hoch-ybrig",
+      "name": "Hoch-Ybrig",
+      "country": "Switzerland",
+      "id": "place-6e02aa47178f3776",
+      "discoveredOn": "https://skipedia.org/it/europe?page=10"
+    },
+    {
+      "url": "https://skipedia.org/it/grosseck-speiereck",
+      "name": "Großeck - Speiereck",
+      "country": "Austria",
+      "id": "place-89faa8491da64d7f",
+      "discoveredOn": "https://skipedia.org/it/europe?page=9"
+    },
+    {
+      "url": "https://skipedia.org/it/porte-puymorens",
+      "name": "Porte Puymorens",
+      "country": "France",
+      "id": "place-70f6632d9f3b0a86",
+      "discoveredOn": "https://skipedia.org/it/europe?page=9"
+    },
+    {
+      "url": "https://skipedia.org/it/aprica",
+      "name": "Aprica",
+      "country": "Italy",
+      "id": "place-a2d8e31acaf77587",
+      "discoveredOn": "https://skipedia.org/it/europe?page=9"
+    },
+    {
+      "url": "https://skipedia.org/it/saint-jean-d-aulps",
+      "name": "Saint Jean d'Aulps",
+      "country": "France",
+      "id": "place-297f6ea8378336c4",
+      "discoveredOn": "https://skipedia.org/it/europe?page=10"
+    },
+    {
+      "url": "https://skipedia.org/it/cimone",
+      "name": "Cimone",
+      "country": "Italy",
+      "id": "place-bad50011fa8afd50",
+      "discoveredOn": "https://skipedia.org/it/europe?page=10"
+    },
+    {
+      "url": "https://skipedia.org/it/kuehtai",
+      "name": "Kühtai",
+      "country": "Austria",
+      "id": "place-2711cbe4c8c6b18f",
+      "discoveredOn": "https://skipedia.org/it/europe?page=10"
+    },
+    {
+      "url": "https://skipedia.org/it/latemar-obereggen-pampeago-predazzo",
+      "name": "Latemar - Obereggen/Pampeago/Predazzo",
+      "country": "Italy",
+      "id": "place-c3e8f0e77440c20f",
+      "discoveredOn": "https://skipedia.org/it/europe?page=10"
+    },
+    {
+      "url": "https://skipedia.org/it/first-grindelwald",
+      "name": "First - Grindelwald",
+      "country": "Switzerland",
+      "id": "place-b9f4053d1fd68ae9",
+      "discoveredOn": "https://skipedia.org/it/europe?page=10"
+    },
+    {
+      "url": "https://skipedia.org/it/leukerbad",
+      "name": "Leukerbad",
+      "country": "Switzerland",
+      "id": "place-d9872f2a3e280321",
+      "discoveredOn": "https://skipedia.org/it/europe?page=10"
+    },
+    {
+      "url": "https://skipedia.org/it/arolla",
+      "name": "Arolla",
+      "country": "Switzerland",
+      "id": "place-f5b4cb73fbb17846",
+      "discoveredOn": "https://skipedia.org/it/europe?page=10"
+    },
+    {
+      "url": "https://skipedia.org/it/almenwelt-lofer",
+      "name": "Almenwelt Lofer",
+      "country": "Austria",
+      "id": "place-fbbbbbc720f1eee1",
+      "discoveredOn": "https://skipedia.org/it/europe?page=10"
+    },
+    {
+      "url": "https://skipedia.org/it/zauchensee-flachauwinkl",
+      "name": "Zauchensee/Flachauwinkl",
+      "country": "Austria",
+      "id": "place-3a9b8704313a75db",
+      "discoveredOn": "https://skipedia.org/it/europe?page=10"
+    },
+    {
+      "url": "https://skipedia.org/it/tandaadalen-hundfjaellet-saelen",
+      "name": "Tandådalen/Hundfjället (Sälen)",
+      "country": "Sweden",
+      "id": "place-1389ed4c0a9db712",
+      "discoveredOn": "https://skipedia.org/it/europe?page=10"
+    },
+    {
+      "url": "https://skipedia.org/it/kolasin-1450-kolasin-1600",
+      "name": "Kolašin 1450/Kolašin 1600",
+      "country": "Montenegro",
+      "id": "place-06ca2595b67d9f3d",
+      "discoveredOn": "https://skipedia.org/it/europe?page=10"
+    },
+    {
+      "url": "https://skipedia.org/it/boi-tauell",
+      "name": "Boí Taüll",
+      "country": "Spain",
+      "id": "place-e71ea163e4c14cc8",
+      "discoveredOn": "https://skipedia.org/it/europe?page=10"
+    },
+    {
+      "url": "https://skipedia.org/it/hemsedal",
+      "name": "Hemsedal",
+      "country": "Norway",
+      "id": "place-b353c8379f9c66ac",
+      "discoveredOn": "https://skipedia.org/it/europe?page=10"
+    },
+    {
+      "url": "https://skipedia.org/it/abetone",
+      "name": "Abetone",
+      "country": "Italy",
+      "id": "place-57b5a6dd6142f881",
+      "discoveredOn": "https://skipedia.org/it/europe?page=10"
+    },
+    {
+      "url": "https://skipedia.org/it/golm",
+      "name": "Golm",
+      "country": "Austria",
+      "id": "place-c83ad439b109d35a",
+      "discoveredOn": "https://skipedia.org/it/europe?page=10"
+    },
+    {
+      "url": "https://skipedia.org/it/la-pierre-st-martin",
+      "name": "La Pierre St Martin",
+      "country": "France",
+      "id": "place-7244c5e64f9a3d50",
+      "discoveredOn": "https://skipedia.org/it/europe?page=10"
+    },
+    {
+      "url": "https://skipedia.org/it/graechen",
+      "name": "Grächen",
+      "country": "Switzerland",
+      "id": "place-b988febcc7381caa",
+      "discoveredOn": "https://skipedia.org/it/europe?page=10"
+    },
+    {
+      "url": "https://skipedia.org/it/pizol-bad-ragaz-wangs",
+      "name": "Pizol - Bad Ragaz/Wangs",
+      "country": "Switzerland",
+      "id": "place-296f668b8b6949a5",
+      "discoveredOn": "https://skipedia.org/it/europe?page=10"
+    },
+    {
+      "url": "https://skipedia.org/it/tauplitz-bad-mitterndorf",
+      "name": "Tauplitz - Bad Mitterndorf",
+      "country": "Austria",
+      "id": "place-0f569410c76978b9",
+      "discoveredOn": "https://skipedia.org/it/europe?page=10"
+    },
+    {
+      "url": "https://skipedia.org/it/galtuer-silvapark",
+      "name": "Galtür - Silvapark",
+      "country": "Austria",
+      "id": "place-f197ba1249a4d033",
+      "discoveredOn": "https://skipedia.org/it/europe?page=11"
+    },
+    {
+      "url": "https://skipedia.org/it/courmayeur",
+      "name": "Courmayeur",
+      "country": "Italy",
+      "id": "place-033f8105174142be",
+      "discoveredOn": "https://skipedia.org/it/europe?page=11"
+    },
+    {
+      "url": "https://skipedia.org/it/sainte-foy-tarentaise",
+      "name": "Sainte Foy Tarentaise",
+      "country": "France",
+      "id": "place-dd4b323daefd4071",
+      "discoveredOn": "https://skipedia.org/it/europe?page=11"
+    },
+    {
+      "url": "https://skipedia.org/it/turracher-hoehe",
+      "name": "Turracher Höhe",
+      "country": "Austria",
+      "id": "place-4068548292fba39a",
+      "discoveredOn": "https://skipedia.org/it/europe?page=11"
+    },
+    {
+      "url": "https://skipedia.org/it/plose-brixen-bressanone",
+      "name": "Plose - Brixen (Bressanone)",
+      "country": "Italy",
+      "id": "place-e3d92c62cca19f31",
+      "discoveredOn": "https://skipedia.org/it/europe?page=11"
+    },
+    {
+      "url": "https://skipedia.org/it/hovden",
+      "name": "Hovden",
+      "country": "Norway",
+      "id": "place-c455c6f035d92a2f",
+      "discoveredOn": "https://skipedia.org/it/europe?page=11"
+    },
+    {
+      "url": "https://skipedia.org/it/kreischberg",
+      "name": "Kreischberg",
+      "country": "Austria",
+      "id": "place-d77b4237cdfbb531",
+      "discoveredOn": "https://skipedia.org/it/europe?page=11"
+    },
+    {
+      "url": "https://skipedia.org/it/steinplatte-winklmoosalm-waidring-reit-im-winkl",
+      "name": "Steinplatte Winklmoosalm - Waidring/Reit im Winkl",
+      "country": "Austria",
+      "id": "place-dcc39084d1e6074f",
+      "discoveredOn": "https://skipedia.org/it/europe?page=11"
+    },
+    {
+      "url": "https://skipedia.org/it/lindvallen-hoegfjaellet-saelen",
+      "name": "Lindvallen/Högfjället (Sälen)",
+      "country": "Sweden",
+      "id": "place-62017f7d84a0e7d1",
+      "discoveredOn": "https://skipedia.org/it/europe?page=11"
+    },
+    {
+      "url": "https://skipedia.org/it/val-senales-glacier-schnalstaler-gletscher",
+      "name": "Val Senales Glacier (Schnalstaler Gletscher)",
+      "country": "Italy",
+      "id": "place-eb753f094cf89eac",
+      "discoveredOn": "https://skipedia.org/it/europe?page=11"
+    },
+    {
+      "url": "https://skipedia.org/it/betelberg-lenk",
+      "name": "Betelberg - Lenk",
+      "country": "Switzerland",
+      "id": "place-507fd296eaf4f040",
+      "discoveredOn": "https://skipedia.org/it/europe?page=11"
+    },
+    {
+      "url": "https://skipedia.org/it/soerenberg",
+      "name": "Sörenberg",
+      "country": "Switzerland",
+      "id": "place-194424e6e0f7a500",
+      "discoveredOn": "https://skipedia.org/it/europe?page=11"
+    },
+    {
+      "url": "https://skipedia.org/it/evolene",
+      "name": "Evolène",
+      "country": "Switzerland",
+      "id": "place-b33b26d103ac74f0",
+      "discoveredOn": "https://skipedia.org/it/europe?page=11"
+    },
+    {
+      "url": "https://skipedia.org/it/peyragudes",
+      "name": "Peyragudes",
+      "country": "France",
+      "id": "place-7faf60e4bd1477a6",
+      "discoveredOn": "https://skipedia.org/it/europe?page=11"
+    },
+    {
+      "url": "https://skipedia.org/it/speikboden-skiworld-ahrntal",
+      "name": "Speikboden - Skiworld Ahrntal",
+      "country": "Italy",
+      "id": "place-70800ac0ee564405",
+      "discoveredOn": "https://skipedia.org/it/europe?page=11"
+    },
+    {
+      "url": "https://skipedia.org/it/jakobshorn-davos-klosters",
+      "name": "Jakobshorn (Davos Klosters)",
+      "country": "Switzerland",
+      "id": "place-436ecbaf5b6da9ec",
+      "discoveredOn": "https://skipedia.org/it/europe?page=11"
+    },
+    {
+      "url": "https://skipedia.org/it/idre-fjaell",
+      "name": "Idre Fjäll",
+      "country": "Sweden",
+      "id": "place-88c79e2765ce19e2",
+      "discoveredOn": "https://skipedia.org/it/europe?page=11"
+    },
+    {
+      "url": "https://skipedia.org/it/balderschwang-hochschelpen-riedberger-horn",
+      "name": "Balderschwang - Hochschelpen/Riedberger Horn",
+      "country": "Germany",
+      "id": "place-edffe34be63f935c",
+      "discoveredOn": "https://skipedia.org/it/europe?page=11"
+    },
+    {
+      "url": "https://skipedia.org/it/axamer-lizum",
+      "name": "Axamer Lizum",
+      "country": "Austria",
+      "id": "place-2962a0d6cda045ea",
+      "discoveredOn": "https://skipedia.org/it/europe?page=11"
+    },
+    {
+      "url": "https://skipedia.org/it/klausberg-skiworld-ahrntal",
+      "name": "Klausberg - Skiworld Ahrntal",
+      "country": "Italy",
+      "id": "place-21ad25903fd1d459",
+      "discoveredOn": "https://skipedia.org/it/europe?page=11"
+    },
+    {
+      "url": "https://skipedia.org/it/sulden-am-ortler-solda-allortles",
+      "name": "Sulden am Ortler (Solda all'Ortles)",
+      "country": "Italy",
+      "id": "place-01aea2e98c759f62",
+      "discoveredOn": "https://skipedia.org/it/europe?page=12"
+    },
+    {
+      "url": "https://skipedia.org/it/grossglockner-resort-kals-matrei",
+      "name": "Großglockner Resort Kals-Matrei",
+      "country": "Austria",
+      "id": "place-387a9a0256ad3cba",
+      "discoveredOn": "https://skipedia.org/it/europe?page=12"
+    },
+    {
+      "url": "https://skipedia.org/it/carezza",
+      "name": "Carezza",
+      "country": "Italy",
+      "id": "place-a2d26fdfd3b812a3",
+      "discoveredOn": "https://skipedia.org/it/europe?page=12"
+    },
+    {
+      "url": "https://skipedia.org/it/st-johann-in-tirol-oberndorf-harschbichl",
+      "name": "St. Johann in Tirol/Oberndorf - Harschbichl",
+      "country": "Austria",
+      "id": "place-b7db57f77ebabefe",
+      "discoveredOn": "https://skipedia.org/it/europe?page=12"
+    },
+    {
+      "url": "https://skipedia.org/it/brigels-waltensburg-andiast",
+      "name": "Brigels/Waltensburg/Andiast",
+      "country": "Switzerland",
+      "id": "place-63d86515d6caa9f1",
+      "discoveredOn": "https://skipedia.org/it/europe?page=12"
+    },
+    {
+      "url": "https://skipedia.org/it/meran-2000",
+      "name": "Meran 2000",
+      "country": "Italy",
+      "id": "place-15cfb4d9d8d63c16",
+      "discoveredOn": "https://skipedia.org/it/europe?page=12"
+    },
+    {
+      "url": "https://skipedia.org/it/garmisch-classic-garmisch-partenkirchen",
+      "name": "Garmisch-Classic - Garmisch-Partenkirchen",
+      "country": "Germany",
+      "id": "place-2fef97e3eaed2df1",
+      "discoveredOn": "https://skipedia.org/it/europe?page=12"
+    },
+    {
+      "url": "https://skipedia.org/it/elm-im-sernftal",
+      "name": "Elm im Sernftal",
+      "country": "Switzerland",
+      "id": "place-bf4a7c60ae45ffce",
+      "discoveredOn": "https://skipedia.org/it/europe?page=12"
+    },
+    {
+      "url": "https://skipedia.org/it/glenshee",
+      "name": "Glenshee",
+      "country": "United Kingdom",
+      "id": "place-acfa027b00c890d3",
+      "discoveredOn": "https://skipedia.org/it/europe?page=12"
+    },
+    {
+      "url": "https://skipedia.org/it/diedamskopf",
+      "name": "Diedamskopf",
+      "country": "Austria",
+      "id": "place-2ba570f5c5754cd9",
+      "discoveredOn": "https://skipedia.org/it/europe?page=12"
+    },
+    {
+      "url": "https://skipedia.org/it/chabanon",
+      "name": "Chabanon",
+      "country": "France",
+      "id": "place-ce3d8476a7741ee5",
+      "discoveredOn": "https://skipedia.org/it/europe?page=12"
+    },
+    {
+      "url": "https://skipedia.org/it/port-del-comte",
+      "name": "Port Del Comte",
+      "country": "Spain",
+      "id": "place-386ad354cb2edc1b",
+      "discoveredOn": "https://skipedia.org/it/europe?page=12"
+    },
+    {
+      "url": "https://skipedia.org/it/guzet",
+      "name": "Guzet",
+      "country": "France",
+      "id": "place-ff3cf4eeb37ea8b8",
+      "discoveredOn": "https://skipedia.org/it/europe?page=12"
+    },
+    {
+      "url": "https://skipedia.org/it/leysin-les-mosses-la-lecherette",
+      "name": "Leysin - Les Mosses - La Lécherette",
+      "country": "Switzerland",
+      "id": "place-b90a4dfe915b2e08",
+      "discoveredOn": "https://skipedia.org/it/europe?page=12"
+    },
+    {
+      "url": "https://skipedia.org/it/maniva-ski",
+      "name": "Maniva Ski",
+      "country": "Italy",
+      "id": "place-1ed3c5c9c6022cd6",
+      "discoveredOn": "https://skipedia.org/it/europe?page=12"
+    },
+    {
+      "url": "https://skipedia.org/it/superbesse-puy-de-sancy",
+      "name": "SuperBesse - Puy de Sancy",
+      "country": "France",
+      "id": "place-73f72fa2523d1c6a",
+      "discoveredOn": "https://skipedia.org/it/europe?page=12"
+    },
+    {
+      "url": "https://skipedia.org/it/pitztaler-glacier",
+      "name": "Pitztaler Glacier",
+      "country": "Austria",
+      "id": "place-565e33a91e896fd8",
+      "discoveredOn": "https://skipedia.org/it/europe?page=12"
+    },
+    {
+      "url": "https://skipedia.org/it/hinterstoder-hoess",
+      "name": "Hinterstoder - Höss",
+      "country": "Austria",
+      "id": "place-efb7b8b78201b980",
+      "discoveredOn": "https://skipedia.org/it/europe?page=12"
+    },
+    {
+      "url": "https://skipedia.org/it/astun",
+      "name": "Astún",
+      "country": "Spain",
+      "id": "place-85d193ceb3d2f454",
+      "discoveredOn": "https://skipedia.org/it/europe?page=12"
+    },
+    {
+      "url": "https://skipedia.org/it/san-bernardino",
+      "name": "San Bernardino",
+      "country": "Switzerland",
+      "id": "place-7a3c91eaf7ec1deb",
+      "discoveredOn": "https://skipedia.org/it/europe?page=12"
+    },
+    {
+      "url": "https://skipedia.org/it/kvitfjell",
+      "name": "Kvitfjell",
+      "country": "Norway",
+      "id": "place-6ecde61b84a8782a",
+      "discoveredOn": "https://skipedia.org/it/europe?page=13"
+    },
+    {
+      "url": "https://skipedia.org/it/levi",
+      "name": "Levi",
+      "country": "Finland",
+      "id": "place-cf4ea32d3f11ef2a",
+      "discoveredOn": "https://skipedia.org/it/europe?page=13"
+    },
+    {
+      "url": "https://skipedia.org/it/belalp-blatten",
+      "name": "Belalp - Blatten",
+      "country": "Switzerland",
+      "id": "place-79500155f02b59fc",
+      "discoveredOn": "https://skipedia.org/it/europe?page=13"
+    },
+    {
+      "url": "https://skipedia.org/it/hochoetz-oetz",
+      "name": "Hochoetz - Oetz",
+      "country": "Austria",
+      "id": "place-bdada7d5fdd5ea51",
+      "discoveredOn": "https://skipedia.org/it/europe?page=13"
+    },
+    {
+      "url": "https://skipedia.org/it/lauchernalp-loetschental",
+      "name": "Lauchernalp - Lötschental",
+      "country": "Switzerland",
+      "id": "place-d563876e59d63f9d",
+      "discoveredOn": "https://skipedia.org/it/europe?page=13"
+    },
+    {
+      "url": "https://skipedia.org/it/paganella-andalo",
+      "name": "Paganella - Andalo",
+      "country": "Italy",
+      "id": "place-b31e2fe1b3e1e4c0",
+      "discoveredOn": "https://skipedia.org/it/europe?page=13"
+    },
+    {
+      "url": "https://skipedia.org/it/madesimo",
+      "name": "Madesimo",
+      "country": "Italy",
+      "id": "place-58f2873d4d4ec460",
+      "discoveredOn": "https://skipedia.org/it/europe?page=13"
+    },
+    {
+      "url": "https://skipedia.org/it/fellhorn-kanzelwand-oberstdorf-riezlern",
+      "name": "Fellhorn/Kanzelwand - Oberstdorf/Riezlern",
+      "country": "Germany",
+      "id": "place-a745a14c9d46aaf1",
+      "discoveredOn": "https://skipedia.org/it/europe?page=13"
+    },
+    {
+      "url": "https://skipedia.org/it/cauterets",
+      "name": "Cauterets",
+      "country": "France",
+      "id": "place-e4e2a5631b483a5e",
+      "discoveredOn": "https://skipedia.org/it/europe?page=13"
+    },
+    {
+      "url": "https://skipedia.org/it/innerkrems",
+      "name": "Innerkrems",
+      "country": "Austria",
+      "id": "place-62c7ba07012b4f0e",
+      "discoveredOn": "https://skipedia.org/it/europe?page=13"
+    },
+    {
+      "url": "https://skipedia.org/it/hauser-kaibling-haus-im-ennstal",
+      "name": "Hauser Kaibling - Haus im Ennstal",
+      "country": "Austria",
+      "id": "place-65089023adb58f12",
+      "discoveredOn": "https://skipedia.org/it/europe?page=13"
+    },
+    {
+      "url": "https://skipedia.org/it/kappl",
+      "name": "Kappl",
+      "country": "Austria",
+      "id": "place-23bf42a88fca0762",
+      "discoveredOn": "https://skipedia.org/it/europe?page=13"
+    },
+    {
+      "url": "https://skipedia.org/it/melchsee-frutt",
+      "name": "Melchsee - Frutt",
+      "country": "Switzerland",
+      "id": "place-1d3be2f67bc08023",
+      "discoveredOn": "https://skipedia.org/it/europe?page=13"
+    },
+    {
+      "url": "https://skipedia.org/it/moelltaler-glacier",
+      "name": "Mölltaler Glacier",
+      "country": "Austria",
+      "id": "place-6399fe5fa8c038d5",
+      "discoveredOn": "https://skipedia.org/it/europe?page=13"
+    },
+    {
+      "url": "https://skipedia.org/it/bichlbach-berwang",
+      "name": "Bichlbach - Berwang",
+      "country": "Austria",
+      "id": "place-64c395119f3a8d2c",
+      "discoveredOn": "https://skipedia.org/it/europe?page=13"
+    },
+    {
+      "url": "https://skipedia.org/it/diavolezza-lagalb",
+      "name": "Diavolezza/Lagalb",
+      "country": "Switzerland",
+      "id": "place-3eb7e79bcca6a690",
+      "discoveredOn": "https://skipedia.org/it/europe?page=13"
+    },
+    {
+      "url": "https://skipedia.org/it/gaustablikk-rjukan",
+      "name": "Gaustablikk - Rjukan",
+      "country": "Norway",
+      "id": "place-6822373ba7660a35",
+      "discoveredOn": "https://skipedia.org/it/europe?page=13"
+    },
+    {
+      "url": "https://skipedia.org/it/panticosa",
+      "name": "Panticosa",
+      "country": "Spain",
+      "id": "place-91e9f4e92e431da7",
+      "discoveredOn": "https://skipedia.org/it/europe?page=13"
+    },
+    {
+      "url": "https://skipedia.org/it/mariborsko-pohorje-maribor",
+      "name": "Mariborsko Pohorje - Maribor",
+      "country": "Slovenia",
+      "id": "place-7555d5845d1a5bc3",
+      "discoveredOn": "https://skipedia.org/it/europe?page=13"
+    },
+    {
+      "url": "https://skipedia.org/it/san-domenico-alpe-ciamporino",
+      "name": "San Domenico - Alpe Ciamporino",
+      "country": "Italy",
+      "id": "place-af60724862c8c5dd",
+      "discoveredOn": "https://skipedia.org/it/europe?page=13"
+    },
+    {
+      "url": "https://skipedia.org/it/stoos",
+      "name": "Stoos",
+      "country": "Switzerland",
+      "id": "place-9b3d9fe46a8fcdd7",
+      "discoveredOn": "https://skipedia.org/it/europe?page=14"
+    },
+    {
+      "url": "https://skipedia.org/it/albiez-montrond",
+      "name": "Albiez Montrond",
+      "country": "France",
+      "id": "place-689501b0bd32c1cd",
+      "discoveredOn": "https://skipedia.org/it/europe?page=14"
+    },
+    {
+      "url": "https://skipedia.org/it/piani-di-bobbio",
+      "name": "Piani di Bobbio",
+      "country": "Italy",
+      "id": "place-8e74d250792cdbcd",
+      "discoveredOn": "https://skipedia.org/it/europe?page=14"
+    },
+    {
+      "url": "https://skipedia.org/it/nax",
+      "name": "Nax",
+      "country": "Switzerland",
+      "id": "place-96feea12b967b1fd",
+      "discoveredOn": "https://skipedia.org/it/europe?page=14"
+    },
+    {
+      "url": "https://skipedia.org/it/sangiacomo-di-roburent",
+      "name": "Sangiacomo di Roburent",
+      "country": "Italy",
+      "id": "place-d05b5ea96d1c1051",
+      "discoveredOn": "https://skipedia.org/it/europe?page=14"
+    },
+    {
+      "url": "https://skipedia.org/it/vercorin",
+      "name": "Vercorin",
+      "country": "Switzerland",
+      "id": "place-51488809c279f0da",
+      "discoveredOn": "https://skipedia.org/it/europe?page=14"
+    },
+    {
+      "url": "https://skipedia.org/it/les-crosets",
+      "name": "Les Crosets",
+      "country": "Switzerland",
+      "id": "place-96a1edcbbac448db",
+      "discoveredOn": "https://skipedia.org/it/europe?page=14"
+    },
+    {
+      "url": "https://skipedia.org/it/myrkdalen",
+      "name": "Myrkdalen",
+      "country": "Norway",
+      "id": "place-414609333bb0c45e",
+      "discoveredOn": "https://skipedia.org/it/europe?page=14"
+    },
+    {
+      "url": "https://skipedia.org/it/loser-altaussee",
+      "name": "Loser - Altaussee",
+      "country": "Austria",
+      "id": "place-1a7a88b028b8fff3",
+      "discoveredOn": "https://skipedia.org/it/europe?page=14"
+    },
+    {
+      "url": "https://skipedia.org/it/walmendingerhorn-ifen-heuberg",
+      "name": "Walmendingerhorn - Ifen - Heuberg",
+      "country": "Austria",
+      "id": "place-fc2e0d7829ee688d",
+      "discoveredOn": "https://skipedia.org/it/europe?page=14"
+    },
+    {
+      "url": "https://skipedia.org/it/piau-engaly",
+      "name": "Piau-Engaly",
+      "country": "France",
+      "id": "place-c65df43dbe88b089",
+      "discoveredOn": "https://skipedia.org/it/europe?page=14"
+    },
+    {
+      "url": "https://skipedia.org/it/molines-en-queyras",
+      "name": "Saint-Véran / Molines-en-Queyras",
+      "country": "France",
+      "id": "place-8cebc0669f85c353",
+      "discoveredOn": "https://skipedia.org/it/europe?page=14"
+    },
+    {
+      "url": "https://skipedia.org/it/san-domenico-di-varzo",
+      "name": "San Domenico di Varzo",
+      "country": "Italy",
+      "id": "place-ebaf050223c4708c",
+      "discoveredOn": "https://skipedia.org/it/europe?page=14"
+    },
+    {
+      "url": "https://skipedia.org/it/rauris",
+      "name": "Rauris",
+      "country": "Austria",
+      "id": "place-30e4b6866bb44a3f",
+      "discoveredOn": "https://skipedia.org/it/europe?page=14"
+    },
+    {
+      "url": "https://skipedia.org/it/oberjoch-bad-hindelang-iseler",
+      "name": "Oberjoch (Bad Hindelang) - Iseler",
+      "country": "Germany",
+      "id": "place-6f62cedb43ed21da",
+      "discoveredOn": "https://skipedia.org/it/europe?page=14"
+    },
+    {
+      "url": "https://skipedia.org/it/cairngorm-mountain",
+      "name": "Cairngorm Mountain",
+      "country": "United Kingdom",
+      "id": "place-95733f789f881429",
+      "discoveredOn": "https://skipedia.org/it/europe?page=14"
+    },
+    {
+      "url": "https://skipedia.org/it/luchon-superbagneres",
+      "name": "Luchon Superbagnères",
+      "country": "France",
+      "id": "place-6154827c52538121",
+      "discoveredOn": "https://skipedia.org/it/europe?page=15"
+    },
+    {
+      "url": "https://skipedia.org/it/le-mont-dore",
+      "name": "Le Mont Dore",
+      "country": "France",
+      "id": "place-125901812311d6e6",
+      "discoveredOn": "https://skipedia.org/it/europe?page=14"
+    },
+    {
+      "url": "https://skipedia.org/it/gavarnie-gedre",
+      "name": "Gavarnie Gèdre",
+      "country": "France",
+      "id": "place-983e7fc91aec91e1",
+      "discoveredOn": "https://skipedia.org/it/europe?page=14"
+    },
+    {
+      "url": "https://skipedia.org/it/reiteralm-pichl-mandling",
+      "name": "Reiteralm - Pichl - Mandling",
+      "country": "Austria",
+      "id": "place-b581d54fe9a76c60",
+      "discoveredOn": "https://skipedia.org/it/europe?page=14"
+    },
+    {
+      "url": "https://skipedia.org/it/tschiertschen",
+      "name": "Tschiertschen",
+      "country": "Switzerland",
+      "id": "place-59377bdc5ae51f44",
+      "discoveredOn": "https://skipedia.org/it/europe?page=15"
+    },
+    {
+      "url": "https://skipedia.org/it/sainte-anne-la-condamine-la-condamine-chatelard",
+      "name": "Sainte-Anne la Condamine - La Condamine-Châtelard",
+      "country": "France",
+      "id": "place-eeb89866b717c45b",
+      "discoveredOn": "https://skipedia.org/it/europe?page=15"
+    },
+    {
+      "url": "https://skipedia.org/it/klinovec-keilberg",
+      "name": "Klínovec (Keilberg)",
+      "country": "Czechia",
+      "id": "place-5df1c642ae271e09",
+      "discoveredOn": "https://skipedia.org/it/europe?page=15"
+    },
+    {
+      "url": "https://skipedia.org/it/sudelfeld-bayrischzell",
+      "name": "Sudelfeld - Bayrischzell",
+      "country": "Germany",
+      "id": "place-dc968103631074fe",
+      "discoveredOn": "https://skipedia.org/it/europe?page=15"
+    },
+    {
+      "url": "https://skipedia.org/it/gemsstock-andermatt",
+      "name": "Gemsstock - Andermatt",
+      "country": "Switzerland",
+      "id": "place-c21edd0d5d78ab94",
+      "discoveredOn": "https://skipedia.org/it/europe?page=15"
+    },
+    {
+      "url": "https://skipedia.org/it/glacier-3000",
+      "name": "Glacier 3000",
+      "country": "Switzerland",
+      "id": "place-a195217c67c0da56",
+      "discoveredOn": "https://skipedia.org/it/europe?page=15"
+    },
+    {
+      "url": "https://skipedia.org/it/campo-felice-rocca-di-cambio",
+      "name": "Campo Felice - Rocca di Cambio",
+      "country": "Italy",
+      "id": "place-d80005e013aef918",
+      "discoveredOn": "https://skipedia.org/it/europe?page=15"
+    },
+    {
+      "url": "https://skipedia.org/it/brauneck-lenggries-wegscheid",
+      "name": "Brauneck - Lenggries/Wegscheid",
+      "country": "Germany",
+      "id": "place-e085d397f0ae18b2",
+      "discoveredOn": "https://skipedia.org/it/europe?page=15"
+    },
+    {
+      "url": "https://skipedia.org/it/gruesch-danusa",
+      "name": "Grüsch-Danusa",
+      "country": "Switzerland",
+      "id": "place-44872acffa325335",
+      "discoveredOn": "https://skipedia.org/it/europe?page=15"
+    },
+    {
+      "url": "https://skipedia.org/it/hemavan",
+      "name": "Hemavan",
+      "country": "Sweden",
+      "id": "place-ed634e5083d7decc",
+      "discoveredOn": "https://skipedia.org/it/europe?page=15"
+    },
+    {
+      "url": "https://skipedia.org/it/spluegen-tambo",
+      "name": "Splügen - Tambo",
+      "country": "Switzerland",
+      "id": "place-a70bf14da29974f4",
+      "discoveredOn": "https://skipedia.org/it/europe?page=15"
+    },
+    {
+      "url": "https://skipedia.org/it/krvavec",
+      "name": "Krvavec",
+      "country": "Slovenia",
+      "id": "place-dc2870ab38f0e511",
+      "discoveredOn": "https://skipedia.org/it/europe?page=15"
+    },
+    {
+      "url": "https://skipedia.org/it/ordino-arcalis",
+      "name": "Ordino Arcalís",
+      "country": "Andorra",
+      "id": "place-dc6fcf1fa7775de6",
+      "discoveredOn": "https://skipedia.org/it/europe?page=15"
+    },
+    {
+      "url": "https://skipedia.org/it/romme-alpin",
+      "name": "Romme Alpin",
+      "country": "Sweden",
+      "id": "place-04198100c75140e6",
+      "discoveredOn": "https://skipedia.org/it/europe?page=15"
+    },
+    {
+      "url": "https://skipedia.org/it/kolasportland",
+      "name": "Bolshoy Vudyavr",
+      "country": "Russia",
+      "id": "place-105f3319ffcd99d7",
+      "discoveredOn": "https://skipedia.org/it/europe?page=15"
+    },
+    {
+      "url": "https://skipedia.org/it/gaissau-hintersee",
+      "name": "Gaißau Hintersee",
+      "country": "Austria",
+      "id": "place-992e3e214d9ff9a2",
+      "discoveredOn": "https://skipedia.org/it/europe?page=15"
+    },
+    {
+      "url": "https://skipedia.org/it/reallon",
+      "name": "Réallon",
+      "country": "France",
+      "id": "place-445e5f15b7ec2719",
+      "discoveredOn": "https://skipedia.org/it/europe?page=16"
+    },
+    {
+      "url": "https://skipedia.org/it/nara-leontica",
+      "name": "Nara - Leontica",
+      "country": "Switzerland",
+      "id": "place-3333d41aa2ee9b5b",
+      "discoveredOn": "https://skipedia.org/it/europe?page=16"
+    },
+    {
+      "url": "https://skipedia.org/it/charmey-vounetse",
+      "name": "Charmey - Vounetse",
+      "country": "Switzerland",
+      "id": "place-9dd80d6cfdce6637",
+      "discoveredOn": "https://skipedia.org/it/europe?page=16"
+    },
+    {
+      "url": "https://skipedia.org/it/roubion-les-buisses",
+      "name": "Roubion - Les Buisses",
+      "country": "France",
+      "id": "place-21e4423a71a1424c",
+      "discoveredOn": "https://skipedia.org/it/europe?page=16"
+    },
+    {
+      "url": "https://skipedia.org/it/airolo",
+      "name": "Airolo",
+      "country": "Switzerland",
+      "id": "place-4df5d47df97d02f0",
+      "discoveredOn": "https://skipedia.org/it/europe?page=16"
+    },
+    {
+      "url": "https://skipedia.org/it/krasnaya-polyana",
+      "name": "Krasnaya Polyana",
+      "country": "Russia",
+      "id": "place-26f2f127996d7268",
+      "discoveredOn": "https://skipedia.org/it/europe?page=16"
+    },
+    {
+      "url": "https://skipedia.org/it/ovronnaz",
+      "name": "Ovronnaz",
+      "country": "Switzerland",
+      "id": "place-f5de1c09a70b9b9d",
+      "discoveredOn": "https://skipedia.org/it/europe?page=16"
+    },
+    {
+      "url": "https://skipedia.org/it/sella-nevea",
+      "name": "Sella Nevea",
+      "country": "Italy",
+      "id": "place-8241ad58675430a8",
+      "discoveredOn": "https://skipedia.org/it/europe?page=16"
+    },
+    {
+      "url": "https://skipedia.org/it/pamporovo",
+      "name": "Pamporovo",
+      "country": "Bulgaria",
+      "id": "place-dc680ad332f41cfe",
+      "discoveredOn": "https://skipedia.org/it/europe?page=16"
+    },
+    {
+      "url": "https://skipedia.org/it/sonnenkopf-kloesterle",
+      "name": "Sonnenkopf - Klösterle",
+      "country": "Austria",
+      "id": "place-12718997a3c9d0ed",
+      "discoveredOn": "https://skipedia.org/it/europe?page=16"
+    },
+    {
+      "url": "https://skipedia.org/it/gargellen",
+      "name": "Gargellen",
+      "country": "Austria",
+      "id": "place-9fbd66c54a3c2fbd",
+      "discoveredOn": "https://skipedia.org/it/europe?page=16"
+    },
+    {
+      "url": "https://skipedia.org/it/grands-montets-argentiere-chamonix",
+      "name": "Grands Montets - Argentière (Chamonix)",
+      "country": "France",
+      "id": "place-875889a978c67a87",
+      "discoveredOn": "https://skipedia.org/it/europe?page=16"
+    },
+    {
+      "url": "https://skipedia.org/it/werfenweng",
+      "name": "Werfenweng",
+      "country": "Austria",
+      "id": "place-587755828eab30a2",
+      "discoveredOn": "https://skipedia.org/it/europe?page=16"
+    },
+    {
+      "url": "https://skipedia.org/it/balme-les-autannes-vallorcine-le-tour",
+      "name": "Balme/Les Autannes - Vallorcine/Le Tour",
+      "country": "France",
+      "id": "place-a4ec949f6fd6c398",
+      "discoveredOn": "https://skipedia.org/it/europe?page=16"
+    },
+    {
+      "url": "https://skipedia.org/it/bergeralm-steinach-am-brenner",
+      "name": "Bergeralm - Steinach am Brenner",
+      "country": "Austria",
+      "id": "place-2137325c31ea65f3",
+      "discoveredOn": "https://skipedia.org/it/europe?page=16"
+    },
+    {
+      "url": "https://skipedia.org/it/la-dole-les-tuffes-jura-sur-leman",
+      "name": "La Dôle/Les Tuffes (Jura sur Léman)",
+      "country": "France",
+      "id": "place-17b8bd972e2439d3",
+      "discoveredOn": "https://skipedia.org/it/europe?page=16"
+    },
+    {
+      "url": "https://skipedia.org/it/feldberg-seebuck-grafenmatt-fahl",
+      "name": "Feldberg - Seebuck/Grafenmatt/Fahl",
+      "country": "Germany",
+      "id": "place-08832ca43b10e306",
+      "discoveredOn": "https://skipedia.org/it/europe?page=16"
+    },
+    {
+      "url": "https://skipedia.org/it/racines-giovo-ratschings-jaufen-malga-calice-kalcheralm",
+      "name": "Racines-Giovo (Ratschings-Jaufen)/Malga Calice (Kalcheralm)",
+      "country": "Italy",
+      "id": "place-714191802abe282a",
+      "discoveredOn": "https://skipedia.org/it/europe?page=16"
+    },
+    {
+      "url": "https://skipedia.org/it/gourette",
+      "name": "Gourette",
+      "country": "France",
+      "id": "place-bfc49a425079da80",
+      "discoveredOn": "https://skipedia.org/it/europe?page=17"
+    },
+    {
+      "url": "https://skipedia.org/it/moleson-gruyeres",
+      "name": "Moléson - Gruyères",
+      "country": "Switzerland",
+      "id": "place-b8db2d1fbb17df05",
+      "discoveredOn": "https://skipedia.org/it/europe?page=16"
+    },
+    {
+      "url": "https://skipedia.org/it/spindleruv-mlyn",
+      "name": "Špindlerův Mlýn",
+      "country": "Czechia",
+      "id": "place-10327c11bed6cf4b",
+      "discoveredOn": "https://skipedia.org/it/europe?page=17"
+    },
+    {
+      "url": "https://skipedia.org/it/alpe-lusia-moena-bellamonte",
+      "name": "Alpe Lusia - Moena/Bellamonte",
+      "country": "Italy",
+      "id": "place-9af45dcdb3e73396",
+      "discoveredOn": "https://skipedia.org/it/europe?page=17"
+    },
+    {
+      "url": "https://skipedia.org/it/winterberg-skiliftkarussell",
+      "name": "Winterberg (Skiliftkarussell)",
+      "country": "Germany",
+      "id": "place-b572d5d0f7b03cf1",
+      "discoveredOn": "https://skipedia.org/it/europe?page=17"
+    },
+    {
+      "url": "https://skipedia.org/it/schwemmalm",
+      "name": "Schwemmalm",
+      "country": "Italy",
+      "id": "place-5d3bcaf972f2c180",
+      "discoveredOn": "https://skipedia.org/it/europe?page=17"
+    },
+    {
+      "url": "https://skipedia.org/it/christlum-achenkirch",
+      "name": "Christlum - Achenkirch",
+      "country": "Austria",
+      "id": "place-110db78a6e63163f",
+      "discoveredOn": "https://skipedia.org/it/europe?page=17"
+    },
+    {
+      "url": "https://skipedia.org/it/arkhyz",
+      "name": "Arkhyz",
+      "country": "Russia",
+      "id": "place-ec327ea2625cb1ce",
+      "discoveredOn": "https://skipedia.org/it/europe?page=17"
+    },
+    {
+      "url": "https://skipedia.org/it/artouste-fabreges",
+      "name": "Artouste - Fabrèges",
+      "country": "France",
+      "id": "place-553fc9341a21351c",
+      "discoveredOn": "https://skipedia.org/it/europe?page=17"
+    },
+    {
+      "url": "https://skipedia.org/it/bivio",
+      "name": "Bivio",
+      "country": "Switzerland",
+      "id": "place-f70f14710a377106",
+      "discoveredOn": "https://skipedia.org/it/europe?page=17"
+    },
+    {
+      "url": "https://skipedia.org/it/laterns-gapfohl",
+      "name": "Laterns - Gapfohl",
+      "country": "Austria",
+      "id": "place-fd90137ea6594dfd",
+      "discoveredOn": "https://skipedia.org/it/europe?page=17"
+    },
+    {
+      "url": "https://skipedia.org/it/port-aine",
+      "name": "Port Ainé",
+      "country": "Spain",
+      "id": "place-dbc36f732925b742",
+      "discoveredOn": "https://skipedia.org/it/europe?page=17"
+    },
+    {
+      "url": "https://skipedia.org/it/lermoos-grubigstein",
+      "name": "Lermoos - Grubigstein",
+      "country": "Austria",
+      "id": "place-b149ddfe3374f320",
+      "discoveredOn": "https://skipedia.org/it/europe?page=17"
+    },
+    {
+      "url": "https://skipedia.org/it/lachtal",
+      "name": "Lachtal",
+      "country": "Austria",
+      "id": "place-cc50f71b222617d1",
+      "discoveredOn": "https://skipedia.org/it/europe?page=17"
+    },
+    {
+      "url": "https://skipedia.org/it/hohsaas-saas-grund",
+      "name": "Hohsaas - Saas-Grund",
+      "country": "Switzerland",
+      "id": "place-0b8a738394f7f12b",
+      "discoveredOn": "https://skipedia.org/it/europe?page=17"
+    },
+    {
+      "url": "https://skipedia.org/it/madrisa-davos-klosters",
+      "name": "Madrisa (Davos Klosters)",
+      "country": "Switzerland",
+      "id": "place-25aca6c3bc3e9e6e",
+      "discoveredOn": "https://skipedia.org/it/europe?page=17"
+    },
+    {
+      "url": "https://skipedia.org/it/straja",
+      "name": "Straja",
+      "country": "Romania",
+      "id": "place-39a465586c6ddbfc",
+      "discoveredOn": "https://skipedia.org/it/europe?page=17"
+    },
+    {
+      "url": "https://skipedia.org/it/les-haberes",
+      "name": "Les Habères",
+      "country": "France",
+      "id": "place-41cce0d3d189cce6",
+      "discoveredOn": "https://skipedia.org/it/europe?page=17"
+    },
+    {
+      "url": "https://skipedia.org/it/rifflsee",
+      "name": "Rifflsee",
+      "country": "Austria",
+      "id": "place-43e26ce75e4766dc",
+      "discoveredOn": "https://skipedia.org/it/europe?page=17"
+    },
+    {
+      "url": "https://skipedia.org/it/pralognan-la-vanoise",
+      "name": "Pralognan la Vanoise",
+      "country": "France",
+      "id": "place-c1616a1678e37982",
+      "discoveredOn": "https://skipedia.org/it/europe?page=17"
+    },
+    {
+      "url": "https://skipedia.org/it/braunwald",
+      "name": "Braunwald",
+      "country": "Switzerland",
+      "id": "place-08d51ed721b4e3e0",
+      "discoveredOn": "https://skipedia.org/it/europe?page=17"
+    },
+    {
+      "url": "https://skipedia.org/it/stuhleck-semmering",
+      "name": "Stuhleck - Semmering",
+      "country": "Austria",
+      "id": "place-91574ac28214cb5b",
+      "discoveredOn": "https://skipedia.org/it/europe?page=18"
+    },
+    {
+      "url": "https://skipedia.org/it/gorny-vozdukh",
+      "name": "Gorny Vozdukh",
+      "country": "Russia",
+      "id": "place-27d4a9aad294ccc7",
+      "discoveredOn": "https://skipedia.org/it/europe?page=18"
+    },
+    {
+      "url": "https://skipedia.org/it/val-mustair",
+      "name": "Val Mustair",
+      "country": "Switzerland",
+      "id": "place-84b18a82cc7e4485",
+      "discoveredOn": "https://skipedia.org/it/europe?page=18"
+    },
+    {
+      "url": "https://skipedia.org/it/minschuns-val-muestair-tschierv",
+      "name": "Minschuns - Val Müstair-Tschierv",
+      "country": "Switzerland",
+      "id": "place-8b88b4ecb7418e86",
+      "discoveredOn": "https://skipedia.org/it/europe?page=18"
+    },
+    {
+      "url": "https://skipedia.org/it/pelvoux-vallouise",
+      "name": "Pelvoux-Vallouise",
+      "country": "France",
+      "id": "place-84e88721c5f67e36",
+      "discoveredOn": "https://skipedia.org/it/europe?page=18"
+    },
+    {
+      "url": "https://skipedia.org/it/espot-esqui",
+      "name": "Espot Esqui",
+      "country": "Spain",
+      "id": "place-53ad5b73d3913b0f",
+      "discoveredOn": "https://skipedia.org/it/europe?page=18"
+    },
+    {
+      "url": "https://skipedia.org/it/ceillac-en-queyras",
+      "name": "Ceillac en Queyras",
+      "country": "France",
+      "id": "place-f273d66228d87809",
+      "discoveredOn": "https://skipedia.org/it/europe?page=18"
+    },
+    {
+      "url": "https://skipedia.org/it/stubaital-schlick-2000",
+      "name": "Stubaital - Schlick 2000",
+      "country": "Austria",
+      "id": "place-3b28f02d9934d8b9",
+      "discoveredOn": "https://skipedia.org/it/europe?page=18"
+    },
+    {
+      "url": "https://skipedia.org/it/buerchen-toerbel",
+      "name": "Bürchen - Törbel",
+      "country": "Switzerland",
+      "id": "place-474166f8055efdff",
+      "discoveredOn": "https://skipedia.org/it/europe?page=18"
+    },
+    {
+      "url": "https://skipedia.org/it/chelmos-kalavrita",
+      "name": "Chelmos - Kalavrita",
+      "country": "Greece",
+      "id": "place-d4543ef5f2b45e5e",
+      "discoveredOn": "https://skipedia.org/it/europe?page=18"
+    },
+    {
+      "url": "https://skipedia.org/it/boedele-schwarzenberg",
+      "name": "Bödele - Schwarzenberg",
+      "country": "Austria",
+      "id": "place-2d151e344f6164f4",
+      "discoveredOn": "https://skipedia.org/it/europe?page=18"
+    },
+    {
+      "url": "https://skipedia.org/it/vals",
+      "name": "Vals",
+      "country": "Switzerland",
+      "id": "place-052120eb4b0fa007",
+      "discoveredOn": "https://skipedia.org/it/europe?page=18"
+    },
+    {
+      "url": "https://skipedia.org/it/rothwald-wasenalp-simplon-pass",
+      "name": "Rothwald/Wasenalp (Simplon Pass)",
+      "country": "Switzerland",
+      "id": "place-b32c6bbfe9974c9d",
+      "discoveredOn": "https://skipedia.org/it/europe?page=18"
+    },
+    {
+      "url": "https://skipedia.org/it/metabief-mont-d-or",
+      "name": "Métabief Mont d'Or",
+      "country": "France",
+      "id": "place-8710c7d0b495d0b3",
+      "discoveredOn": "https://skipedia.org/it/europe?page=18"
+    },
+    {
+      "url": "https://skipedia.org/it/glencoe-mountain",
+      "name": "Glencoe Mountain",
+      "country": "United Kingdom",
+      "id": "place-248188310b53aef0",
+      "discoveredOn": "https://skipedia.org/it/europe?page=18"
+    },
+    {
+      "url": "https://skipedia.org/it/ravascletto-zoncolan",
+      "name": "Ravascletto / Zoncolan",
+      "country": "Italy",
+      "id": "place-06017d06fa7b453b",
+      "discoveredOn": "https://skipedia.org/it/europe?page=18"
+    },
+    {
+      "url": "https://skipedia.org/it/alpe-cermis-cavalese",
+      "name": "Alpe Cermis - Cavalese",
+      "country": "Italy",
+      "id": "place-f239a3eeee08ff05",
+      "discoveredOn": "https://skipedia.org/it/europe?page=18"
+    },
+    {
+      "url": "https://skipedia.org/it/saint-leger-les-melezes",
+      "name": "Saint Léger les Mélèzes",
+      "country": "France",
+      "id": "place-daad2462943d93de",
+      "discoveredOn": "https://skipedia.org/it/europe?page=18"
+    },
+    {
+      "url": "https://skipedia.org/it/fanningberg",
+      "name": "Fanningberg",
+      "country": "Austria",
+      "id": "place-6d4d91f88747e670",
+      "discoveredOn": "https://skipedia.org/it/europe?page=18"
+    },
+    {
+      "url": "https://skipedia.org/it/markbachjoch-lanerkoepfl-niederau",
+      "name": "Markbachjoch/Lanerköpfl - Niederau",
+      "country": "Austria",
+      "id": "place-5c992e62b593331b",
+      "discoveredOn": "https://skipedia.org/it/europe?page=18"
+    },
+    {
+      "url": "https://skipedia.org/it/st-jakob-im-defereggental-brunnalm",
+      "name": "St. Jakob im Defereggental - Brunnalm",
+      "country": "Austria",
+      "id": "place-dfca8e921efb834e",
+      "discoveredOn": "https://skipedia.org/it/europe?page=19"
+    },
+    {
+      "url": "https://skipedia.org/it/mount-parnassos-fterolakka-kellaria",
+      "name": "Mount Parnassos - Fterolakka/Kellaria",
+      "country": "Greece",
+      "id": "place-6c172ae0307e202c",
+      "discoveredOn": "https://skipedia.org/it/europe?page=19"
+    },
+    {
+      "url": "https://skipedia.org/it/tarvisio",
+      "name": "Tarvisio",
+      "country": "Italy",
+      "id": "place-d0249814c7e54f5b",
+      "discoveredOn": "https://skipedia.org/it/europe?page=19"
+    },
+    {
+      "url": "https://skipedia.org/it/glungezer-tulfes",
+      "name": "Glungezer - Tulfes",
+      "country": "Austria",
+      "id": "place-8bf0a6a07591957e",
+      "discoveredOn": "https://skipedia.org/it/europe?page=19"
+    },
+    {
+      "url": "https://skipedia.org/it/malbun",
+      "name": "Malbun",
+      "country": "Liechtenstein",
+      "id": "place-21ec487f520bd645",
+      "discoveredOn": "https://skipedia.org/it/europe?page=19"
+    },
+    {
+      "url": "https://skipedia.org/it/mt-elbrus",
+      "name": "Mt. Elbrus",
+      "country": "Russia",
+      "id": "place-575c91c5ab59c984",
+      "discoveredOn": "https://skipedia.org/it/europe?page=19"
+    },
+    {
+      "url": "https://skipedia.org/it/weissee-gletscherwelt",
+      "name": "Weissee Gletscherwelt",
+      "country": "Austria",
+      "id": "place-272d10485e3f63df",
+      "discoveredOn": "https://skipedia.org/it/europe?page=19"
+    },
+    {
+      "url": "https://skipedia.org/it/kasberg-gruenau",
+      "name": "Kasberg - Grünau",
+      "country": "Austria",
+      "id": "place-f0d845b404c3db8d",
+      "discoveredOn": "https://skipedia.org/it/europe?page=19"
+    },
+    {
+      "url": "https://skipedia.org/it/sillian-thurntaler-hochpustertal",
+      "name": "Sillian - Thurntaler (Hochpustertal)",
+      "country": "Austria",
+      "id": "place-b071ced561d6173d",
+      "discoveredOn": "https://skipedia.org/it/europe?page=19"
+    },
+    {
+      "url": "https://skipedia.org/it/falakro",
+      "name": "Falakro",
+      "country": "Greece",
+      "id": "place-c6c0f414c240efe3",
+      "discoveredOn": "https://skipedia.org/it/europe?page=19"
+    },
+    {
+      "url": "https://skipedia.org/it/vogel-bohinj",
+      "name": "Vogel - Bohinj",
+      "country": "Slovenia",
+      "id": "place-09038a707306da29",
+      "discoveredOn": "https://skipedia.org/it/europe?page=19"
+    },
+    {
+      "url": "https://skipedia.org/it/vasilitsa",
+      "name": "Vasilitsa",
+      "country": "Greece",
+      "id": "place-368b6051f3b4d61a",
+      "discoveredOn": "https://skipedia.org/it/europe?page=19"
+    },
+    {
+      "url": "https://skipedia.org/it/formigueres",
+      "name": "Formiguères",
+      "country": "France",
+      "id": "place-b5419be99f66ef07",
+      "discoveredOn": "https://skipedia.org/it/europe?page=19"
+    },
+    {
+      "url": "https://skipedia.org/it/foppolo-carona-brembo-ski",
+      "name": "Foppolo - Carona - Brembo Ski",
+      "country": "Italy",
+      "id": "place-3bb245622061468f",
+      "discoveredOn": "https://skipedia.org/it/europe?page=19"
+    },
+    {
+      "url": "https://skipedia.org/it/val-sarentino-reinswald",
+      "name": "Val Sarentino / Reinswald",
+      "country": "Italy",
+      "id": "place-a2cba54966a7f8b2",
+      "discoveredOn": "https://skipedia.org/it/europe?page=19"
+    },
+    {
+      "url": "https://skipedia.org/it/adzhigardak",
+      "name": "Adzhigardak",
+      "country": "Russia",
+      "id": "place-d576244f7cacaf77",
+      "discoveredOn": "https://skipedia.org/it/europe?page=19"
+    },
+    {
+      "url": "https://skipedia.org/it/zieleniec",
+      "name": "Zieleniec",
+      "country": "Poland",
+      "id": "place-76a4f456fafc9de1",
+      "discoveredOn": "https://skipedia.org/it/europe?page=19"
+    },
+    {
+      "url": "https://skipedia.org/it/ovindoli",
+      "name": "Ovindoli",
+      "country": "Italy",
+      "id": "place-f1ff7648309ee5e1",
+      "discoveredOn": "https://skipedia.org/it/europe?page=19"
+    },
+    {
+      "url": "https://skipedia.org/it/crevoux",
+      "name": "Crévoux",
+      "country": "France",
+      "id": "place-bb97c92db2b04c3d",
+      "discoveredOn": "https://skipedia.org/it/europe?page=19"
+    },
+    {
+      "url": "https://skipedia.org/it/bialka-tatrzanska-kotelnica-kaniowka-bania",
+      "name": "Białka Tatrzańska - Kotelnica/Kaniówka/Bania",
+      "country": "Poland",
+      "id": "place-6ebfc47cdde145bc",
+      "discoveredOn": "https://skipedia.org/it/europe?page=19"
+    },
+    {
+      "url": "https://skipedia.org/it/colere",
+      "name": "Colere",
+      "country": "Italy",
+      "id": "place-f470a69132f8852e",
+      "discoveredOn": "https://skipedia.org/it/europe?page=20"
+    },
+    {
+      "url": "https://skipedia.org/it/valmalenco-alpe-palu",
+      "name": "Valmalenco - Alpe Palù",
+      "country": "Italy",
+      "id": "place-4579aa5ecff1380d",
+      "discoveredOn": "https://skipedia.org/it/europe?page=20"
+    },
+    {
+      "url": "https://skipedia.org/it/buchensteinwand",
+      "name": "Buchensteinwand",
+      "country": "Austria",
+      "id": "place-7724d42fd1b74335",
+      "discoveredOn": "https://skipedia.org/it/europe?page=20"
+    },
+    {
+      "url": "https://skipedia.org/it/zettersfeld-lienz",
+      "name": "Zettersfeld - Lienz",
+      "country": "Austria",
+      "id": "place-036618ecfac11c68",
+      "discoveredOn": "https://skipedia.org/it/europe?page=20"
+    },
+    {
+      "url": "https://skipedia.org/it/skeikampen-gausdal",
+      "name": "Skeikampen - Gausdal",
+      "country": "Norway",
+      "id": "place-8ffadb376fc3c723",
+      "discoveredOn": "https://skipedia.org/it/europe?page=20"
+    },
+    {
+      "url": "https://skipedia.org/it/ehrwalder-wettersteinbahnen-ehrwald",
+      "name": "Ehrwalder Wettersteinbahnen - Ehrwald",
+      "country": "Austria",
+      "id": "place-943888c1efd1d039",
+      "discoveredOn": "https://skipedia.org/it/europe?page=20"
+    },
+    {
+      "url": "https://skipedia.org/it/la-pinilla",
+      "name": "La Pinilla",
+      "country": "Spain",
+      "id": "place-48632123c128291e",
+      "discoveredOn": "https://skipedia.org/it/europe?page=20"
+    },
+    {
+      "url": "https://skipedia.org/it/domobianca",
+      "name": "Domobianca",
+      "country": "Italy",
+      "id": "place-172132c13f0ba266",
+      "discoveredOn": "https://skipedia.org/it/europe?page=20"
+    },
+    {
+      "url": "https://skipedia.org/it/les-monts-d-olmes",
+      "name": "Les Monts d'Olmes",
+      "country": "France",
+      "id": "place-0d6de5237993b31f",
+      "discoveredOn": "https://skipedia.org/it/europe?page=20"
+    },
+    {
+      "url": "https://skipedia.org/it/abries",
+      "name": "Abriès",
+      "country": "France",
+      "id": "place-61965924d77f5949",
+      "discoveredOn": "https://skipedia.org/it/europe?page=20"
+    },
+    {
+      "url": "https://skipedia.org/it/spieljoch-fuegen",
+      "name": "Spieljoch - Fügen",
+      "country": "Austria",
+      "id": "place-822c738e92e1852c",
+      "discoveredOn": "https://skipedia.org/it/europe?page=20"
+    },
+    {
+      "url": "https://skipedia.org/it/santa-caterina-valfurva",
+      "name": "Santa Caterina Valfurva",
+      "country": "Italy",
+      "id": "place-d5292f99b271c24a",
+      "discoveredOn": "https://skipedia.org/it/europe?page=20"
+    },
+    {
+      "url": "https://skipedia.org/it/hochficht",
+      "name": "Hochficht",
+      "country": "Austria",
+      "id": "place-0c2855fdc7644f5f",
+      "discoveredOn": "https://skipedia.org/it/europe?page=20"
+    },
+    {
+      "url": "https://skipedia.org/it/rosskopf-monte-cavallo-sterzing-vipiteno",
+      "name": "Rosskopf (Monte Cavallo) - Sterzing (Vipiteno)",
+      "country": "Italy",
+      "id": "place-22a09f551b22d51c",
+      "discoveredOn": "https://skipedia.org/it/europe?page=20"
+    },
+    {
+      "url": "https://skipedia.org/it/bellwald",
+      "name": "Bellwald",
+      "country": "Switzerland",
+      "id": "place-b0c8df7650e38c47",
+      "discoveredOn": "https://skipedia.org/it/europe?page=20"
+    },
+    {
+      "url": "https://skipedia.org/it/pejo-3000",
+      "name": "Pejo 3000",
+      "country": "Italy",
+      "id": "place-389c32b7ea8c6228",
+      "discoveredOn": "https://skipedia.org/it/europe?page=20"
+    },
+    {
+      "url": "https://skipedia.org/it/vitosha-aleko-sofia",
+      "name": "Vitosha/Aleko - Sofia",
+      "country": "Bulgaria",
+      "id": "place-d2f3af41dce02bd0",
+      "discoveredOn": "https://skipedia.org/it/europe?page=20"
+    },
+    {
+      "url": "https://skipedia.org/it/mt-cheget",
+      "name": "Mt. Cheget",
+      "country": "Russia",
+      "id": "place-d42fbf17d5a62483",
+      "discoveredOn": "https://skipedia.org/it/europe?page=20"
+    },
+    {
+      "url": "https://skipedia.org/it/nevis-range",
+      "name": "Nevis Range",
+      "country": "United Kingdom",
+      "id": "place-65d7d63d2d48f8f2",
+      "discoveredOn": "https://skipedia.org/it/europe?page=20"
+    },
+    {
+      "url": "https://skipedia.org/it/pylypets",
+      "name": "Pylypets",
+      "country": "Ukraine",
+      "id": "place-d01d730e2508c32d",
+      "discoveredOn": "https://skipedia.org/it/europe?page=20"
+    },
+    {
+      "url": "https://skipedia.org/it/tahko",
+      "name": "Tahko",
+      "country": "Finland",
+      "id": "place-f076c6770b788214",
+      "discoveredOn": "https://skipedia.org/it/europe?page=21"
+    },
+    {
+      "url": "https://skipedia.org/it/cari",
+      "name": "Cari",
+      "country": "Switzerland",
+      "id": "place-3c4e8e61545b6e4b",
+      "discoveredOn": "https://skipedia.org/it/europe?page=21"
+    },
+    {
+      "url": "https://skipedia.org/it/filzmoos-neuberg",
+      "name": "Filzmoos Neuberg",
+      "country": "Austria",
+      "id": "place-5d3dcca975c23762",
+      "discoveredOn": "https://skipedia.org/it/europe?page=21"
+    },
+    {
+      "url": "https://skipedia.org/it/schwarzsee",
+      "name": "Schwarzsee",
+      "country": "Switzerland",
+      "id": "place-de66f7198e48bfb0",
+      "discoveredOn": "https://skipedia.org/it/europe?page=21"
+    },
+    {
+      "url": "https://skipedia.org/it/sarn-heinzenberg",
+      "name": "Sarn - Heinzenberg",
+      "country": "Switzerland",
+      "id": "place-e9c733e6c32b40c5",
+      "discoveredOn": "https://skipedia.org/it/europe?page=21"
+    },
+    {
+      "url": "https://skipedia.org/it/la-fouly-val-ferret",
+      "name": "La Fouly - Val Ferret",
+      "country": "Switzerland",
+      "id": "place-4b5aded55dfb0942",
+      "discoveredOn": "https://skipedia.org/it/europe?page=21"
+    },
+    {
+      "url": "https://skipedia.org/it/chateau-d-oex",
+      "name": "Château d'Oex",
+      "country": "Switzerland",
+      "id": "place-091413eac9dafc7e",
+      "discoveredOn": "https://skipedia.org/it/europe?page=21"
+    },
+    {
+      "url": "https://skipedia.org/it/jaun",
+      "name": "Jaun",
+      "country": "Switzerland",
+      "id": "place-4c037bc7af6136ae",
+      "discoveredOn": "https://skipedia.org/it/europe?page=21"
+    },
+    {
+      "url": "https://skipedia.org/it/la-robella",
+      "name": "La Robella",
+      "country": "Switzerland",
+      "id": "place-3f423d0cf098f929",
+      "discoveredOn": "https://skipedia.org/it/europe?page=21"
+    },
+    {
+      "url": "https://skipedia.org/it/gruentenlifte",
+      "name": "Grüntenlifte",
+      "country": "Germany",
+      "id": "place-ff1e22631e1d670c",
+      "discoveredOn": "https://skipedia.org/it/europe?page=21"
+    },
+    {
+      "url": "https://skipedia.org/it/ascou-pailheres",
+      "name": "Ascou Pailhères",
+      "country": "France",
+      "id": "place-8ebe012a713c2b74",
+      "discoveredOn": "https://skipedia.org/it/europe?page=21"
+    },
+    {
+      "url": "https://skipedia.org/it/autrans-la-sure",
+      "name": "Autrans - La Sure",
+      "country": "France",
+      "id": "place-6daca88d96906f0f",
+      "discoveredOn": "https://skipedia.org/it/europe?page=21"
+    },
+    {
+      "url": "https://skipedia.org/it/thollon-les-memises",
+      "name": "Thollon les Memises",
+      "country": "France",
+      "id": "place-847f010cfa9d8292",
+      "discoveredOn": "https://skipedia.org/it/europe?page=21"
+    },
+    {
+      "url": "https://skipedia.org/it/torgnon",
+      "name": "Torgnon",
+      "country": "Italy",
+      "id": "place-049f3618676a3cf8",
+      "discoveredOn": "https://skipedia.org/it/europe?page=21"
+    },
+    {
+      "url": "https://skipedia.org/it/gresse-en-vercors",
+      "name": "Gresse en Vercors",
+      "country": "France",
+      "id": "place-579a096a841347ab",
+      "discoveredOn": "https://skipedia.org/it/europe?page=21"
+    },
+    {
+      "url": "https://skipedia.org/it/sinaia",
+      "name": "Sinaia",
+      "country": "Romania",
+      "id": "place-668922cbcb237c56",
+      "discoveredOn": "https://skipedia.org/it/europe?page=21"
+    },
+    {
+      "url": "https://skipedia.org/it/ruka",
+      "name": "Ruka",
+      "country": "Finland",
+      "id": "place-a6a5d9706e3cd2d7",
+      "discoveredOn": "https://skipedia.org/it/europe?page=21"
+    },
+    {
+      "url": "https://skipedia.org/it/seefeld-rosshuette",
+      "name": "Seefeld - Rosshütte",
+      "country": "Austria",
+      "id": "place-7ac819d910413e7a",
+      "discoveredOn": "https://skipedia.org/it/europe?page=21"
+    },
+    {
+      "url": "https://skipedia.org/it/bernex",
+      "name": "Bernex",
+      "country": "France",
+      "id": "place-29de31c7c913453f",
+      "discoveredOn": "https://skipedia.org/it/europe?page=21"
+    },
+    {
+      "url": "https://skipedia.org/it/argentera",
+      "name": "Argentera",
+      "country": "Italy",
+      "id": "place-64b1d3ef570c3399",
+      "discoveredOn": "https://skipedia.org/it/europe?page=21"
+    },
+    {
+      "url": "https://skipedia.org/it/unterbaech",
+      "name": "Unterbäch",
+      "country": "Switzerland",
+      "id": "place-52bf42f67ff1e6c5",
+      "discoveredOn": "https://skipedia.org/it/europe?page=22"
+    },
+    {
+      "url": "https://skipedia.org/it/val-louron",
+      "name": "Val Louron",
+      "country": "France",
+      "id": "place-b3f2a719c9ad62fb",
+      "discoveredOn": "https://skipedia.org/it/europe?page=22"
+    },
+    {
+      "url": "https://skipedia.org/it/monte-bondone",
+      "name": "Monte Bondone",
+      "country": "Italy",
+      "id": "place-c9c6669f20d8505b",
+      "discoveredOn": "https://skipedia.org/it/europe?page=22"
+    },
+    {
+      "url": "https://skipedia.org/it/bad-gastein-sportgastein",
+      "name": "Bad Gastein - Sportgastein",
+      "country": "Austria",
+      "id": "place-9a6a56d74e9dcbe4",
+      "discoveredOn": "https://skipedia.org/it/europe?page=22"
+    },
+    {
+      "url": "https://skipedia.org/it/ladurns",
+      "name": "Ladurns",
+      "country": "Italy",
+      "id": "place-9b81ba803bf387a5",
+      "discoveredOn": "https://skipedia.org/it/europe?page=22"
+    },
+    {
+      "url": "https://skipedia.org/it/pfelders-moos-in-passeier",
+      "name": "Pfelders (Moos in Passeier)",
+      "country": "Italy",
+      "id": "place-090060e20ec09f73",
+      "discoveredOn": "https://skipedia.org/it/europe?page=22"
+    },
+    {
+      "url": "https://skipedia.org/it/vemdalsskalet",
+      "name": "Vemdalsskalet",
+      "country": "Sweden",
+      "id": "place-414019d72176c183",
+      "discoveredOn": "https://skipedia.org/it/europe?page=22"
+    },
+    {
+      "url": "https://skipedia.org/it/huendle-thalkirchdorf-oberstaufen",
+      "name": "Hündle/Thalkirchdorf (Oberstaufen)",
+      "country": "Germany",
+      "id": "place-d31c58e1b4d81bda",
+      "discoveredOn": "https://skipedia.org/it/europe?page=22"
+    },
+    {
+      "url": "https://skipedia.org/it/cerkno",
+      "name": "Cerkno",
+      "country": "Slovenia",
+      "id": "place-159df5de0b024cb4",
+      "discoveredOn": "https://skipedia.org/it/europe?page=22"
+    },
+    {
+      "url": "https://skipedia.org/it/watles",
+      "name": "Watles",
+      "country": "Italy",
+      "id": "place-d672569b8ba8fa69",
+      "discoveredOn": "https://skipedia.org/it/europe?page=22"
+    },
+    {
+      "url": "https://skipedia.org/it/diemtigtal-wiriehorn",
+      "name": "Diemtigtal - Wiriehorn",
+      "country": "Switzerland",
+      "id": "place-8077c5eb0ee53d60",
+      "discoveredOn": "https://skipedia.org/it/europe?page=22"
+    },
+    {
+      "url": "https://skipedia.org/it/popova-sapka",
+      "name": "Popova Sapka",
+      "country": "North Macedonia",
+      "id": "place-24a23acb2cddace9",
+      "discoveredOn": "https://skipedia.org/it/europe?page=22"
+    },
+    {
+      "url": "https://skipedia.org/it/saariselkae",
+      "name": "Saariselkä",
+      "country": "Finland",
+      "id": "place-83275ccfe063b6cd",
+      "discoveredOn": "https://skipedia.org/it/europe?page=22"
+    },
+    {
+      "url": "https://skipedia.org/it/steibis-imberg-oberstaufen",
+      "name": "Steibis - Imberg (Oberstaufen)",
+      "country": "Germany",
+      "id": "place-27509485d24451fc",
+      "discoveredOn": "https://skipedia.org/it/europe?page=22"
+    },
+    {
+      "url": "https://skipedia.org/it/cerna-hora-janske-lazne",
+      "name": "Černá hora - Janské Lázně",
+      "country": "Czechia",
+      "id": "place-e8e00f8389902c03",
+      "discoveredOn": "https://skipedia.org/it/europe?page=22"
+    },
+    {
+      "url": "https://skipedia.org/it/radstadt-altenmarkt",
+      "name": "Radstadt/Altenmarkt",
+      "country": "Austria",
+      "id": "place-b282e4bc8f2f3787",
+      "discoveredOn": "https://skipedia.org/it/europe?page=22"
+    },
+    {
+      "url": "https://skipedia.org/it/hoernerbahn-bolsterlang",
+      "name": "Hörnerbahn - Bolsterlang",
+      "country": "Germany",
+      "id": "place-a1ac93d81d67176d",
+      "discoveredOn": "https://skipedia.org/it/europe?page=22"
+    },
+    {
+      "url": "https://skipedia.org/it/zugspitze",
+      "name": "Zugspitze",
+      "country": "Germany",
+      "id": "place-c617dae79a427f75",
+      "discoveredOn": "https://skipedia.org/it/europe?page=22"
+    },
+    {
+      "url": "https://skipedia.org/it/alpe-di-mera",
+      "name": "Alpe di Mera",
+      "country": "Italy",
+      "id": "place-b6992d0ad1abd8ce",
+      "discoveredOn": "https://skipedia.org/it/europe?page=22"
+    },
+    {
+      "url": "https://skipedia.org/it/lurisia-monte-pigna",
+      "name": "Lurisia - Monte Pigna",
+      "country": "Italy",
+      "id": "place-ee9da4a5d1782a1b",
+      "discoveredOn": "https://skipedia.org/it/europe?page=22"
+    },
+    {
+      "url": "https://skipedia.org/it/petzen",
+      "name": "Petzen",
+      "country": "Austria",
+      "id": "place-f7ff8e57a1f91e21",
+      "discoveredOn": "https://skipedia.org/it/europe?page=23"
+    },
+    {
+      "url": "https://skipedia.org/it/villard-reculas",
+      "name": "Villard Reculas",
+      "country": "France",
+      "id": "place-0ce1571785779ced",
+      "discoveredOn": "https://skipedia.org/it/europe?page=23"
+    },
+    {
+      "url": "https://skipedia.org/it/ofterschwang-gunzesried-ofterschwanger-horn",
+      "name": "Ofterschwang/Gunzesried - Ofterschwanger Horn",
+      "country": "Germany",
+      "id": "place-ac093bbdff01a7da",
+      "discoveredOn": "https://skipedia.org/it/europe?page=23"
+    },
+    {
+      "url": "https://skipedia.org/it/vallter-2000",
+      "name": "Vallter 2000",
+      "country": "Spain",
+      "id": "place-6ff191923559ba6b",
+      "discoveredOn": "https://skipedia.org/it/europe?page=23"
+    },
+    {
+      "url": "https://skipedia.org/it/pian-mune-paesana",
+      "name": "Pian Munè - Paesana",
+      "country": "Italy",
+      "id": "place-78cb8878ab016e35",
+      "discoveredOn": "https://skipedia.org/it/europe?page=23"
+    },
+    {
+      "url": "https://skipedia.org/it/reutte-hahnenkamm",
+      "name": "Reutte Hahnenkamm",
+      "country": "Austria",
+      "id": "place-431cd0885b3ebd30",
+      "discoveredOn": "https://skipedia.org/it/europe?page=23"
+    },
+    {
+      "url": "https://skipedia.org/it/fichtelberg-oberwiesenthal",
+      "name": "Fichtelberg - Oberwiesenthal",
+      "country": "Germany",
+      "id": "place-e3bc3a5efe6c900a",
+      "discoveredOn": "https://skipedia.org/it/europe?page=23"
+    },
+    {
+      "url": "https://skipedia.org/it/mavrovo-zare-lazareski",
+      "name": "Mavrovo - Zare Lazareski",
+      "country": "North Macedonia",
+      "id": "place-3e8477ad50113de5",
+      "discoveredOn": "https://skipedia.org/it/europe?page=23"
+    },
+    {
+      "url": "https://skipedia.org/it/gemeindealpe-mitterbach",
+      "name": "Gemeindealpe - Mitterbach",
+      "country": "Austria",
+      "id": "place-acef6b660edb79b7",
+      "discoveredOn": "https://skipedia.org/it/europe?page=23"
+    },
+    {
+      "url": "https://skipedia.org/it/lackenhof-oetscher",
+      "name": "Lackenhof - Ötscher",
+      "country": "Austria",
+      "id": "place-721c341cd35f5459",
+      "discoveredOn": "https://skipedia.org/it/europe?page=23"
+    },
+    {
+      "url": "https://skipedia.org/it/vigla-pisoderi-verno-florina",
+      "name": "Vigla Pisoderi/Verno - Florina",
+      "country": "Greece",
+      "id": "place-a8e5607963eac38d",
+      "discoveredOn": "https://skipedia.org/it/europe?page=23"
+    },
+    {
+      "url": "https://skipedia.org/it/venet-landeck-zams-fliess",
+      "name": "Venet - Landeck/Zams/Fliess",
+      "country": "Austria",
+      "id": "place-64680a101623fac1",
+      "discoveredOn": "https://skipedia.org/it/europe?page=23"
+    },
+    {
+      "url": "https://skipedia.org/it/blafjoell",
+      "name": "Bláfjöll",
+      "country": "Iceland",
+      "id": "place-20d54bae8c6fb534",
+      "discoveredOn": "https://skipedia.org/it/europe?page=23"
+    },
+    {
+      "url": "https://skipedia.org/it/abzakovo",
+      "name": "Abzakovo",
+      "country": "Russia",
+      "id": "place-7decf1821c9b460c",
+      "discoveredOn": "https://skipedia.org/it/europe?page=23"
+    },
+    {
+      "url": "https://skipedia.org/it/baikalsk-sobolinaya",
+      "name": "Baikalsk - Sobolinaya",
+      "country": "Russia",
+      "id": "place-48fe06e38dc3479b",
+      "discoveredOn": "https://skipedia.org/it/europe?page=23"
+    },
+    {
+      "url": "https://skipedia.org/it/vicheres-liddes",
+      "name": "Vichères - Liddes",
+      "country": "Switzerland",
+      "id": "place-72a26b32766d0b80",
+      "discoveredOn": "https://skipedia.org/it/europe?page=23"
+    },
+    {
+      "url": "https://skipedia.org/it/vent",
+      "name": "Vent",
+      "country": "Austria",
+      "id": "place-b7778139e0bee3e3",
+      "discoveredOn": "https://skipedia.org/it/europe?page=23"
+    },
+    {
+      "url": "https://skipedia.org/it/abondance",
+      "name": "Abondance",
+      "country": "France",
+      "id": "place-34ec92636c4c7eb0",
+      "discoveredOn": "https://skipedia.org/it/europe?page=23"
+    },
+    {
+      "url": "https://skipedia.org/it/muttereralm",
+      "name": "Muttereralm",
+      "country": "Austria",
+      "id": "place-e217829deecd9826",
+      "discoveredOn": "https://skipedia.org/it/europe?page=23"
+    },
+    {
+      "url": "https://skipedia.org/it/eischoll",
+      "name": "Eischoll",
+      "country": "Switzerland",
+      "id": "place-b58844b892da1639",
+      "discoveredOn": "https://skipedia.org/it/europe?page=23"
+    },
+    {
+      "url": "https://skipedia.org/it/zuoz",
+      "name": "Zuoz",
+      "country": "Switzerland",
+      "id": "place-d7ded7db89c64671",
+      "discoveredOn": "https://skipedia.org/it/europe?page=24"
+    },
+    {
+      "url": "https://skipedia.org/it/champex-lac",
+      "name": "Champex - Lac",
+      "country": "Switzerland",
+      "id": "place-f859f49c9a802aa1",
+      "discoveredOn": "https://skipedia.org/it/europe?page=24"
+    },
+    {
+      "url": "https://skipedia.org/it/borno",
+      "name": "Borno",
+      "country": "Italy",
+      "id": "place-939f0a0d603a0910",
+      "discoveredOn": "https://skipedia.org/it/europe?page=24"
+    },
+    {
+      "url": "https://skipedia.org/it/hlidarfjall-akureyri",
+      "name": "Hlíðarfjall - Akureyri",
+      "country": "Iceland",
+      "id": "place-b73be7ca08fb2ea2",
+      "discoveredOn": "https://skipedia.org/it/europe?page=24"
+    },
+    {
+      "url": "https://skipedia.org/it/sappada",
+      "name": "Sappada",
+      "country": "Italy",
+      "id": "place-da719f1d9e339c23",
+      "discoveredOn": "https://skipedia.org/it/europe?page=24"
+    },
+    {
+      "url": "https://skipedia.org/it/horni-domky-rokytnice-nad-jizerou",
+      "name": "Horní Domky - Rokytnice nad Jizerou",
+      "country": "Czechia",
+      "id": "place-75860d930274ff82",
+      "discoveredOn": "https://skipedia.org/it/europe?page=24"
+    },
+    {
+      "url": "https://skipedia.org/it/babin-do-bjelasnica",
+      "name": "Babin Do - Bjelašnica",
+      "country": "Bosnia and Herzegovina",
+      "id": "place-2074ffed2e798d96",
+      "discoveredOn": "https://skipedia.org/it/europe?page=24"
+    },
+    {
+      "url": "https://skipedia.org/it/spitzingsee-tegernsee",
+      "name": "Spitzingsee-Tegernsee",
+      "country": "Germany",
+      "id": "place-7e64240cea1df687",
+      "discoveredOn": "https://skipedia.org/it/europe?page=24"
+    },
+    {
+      "url": "https://skipedia.org/it/fageralm-forstau",
+      "name": "Fageralm - Forstau",
+      "country": "Austria",
+      "id": "place-7bfd19663906c6e9",
+      "discoveredOn": "https://skipedia.org/it/europe?page=24"
+    },
+    {
+      "url": "https://skipedia.org/it/kandersteg",
+      "name": "Kandersteg",
+      "country": "Switzerland",
+      "id": "place-cabd48a90adb784e",
+      "discoveredOn": "https://skipedia.org/it/europe?page=24"
+    },
+    {
+      "url": "https://skipedia.org/it/grebenzen-st-lambrecht",
+      "name": "Grebenzen - St.Lambrecht",
+      "country": "Austria",
+      "id": "place-02a6a8543215e5d3",
+      "discoveredOn": "https://skipedia.org/it/europe?page=24"
+    },
+    {
+      "url": "https://skipedia.org/it/monte-pora",
+      "name": "Monte Pora",
+      "country": "Italy",
+      "id": "place-a87399062f5cbd8e",
+      "discoveredOn": "https://skipedia.org/it/europe?page=24"
+    },
+    {
+      "url": "https://skipedia.org/it/corno-alle-scale",
+      "name": "Corno alle Scale",
+      "country": "Italy",
+      "id": "place-1614546f618a16b4",
+      "discoveredOn": "https://skipedia.org/it/europe?page=24"
+    },
+    {
+      "url": "https://skipedia.org/it/innsbruck-nordkette",
+      "name": "Innsbruck - Nordkette",
+      "country": "Austria",
+      "id": "place-fcc8869080ab4848",
+      "discoveredOn": "https://skipedia.org/it/europe?page=24"
+    },
+    {
+      "url": "https://skipedia.org/it/poiana-brasov",
+      "name": "Poiana Brașov",
+      "country": "Romania",
+      "id": "place-eb08b22bd1043e99",
+      "discoveredOn": "https://skipedia.org/it/europe?page=24"
+    },
+    {
+      "url": "https://skipedia.org/it/czarna-gora-sienna",
+      "name": "Czarna Góra - Sienna",
+      "country": "Poland",
+      "id": "place-9a6b72659e75770e",
+      "discoveredOn": "https://skipedia.org/it/europe?page=24"
+    },
+    {
+      "url": "https://skipedia.org/it/mechi-chal-chepelare",
+      "name": "Mechi Chal - Chepelare",
+      "country": "Bulgaria",
+      "id": "place-94ef301e8a663a1a",
+      "discoveredOn": "https://skipedia.org/it/europe?page=24"
+    },
+    {
+      "url": "https://skipedia.org/it/suomu",
+      "name": "Suomu",
+      "country": "Finland",
+      "id": "place-3a58ffae2dca81c3",
+      "discoveredOn": "https://skipedia.org/it/europe?page=24"
+    },
+    {
+      "url": "https://skipedia.org/it/champorcher",
+      "name": "Champorcher",
+      "country": "Italy",
+      "id": "place-0ecbb19f69ce3b71",
+      "discoveredOn": "https://skipedia.org/it/europe?page=24"
+    },
+    {
+      "url": "https://skipedia.org/it/lipno",
+      "name": "Lipno",
+      "country": "Czechia",
+      "id": "place-f26a9cbe24a0245b",
+      "discoveredOn": "https://skipedia.org/it/europe?page=24"
+    },
+    {
+      "url": "https://skipedia.org/it/galsterbergalm",
+      "name": "Galsterbergalm",
+      "country": "Austria",
+      "id": "place-599e4d6f50b7de64",
+      "discoveredOn": "https://skipedia.org/it/europe?page=25"
+    },
+    {
+      "url": "https://skipedia.org/it/catinaccio-ciampedie-vigo-di-fassa-pera-di-fassa",
+      "name": "Catinaccio/Ciampedie - Vigo di Fassa/Pera di Fassa",
+      "country": "Italy",
+      "id": "place-3a834fc6420c10ed",
+      "discoveredOn": "https://skipedia.org/it/europe?page=25"
+    },
+    {
+      "url": "https://skipedia.org/it/pyhae",
+      "name": "Pyhä",
+      "country": "Finland",
+      "id": "place-b2b70e678d319135",
+      "discoveredOn": "https://skipedia.org/it/europe?page=25"
+    },
+    {
+      "url": "https://skipedia.org/it/piancavallo",
+      "name": "Piancavallo",
+      "country": "Italy",
+      "id": "place-4240884b8a83b808",
+      "discoveredOn": "https://skipedia.org/it/europe?page=25"
+    },
+    {
+      "url": "https://skipedia.org/it/ukkohalla",
+      "name": "Ukkohalla",
+      "country": "Finland",
+      "id": "place-e60410e720d11eff",
+      "discoveredOn": "https://skipedia.org/it/europe?page=25"
+    },
+    {
+      "url": "https://skipedia.org/it/stara-planina-babin-zub",
+      "name": "Stara Planina - Babin Zub",
+      "country": "Serbia",
+      "id": "place-56824cafd2040895",
+      "discoveredOn": "https://skipedia.org/it/europe?page=25"
+    },
+    {
+      "url": "https://skipedia.org/it/corno-del-renon-rittner-horn",
+      "name": "Corno del Renon / Rittner Horn",
+      "country": "Italy",
+      "id": "place-faa4a40e18e650c2",
+      "discoveredOn": "https://skipedia.org/it/europe?page=25"
+    },
+    {
+      "url": "https://skipedia.org/it/nebelhorn-oberstdorf",
+      "name": "Nebelhorn - Oberstdorf",
+      "country": "Germany",
+      "id": "place-7df3c9a2ed5be71e",
+      "discoveredOn": "https://skipedia.org/it/europe?page=25"
+    },
+    {
+      "url": "https://skipedia.org/it/ramsau-am-dachstein-rittisberg",
+      "name": "Ramsau am Dachstein - Rittisberg",
+      "country": "Austria",
+      "id": "place-e0fc7412af46b8b0",
+      "discoveredOn": "https://skipedia.org/it/europe?page=25"
+    },
+    {
+      "url": "https://skipedia.org/it/ankogel",
+      "name": "Ankogel",
+      "country": "Austria",
+      "id": "place-cadc9b2837b9197b",
+      "discoveredOn": "https://skipedia.org/it/europe?page=25"
+    },
+    {
+      "url": "https://skipedia.org/it/forni-di-sopra",
+      "name": "Forni di Sopra",
+      "country": "Italy",
+      "id": "place-aaaaff12d9fd48ce",
+      "discoveredOn": "https://skipedia.org/it/europe?page=25"
+    },
+    {
+      "url": "https://skipedia.org/it/himos",
+      "name": "Himos",
+      "country": "Finland",
+      "id": "place-2ddb60fa4bb5cc5d",
+      "discoveredOn": "https://skipedia.org/it/europe?page=25"
+    },
+    {
+      "url": "https://skipedia.org/it/vratna-mala-fatra",
+      "name": "Vrátna Malá Fatra",
+      "country": "Slovakia",
+      "id": "place-58995a39a66bd693",
+      "discoveredOn": "https://skipedia.org/it/europe?page=25"
+    },
+    {
+      "url": "https://skipedia.org/it/obertilliach-golzentipp",
+      "name": "Obertilliach - Golzentipp",
+      "country": "Austria",
+      "id": "place-16c024e9168a69e6",
+      "discoveredOn": "https://skipedia.org/it/europe?page=25"
+    },
+    {
+      "url": "https://skipedia.org/it/krummenau-wolzenalp-toggenburg",
+      "name": "Krummenau - Wolzenalp/Toggenburg",
+      "country": "Switzerland",
+      "id": "place-5e6fb618bcf3f0ed",
+      "discoveredOn": "https://skipedia.org/it/europe?page=25"
+    },
+    {
+      "url": "https://skipedia.org/it/stari-vrh",
+      "name": "Stari Vrh",
+      "country": "Slovenia",
+      "id": "place-b330e46962ab8ab8",
+      "discoveredOn": "https://skipedia.org/it/europe?page=25"
+    },
+    {
+      "url": "https://skipedia.org/it/szklarska-poreba-szrenica",
+      "name": "Szklarska Poręba - Szrenica",
+      "country": "Poland",
+      "id": "place-769abac6e94f126c",
+      "discoveredOn": "https://skipedia.org/it/europe?page=25"
+    },
+    {
+      "url": "https://skipedia.org/it/trostyan-mountain",
+      "name": "Trostyan Mountain",
+      "country": "Ukraine",
+      "id": "place-99bf9aab92c74299",
+      "discoveredOn": "https://skipedia.org/it/europe?page=25"
+    },
+    {
+      "url": "https://skipedia.org/it/pallas",
+      "name": "Pallas",
+      "country": "Finland",
+      "id": "place-d6b0180084bd0d0f",
+      "discoveredOn": "https://skipedia.org/it/europe?page=25"
+    },
+    {
+      "url": "https://skipedia.org/it/karwendel-bergbahn-zwoelferkopf-pertisau",
+      "name": "Karwendel Bergbahn (Zwölferkopf) - Pertisau",
+      "country": "Austria",
+      "id": "place-239fff723f645b20",
+      "discoveredOn": "https://skipedia.org/it/europe?page=25"
+    },
+    {
+      "url": "https://skipedia.org/it/gressoney-saint-jean-monterosa-ski",
+      "name": "Gressoney-Saint-Jean - Monterosa Ski",
+      "country": "Italy",
+      "id": "place-4aa54800c40bc83c",
+      "discoveredOn": "https://skipedia.org/it/europe?page=26"
+    },
+    {
+      "url": "https://skipedia.org/it/kampenwand",
+      "name": "Kampenwand",
+      "country": "Germany",
+      "id": "place-0d3f974b0f2b7f5b",
+      "discoveredOn": "https://skipedia.org/it/europe?page=26"
+    },
+    {
+      "url": "https://skipedia.org/it/krippenstein-obertraun",
+      "name": "Krippenstein - Obertraun",
+      "country": "Austria",
+      "id": "place-4d57b8c7ca5c3cf3",
+      "discoveredOn": "https://skipedia.org/it/europe?page=26"
+    },
+    {
+      "url": "https://skipedia.org/it/amden",
+      "name": "Amden",
+      "country": "Switzerland",
+      "id": "place-fa3f35d301756c39",
+      "discoveredOn": "https://skipedia.org/it/europe?page=26"
+    },
+    {
+      "url": "https://skipedia.org/it/arber",
+      "name": "Arber",
+      "country": "Germany",
+      "id": "place-92822d599ce20232",
+      "discoveredOn": "https://skipedia.org/it/europe?page=26"
+    },
+    {
+      "url": "https://skipedia.org/it/bad-gastein-graukogel",
+      "name": "Bad Gastein - Graukogel",
+      "country": "Austria",
+      "id": "place-4bbdf656ba1876b1",
+      "discoveredOn": "https://skipedia.org/it/europe?page=26"
+    },
+    {
+      "url": "https://skipedia.org/it/tatranska-lomnica",
+      "name": "Tatranská Lomnica",
+      "country": "Slovakia",
+      "id": "place-e2a6dc05af7a8fa1",
+      "discoveredOn": "https://skipedia.org/it/europe?page=26"
+    },
+    {
+      "url": "https://skipedia.org/it/iso-syoete-pudasjaervi",
+      "name": "Iso-Syöte - Pudasjärvi",
+      "country": "Finland",
+      "id": "place-a9d948bea44b9f2b",
+      "discoveredOn": "https://skipedia.org/it/europe?page=26"
+    },
+    {
+      "url": "https://skipedia.org/it/kouty-nad-desnou",
+      "name": "Kouty nad Desnou",
+      "country": "Czechia",
+      "id": "place-35a139d02f464997",
+      "discoveredOn": "https://skipedia.org/it/europe?page=26"
+    },
+    {
+      "url": "https://skipedia.org/it/nesselwaengle",
+      "name": "Nesselwängle",
+      "country": "Austria",
+      "id": "place-88926fc89fc7c3e1",
+      "discoveredOn": "https://skipedia.org/it/europe?page=26"
+    },
+    {
+      "url": "https://skipedia.org/it/plesivec-abertamy",
+      "name": "Plešivec - Abertamy",
+      "country": "Czechia",
+      "id": "place-cc34c7f44a8f0806",
+      "discoveredOn": "https://skipedia.org/it/europe?page=26"
+    },
+    {
+      "url": "https://skipedia.org/it/wendelstein",
+      "name": "Wendelstein",
+      "country": "Germany",
+      "id": "place-9d0809c4c94c5870",
+      "discoveredOn": "https://skipedia.org/it/europe?page=26"
+    },
+    {
+      "url": "https://skipedia.org/it/bobrovy-log-krasnoyarsk",
+      "name": "Bobrovy Log - Krasnoyarsk",
+      "country": "Russia",
+      "id": "place-57e3645736943e7b",
+      "discoveredOn": "https://skipedia.org/it/europe?page=26"
+    },
+    {
+      "url": "https://skipedia.org/it/biberwier-marienberg",
+      "name": "Biberwier - Marienberg",
+      "country": "Austria",
+      "id": "place-5e41bbeb9efd40d0",
+      "discoveredOn": "https://skipedia.org/it/europe?page=26"
+    },
+    {
+      "url": "https://skipedia.org/it/donovaly-park-snow",
+      "name": "Donovaly (Park Snow)",
+      "country": "Slovakia",
+      "id": "place-e3c7d2dd839038aa",
+      "discoveredOn": "https://skipedia.org/it/europe?page=26"
+    },
+    {
+      "url": "https://skipedia.org/it/achensee-maurach",
+      "name": "Achensee - Maurach",
+      "country": "Austria",
+      "id": "place-75250abdcdadc0c4",
+      "discoveredOn": "https://skipedia.org/it/europe?page=26"
+    },
+    {
+      "url": "https://skipedia.org/it/beatenberg",
+      "name": "Beatenberg",
+      "country": "Switzerland",
+      "id": "place-9f5eadff0f830957",
+      "discoveredOn": "https://skipedia.org/it/europe?page=26"
+    },
+    {
+      "url": "https://skipedia.org/it/hohentauern",
+      "name": "Hohentauern",
+      "country": "Austria",
+      "id": "place-56261d64383da7a9",
+      "discoveredOn": "https://skipedia.org/it/europe?page=26"
+    },
+    {
+      "url": "https://skipedia.org/it/rofan-maurach",
+      "name": "Rofan - Maurach",
+      "country": "Austria",
+      "id": "place-a6ea81caf1a8892a",
+      "discoveredOn": "https://skipedia.org/it/europe?page=26"
+    },
+    {
+      "url": "https://skipedia.org/it/vuokatti",
+      "name": "Vuokatti",
+      "country": "Finland",
+      "id": "place-67078040363c43d4",
+      "discoveredOn": "https://skipedia.org/it/europe?page=26"
+    },
+    {
+      "url": "https://skipedia.org/it/antagnod",
+      "name": "Antagnod",
+      "country": "Italy",
+      "id": "place-7a9a1ea580f7d3b6",
+      "discoveredOn": "https://skipedia.org/it/europe?page=27"
+    },
+    {
+      "url": "https://skipedia.org/it/korbielow-pilsko",
+      "name": "Korbielów - Pilsko",
+      "country": "Poland",
+      "id": "place-0bb2e5a613173250",
+      "discoveredOn": "https://skipedia.org/it/europe?page=27"
+    },
+    {
+      "url": "https://skipedia.org/it/dragobrat",
+      "name": "Dragobrat",
+      "country": "Ukraine",
+      "id": "place-f7b72ab6594fdc2c",
+      "discoveredOn": "https://skipedia.org/it/europe?page=27"
+    },
+    {
+      "url": "https://skipedia.org/it/salla",
+      "name": "Salla",
+      "country": "Finland",
+      "id": "place-cc94a676c4396b99",
+      "discoveredOn": "https://skipedia.org/it/europe?page=27"
+    },
+    {
+      "url": "https://skipedia.org/it/pikku-syoete-syoetekeskus",
+      "name": "Pikku-Syöte/Syötekeskus",
+      "country": "Finland",
+      "id": "place-b5d2537318bda1c8",
+      "discoveredOn": "https://skipedia.org/it/europe?page=27"
+    },
+    {
+      "url": "https://skipedia.org/it/tschentenalp-adelboden",
+      "name": "TschentenAlp - Adelboden",
+      "country": "Switzerland",
+      "id": "place-0112ae9135f289a8",
+      "discoveredOn": "https://skipedia.org/it/europe?page=27"
+    },
+    {
+      "url": "https://skipedia.org/it/marbach-marbachegg",
+      "name": "Marbach - Marbachegg",
+      "country": "Switzerland",
+      "id": "place-513874b72e3894e8",
+      "discoveredOn": "https://skipedia.org/it/europe?page=27"
+    },
+    {
+      "url": "https://skipedia.org/it/laye-en-champsaur",
+      "name": "Laye en Champsaur",
+      "country": "France",
+      "id": "place-be833d1dcaf073d7",
+      "discoveredOn": "https://skipedia.org/it/europe?page=27"
+    },
+    {
+      "url": "https://skipedia.org/it/passo-lanciano-majelletta",
+      "name": "Passo Lanciano - Majelletta",
+      "country": "Italy",
+      "id": "place-6e8d3d73aed66bca",
+      "discoveredOn": "https://skipedia.org/it/europe?page=27"
+    },
+    {
+      "url": "https://skipedia.org/it/brusson",
+      "name": "Brusson",
+      "country": "Italy",
+      "id": "place-4c23514e4a47df96",
+      "discoveredOn": "https://skipedia.org/it/europe?page=27"
+    },
+    {
+      "url": "https://skipedia.org/it/ebenalp-appenzellerland",
+      "name": "Ebenalp - Appenzellerland",
+      "country": "Switzerland",
+      "id": "place-5f55ab96b04e3c7c",
+      "discoveredOn": "https://skipedia.org/it/europe?page=27"
+    },
+    {
+      "url": "https://skipedia.org/it/diemtigtal-grimmialp",
+      "name": "Diemtigtal - Grimmialp",
+      "country": "Switzerland",
+      "id": "place-a8955722693c57b9",
+      "discoveredOn": "https://skipedia.org/it/europe?page=27"
+    },
+    {
+      "url": "https://skipedia.org/it/cogne",
+      "name": "Cogne",
+      "country": "Italy",
+      "id": "place-1839e556a4184d07",
+      "discoveredOn": "https://skipedia.org/it/europe?page=27"
+    },
+    {
+      "url": "https://skipedia.org/it/malino-brdo-ruzomberok",
+      "name": "Malinô Brdo - Ružomberok",
+      "country": "Slovakia",
+      "id": "place-1fb4642f07cd3901",
+      "discoveredOn": "https://skipedia.org/it/europe?page=27"
+    },
+    {
+      "url": "https://skipedia.org/it/vlasic",
+      "name": "Vlašić",
+      "country": "Bosnia and Herzegovina",
+      "id": "place-59e4fef2c9340118",
+      "discoveredOn": "https://skipedia.org/it/europe?page=27"
+    },
+    {
+      "url": "https://skipedia.org/it/wasserngrat-gstaad",
+      "name": "Wasserngrat - Gstaad",
+      "country": "Switzerland",
+      "id": "place-a59baa71a2223329",
+      "discoveredOn": "https://skipedia.org/it/europe?page=27"
+    },
+    {
+      "url": "https://skipedia.org/it/luosto",
+      "name": "Luosto",
+      "country": "Finland",
+      "id": "place-0e59e8a4137ed9ed",
+      "discoveredOn": "https://skipedia.org/it/europe?page=27"
+    },
+    {
+      "url": "https://skipedia.org/it/vysokyy-verh-zahar-berkut",
+      "name": "Vysokyy Verh - Zahar Berkut",
+      "country": "Ukraine",
+      "id": "place-c7c13b98735eb83c",
+      "discoveredOn": "https://skipedia.org/it/europe?page=27"
+    },
+    {
+      "url": "https://skipedia.org/it/3-5-pigadia-naousa",
+      "name": "3-5 Pigadia - Naousa",
+      "country": "Greece",
+      "id": "place-e2897600799b7767",
+      "discoveredOn": "https://skipedia.org/it/europe?page=27"
+    },
+    {
+      "url": "https://skipedia.org/it/fuessener-joechle-graen",
+      "name": "Füssener Jöchle - Grän",
+      "country": "Austria",
+      "id": "place-12f5c9a738051c0c",
+      "discoveredOn": "https://skipedia.org/it/europe?page=27"
+    },
+    {
+      "url": "https://skipedia.org/it/immenstadt-mittagbahn",
+      "name": "Immenstadt - Mittagbahn",
+      "country": "Germany",
+      "id": "place-6b32013dcfb01b05",
+      "discoveredOn": "https://skipedia.org/it/europe?page=28"
+    },
+    {
+      "url": "https://skipedia.org/it/passo-stelvio",
+      "name": "Passo Stelvio",
+      "country": "Italy",
+      "id": "place-781976461c6b0cff",
+      "discoveredOn": "https://skipedia.org/it/europe?page=28"
+    },
+    {
+      "url": "https://skipedia.org/it/imst",
+      "name": "Imst",
+      "country": "Austria",
+      "id": "place-7b193f2d98e7e547",
+      "discoveredOn": "https://skipedia.org/it/europe?page=28"
+    },
+    {
+      "url": "https://skipedia.org/it/monesi-di-triora",
+      "name": "Monesi di Triora",
+      "country": "Italy",
+      "id": "place-1ff77da948e90315",
+      "discoveredOn": "https://skipedia.org/it/europe?page=28"
+    },
+    {
+      "url": "https://skipedia.org/it/alpe-devero",
+      "name": "Alpe Devero",
+      "country": "Italy",
+      "id": "place-62cbc4e37da452b9",
+      "discoveredOn": "https://skipedia.org/it/europe?page=28"
+    },
+    {
+      "url": "https://skipedia.org/it/les-paccots-chatel-st-denis-corbetta",
+      "name": "Les Paccots/Châtel-St-Denis - Corbetta",
+      "country": "Switzerland",
+      "id": "place-d8eae9582755f2c1",
+      "discoveredOn": "https://skipedia.org/it/europe?page=28"
+    },
+    {
+      "url": "https://skipedia.org/it/wispile-gstaad",
+      "name": "Wispile - Gstaad",
+      "country": "Switzerland",
+      "id": "place-709e9d8816991252",
+      "discoveredOn": "https://skipedia.org/it/europe?page=28"
+    },
+    {
+      "url": "https://skipedia.org/it/paljakka",
+      "name": "Paljakka",
+      "country": "Finland",
+      "id": "place-d67f33f93c20ef8e",
+      "discoveredOn": "https://skipedia.org/it/europe?page=28"
+    },
+    {
+      "url": "https://skipedia.org/it/krasiya",
+      "name": "Krasiya",
+      "country": "Ukraine",
+      "id": "place-3f68ce4383993692",
+      "discoveredOn": "https://skipedia.org/it/europe?page=28"
+    },
+    {
+      "url": "https://skipedia.org/it/brunni-engelberg",
+      "name": "Brunni - Engelberg",
+      "country": "Switzerland",
+      "id": "place-d2d050536104f4cb",
+      "discoveredOn": "https://skipedia.org/it/europe?page=28"
+    },
+    {
+      "url": "https://skipedia.org/it/fendels",
+      "name": "Fendels",
+      "country": "Austria",
+      "id": "place-9f6afb52415f976f",
+      "discoveredOn": "https://skipedia.org/it/europe?page=28"
+    },
+    {
+      "url": "https://skipedia.org/it/tannheim-neunerkoepfle",
+      "name": "Tannheim - Neunerköpfle",
+      "country": "Austria",
+      "id": "place-74964085a88f0b81",
+      "discoveredOn": "https://skipedia.org/it/europe?page=28"
+    },
+    {
+      "url": "https://skipedia.org/it/strbske-pleso",
+      "name": "Štrbské Pleso",
+      "country": "Slovakia",
+      "id": "place-911188924890c625",
+      "discoveredOn": "https://skipedia.org/it/europe?page=28"
+    },
+    {
+      "url": "https://skipedia.org/it/padola-val-comelico",
+      "name": "Padola Val Comelico",
+      "country": "Italy",
+      "id": "place-040137ed54eb77ec",
+      "discoveredOn": "https://skipedia.org/it/europe?page=28"
+    },
+    {
+      "url": "https://skipedia.org/it/pescocostanzo",
+      "name": "Pescocostanzo",
+      "country": "Italy",
+      "id": "place-7a878ca5d36f7fc0",
+      "discoveredOn": "https://skipedia.org/it/europe?page=28"
+    },
+    {
+      "url": "https://skipedia.org/it/nesselwang-alpspitze-alpspitzbahn",
+      "name": "Nesselwang - Alpspitze (Alpspitzbahn)",
+      "country": "Germany",
+      "id": "place-c72cb390b137982f",
+      "discoveredOn": "https://skipedia.org/it/europe?page=28"
+    },
+    {
+      "url": "https://skipedia.org/it/rossfeld-berchtesgaden-oberau",
+      "name": "Rossfeld - Berchtesgaden-Oberau",
+      "country": "Germany",
+      "id": "place-8d62a7418e90f07a",
+      "discoveredOn": "https://skipedia.org/it/europe?page=28"
+    },
+    {
+      "url": "https://skipedia.org/it/febbio",
+      "name": "Febbio",
+      "country": "Italy",
+      "id": "place-ada714b75a01997f",
+      "discoveredOn": "https://skipedia.org/it/europe?page=28"
+    },
+    {
+      "url": "https://skipedia.org/it/parang",
+      "name": "Parâng",
+      "country": "Romania",
+      "id": "place-8371c2036dee34da",
+      "discoveredOn": "https://skipedia.org/it/europe?page=28"
+    },
+    {
+      "url": "https://skipedia.org/it/avers",
+      "name": "Avers",
+      "country": "Switzerland",
+      "id": "place-9563234a66e155d0",
+      "discoveredOn": "https://skipedia.org/it/europe?page=28"
+    },
+    {
+      "url": "https://skipedia.org/it/aflenzer-buergeralm",
+      "name": "Aflenzer Bürgeralm",
+      "country": "Austria",
+      "id": "place-4be41bb6b103642c",
+      "discoveredOn": "https://skipedia.org/it/europe?page=29"
+    },
+    {
+      "url": "https://skipedia.org/it/kristberg-silbertal",
+      "name": "Kristberg Silbertal",
+      "country": "Austria",
+      "id": "place-7b51519d297e7ba6",
+      "discoveredOn": "https://skipedia.org/it/europe?page=29"
+    },
+    {
+      "url": "https://skipedia.org/it/schatzalp-strela",
+      "name": "Schatzalp - Strela",
+      "country": "Switzerland",
+      "id": "place-71fb55572787731f",
+      "discoveredOn": "https://skipedia.org/it/europe?page=29"
+    },
+    {
+      "url": "https://skipedia.org/it/siarena-vibe-park-epleny",
+      "name": "Síaréna Vibe Park - Eplény",
+      "country": "Hungary",
+      "id": "place-37d9ccbc97edb138",
+      "discoveredOn": "https://skipedia.org/it/europe?page=29"
+    },
+    {
+      "url": "https://skipedia.org/it/pontechianale",
+      "name": "Pontechianale",
+      "country": "Italy",
+      "id": "place-5f701b9ee715d7e3",
+      "discoveredOn": "https://skipedia.org/it/europe?page=29"
+    },
+    {
+      "url": "https://skipedia.org/it/predeal",
+      "name": "Predeal",
+      "country": "Romania",
+      "id": "place-5c78cfe3032a7ad4",
+      "discoveredOn": "https://skipedia.org/it/europe?page=29"
+    },
+    {
+      "url": "https://skipedia.org/it/serre-eyraud",
+      "name": "Serre Eyraud",
+      "country": "France",
+      "id": "place-150530a80df16871",
+      "discoveredOn": "https://skipedia.org/it/europe?page=29"
+    },
+    {
+      "url": "https://skipedia.org/it/magnitogorsk",
+      "name": "Magnitogorsk",
+      "country": "Russia",
+      "id": "place-91d2780dd9f5a553",
+      "discoveredOn": "https://skipedia.org/it/europe?page=29"
+    },
+    {
+      "url": "https://skipedia.org/it/plai",
+      "name": "Plai",
+      "country": "Ukraine",
+      "id": "place-e0092ba475d4324d",
+      "discoveredOn": "https://skipedia.org/it/europe?page=29"
+    },
+    {
+      "url": "https://skipedia.org/it/elferlifte-neustift",
+      "name": "Elferlifte Neustift",
+      "country": "Austria",
+      "id": "place-0d9c266066de92df",
+      "discoveredOn": "https://skipedia.org/it/europe?page=29"
+    },
+    {
+      "url": "https://skipedia.org/it/breitenberg",
+      "name": "Breitenberg",
+      "country": "Germany",
+      "id": "place-1a6ae457fbe5ae43",
+      "discoveredOn": "https://skipedia.org/it/europe?page=29"
+    },
+    {
+      "url": "https://skipedia.org/it/azuga",
+      "name": "Azuga",
+      "country": "Romania",
+      "id": "place-bbf6c388f6ea1241",
+      "discoveredOn": "https://skipedia.org/it/europe?page=29"
+    },
+    {
+      "url": "https://skipedia.org/it/mont-saxonnex",
+      "name": "Mont Saxonnex",
+      "country": "France",
+      "id": "place-f2b8a984f9f0225c",
+      "discoveredOn": "https://skipedia.org/it/europe?page=29"
+    },
+    {
+      "url": "https://skipedia.org/it/sok-krasnaya-glinka",
+      "name": "SOK - Krasnaya Glinka",
+      "country": "Russia",
+      "id": "place-b0714cbeccea0643",
+      "discoveredOn": "https://skipedia.org/it/europe?page=29"
+    },
+    {
+      "url": "https://skipedia.org/it/platak",
+      "name": "Platak",
+      "country": "Croatia",
+      "id": "place-31839bd3e288e0e1",
+      "discoveredOn": "https://skipedia.org/it/europe?page=29"
+    },
+    {
+      "url": "https://skipedia.org/it/haekaerinteet",
+      "name": "Häkärinteet",
+      "country": "Finland",
+      "id": "place-903d30f659c8f565",
+      "discoveredOn": "https://skipedia.org/it/europe?page=29"
+    },
+    {
+      "url": "https://skipedia.org/it/mitterdorf-almberg",
+      "name": "Mitterdorf - Almberg",
+      "country": "Germany",
+      "id": "place-061366977a358d06",
+      "discoveredOn": "https://skipedia.org/it/europe?page=29"
+    },
+    {
+      "url": "https://skipedia.org/it/sorochany-kurovo",
+      "name": "Sorochany - Kurovo",
+      "country": "Russia",
+      "id": "place-1ff6752ad49edcc6",
+      "discoveredOn": "https://skipedia.org/it/europe?page=29"
+    },
+    {
+      "url": "https://skipedia.org/it/skalafell",
+      "name": "Skálafell",
+      "country": "Iceland",
+      "id": "place-67b8e10dc3afc96c",
+      "discoveredOn": "https://skipedia.org/it/europe?page=29"
+    },
+    {
+      "url": "https://skipedia.org/it/izky-magura",
+      "name": "Izky - Magura",
+      "country": "Ukraine",
+      "id": "place-7ef5fc4d4bf9f7d2",
+      "discoveredOn": "https://skipedia.org/it/europe?page=29"
+    },
+    {
+      "url": "https://skipedia.org/it/olos",
+      "name": "Olos",
+      "country": "Finland",
+      "id": "place-d8e89efe70d9c40f",
+      "discoveredOn": "https://skipedia.org/it/europe?page=30"
+    },
+    {
+      "url": "https://skipedia.org/it/ukko-koli",
+      "name": "Ukko-Koli",
+      "country": "Finland",
+      "id": "place-0b9bceb951e2a812",
+      "discoveredOn": "https://skipedia.org/it/europe?page=30"
+    },
+    {
+      "url": "https://skipedia.org/it/transalpina-vidra-voineasa",
+      "name": "Transalpina - Vidra/Voineasa",
+      "country": "Romania",
+      "id": "place-dd76eefea4505e4e",
+      "discoveredOn": "https://skipedia.org/it/europe?page=30"
+    },
+    {
+      "url": "https://skipedia.org/it/auronzo-di-cadore",
+      "name": "Auronzo di Cadore",
+      "country": "Italy",
+      "id": "place-58357ae6db85c7bf",
+      "discoveredOn": "https://skipedia.org/it/europe?page=30"
+    },
+    {
+      "url": "https://skipedia.org/it/ounasvaara-rovaniemi",
+      "name": "Ounasvaara - Rovaniemi",
+      "country": "Finland",
+      "id": "place-912dda4477ce9356",
+      "discoveredOn": "https://skipedia.org/it/europe?page=30"
+    },
+    {
+      "url": "https://skipedia.org/it/gora-belaya",
+      "name": "Gora Belaya",
+      "country": "Russia",
+      "id": "place-c21e3803d85f788a",
+      "discoveredOn": "https://skipedia.org/it/europe?page=30"
+    },
+    {
+      "url": "https://skipedia.org/it/kazan",
+      "name": "Sviyazhskie Kholmy",
+      "country": "Russia",
+      "id": "place-027948c1a43c9e08",
+      "discoveredOn": "https://skipedia.org/it/europe?page=30"
+    },
+    {
+      "url": "https://skipedia.org/it/kukisvumchorr",
+      "name": "Kukisvumchorr",
+      "country": "Russia",
+      "id": "place-86afa524a5ba3596",
+      "discoveredOn": "https://skipedia.org/it/europe?page=30"
+    },
+    {
+      "url": "https://skipedia.org/it/serlesbahnen-mieders",
+      "name": "Serlesbahnen - Mieders",
+      "country": "Austria",
+      "id": "place-a461715b54f6b0a9",
+      "discoveredOn": "https://skipedia.org/it/europe?page=30"
+    },
+    {
+      "url": "https://skipedia.org/it/eben-monte-popolo",
+      "name": "Eben - Monte Popolo",
+      "country": "Austria",
+      "id": "place-bbff76337248379e",
+      "discoveredOn": "https://skipedia.org/it/europe?page=30"
+    },
+    {
+      "url": "https://skipedia.org/it/sniezka-karpacz",
+      "name": "Śnieżka - Karpacz",
+      "country": "Poland",
+      "id": "place-609e49c09e111f27",
+      "discoveredOn": "https://skipedia.org/it/europe?page=30"
+    },
+    {
+      "url": "https://skipedia.org/it/passo-fedaia-marmolada",
+      "name": "Passo Fedaia - Marmolada",
+      "country": "Italy",
+      "id": "place-3c49384dc102c5cb",
+      "discoveredOn": "https://skipedia.org/it/europe?page=30"
+    },
+    {
+      "url": "https://skipedia.org/it/ala-di-stura",
+      "name": "Ala di Stura",
+      "country": "Italy",
+      "id": "place-64b2545e1b327822",
+      "discoveredOn": "https://skipedia.org/it/europe?page=30"
+    },
+    {
+      "url": "https://skipedia.org/it/salma",
+      "name": "Salma",
+      "country": "Russia",
+      "id": "place-ae127acd0913bb74",
+      "discoveredOn": "https://skipedia.org/it/europe?page=30"
+    },
+    {
+      "url": "https://skipedia.org/it/rigi-scheidegg-burggeist",
+      "name": "Rigi - Scheidegg/Burggeist",
+      "country": "Switzerland",
+      "id": "place-f27c28de12412332",
+      "discoveredOn": "https://skipedia.org/it/europe?page=30"
+    },
+    {
+      "url": "https://skipedia.org/it/riekstu-kalns",
+      "name": "Riekstu Kalns",
+      "country": "Latvia",
+      "id": "place-1dd2b04c6856a1c9",
+      "discoveredOn": "https://skipedia.org/it/europe?page=30"
+    },
+    {
+      "url": "https://skipedia.org/it/campo-di-giove-majella-occidentale",
+      "name": "Campo di Giove - Majella occidentale",
+      "country": "Italy",
+      "id": "place-2ae077431ae944fd",
+      "discoveredOn": "https://skipedia.org/it/europe?page=30"
+    },
+    {
+      "url": "https://skipedia.org/it/savin-kuk-zabljak",
+      "name": "Savin Kuk - Žabljak",
+      "country": "Montenegro",
+      "id": "place-2101b5f94b1b700a",
+      "discoveredOn": "https://skipedia.org/it/europe?page=30"
+    },
+    {
+      "url": "https://skipedia.org/it/moroznaya-gora",
+      "name": "Moroznaya Gora",
+      "country": "Russia",
+      "id": "place-fd116b2f424bcb45",
+      "discoveredOn": "https://skipedia.org/it/europe?page=30"
+    },
+    {
+      "url": "https://skipedia.org/it/matraszentistvan-sipark",
+      "name": "Mátraszentistván Sipark",
+      "country": "Hungary",
+      "id": "place-ca1da83e3694de68",
+      "discoveredOn": "https://skipedia.org/it/europe?page=30"
+    },
+    {
+      "url": "https://skipedia.org/it/piazzatorre",
+      "name": "Piazzatorre",
+      "country": "Italy",
+      "id": "place-cdd160823a1f3e10",
+      "discoveredOn": "https://skipedia.org/it/europe?page=31"
+    },
+    {
+      "url": "https://skipedia.org/it/sljeme-medvednica-zagreb",
+      "name": "Sljeme (Medvednica) - Zagreb",
+      "country": "Croatia",
+      "id": "place-4096dd7024dd8274",
+      "discoveredOn": "https://skipedia.org/it/europe?page=31"
+    },
+    {
+      "url": "https://skipedia.org/it/szymoszkowa",
+      "name": "Szymoszkowa",
+      "country": "Poland",
+      "id": "place-642e31d4a24d80cc",
+      "discoveredOn": "https://skipedia.org/it/europe?page=31"
+    },
+    {
+      "url": "https://skipedia.org/it/tsey",
+      "name": "Tsey",
+      "country": "Russia",
+      "id": "place-38876ea32eb0f49d",
+      "discoveredOn": "https://skipedia.org/it/europe?page=31"
+    },
+    {
+      "url": "https://skipedia.org/it/volen-yakhroma",
+      "name": "Volen - Yakhroma",
+      "country": "Russia",
+      "id": "place-815c0a0490077676",
+      "discoveredOn": "https://skipedia.org/it/europe?page=31"
+    },
+    {
+      "url": "https://skipedia.org/it/laber-oberammergau",
+      "name": "Laber - Oberammergau",
+      "country": "Germany",
+      "id": "place-56c5e6431f5980f5",
+      "discoveredOn": "https://skipedia.org/it/europe?page=31"
+    },
+    {
+      "url": "https://skipedia.org/it/stepanovo",
+      "name": "Stepanovo",
+      "country": "Russia",
+      "id": "place-23e364d5e3cd0524",
+      "discoveredOn": "https://skipedia.org/it/europe?page=31"
+    },
+    {
+      "url": "https://skipedia.org/it/andelsbuch-niedere",
+      "name": "Andelsbuch Niedere",
+      "country": "Austria",
+      "id": "place-426f10006c62c531",
+      "discoveredOn": "https://skipedia.org/it/europe?page=31"
+    },
+    {
+      "url": "https://skipedia.org/it/gladenkaya-sajanagorsk",
+      "name": "Gladenkaya - Sajanagorsk",
+      "country": "Russia",
+      "id": "place-9f0658a900c717a5",
+      "discoveredOn": "https://skipedia.org/it/europe?page=31"
+    },
+    {
+      "url": "https://skipedia.org/it/bankut",
+      "name": "Bánkút",
+      "country": "Hungary",
+      "id": "place-f823d8b8d24553d1",
+      "discoveredOn": "https://skipedia.org/it/europe?page=31"
+    },
+    {
+      "url": "https://skipedia.org/it/kasprowy-wierch-zakopane",
+      "name": "Kasprowy Wierch - Zakopane",
+      "country": "Poland",
+      "id": "place-6ae4ce0e61bc7c2d",
+      "discoveredOn": "https://skipedia.org/it/europe?page=31"
+    },
+    {
+      "url": "https://skipedia.org/it/wolf-mountain-volchikha-rewda",
+      "name": "Wolf Mountain - Volchikha (Rewda)",
+      "country": "Russia",
+      "id": "place-05a8048bde729936",
+      "discoveredOn": "https://skipedia.org/it/europe?page=31"
+    },
+    {
+      "url": "https://skipedia.org/it/tyagatchevs-mountain-shukolovo",
+      "name": "Tyagatchev's Mountain - Shukolovo",
+      "country": "Russia",
+      "id": "place-7dca910bfef1a808",
+      "discoveredOn": "https://skipedia.org/it/europe?page=31"
+    },
+    {
+      "url": "https://skipedia.org/it/la-grave-la-meije",
+      "name": "La Grave la Meije",
+      "country": "France",
+      "id": "place-89d10455c3e4c319",
+      "discoveredOn": "https://skipedia.org/it/europe?page=31"
+    },
+    {
+      "url": "https://skipedia.org/it/sattel-hochstuckli",
+      "name": "Sattel - Hochstuckli",
+      "country": "Switzerland",
+      "id": "place-7c23d2f3c9cd3c24",
+      "discoveredOn": "https://skipedia.org/it/europe?page=31"
+    },
+    {
+      "url": "https://skipedia.org/it/blagodat-belokuricha",
+      "name": "Blagodat - Belokuricha",
+      "country": "Russia",
+      "id": "place-85f85afe040315dc",
+      "discoveredOn": "https://skipedia.org/it/europe?page=31"
+    },
+    {
+      "url": "https://skipedia.org/it/liepkalnis-vilnius-ziemos-trasa",
+      "name": "Liepkalnis - Vilnius (Žiemos trasa)",
+      "country": "Lithuania",
+      "id": "place-b2ed8bd24207e6d8",
+      "discoveredOn": "https://skipedia.org/it/europe?page=31"
+    },
+    {
+      "url": "https://skipedia.org/it/kush-tau",
+      "name": "Kush-Tau",
+      "country": "Russia",
+      "id": "place-e8b15fc1428bb78f",
+      "discoveredOn": "https://skipedia.org/it/europe?page=31"
+    },
+    {
+      "url": "https://skipedia.org/it/celimbasa",
+      "name": "Čelimbaša",
+      "country": "Croatia",
+      "id": "place-df5293b62d38caea",
+      "discoveredOn": "https://skipedia.org/it/europe?page=31"
+    },
+    {
+      "url": "https://skipedia.org/it/nekrasovo",
+      "name": "Nekrasovo",
+      "country": "Russia",
+      "id": "place-989f70e4016903f2",
+      "discoveredOn": "https://skipedia.org/it/europe?page=31"
+    },
+    {
+      "url": "https://skipedia.org/it/igora",
+      "name": "Igora",
+      "country": "Russia",
+      "id": "place-4f01b6bfddb91fb8",
+      "discoveredOn": "https://skipedia.org/it/europe?page=32"
+    },
+    {
+      "url": "https://skipedia.org/it/ohta-park",
+      "name": "Ohta Park",
+      "country": "Russia",
+      "id": "place-98b0685a394969f7",
+      "discoveredOn": "https://skipedia.org/it/europe?page=32"
+    },
+    {
+      "url": "https://skipedia.org/it/ozolkalns",
+      "name": "Ozolkalns",
+      "country": "Latvia",
+      "id": "place-18c8a9e636bef670",
+      "discoveredOn": "https://skipedia.org/it/europe?page=32"
+    },
+    {
+      "url": "https://skipedia.org/it/milzkalns",
+      "name": "Milzkalns",
+      "country": "Latvia",
+      "id": "place-8e831dca28c90893",
+      "discoveredOn": "https://skipedia.org/it/europe?page=32"
+    },
+    {
+      "url": "https://skipedia.org/it/baraque-de-fraiture",
+      "name": "Baraque de Fraiture",
+      "country": "Belgium",
+      "id": "place-a74af51cfa8ffcd2",
+      "discoveredOn": "https://skipedia.org/it/europe?page=32"
+    },
+    {
+      "url": "https://skipedia.org/it/silvretta-bielerhoehe",
+      "name": "Silvretta-Bielerhöhe",
+      "country": "Austria",
+      "id": "place-7be5f0720929e21e",
+      "discoveredOn": "https://skipedia.org/it/europe?page=32"
+    },
+    {
+      "url": "https://skipedia.org/it/schwangau-tegelberg",
+      "name": "Schwangau - Tegelberg",
+      "country": "Germany",
+      "id": "place-6554a34811f1dbb7",
+      "discoveredOn": "https://skipedia.org/it/europe?page=32"
+    },
+    {
+      "url": "https://skipedia.org/it/yakhroma-park",
+      "name": "Yakhroma Park",
+      "country": "Russia",
+      "id": "place-df94b1cd9bbc7809",
+      "discoveredOn": "https://skipedia.org/it/europe?page=32"
+    },
+    {
+      "url": "https://skipedia.org/it/val-de-wanne",
+      "name": "Val de Wanne",
+      "country": "Belgium",
+      "id": "place-5a788a48bfb35e7a",
+      "discoveredOn": "https://skipedia.org/it/europe?page=32"
+    },
+    {
+      "url": "https://skipedia.org/it/rudnik-trsce",
+      "name": "Rudnik Tršće",
+      "country": "Croatia",
+      "id": "place-c510565f14d790e4",
+      "discoveredOn": "https://skipedia.org/it/europe?page=32"
+    },
+    {
+      "url": "https://skipedia.org/it/snow-arena-druskininkai",
+      "name": "Indoor ski area Snow Arena - Druskininkai",
+      "country": "Lithuania",
+      "id": "place-00f91428d5a14f96",
+      "discoveredOn": "https://skipedia.org/it/europe?page=32"
+    },
+    {
+      "url": "https://skipedia.org/it/veduchi",
+      "name": "Veduchi",
+      "country": "Russia",
+      "id": "place-3d72269bd13eae9b",
+      "discoveredOn": "https://skipedia.org/it/europe?page=32"
+    },
+    {
+      "url": "https://skipedia.org/it/mishina-gora-belokurikha",
+      "name": "Mishina Gora - Belokurikha",
+      "country": "Russia",
+      "id": "place-c19ad07e9add9c7e",
+      "discoveredOn": "https://skipedia.org/it/europe?page=32"
+    },
+    {
+      "url": "https://skipedia.org/it/rochers-de-naye-caux",
+      "name": "Rochers de Naye - Caux",
+      "country": "Switzerland",
+      "id": "place-080bf3105dcc9db8",
+      "discoveredOn": "https://skipedia.org/it/europe?page=32"
+    },
+    {
+      "url": "https://skipedia.org/it/mortos-kalns",
+      "name": "Mortos Kalns",
+      "country": "Lithuania",
+      "id": "place-9cf47af850791854",
+      "discoveredOn": "https://skipedia.org/it/europe?page=32"
+    },
+    {
+      "url": "https://skipedia.org/it/vorobyovy-gory-moscow",
+      "name": "Vorobyovy Gory - Moscow",
+      "country": "Russia",
+      "id": "place-9ebe35e45cdac39e",
+      "discoveredOn": "https://skipedia.org/it/europe?page=32"
+    },
+    {
+      "url": "https://skipedia.org/it/gorki57",
+      "name": "Gorki",
+      "country": "Russia",
+      "id": "place-21b95aff9d90ec49",
+      "discoveredOn": "https://skipedia.org/it/europe?page=32"
+    },
+    {
+      "url": "https://skipedia.org/it/vucici-ogulin",
+      "name": "Vučići - Ogulin",
+      "country": "Croatia",
+      "id": "place-5c95224184d5f3d4",
+      "discoveredOn": "https://skipedia.org/it/europe?page=32"
+    },
+    {
+      "url": "https://skipedia.org/it/ice-mountain",
+      "name": "Indoor ski area Ice Mountain",
+      "country": "Belgium",
+      "id": "place-e978302f7d86b25e",
+      "discoveredOn": "https://skipedia.org/it/europe?page=32"
+    },
+    {
+      "url": "https://skipedia.org/it/pragelato",
+      "name": "Pragelato",
+      "country": "Italy",
+      "id": "place-d18218b9a1e1d56e",
+      "discoveredOn": "https://skipedia.org/it/europe?page=32"
+    },
+    {
+      "url": "https://skipedia.org/it/beskidek-szczyrk",
+      "name": "Beskidek (Szczyrk)",
+      "country": "Poland",
+      "id": "place-efea897f7401e08d",
+      "discoveredOn": "https://skipedia.org/it/europe?page=33"
+    },
+    {
+      "url": "https://skipedia.org/it/val-d-allos",
+      "name": "Val d'Allos",
+      "country": "France",
+      "id": "place-3637b0c1e92b6d10",
+      "discoveredOn": "https://skipedia.org/it/europe?page=33"
+    },
+    {
+      "url": "https://skipedia.org/it/champagny-en-vanoise",
+      "name": "Champagny en Vanoise",
+      "country": "France",
+      "id": "place-6a705a301688e659",
+      "discoveredOn": "https://skipedia.org/it/europe?page=33"
+    },
+    {
+      "url": "https://skipedia.org/it/monts-jura",
+      "name": "Monts Jura",
+      "country": "France",
+      "id": "place-bcc529936ffadd0f",
+      "discoveredOn": "https://skipedia.org/it/europe?page=33"
+    },
+    {
+      "url": "https://skipedia.org/it/flumet-st-nicolas-la-chapelle",
+      "name": "Flumet - St Nicolas la Chapelle",
+      "country": "France",
+      "id": "place-db3ee33087477e4a",
+      "discoveredOn": "https://skipedia.org/it/europe?page=33"
+    },
+    {
+      "url": "https://skipedia.org/it/le-collet-d-allevard",
+      "name": "Le Collet d'Allevard",
+      "country": "France",
+      "id": "place-f76cdf68717fcb1b",
+      "discoveredOn": "https://skipedia.org/it/europe?page=33"
+    },
+    {
+      "url": "https://skipedia.org/it/besse-super-besse",
+      "name": "Besse Super Besse",
+      "country": "France",
+      "id": "place-4aa7bf28c06d02f8",
+      "discoveredOn": "https://skipedia.org/it/europe?page=33"
+    },
+    {
+      "url": "https://skipedia.org/it/orelle",
+      "name": "Orelle",
+      "country": "France",
+      "id": "place-e67a5646bb57aa06",
+      "discoveredOn": "https://skipedia.org/it/europe?page=33"
+    },
+    {
+      "url": "https://skipedia.org/it/aiguille-du-midi-chamonix",
+      "name": "Aiguille du Midi (Chamonix)",
+      "country": "France",
+      "id": "place-4088b760a6c7fe06",
+      "discoveredOn": "https://skipedia.org/it/europe?page=33"
+    },
+    {
+      "url": "https://skipedia.org/it/autrans-meaudre",
+      "name": "Autrans Méaudre",
+      "country": "France",
+      "id": "place-784fd639bd437102",
+      "discoveredOn": "https://skipedia.org/it/europe?page=33"
+    },
+    {
+      "url": "https://skipedia.org/it/les-rousses",
+      "name": "Les Rousses",
+      "country": "France",
+      "id": "place-c9165405d5c52184",
+      "discoveredOn": "https://skipedia.org/it/europe?page=33"
+    },
+    {
+      "url": "https://skipedia.org/it/stryn-glacier-ski",
+      "name": "Stryn Glacier Ski",
+      "country": "Norway",
+      "id": "place-6612dbcbbe299ab3",
+      "discoveredOn": "https://skipedia.org/it/europe?page=33"
+    },
+    {
+      "url": "https://skipedia.org/it/dammkar-mittenwald",
+      "name": "Dammkar - Mittenwald",
+      "country": "Germany",
+      "id": "place-80f3af97ec782cb0",
+      "discoveredOn": "https://skipedia.org/it/europe?page=33"
+    },
+    {
+      "url": "https://skipedia.org/it/montchavin-la-plagne",
+      "name": "Montchavin - La Plagne",
+      "country": "France",
+      "id": "place-3b1a98e88f289c42",
+      "discoveredOn": "https://skipedia.org/it/europe?page=33"
+    },
+    {
+      "url": "https://skipedia.org/it/bramans",
+      "name": "Bramans",
+      "country": "France",
+      "id": "place-1073f999d9025b42",
+      "discoveredOn": "https://skipedia.org/it/europe?page=33"
+    },
+    {
+      "url": "https://skipedia.org/it/jenner",
+      "name": "Jenner",
+      "country": "Germany",
+      "id": "place-e7c4286d636a48d6",
+      "discoveredOn": "https://skipedia.org/it/europe?page=33"
+    },
+    {
+      "url": "https://skipedia.org/it/sansicario-cesana",
+      "name": "Sansicario - Cesana",
+      "country": "Italy",
+      "id": "place-9afd55fcf6aafd41",
+      "discoveredOn": "https://skipedia.org/it/europe?page=33"
+    },
+    {
+      "url": "https://skipedia.org/it/torgon",
+      "name": "Torgon",
+      "country": "Switzerland",
+      "id": "place-a991b5720197b12a",
+      "discoveredOn": "https://skipedia.org/it/europe?page=33"
+    },
+    {
+      "url": "https://skipedia.org/it/col-d-ornon",
+      "name": "Col d'Ornon",
+      "country": "France",
+      "id": "place-ca631a467478b3a8",
+      "discoveredOn": "https://skipedia.org/it/europe?page=33"
+    },
+    {
+      "url": "https://skipedia.org/it/nevegal",
+      "name": "Nevegal",
+      "country": "Italy",
+      "id": "place-752d30e043845c78",
+      "discoveredOn": "https://skipedia.org/it/europe?page=33"
+    }
+  ],
+  "duplicateCards": 9,
+  "countMatchesDirectory": false
+}
