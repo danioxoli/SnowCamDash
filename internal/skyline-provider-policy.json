@@ -1,0 +1,45 @@
+{
+  "reviewedAt": "2026-12-11",
+  "provider": "SkylineWebcams / VisioRay S.r.l.",
+  "evidence": [
+    {
+      "url": "https://www.skylinewebcams.com/it/terms-of-use.html",
+      "updatedAt": "2026-11-04"
+    },
+    {
+      "url": "https://www.skylinewebcams.com/it/support/faq.html"
+    },
+    {
+      "url": "https://cdn.jsdelivr.net/gh/SkylineWebcams/web@v4.0/share.js",
+      "purpose": "Official HTML format"
+    }
+  ],
+  "policies": [
+    {
+      "id": "skyline-official-image-2026-12-11",
+      "officialWidget": "Unmodified image plus link supplied by Share / Embed",
+      "imageRefresh": "Provider says source updates every two minutes; browser snapshot requires reload",
+      "commercialUse": "Written permission required; none obtained",
+      "externalLiveVideo": "Camera owner only",
+      "automatedExtraction": "Prohibited without written permission; no recurring discovery crawler shipped",
+      "rehosting": false,
+      "recording": false,
+      "removeBranding": false,
+      "partnership": "Not documented",
+      "productionAllowed": false
+    },
+    {
+      "id": "youtube-via-skyline-2026-12-11",
+      "officialWidget": "YouTube privacy-enhanced embed",
+      "rightsHolder": "Originating broadcaster, not Skyline",
+      "commercialUse": "Source-specific review outstanding",
+      "evidence": [
+        "https://www.youtube.com/static?template=terms",
+        "https://support.google.com/youtube/answer/171780"
+      ],
+      "productionAllowed": false
+    }
+  ],
+  "contact": "https://www.skylinewebcams.com/it/contact.html",
+  "scope": "One-time public-page research. This inventory is not evidence of permission for automated harvesting. No provider permission or partnership has been obtained."
+}

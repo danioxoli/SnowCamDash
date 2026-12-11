@@ -1,0 +1,3101 @@
+{
+  "checkedAt": "2026-12-11",
+  "mappings": [
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/south-africa/western-cape/cape-town/panorama-of-table-mountain.html",
+      "cameraId": "skyline-b8dd47e30709",
+      "url": "https://www.youtube-nocookie.com/embed/m7UshzJT7DU",
+      "kind": "webcam",
+      "providerPolicyId": "youtube-via-skyline-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/new-zealand/manawat-whanganui/ohakune/mount-ruapehu.html",
+      "cameraId": "skyline-856ed9906006",
+      "url": "https://www.youtube-nocookie.com/embed/GxxT-Cv3r3g",
+      "kind": "webcam",
+      "providerPolicyId": "youtube-via-skyline-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/australia/victoria/mount-buller-village/mount-buller-ski-area.html",
+      "cameraId": "skyline-e07520d9b202",
+      "url": "https://www.youtube-nocookie.com/embed/B71JeiWjnHU",
+      "kind": "webcam",
+      "providerPolicyId": "youtube-via-skyline-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/australia/new-south-wales/guthega/perisher-ski-resort.html",
+      "cameraId": "skyline-40f8279a60d7",
+      "url": "https://www.youtube-nocookie.com/embed/yr09mo1sbq0",
+      "kind": "webcam",
+      "providerPolicyId": "youtube-via-skyline-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/australia/new-south-wales/thredbo/ski-trails-thredbo.html",
+      "cameraId": "skyline-9d7d60fac4b4",
+      "url": "https://www.youtube-nocookie.com/embed/o8PceocW2xQ",
+      "kind": "webcam",
+      "providerPolicyId": "youtube-via-skyline-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/italia/sicilia/catania/vulcano-etna-versante-nord.html",
+      "cameraId": "skyline-3dac855b0496",
+      "url": "https://embed.skylinewebcams.com/img/1737.jpg",
+      "kind": "image",
+      "providerPolicyId": "skyline-official-image-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/italia/sicilia/catania/vulcano-etna.html",
+      "cameraId": "skyline-a7dd0662f78a",
+      "url": "https://embed.skylinewebcams.com/img/741.jpg",
+      "kind": "image",
+      "providerPolicyId": "skyline-official-image-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/italia/sicilia/catania/vulcano-etna-sud.html",
+      "cameraId": "skyline-d28a3ccf276d",
+      "url": "https://embed.skylinewebcams.com/img/435.jpg",
+      "kind": "image",
+      "providerPolicyId": "skyline-official-image-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/italia/sicilia/catania/vulcano-etna-nord.html",
+      "cameraId": "skyline-1f20df7bf2f7",
+      "url": "https://embed.skylinewebcams.com/img/585.jpg",
+      "kind": "image",
+      "providerPolicyId": "skyline-official-image-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/italia/sicilia/catania/etna-eruzioni-crateri-sud.html",
+      "cameraId": "skyline-839861b5ffb2",
+      "url": "https://embed.skylinewebcams.com/img/5566.jpg",
+      "kind": "image",
+      "providerPolicyId": "skyline-official-image-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/italia/sicilia/catania/vulcano-etna-sud-est.html",
+      "cameraId": "skyline-9b477f19818b",
+      "url": "https://embed.skylinewebcams.com/img/1725.jpg",
+      "kind": "image",
+      "providerPolicyId": "skyline-official-image-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/italia/sicilia/catania/etna-versante-sud.html",
+      "cameraId": "skyline-306612516d54",
+      "url": "https://embed.skylinewebcams.com/img/6045.jpg",
+      "kind": "image",
+      "providerPolicyId": "skyline-official-image-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/italia/sicilia/catania/etna-crateri-tarderia.html",
+      "cameraId": "skyline-06222594aba9",
+      "url": "https://embed.skylinewebcams.com/img/5770.jpg",
+      "kind": "image",
+      "providerPolicyId": "skyline-official-image-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/italia/sicilia/messina/vulcano-gran-cratere-della-fossa.html",
+      "cameraId": "skyline-0c3879964c6e",
+      "url": "https://embed.skylinewebcams.com/img/2647.jpg",
+      "kind": "image",
+      "providerPolicyId": "skyline-official-image-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/italia/sicilia/catania/vulcano-etna-lato-sud.html",
+      "cameraId": "skyline-2d005485d4f7",
+      "url": "https://embed.skylinewebcams.com/img/5672.jpg",
+      "kind": "image",
+      "providerPolicyId": "skyline-official-image-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/espana/canarias/santa-cruz-de-tenerife/volcano-teide.html",
+      "cameraId": "skyline-b2113abefa2b",
+      "url": "https://embed.skylinewebcams.com/img/1089.jpg",
+      "kind": "image",
+      "providerPolicyId": "skyline-official-image-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/italia/sicilia/catania/etna-piazzale-rifugio-sapienza.html",
+      "cameraId": "skyline-a98214faea88",
+      "url": "https://embed.skylinewebcams.com/img/1376.jpg",
+      "kind": "image",
+      "providerPolicyId": "skyline-official-image-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/italia/sicilia/catania/vulcano-etna-mascalucia.html",
+      "cameraId": "skyline-acad3bce16bb",
+      "url": "https://embed.skylinewebcams.com/img/1208.jpg",
+      "kind": "image",
+      "providerPolicyId": "skyline-official-image-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/italia/sicilia/messina/stromboli-sicilia.html",
+      "cameraId": "skyline-6f7f3838c70e",
+      "url": "https://embed.skylinewebcams.com/img/1441.jpg",
+      "kind": "image",
+      "providerPolicyId": "skyline-official-image-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/italia/sicilia/catania/etna-lato-sud.html",
+      "cameraId": "skyline-c335b9dde8fa",
+      "url": "https://embed.skylinewebcams.com/img/1428.jpg",
+      "kind": "image",
+      "providerPolicyId": "skyline-official-image-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/italia/sicilia/messina/vulcano.html",
+      "cameraId": "skyline-e0ab91883c83",
+      "url": "https://embed.skylinewebcams.com/img/6104.jpg",
+      "kind": "image",
+      "providerPolicyId": "skyline-official-image-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/costa-rica/san-jose-province/moravia/irazu.html",
+      "cameraId": "skyline-a8dfa1535c0a",
+      "url": "https://embed.skylinewebcams.com/img/5607.jpg",
+      "kind": "image",
+      "providerPolicyId": "skyline-official-image-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/italia/campania/napoli/terzigno-vesuvio.html",
+      "cameraId": "skyline-5d85769e38b1",
+      "url": "https://embed.skylinewebcams.com/img/1411.jpg",
+      "kind": "image",
+      "providerPolicyId": "skyline-official-image-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/espana/canarias/santa-cruz-de-tenerife/el-sauzal.html",
+      "cameraId": "skyline-56ab0a9f8e9d",
+      "url": "https://embed.skylinewebcams.com/img/1013.jpg",
+      "kind": "image",
+      "providerPolicyId": "skyline-official-image-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/italia/sicilia/catania/spiaggia-di-catania-etna.html",
+      "cameraId": "skyline-e3e6bbf75f47",
+      "url": "https://embed.skylinewebcams.com/img/1718.jpg",
+      "kind": "image",
+      "providerPolicyId": "skyline-official-image-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/finland/lapland/kittila/zero-point-levi-ski-area.html",
+      "cameraId": "skyline-54bb5a1c6d34",
+      "url": "https://www.youtube-nocookie.com/embed/jQrqWYe5Cn4",
+      "kind": "webcam",
+      "providerPolicyId": "youtube-via-skyline-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/finland/lapland/saariselka/ski-area.html",
+      "cameraId": "skyline-5be4a019384c",
+      "url": "https://www.youtube-nocookie.com/embed/dmGI0CZqD_c",
+      "kind": "webcam",
+      "providerPolicyId": "youtube-via-skyline-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/schweiz/canton-of-valais/bagnes/verbier.html",
+      "cameraId": "skyline-00400100bc3c",
+      "url": "https://www.youtube-nocookie.com/embed/9ljoXhTxjag",
+      "kind": "webcam",
+      "providerPolicyId": "youtube-via-skyline-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/schweiz/graubunden/st-moritz/st-moritz.html",
+      "cameraId": "skyline-8aa56bea6e1d",
+      "url": "https://www.youtube-nocookie.com/embed/ALZU0HGq-1c",
+      "kind": "webcam",
+      "providerPolicyId": "youtube-via-skyline-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/iceland/sueurland/grindavik/langholl.html",
+      "cameraId": "skyline-b842f8eb793c",
+      "url": "https://www.youtube-nocookie.com/embed/NHWYF3BfBkA",
+      "kind": "webcam",
+      "providerPolicyId": "youtube-via-skyline-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/finland/lapland/kittila/levi-activity-park.html",
+      "cameraId": "skyline-c736f3886a64",
+      "url": "https://www.youtube-nocookie.com/embed/LwihxyJ4V20",
+      "kind": "webcam",
+      "providerPolicyId": "youtube-via-skyline-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/finland/paijat-hame/hollola/messila-ski.html",
+      "cameraId": "skyline-6bf091707e03",
+      "url": "https://www.youtube-nocookie.com/embed/_PO6nqcLZjg",
+      "kind": "webcam",
+      "providerPolicyId": "youtube-via-skyline-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/iceland/sueurland/grindavik/geldingadalir-icelandic-volcano.html",
+      "cameraId": "skyline-8341a979033f",
+      "url": "https://www.youtube-nocookie.com/embed/kXD4A9uFHcg",
+      "kind": "webcam",
+      "providerPolicyId": "youtube-via-skyline-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/norge/eastern-norway/oslo/skimore.html",
+      "cameraId": "skyline-8aae7f78c755",
+      "url": "https://www.youtube-nocookie.com/embed/qyeyVNulaiU",
+      "kind": "webcam",
+      "providerPolicyId": "youtube-via-skyline-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/romania/transylvania/brasov/cabana-postavarul.html",
+      "cameraId": "skyline-bcc3db0af236",
+      "url": "https://www.youtube-nocookie.com/embed/RjH0oyqIjJQ",
+      "kind": "webcam",
+      "providerPolicyId": "youtube-via-skyline-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/romania/transylvania/brasov/poiana-brasov.html",
+      "cameraId": "skyline-bad56858bcd7",
+      "url": "https://www.youtube-nocookie.com/embed/t0F4cnmUtvs",
+      "kind": "webcam",
+      "providerPolicyId": "youtube-via-skyline-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/norge/eastern-norway/beitostolen/ski-area.html",
+      "cameraId": "skyline-3d4a9605585e",
+      "url": "https://www.youtube-nocookie.com/embed/FtIu4-7VYMs",
+      "kind": "webcam",
+      "providerPolicyId": "youtube-via-skyline-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/finland/lapland/kittila/gondoli.html",
+      "cameraId": "skyline-3bcaa4a582fe",
+      "url": "https://www.youtube-nocookie.com/embed/gehi4YiVYdY",
+      "kind": "webcam",
+      "providerPolicyId": "youtube-via-skyline-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/finland/lapland/kittila/lower-station.html",
+      "cameraId": "skyline-e166c556c258",
+      "url": "https://www.youtube-nocookie.com/embed/LwihxyJ4V20",
+      "kind": "webcam",
+      "providerPolicyId": "youtube-via-skyline-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/finland/paijat-hame/hollola/messila-slopes.html",
+      "cameraId": "skyline-19cde623db8d",
+      "url": "https://www.youtube-nocookie.com/embed/voFJUzWkeLc",
+      "kind": "webcam",
+      "providerPolicyId": "youtube-via-skyline-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/romania/transylvania/brasov/ski-slopes.html",
+      "cameraId": "skyline-9cd4244302fd",
+      "url": "https://www.youtube-nocookie.com/embed/577McZRl6Yw",
+      "kind": "webcam",
+      "providerPolicyId": "youtube-via-skyline-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/finland/lapland/kolari/yllas-ski-resort.html",
+      "cameraId": "skyline-4de353fbda12",
+      "url": "https://www.youtube-nocookie.com/embed/PeLTbbI2i6U",
+      "kind": "webcam",
+      "providerPolicyId": "youtube-via-skyline-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/romania/muntenia/obarsia-lotrului/transalpina-ski-resort.html",
+      "cameraId": "skyline-884ab0850fed",
+      "url": "https://www.youtube-nocookie.com/embed/mKr1AWBOY3U",
+      "kind": "webcam",
+      "providerPolicyId": "youtube-via-skyline-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/schweiz/canton-of-valais/bagnes/verbier-ski-area.html",
+      "cameraId": "skyline-f2926557d8b2",
+      "url": "https://www.youtube-nocookie.com/embed/LVlzqBs0r6g",
+      "kind": "webcam",
+      "providerPolicyId": "youtube-via-skyline-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/schweiz/canton-of-valais/anniviers/grimentz.html",
+      "cameraId": "skyline-3b679ec05307",
+      "url": "https://www.youtube-nocookie.com/embed/iCxfe27HpaY",
+      "kind": "webcam",
+      "providerPolicyId": "youtube-via-skyline-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/france/auvergne-rhone-alpes/besse-et-saint-anastaise/super-besse.html",
+      "cameraId": "skyline-da68b00b347d",
+      "url": "https://www.youtube-nocookie.com/embed/XWmQtBOaSXQ",
+      "kind": "webcam",
+      "providerPolicyId": "youtube-via-skyline-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/espana/castilla-y-leon/leon/estacion-invernal-y-de-montana-san-isidro.html",
+      "cameraId": "skyline-c44979a521ac",
+      "url": "https://www.youtube-nocookie.com/embed/l8Ma9dq3gjM",
+      "kind": "webcam",
+      "providerPolicyId": "youtube-via-skyline-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/finland/lapland/kittila/panorama-of-levi-ski-area.html",
+      "cameraId": "skyline-15d4d4a498cb",
+      "url": "https://www.youtube-nocookie.com/embed/X7tdyNFpp1g",
+      "kind": "webcam",
+      "providerPolicyId": "youtube-via-skyline-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/slovenija/gorenjska/kranjska-gora/planica.html",
+      "cameraId": "skyline-3ec155c2430d",
+      "url": "https://www.youtube-nocookie.com/embed/BSrovWF5pc4",
+      "kind": "webcam",
+      "providerPolicyId": "youtube-via-skyline-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/slovenija/gorenjska/kranjska-gora/rtc-proga-kekec-mojca-rozle.html",
+      "cameraId": "skyline-d3d2284621ab",
+      "url": "https://www.youtube-nocookie.com/embed/8AMmuoTUNRw",
+      "kind": "webcam",
+      "providerPolicyId": "youtube-via-skyline-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/czech-republic/moravian-silesian-region/mala-moravka/ski-arena-karlov.html",
+      "cameraId": "skyline-9ac39570189f",
+      "url": "https://www.youtube-nocookie.com/embed/4BYi3-l4maw",
+      "kind": "webcam",
+      "providerPolicyId": "youtube-via-skyline-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/finland/lapland/kittila/glacier-express-chairlift.html",
+      "cameraId": "skyline-b412a0ae4b14",
+      "url": "https://www.youtube-nocookie.com/embed/Wr9b5aYA4mI",
+      "kind": "webcam",
+      "providerPolicyId": "youtube-via-skyline-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/norge/western-norway/voss/myrkdalen.html",
+      "cameraId": "skyline-93eb4573bb0c",
+      "url": "https://www.youtube-nocookie.com/embed/ogH1z3eTi2Q",
+      "kind": "webcam",
+      "providerPolicyId": "youtube-via-skyline-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/france/auvergne-rhone-alpes/les-gets/chavannes.html",
+      "cameraId": "skyline-85b649f08964",
+      "url": "https://www.youtube-nocookie.com/embed/ZAq6F1Sjwoc",
+      "kind": "webcam",
+      "providerPolicyId": "youtube-via-skyline-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/romania/muntenia/bu-teni/ski-area.html",
+      "cameraId": "skyline-1c6ff5a718ce",
+      "url": "https://www.youtube-nocookie.com/embed/TRNbQ-hsNws",
+      "kind": "webcam",
+      "providerPolicyId": "youtube-via-skyline-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/italia/trentino-alto-adige/trento/passo-san-pellegrino-col-margherita.html",
+      "cameraId": "skyline-586dcd229085",
+      "url": "https://www.youtube-nocookie.com/embed/6TBwCJK_RLE",
+      "kind": "webcam",
+      "providerPolicyId": "youtube-via-skyline-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/italia/lombardia/sondrio/carosello-3000-livigno.html",
+      "cameraId": "skyline-117f49a04ed9",
+      "url": "https://www.youtube-nocookie.com/embed/7pscn21DgL4",
+      "kind": "webcam",
+      "providerPolicyId": "youtube-via-skyline-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/france/auvergne-rhone-alpes/la-plagne-tarentaise/colorado.html",
+      "cameraId": "skyline-4bbdf4037ffc",
+      "url": "https://www.youtube-nocookie.com/embed/59onPq0dJXw",
+      "kind": "webcam",
+      "providerPolicyId": "youtube-via-skyline-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/finland/north-karelia/lieksa/ukko-koli-ski-area.html",
+      "cameraId": "skyline-acee06f3e100",
+      "url": "https://www.youtube-nocookie.com/embed/Lr63b0tjd9o",
+      "kind": "webcam",
+      "providerPolicyId": "youtube-via-skyline-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/france/auvergne-rhone-alpes/bourg-saint-maurice/les-arcs-snowpark.html",
+      "cameraId": "skyline-1209298a1ba9",
+      "url": "https://www.youtube-nocookie.com/embed/B0vZX9GnpxI",
+      "kind": "webcam",
+      "providerPolicyId": "youtube-via-skyline-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/austria/tyrol/kaltenbach/hochzillertal.html",
+      "cameraId": "skyline-a4bb6ce2d196",
+      "url": "https://www.youtube-nocookie.com/embed/zlSlSgwnBs8",
+      "kind": "webcam",
+      "providerPolicyId": "youtube-via-skyline-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/italia/toscana/pistoia/val-di-luce.html",
+      "cameraId": "skyline-7909c39337a4",
+      "url": "https://www.youtube-nocookie.com/embed/le-Sn2xkLFU",
+      "kind": "webcam",
+      "providerPolicyId": "youtube-via-skyline-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/france/auvergne-rhone-alpes/bourg-saint-maurice/les-arcs.html",
+      "cameraId": "skyline-c9c5d94272f3",
+      "url": "https://www.youtube-nocookie.com/embed/SXXHa5SoAHo",
+      "kind": "webcam",
+      "providerPolicyId": "youtube-via-skyline-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/poland/lesser-poland-voivodeship/jurgow/ski-area.html",
+      "cameraId": "skyline-291e1578c140",
+      "url": "https://www.youtube-nocookie.com/embed/Ts5QytjWWnQ",
+      "kind": "webcam",
+      "providerPolicyId": "youtube-via-skyline-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/svezia/svealand/salen/ski-resort.html",
+      "cameraId": "skyline-7e41e0745270",
+      "url": "https://www.youtube-nocookie.com/embed/soWOVfF5eDg",
+      "kind": "webcam",
+      "providerPolicyId": "youtube-via-skyline-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/schweiz/graubunden/st-moritz/ski-area.html",
+      "cameraId": "skyline-e1c23f2bdbd9",
+      "url": "https://www.youtube-nocookie.com/embed/cSoHoz5hqfo",
+      "kind": "webcam",
+      "providerPolicyId": "youtube-via-skyline-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/italia/abruzzo/laquila/rivisondoli-piste-alto-sangro-roccaraso.html",
+      "cameraId": "skyline-3954340062e7",
+      "url": "https://www.youtube-nocookie.com/embed/3WbpOid7g4k",
+      "kind": "webcam",
+      "providerPolicyId": "youtube-via-skyline-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/north-macedonia/polog/mavrovo/ski-area.html",
+      "cameraId": "skyline-656ac44f69c8",
+      "url": "https://www.youtube-nocookie.com/embed/Nka_sCET2ks",
+      "kind": "webcam",
+      "providerPolicyId": "youtube-via-skyline-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/austria/salzburg/salzburg/gaisberg.html",
+      "cameraId": "skyline-1a253648c006",
+      "url": "https://www.youtube-nocookie.com/embed/uZV_CZCAf8g",
+      "kind": "webcam",
+      "providerPolicyId": "youtube-via-skyline-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/srbija/central-serbia/kopaonik/ski-area.html",
+      "cameraId": "skyline-eb6e6e063144",
+      "url": "https://www.youtube-nocookie.com/embed/udRP34P1-so",
+      "kind": "webcam",
+      "providerPolicyId": "youtube-via-skyline-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/slovakia/pre-ov/litmanova/ski-area.html",
+      "cameraId": "skyline-b7872cf41958",
+      "url": "https://www.youtube-nocookie.com/embed/wEx7hPEWQkw",
+      "kind": "webcam",
+      "providerPolicyId": "youtube-via-skyline-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/austria/salzburg/saalbach-hinterglemm/saalbach-hinterglemm.html",
+      "cameraId": "skyline-e3a957660d3d",
+      "url": "https://www.youtube-nocookie.com/embed/CjG8iZY4JK4",
+      "kind": "webcam",
+      "providerPolicyId": "youtube-via-skyline-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/austria/lower-austria/semmering/semmering.html",
+      "cameraId": "skyline-025c8ed33b8a",
+      "url": "https://www.youtube-nocookie.com/embed/Npz21TdGN7w",
+      "kind": "webcam",
+      "providerPolicyId": "youtube-via-skyline-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/slovakia/banska-bystrica-region/hodrusa-hamre/ski-area.html",
+      "cameraId": "skyline-4a475980ccdf",
+      "url": "https://www.youtube-nocookie.com/embed/bhR-dAIkEnk",
+      "kind": "webcam",
+      "providerPolicyId": "youtube-via-skyline-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/italia/veneto/belluno/san-nicolo-di-comelico.html",
+      "cameraId": "skyline-1c0517781473",
+      "url": "https://www.youtube-nocookie.com/embed/-xPNd6QTolU",
+      "kind": "webcam",
+      "providerPolicyId": "youtube-via-skyline-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/france/provence-alpes-cote-dazur/montclar/versant-ubaye.html",
+      "cameraId": "skyline-4158023b3e95",
+      "url": "https://www.youtube-nocookie.com/embed/RmfgCxfAlmo",
+      "kind": "webcam",
+      "providerPolicyId": "youtube-via-skyline-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/france/auvergne-rhone-alpes/bourg-saint-maurice/les-arcs-varet.html",
+      "cameraId": "skyline-3f6d35185d8c",
+      "url": "https://www.youtube-nocookie.com/embed/BuB981VNriE",
+      "kind": "webcam",
+      "providerPolicyId": "youtube-via-skyline-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/italia/veneto/belluno/civetta-selva-di-cadore.html",
+      "cameraId": "skyline-36a8f1350f65",
+      "url": "https://www.youtube-nocookie.com/embed/vkWwxEaFZ8c",
+      "kind": "webcam",
+      "providerPolicyId": "youtube-via-skyline-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/italia/abruzzo/laquila/piste-alto-sangro-roccaraso.html",
+      "cameraId": "skyline-7e98bc701dab",
+      "url": "https://www.youtube-nocookie.com/embed/3WbpOid7g4k",
+      "kind": "webcam",
+      "providerPolicyId": "youtube-via-skyline-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/italia/trentino-alto-adige/trento/andalo.html",
+      "cameraId": "skyline-9a2242bb4c68",
+      "url": "https://www.youtube-nocookie.com/embed/5e5cwBZpvfs",
+      "kind": "webcam",
+      "providerPolicyId": "youtube-via-skyline-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/italia/veneto/belluno/monte-fertazza.html",
+      "cameraId": "skyline-2a8884109cd2",
+      "url": "https://www.youtube-nocookie.com/embed/UfzVpuoQs6A",
+      "kind": "webcam",
+      "providerPolicyId": "youtube-via-skyline-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/austria/tyrol/westendorf/ski-area.html",
+      "cameraId": "skyline-93fab2cba7a2",
+      "url": "https://www.youtube-nocookie.com/embed/CXA0U-3WSsY",
+      "kind": "webcam",
+      "providerPolicyId": "youtube-via-skyline-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/italia/veneto/belluno/cortina-d-ampezzo.html",
+      "cameraId": "skyline-0737b174d26f",
+      "url": "https://embed.skylinewebcams.com/img/889.jpg",
+      "kind": "image",
+      "providerPolicyId": "skyline-official-image-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/italia/trentino-alto-adige/trento/madonna-di-campiglio.html",
+      "cameraId": "skyline-e95cb7f198c1",
+      "url": "https://embed.skylinewebcams.com/img/800.jpg",
+      "kind": "image",
+      "providerPolicyId": "skyline-official-image-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/italia/lombardia/sondrio/livigno-mottolino.html",
+      "cameraId": "skyline-badaac64168c",
+      "url": "https://embed.skylinewebcams.com/img/5409.jpg",
+      "kind": "image",
+      "providerPolicyId": "skyline-official-image-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/italia/toscana/pistoia/abetone-ovovia.html",
+      "cameraId": "skyline-9f6bd993486a",
+      "url": "https://embed.skylinewebcams.com/img/64.jpg",
+      "kind": "image",
+      "providerPolicyId": "skyline-official-image-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/italia/trentino-alto-adige/bolzano/corvara-in-badia-dolomiti.html",
+      "cameraId": "skyline-a630d16574bf",
+      "url": "https://embed.skylinewebcams.com/img/379.jpg",
+      "kind": "image",
+      "providerPolicyId": "skyline-official-image-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/italia/trentino-alto-adige/bolzano/moritzino-alta-badia.html",
+      "cameraId": "skyline-5ea1a58ce691",
+      "url": "https://embed.skylinewebcams.com/img/4528.jpg",
+      "kind": "image",
+      "providerPolicyId": "skyline-official-image-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/italia/trentino-alto-adige/bolzano/moritzino.html",
+      "cameraId": "skyline-cfb085ed1353",
+      "url": "https://embed.skylinewebcams.com/img/4527.jpg",
+      "kind": "image",
+      "providerPolicyId": "skyline-official-image-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/italia/veneto/belluno/passo-padon.html",
+      "cameraId": "skyline-56ec588eb5ac",
+      "url": "https://embed.skylinewebcams.com/img/855.jpg",
+      "kind": "image",
+      "providerPolicyId": "skyline-official-image-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/italia/lombardia/sondrio/livigno-ski-area-san-rocco.html",
+      "cameraId": "skyline-bd8bf9132ede",
+      "url": "https://embed.skylinewebcams.com/img/3717.jpg",
+      "kind": "image",
+      "providerPolicyId": "skyline-official-image-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/italia/veneto/belluno/area-passo-pordoi.html",
+      "cameraId": "skyline-8e1fab65f788",
+      "url": "https://embed.skylinewebcams.com/img/852.jpg",
+      "kind": "image",
+      "providerPolicyId": "skyline-official-image-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/italia/veneto/belluno/arabba-dolomiti.html",
+      "cameraId": "skyline-8806efe9d926",
+      "url": "https://embed.skylinewebcams.com/img/1084.jpg",
+      "kind": "image",
+      "providerPolicyId": "skyline-official-image-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/italia/veneto/belluno/passo-campolongo.html",
+      "cameraId": "skyline-38ec460324df",
+      "url": "https://embed.skylinewebcams.com/img/851.jpg",
+      "kind": "image",
+      "providerPolicyId": "skyline-official-image-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/poland/lesser-poland-voivodeship/poronin/skisuche-stacja-narciarska.html",
+      "cameraId": "skyline-510cad41c861",
+      "url": "https://embed.skylinewebcams.com/img/5378.jpg",
+      "kind": "image",
+      "providerPolicyId": "skyline-official-image-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/italia/abruzzo/teramo/prati-di-tivo-gran-sasso.html",
+      "cameraId": "skyline-d95795f2909b",
+      "url": "https://embed.skylinewebcams.com/img/551.jpg",
+      "kind": "image",
+      "providerPolicyId": "skyline-official-image-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/italia/lombardia/sondrio/livigno-ski-center.html",
+      "cameraId": "skyline-58ae08d88a1c",
+      "url": "https://embed.skylinewebcams.com/img/63.jpg",
+      "kind": "image",
+      "providerPolicyId": "skyline-official-image-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/austria/salzburg/altenmarkt-im-pongau/altenmarkt-im-pongau.html",
+      "cameraId": "skyline-0ae97f1bb8c5",
+      "url": "https://embed.skylinewebcams.com/img/940.jpg",
+      "kind": "image",
+      "providerPolicyId": "skyline-official-image-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/italia/trentino-alto-adige/bolzano/valle-aurina.html",
+      "cameraId": "skyline-a248191a3899",
+      "url": "https://embed.skylinewebcams.com/img/225.jpg",
+      "kind": "image",
+      "providerPolicyId": "skyline-official-image-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/italia/calabria/cosenza/camigliatello-silano.html",
+      "cameraId": "skyline-15f06d446944",
+      "url": "https://embed.skylinewebcams.com/img/1338.jpg",
+      "kind": "image",
+      "providerPolicyId": "skyline-official-image-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/italia/emilia-romagna/modena/monte-cimone.html",
+      "cameraId": "skyline-62f59cf04ec7",
+      "url": "https://embed.skylinewebcams.com/img/834.jpg",
+      "kind": "image",
+      "providerPolicyId": "skyline-official-image-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/italia/lombardia/sondrio/livigno-ski-area.html",
+      "cameraId": "skyline-c1c16c82d453",
+      "url": "https://embed.skylinewebcams.com/img/1098.jpg",
+      "kind": "image",
+      "providerPolicyId": "skyline-official-image-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/italia/toscana/pistoia/abetone-monte-gomito.html",
+      "cameraId": "skyline-a862b905e534",
+      "url": "https://embed.skylinewebcams.com/img/121.jpg",
+      "kind": "image",
+      "providerPolicyId": "skyline-official-image-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/italia/trentino-alto-adige/bolzano/la-villa-val-badia.html",
+      "cameraId": "skyline-264f0cd98500",
+      "url": "https://embed.skylinewebcams.com/img/5801.jpg",
+      "kind": "image",
+      "providerPolicyId": "skyline-official-image-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/italia/lombardia/sondrio/bormio-2000.html",
+      "cameraId": "skyline-02eb6b095f17",
+      "url": "https://embed.skylinewebcams.com/img/401.jpg",
+      "kind": "image",
+      "providerPolicyId": "skyline-official-image-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/italia/trentino-alto-adige/bolzano/san-candido-val-pusteria.html",
+      "cameraId": "skyline-fde4c8b4e129",
+      "url": "https://embed.skylinewebcams.com/img/95.jpg",
+      "kind": "image",
+      "providerPolicyId": "skyline-official-image-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/italia/valle-daosta/aosta/breuil-cervinia-valtournenche.html",
+      "cameraId": "skyline-571a5e1c1bb1",
+      "url": "https://embed.skylinewebcams.com/img/1181.jpg",
+      "kind": "image",
+      "providerPolicyId": "skyline-official-image-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/italia/trentino-alto-adige/trento/lavarone-seggiovia-tablat.html",
+      "cameraId": "skyline-18b97523ab04",
+      "url": "https://embed.skylinewebcams.com/img/186.jpg",
+      "kind": "image",
+      "providerPolicyId": "skyline-official-image-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/france/auvergne-rhone-alpes/mont-dore/le-mont-dore.html",
+      "cameraId": "skyline-46ee949b0a89",
+      "url": "https://embed.skylinewebcams.com/img/5344.jpg",
+      "kind": "image",
+      "providerPolicyId": "skyline-official-image-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/italia/veneto/vicenza/monte-coston.html",
+      "cameraId": "skyline-78abd91e20c9",
+      "url": "https://embed.skylinewebcams.com/img/5339.jpg",
+      "kind": "image",
+      "providerPolicyId": "skyline-official-image-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/italia/piemonte/torino/bardonecchia.html",
+      "cameraId": "skyline-e3db83b13890",
+      "url": "https://embed.skylinewebcams.com/img/3608.jpg",
+      "kind": "image",
+      "providerPolicyId": "skyline-official-image-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/italia/trentino-alto-adige/bolzano/badia-rifugio-lee.html",
+      "cameraId": "skyline-0d9b81624767",
+      "url": "https://embed.skylinewebcams.com/img/4538.jpg",
+      "kind": "image",
+      "providerPolicyId": "skyline-official-image-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/italia/trentino-alto-adige/bolzano/alta-badia-corvara.html",
+      "cameraId": "skyline-155fbe1b8a1e",
+      "url": "https://embed.skylinewebcams.com/img/4544.jpg",
+      "kind": "image",
+      "providerPolicyId": "skyline-official-image-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/italia/trentino-alto-adige/bolzano/badia-santa-croce.html",
+      "cameraId": "skyline-ba55851548e5",
+      "url": "https://embed.skylinewebcams.com/img/4539.jpg",
+      "kind": "image",
+      "providerPolicyId": "skyline-official-image-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/italia/trentino-alto-adige/bolzano/corvara-alto-adige.html",
+      "cameraId": "skyline-67f8d446f530",
+      "url": "https://embed.skylinewebcams.com/img/4543.jpg",
+      "kind": "image",
+      "providerPolicyId": "skyline-official-image-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/italia/trentino-alto-adige/bolzano/alta-badia-la-villa.html",
+      "cameraId": "skyline-b655bba1933b",
+      "url": "https://embed.skylinewebcams.com/img/4577.jpg",
+      "kind": "image",
+      "providerPolicyId": "skyline-official-image-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/italia/trentino-alto-adige/trento/lavarone-ski-area-tablat.html",
+      "cameraId": "skyline-32b62bd34d68",
+      "url": "https://embed.skylinewebcams.com/img/655.jpg",
+      "kind": "image",
+      "providerPolicyId": "skyline-official-image-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/italia/toscana/pistoia/abetone-pulicchio.html",
+      "cameraId": "skyline-3c9eeff6041d",
+      "url": "https://embed.skylinewebcams.com/img/2835.jpg",
+      "kind": "image",
+      "providerPolicyId": "skyline-official-image-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/italia/lombardia/sondrio/aprica-ski-area-aprica.html",
+      "cameraId": "skyline-23646d6da41b",
+      "url": "https://embed.skylinewebcams.com/img/4632.jpg",
+      "kind": "image",
+      "providerPolicyId": "skyline-official-image-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/italia/calabria/crotone/villaggio-palumbo.html",
+      "cameraId": "skyline-b682cfed8066",
+      "url": "https://embed.skylinewebcams.com/img/203.jpg",
+      "kind": "image",
+      "providerPolicyId": "skyline-official-image-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/italia/trentino-alto-adige/bolzano/san-cassiano-sciare.html",
+      "cameraId": "skyline-a491bf1e0027",
+      "url": "https://embed.skylinewebcams.com/img/1287.jpg",
+      "kind": "image",
+      "providerPolicyId": "skyline-official-image-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/italia/toscana/pistoia/abetone-campo-scuola.html",
+      "cameraId": "skyline-b1de7797750f",
+      "url": "https://embed.skylinewebcams.com/img/820.jpg",
+      "kind": "image",
+      "providerPolicyId": "skyline-official-image-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/italia/trentino-alto-adige/bolzano/colfosco-dolomiti.html",
+      "cameraId": "skyline-ab4547aa5733",
+      "url": "https://embed.skylinewebcams.com/img/4620.jpg",
+      "kind": "image",
+      "providerPolicyId": "skyline-official-image-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/italia/lombardia/sondrio/ski-area-bormio.html",
+      "cameraId": "skyline-7b1791bb502b",
+      "url": "https://embed.skylinewebcams.com/img/386.jpg",
+      "kind": "image",
+      "providerPolicyId": "skyline-official-image-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/italia/piemonte/verbania/macugnaga-belvedere.html",
+      "cameraId": "skyline-c89324ddabb2",
+      "url": "https://embed.skylinewebcams.com/img/5347.jpg",
+      "kind": "image",
+      "providerPolicyId": "skyline-official-image-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/italia/trentino-alto-adige/trento/canazei-toe-belvedere.html",
+      "cameraId": "skyline-06a8d8fdae37",
+      "url": "https://embed.skylinewebcams.com/img/3565.jpg",
+      "kind": "image",
+      "providerPolicyId": "skyline-official-image-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/italia/lombardia/sondrio/bormio-3000.html",
+      "cameraId": "skyline-e67dc12fe050",
+      "url": "https://embed.skylinewebcams.com/img/532.jpg",
+      "kind": "image",
+      "providerPolicyId": "skyline-official-image-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/italia/lombardia/brescia/passo-del-tonale.html",
+      "cameraId": "skyline-426827f15ce9",
+      "url": "https://embed.skylinewebcams.com/img/882.jpg",
+      "kind": "image",
+      "providerPolicyId": "skyline-official-image-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/italia/veneto/vicenza/asiago-gallio.html",
+      "cameraId": "skyline-f7aa5d81de5b",
+      "url": "https://embed.skylinewebcams.com/img/1180.jpg",
+      "kind": "image",
+      "providerPolicyId": "skyline-official-image-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/italia/piemonte/cuneo/artesina-mondole-ski.html",
+      "cameraId": "skyline-273b168c06ba",
+      "url": "https://embed.skylinewebcams.com/img/153.jpg",
+      "kind": "image",
+      "providerPolicyId": "skyline-official-image-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/italia/marche/macerata/skiarea-frontignano.html",
+      "cameraId": "skyline-fc3ed27d57ba",
+      "url": "https://embed.skylinewebcams.com/img/3117.jpg",
+      "kind": "image",
+      "providerPolicyId": "skyline-official-image-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/italia/toscana/pistoia/abetone-monte-libro-aperto.html",
+      "cameraId": "skyline-755feb52478d",
+      "url": "https://embed.skylinewebcams.com/img/3710.jpg",
+      "kind": "image",
+      "providerPolicyId": "skyline-official-image-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/italia/lombardia/sondrio/cima-piazzi.html",
+      "cameraId": "skyline-85034379ae43",
+      "url": "https://embed.skylinewebcams.com/img/1078.jpg",
+      "kind": "image",
+      "providerPolicyId": "skyline-official-image-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/italia/veneto/belluno/col-de-varda-misurina.html",
+      "cameraId": "skyline-effb807fe2e1",
+      "url": "https://embed.skylinewebcams.com/img/3021.jpg",
+      "kind": "image",
+      "providerPolicyId": "skyline-official-image-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/italia/piemonte/torino/prali-capannina.html",
+      "cameraId": "skyline-1596cec5100c",
+      "url": "https://embed.skylinewebcams.com/img/3104.jpg",
+      "kind": "image",
+      "providerPolicyId": "skyline-official-image-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/italia/lombardia/sondrio/pista-stelvio-ski-area-bormio.html",
+      "cameraId": "skyline-3eb4bf14730b",
+      "url": "https://embed.skylinewebcams.com/img/565.jpg",
+      "kind": "image",
+      "providerPolicyId": "skyline-official-image-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/italia/valle-daosta/aosta/pila-monte-bianco.html",
+      "cameraId": "skyline-8811480fcabb",
+      "url": "https://embed.skylinewebcams.com/img/595.jpg",
+      "kind": "image",
+      "providerPolicyId": "skyline-official-image-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/italia/veneto/vicenza/asiago-le-melette.html",
+      "cameraId": "skyline-5605ae27b974",
+      "url": "https://embed.skylinewebcams.com/img/1178.jpg",
+      "kind": "image",
+      "providerPolicyId": "skyline-official-image-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/italia/marche/macerata/frontignano.html",
+      "cameraId": "skyline-03395e35568d",
+      "url": "https://embed.skylinewebcams.com/img/3481.jpg",
+      "kind": "image",
+      "providerPolicyId": "skyline-official-image-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/schweiz/canton-of-valais/saas-fee/dom-mountain.html",
+      "cameraId": "skyline-1b46c2b9628a",
+      "url": "https://embed.skylinewebcams.com/img/4511.jpg",
+      "kind": "image",
+      "providerPolicyId": "skyline-official-image-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/italia/trentino-alto-adige/trento/folgaria-fondo-grande.html",
+      "cameraId": "skyline-96c4ff244b34",
+      "url": "https://embed.skylinewebcams.com/img/402.jpg",
+      "kind": "image",
+      "providerPolicyId": "skyline-official-image-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/italia/veneto/belluno/cortina-d-ampezzo-dolomiti.html",
+      "cameraId": "skyline-1b895787492b",
+      "url": "https://embed.skylinewebcams.com/img/890.jpg",
+      "kind": "image",
+      "providerPolicyId": "skyline-official-image-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/italia/piemonte/verbania/partenza-seggiovia-lavancale.html",
+      "cameraId": "skyline-63dfb11161ca",
+      "url": "https://embed.skylinewebcams.com/img/5421.jpg",
+      "kind": "image",
+      "providerPolicyId": "skyline-official-image-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/italia/trentino-alto-adige/trento/folgaria-passo-coe.html",
+      "cameraId": "skyline-9e137483c49d",
+      "url": "https://embed.skylinewebcams.com/img/822.jpg",
+      "kind": "image",
+      "providerPolicyId": "skyline-official-image-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/austria/tyrol/kufstein/thiersee.html",
+      "cameraId": "skyline-1e32c7a77417",
+      "url": "https://embed.skylinewebcams.com/img/4660.jpg",
+      "kind": "image",
+      "providerPolicyId": "skyline-official-image-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/italia/piemonte/verbania/moncucco-seggiovia-casalavera.html",
+      "cameraId": "skyline-65103ed373e3",
+      "url": "https://embed.skylinewebcams.com/img/5420.jpg",
+      "kind": "image",
+      "providerPolicyId": "skyline-official-image-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/italia/piemonte/cuneo/artesina-ski.html",
+      "cameraId": "skyline-04c55bfe05b8",
+      "url": "https://embed.skylinewebcams.com/img/88.jpg",
+      "kind": "image",
+      "providerPolicyId": "skyline-official-image-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/austria/tyrol/lermoos/skigebiet-grubigstein-zugspitz-arena.html",
+      "cameraId": "skyline-765755af5a65",
+      "url": "https://embed.skylinewebcams.com/img/5928.jpg",
+      "kind": "image",
+      "providerPolicyId": "skyline-official-image-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/italia/trentino-alto-adige/bolzano/badia-san-leonardo.html",
+      "cameraId": "skyline-73a5ee648a06",
+      "url": "https://embed.skylinewebcams.com/img/1290.jpg",
+      "kind": "image",
+      "providerPolicyId": "skyline-official-image-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/italia/lombardia/sondrio/aprica-sondrio.html",
+      "cameraId": "skyline-f98ebf52529b",
+      "url": "https://embed.skylinewebcams.com/img/4634.jpg",
+      "kind": "image",
+      "providerPolicyId": "skyline-official-image-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/italia/trentino-alto-adige/bolzano/corvara-sassongher.html",
+      "cameraId": "skyline-6f1d4c1eac6b",
+      "url": "https://embed.skylinewebcams.com/img/487.jpg",
+      "kind": "image",
+      "providerPolicyId": "skyline-official-image-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/italia/trentino-alto-adige/bolzano/selva-di-val-gardena.html",
+      "cameraId": "skyline-e134ecbe0c54",
+      "url": "https://embed.skylinewebcams.com/img/1069.jpg",
+      "kind": "image",
+      "providerPolicyId": "skyline-official-image-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/italia/veneto/vicenza/le-melette-altopiano-asiago.html",
+      "cameraId": "skyline-32f57e92d59a",
+      "url": "https://embed.skylinewebcams.com/img/3708.jpg",
+      "kind": "image",
+      "providerPolicyId": "skyline-official-image-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/italia/trentino-alto-adige/bolzano/sonnklar-sudtirol.html",
+      "cameraId": "skyline-d00c1c154552",
+      "url": "https://embed.skylinewebcams.com/img/324.jpg",
+      "kind": "image",
+      "providerPolicyId": "skyline-official-image-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/italia/piemonte/verbania/domodossola.html",
+      "cameraId": "skyline-deeb152f89c8",
+      "url": "https://embed.skylinewebcams.com/img/3714.jpg",
+      "kind": "image",
+      "providerPolicyId": "skyline-official-image-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/poland/lower-silesian-voivodeship/spalona/ski-resort-spalona.html",
+      "cameraId": "skyline-12e03e258f9d",
+      "url": "https://embed.skylinewebcams.com/img/3599.jpg",
+      "kind": "image",
+      "providerPolicyId": "skyline-official-image-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/schweiz/graubunden/mesocco/san-bernardino.html",
+      "cameraId": "skyline-7a0c567531a5",
+      "url": "https://embed.skylinewebcams.com/img/6286.jpg",
+      "kind": "image",
+      "providerPolicyId": "skyline-official-image-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/italia/trentino-alto-adige/trento/val-di-fassa.html",
+      "cameraId": "skyline-6982b5d391f0",
+      "url": "https://embed.skylinewebcams.com/img/1486.jpg",
+      "kind": "image",
+      "providerPolicyId": "skyline-official-image-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/italia/lombardia/lecco/piani-di-artavaggio-moggio.html",
+      "cameraId": "skyline-d03ce6d940c5",
+      "url": "https://embed.skylinewebcams.com/img/4627.jpg",
+      "kind": "image",
+      "providerPolicyId": "skyline-official-image-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/italia/trentino-alto-adige/bolzano/colfosco-sellaronda-val-stella-alpina.html",
+      "cameraId": "skyline-4a23cb042a23",
+      "url": "https://embed.skylinewebcams.com/img/4702.jpg",
+      "kind": "image",
+      "providerPolicyId": "skyline-official-image-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/france/occitanie/boutx/station-de-ski-le-mourtis.html",
+      "cameraId": "skyline-5f0fed7bc900",
+      "url": "https://embed.skylinewebcams.com/img/5259.jpg",
+      "kind": "image",
+      "providerPolicyId": "skyline-official-image-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/italia/trentino-alto-adige/bolzano/dolomiti-san-martino-in-badia.html",
+      "cameraId": "skyline-d06adb95a1c8",
+      "url": "https://embed.skylinewebcams.com/img/6288.jpg",
+      "kind": "image",
+      "providerPolicyId": "skyline-official-image-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/italia/trentino-alto-adige/bolzano/val-badia-piz-la-ila.html",
+      "cameraId": "skyline-2438e26c0fbd",
+      "url": "https://embed.skylinewebcams.com/img/103.jpg",
+      "kind": "image",
+      "providerPolicyId": "skyline-official-image-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/italia/trentino-alto-adige/trento/lavarone-ski-area-millegrobbe.html",
+      "cameraId": "skyline-53663caa6cd7",
+      "url": "https://embed.skylinewebcams.com/img/555.jpg",
+      "kind": "image",
+      "providerPolicyId": "skyline-official-image-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/italia/trentino-alto-adige/bolzano/san-vigilio-di-marebbe.html",
+      "cameraId": "skyline-85297053e802",
+      "url": "https://embed.skylinewebcams.com/img/1352.jpg",
+      "kind": "image",
+      "providerPolicyId": "skyline-official-image-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/italia/trentino-alto-adige/trento/vermiglio.html",
+      "cameraId": "skyline-bfc8ad9a4083",
+      "url": "https://embed.skylinewebcams.com/img/1391.jpg",
+      "kind": "image",
+      "providerPolicyId": "skyline-official-image-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/italia/trentino-alto-adige/trento/moena.html",
+      "cameraId": "skyline-3b0afa3e83e1",
+      "url": "https://embed.skylinewebcams.com/img/2833.jpg",
+      "kind": "image",
+      "providerPolicyId": "skyline-official-image-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/italia/veneto/belluno/gares-canale-dagordo.html",
+      "cameraId": "skyline-50e918d628e7",
+      "url": "https://embed.skylinewebcams.com/img/3600.jpg",
+      "kind": "image",
+      "providerPolicyId": "skyline-official-image-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/italia/veneto/belluno/passo-pordoi.html",
+      "cameraId": "skyline-382dee86866e",
+      "url": "https://embed.skylinewebcams.com/img/663.jpg",
+      "kind": "image",
+      "providerPolicyId": "skyline-official-image-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/italia/trentino-alto-adige/bolzano/dolomiti-alta-badia.html",
+      "cameraId": "skyline-3bb60a06a1ea",
+      "url": "https://embed.skylinewebcams.com/img/4578.jpg",
+      "kind": "image",
+      "providerPolicyId": "skyline-official-image-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/italia/trentino-alto-adige/bolzano/san-cassiano.html",
+      "cameraId": "skyline-69f0f8235fed",
+      "url": "https://embed.skylinewebcams.com/img/5045.jpg",
+      "kind": "image",
+      "providerPolicyId": "skyline-official-image-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/italia/trentino-alto-adige/bolzano/sassongher-corvara.html",
+      "cameraId": "skyline-dc64a1502188",
+      "url": "https://embed.skylinewebcams.com/img/5835.jpg",
+      "kind": "image",
+      "providerPolicyId": "skyline-official-image-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/italia/trentino-alto-adige/bolzano/san-vigilio-di-marebbe-plan-de-corones.html",
+      "cameraId": "skyline-a47aa2dc7bca",
+      "url": "https://embed.skylinewebcams.com/img/3404.jpg",
+      "kind": "image",
+      "providerPolicyId": "skyline-official-image-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/italia/trentino-alto-adige/bolzano/longiaru-dolomiti.html",
+      "cameraId": "skyline-2420653072f5",
+      "url": "https://embed.skylinewebcams.com/img/4516.jpg",
+      "kind": "image",
+      "providerPolicyId": "skyline-official-image-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/italia/trentino-alto-adige/bolzano/colfosco-alta-badia-dolomiti.html",
+      "cameraId": "skyline-4a5095577e3f",
+      "url": "https://embed.skylinewebcams.com/img/4619.jpg",
+      "kind": "image",
+      "providerPolicyId": "skyline-official-image-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/italia/trentino-alto-adige/bolzano/dolomiti-san-cassiano.html",
+      "cameraId": "skyline-ad7c9f1656f3",
+      "url": "https://embed.skylinewebcams.com/img/5000.jpg",
+      "kind": "image",
+      "providerPolicyId": "skyline-official-image-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/italia/trentino-alto-adige/bolzano/san-cassiano-piz-sorega.html",
+      "cameraId": "skyline-a7e9fcc8c6b2",
+      "url": "https://embed.skylinewebcams.com/img/5053.jpg",
+      "kind": "image",
+      "providerPolicyId": "skyline-official-image-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/italia/trentino-alto-adige/trento/campitello-di-fassa.html",
+      "cameraId": "skyline-3eb08f488a68",
+      "url": "https://embed.skylinewebcams.com/img/3645.jpg",
+      "kind": "image",
+      "providerPolicyId": "skyline-official-image-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/italia/trentino-alto-adige/bolzano/san-vigilio-di-marebbe-dolomiti.html",
+      "cameraId": "skyline-20dce140376f",
+      "url": "https://embed.skylinewebcams.com/img/1962.jpg",
+      "kind": "image",
+      "providerPolicyId": "skyline-official-image-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/italia/trentino-alto-adige/bolzano/san-vigilio-marebbe-val-badia.html",
+      "cameraId": "skyline-2a0123d100b5",
+      "url": "https://embed.skylinewebcams.com/img/4530.jpg",
+      "kind": "image",
+      "providerPolicyId": "skyline-official-image-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/italia/trentino-alto-adige/bolzano/san-martino-in-badia.html",
+      "cameraId": "skyline-5064e63a09e5",
+      "url": "https://embed.skylinewebcams.com/img/4624.jpg",
+      "kind": "image",
+      "providerPolicyId": "skyline-official-image-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/italia/veneto/belluno/averau.html",
+      "cameraId": "skyline-fc23d86fc20c",
+      "url": "https://embed.skylinewebcams.com/img/1431.jpg",
+      "kind": "image",
+      "providerPolicyId": "skyline-official-image-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/italia/trentino-alto-adige/bolzano/san-vigilio-marebbe.html",
+      "cameraId": "skyline-cf413c4f27b6",
+      "url": "https://embed.skylinewebcams.com/img/4529.jpg",
+      "kind": "image",
+      "providerPolicyId": "skyline-official-image-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/italia/trentino-alto-adige/bolzano/la-valle.html",
+      "cameraId": "skyline-2e2f87d74504",
+      "url": "https://embed.skylinewebcams.com/img/5837.jpg",
+      "kind": "image",
+      "providerPolicyId": "skyline-official-image-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/italia/valle-daosta/aosta/cogne-gran-paradiso.html",
+      "cameraId": "skyline-5294838ba00b",
+      "url": "https://embed.skylinewebcams.com/img/1790.jpg",
+      "kind": "image",
+      "providerPolicyId": "skyline-official-image-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/romania/transylvania/cartisoara/balea-lake-transfagarasan-road.html",
+      "cameraId": "skyline-a8d9468dc18c",
+      "url": "https://embed.skylinewebcams.com/img/3075.jpg",
+      "kind": "image",
+      "providerPolicyId": "skyline-official-image-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/italia/calabria/crotone/palumbo-sila.html",
+      "cameraId": "skyline-e47f1df2aac6",
+      "url": "https://embed.skylinewebcams.com/img/1398.jpg",
+      "kind": "image",
+      "providerPolicyId": "skyline-official-image-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/italia/lombardia/sondrio/aprica.html",
+      "cameraId": "skyline-7260f218f69b",
+      "url": "https://embed.skylinewebcams.com/img/1477.jpg",
+      "kind": "image",
+      "providerPolicyId": "skyline-official-image-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/italia/marche/macerata/bolognola.html",
+      "cameraId": "skyline-6508bcc39666",
+      "url": "https://embed.skylinewebcams.com/img/943.jpg",
+      "kind": "image",
+      "providerPolicyId": "skyline-official-image-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/italia/lombardia/sondrio/campodolcino.html",
+      "cameraId": "skyline-df1104125f9a",
+      "url": "https://embed.skylinewebcams.com/img/1355.jpg",
+      "kind": "image",
+      "providerPolicyId": "skyline-official-image-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/italia/piemonte/cuneo/frabosa-sottana-prato-nevoso.html",
+      "cameraId": "skyline-08d803412c61",
+      "url": "https://embed.skylinewebcams.com/img/2597.jpg",
+      "kind": "image",
+      "providerPolicyId": "skyline-official-image-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/italia/trentino-alto-adige/trento/comprensorio-sciistico-folgaria.html",
+      "cameraId": "skyline-e8807ec56f22",
+      "url": "https://embed.skylinewebcams.com/img/391.jpg",
+      "kind": "image",
+      "providerPolicyId": "skyline-official-image-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/italia/basilicata/potenza/conserva-di-lauria.html",
+      "cameraId": "skyline-ddc6174afcc9",
+      "url": "https://embed.skylinewebcams.com/img/1521.jpg",
+      "kind": "image",
+      "providerPolicyId": "skyline-official-image-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/italia/veneto/belluno/alleghe.html",
+      "cameraId": "skyline-f5795ea89aff",
+      "url": "https://embed.skylinewebcams.com/img/766.jpg",
+      "kind": "image",
+      "providerPolicyId": "skyline-official-image-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/italia/toscana/pistoia/doganaccia-seggiovia.html",
+      "cameraId": "skyline-1ed615f5f22b",
+      "url": "https://embed.skylinewebcams.com/img/1427.jpg",
+      "kind": "image",
+      "providerPolicyId": "skyline-official-image-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/italia/veneto/verona/malga-san-giorgio-bosco-chiesanuova.html",
+      "cameraId": "skyline-8e7d0f2176b9",
+      "url": "https://embed.skylinewebcams.com/img/2564.jpg",
+      "kind": "image",
+      "providerPolicyId": "skyline-official-image-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/italia/abruzzo/teramo/prati-di-tivo-monti-della-laga.html",
+      "cameraId": "skyline-dcd6d47afe69",
+      "url": "https://embed.skylinewebcams.com/img/3183.jpg",
+      "kind": "image",
+      "providerPolicyId": "skyline-official-image-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/italia/lombardia/sondrio/santa-caterina-valfurva.html",
+      "cameraId": "skyline-bc49757a23ea",
+      "url": "https://embed.skylinewebcams.com/img/821.jpg",
+      "kind": "image",
+      "providerPolicyId": "skyline-official-image-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/italia/trentino-alto-adige/bolzano/cadipietra-valle-aurina.html",
+      "cameraId": "skyline-48cd3abc623c",
+      "url": "https://embed.skylinewebcams.com/img/1511.jpg",
+      "kind": "image",
+      "providerPolicyId": "skyline-official-image-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/italia/trentino-alto-adige/trento/monte-bondone.html",
+      "cameraId": "skyline-b44038792fbe",
+      "url": "https://embed.skylinewebcams.com/img/1520.jpg",
+      "kind": "image",
+      "providerPolicyId": "skyline-official-image-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/italia/trentino-alto-adige/bolzano/san-candido-monte-baranci.html",
+      "cameraId": "skyline-ac3ccc0bc945",
+      "url": "https://embed.skylinewebcams.com/img/3203.jpg",
+      "kind": "image",
+      "providerPolicyId": "skyline-official-image-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/italia/trentino-alto-adige/trento/trento-monte-bondone.html",
+      "cameraId": "skyline-52762e8cac1d",
+      "url": "https://embed.skylinewebcams.com/img/1445.jpg",
+      "kind": "image",
+      "providerPolicyId": "skyline-official-image-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/italia/lombardia/bergamo/torcola-vaga-piste-da-sci.html",
+      "cameraId": "skyline-14cabd457a5c",
+      "url": "https://embed.skylinewebcams.com/img/1510.jpg",
+      "kind": "image",
+      "providerPolicyId": "skyline-official-image-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/italia/trentino-alto-adige/trento/ziano-di-fiemme.html",
+      "cameraId": "skyline-92fe73e452fb",
+      "url": "https://embed.skylinewebcams.com/img/1586.jpg",
+      "kind": "image",
+      "providerPolicyId": "skyline-official-image-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/italia/trentino-alto-adige/trento/primiero-san-martino-di-castrozza.html",
+      "cameraId": "skyline-9447ed2f491c",
+      "url": "https://embed.skylinewebcams.com/img/1639.jpg",
+      "kind": "image",
+      "providerPolicyId": "skyline-official-image-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/italia/marche/macerata/skiarea-frontignano-macerata.html",
+      "cameraId": "skyline-6b16406624ad",
+      "url": "https://embed.skylinewebcams.com/img/3235.jpg",
+      "kind": "image",
+      "providerPolicyId": "skyline-official-image-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/italia/lombardia/bergamo/piazzatorre-impianti-di-risalita.html",
+      "cameraId": "skyline-b76ad6a4f964",
+      "url": "https://embed.skylinewebcams.com/img/1396.jpg",
+      "kind": "image",
+      "providerPolicyId": "skyline-official-image-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/italia/lombardia/bergamo/torcola-vaga.html",
+      "cameraId": "skyline-81df38dcbc0e",
+      "url": "https://embed.skylinewebcams.com/img/1606.jpg",
+      "kind": "image",
+      "providerPolicyId": "skyline-official-image-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/italia/lombardia/bergamo/piazzatorre-snowland-camping.html",
+      "cameraId": "skyline-a7a00eea6919",
+      "url": "https://embed.skylinewebcams.com/img/5338.jpg",
+      "kind": "image",
+      "providerPolicyId": "skyline-official-image-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/italia/trentino-alto-adige/bolzano/colfosco-alta-badia.html",
+      "cameraId": "skyline-816cfdfc38ff",
+      "url": "https://embed.skylinewebcams.com/img/497.jpg",
+      "kind": "image",
+      "providerPolicyId": "skyline-official-image-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/norge/nordland/lofoten/reine.html",
+      "cameraId": "skyline-4fcc0fa08af7",
+      "url": "https://embed.skylinewebcams.com/img/617.jpg",
+      "kind": "image",
+      "providerPolicyId": "skyline-official-image-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/italia/lombardia/sondrio/trepalle-livigno.html",
+      "cameraId": "skyline-1b15b61a544f",
+      "url": "https://embed.skylinewebcams.com/img/4241.jpg",
+      "kind": "image",
+      "providerPolicyId": "skyline-official-image-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/italia/trentino-alto-adige/bolzano/selva-di-val-gardena-dolomiti.html",
+      "cameraId": "skyline-1b5bc4bb48b6",
+      "url": "https://embed.skylinewebcams.com/img/1085.jpg",
+      "kind": "image",
+      "providerPolicyId": "skyline-official-image-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/italia/friuli-venezia-giulia/udine/tarvisio-monte-lussari.html",
+      "cameraId": "skyline-20cf5d36c492",
+      "url": "https://embed.skylinewebcams.com/img/1353.jpg",
+      "kind": "image",
+      "providerPolicyId": "skyline-official-image-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/italia/veneto/belluno/marmolada-dolomiti.html",
+      "cameraId": "skyline-a96cbb25118f",
+      "url": "https://embed.skylinewebcams.com/img/683.jpg",
+      "kind": "image",
+      "providerPolicyId": "skyline-official-image-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/italia/lombardia/sondrio/semogo-valdidentro.html",
+      "cameraId": "skyline-ba8dfa29c2fd",
+      "url": "https://embed.skylinewebcams.com/img/3786.jpg",
+      "kind": "image",
+      "providerPolicyId": "skyline-official-image-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/norge/nordland/lofoten/hamnoy.html",
+      "cameraId": "skyline-16447a6b172f",
+      "url": "https://embed.skylinewebcams.com/img/1272.jpg",
+      "kind": "image",
+      "providerPolicyId": "skyline-official-image-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/italia/trentino-alto-adige/bolzano/innichen-haunoldgebirge.html",
+      "cameraId": "skyline-22722ac90248",
+      "url": "https://embed.skylinewebcams.com/img/5723.jpg",
+      "kind": "image",
+      "providerPolicyId": "skyline-official-image-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/norge/nordland/lofoten/sorvagen.html",
+      "cameraId": "skyline-36264c330117",
+      "url": "https://embed.skylinewebcams.com/img/1721.jpg",
+      "kind": "image",
+      "providerPolicyId": "skyline-official-image-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/ellada/central-greece/phocis/mountains.html",
+      "cameraId": "skyline-f1f1140b9651",
+      "url": "https://embed.skylinewebcams.com/img/3696.jpg",
+      "kind": "image",
+      "providerPolicyId": "skyline-official-image-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/italia/marche/macerata/fiastra.html",
+      "cameraId": "skyline-b258f64bf948",
+      "url": "https://embed.skylinewebcams.com/img/4855.jpg",
+      "kind": "image",
+      "providerPolicyId": "skyline-official-image-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/espana/canarias/santa-cruz-de-tenerife/masca-valley-tenerife.html",
+      "cameraId": "skyline-9e9e1a7bd993",
+      "url": "https://embed.skylinewebcams.com/img/1093.jpg",
+      "kind": "image",
+      "providerPolicyId": "skyline-official-image-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/italia/veneto/belluno/sottoguda-dolomiti.html",
+      "cameraId": "skyline-11864ef07346",
+      "url": "https://embed.skylinewebcams.com/img/5309.jpg",
+      "kind": "image",
+      "providerPolicyId": "skyline-official-image-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/italia/veneto/belluno/calalzo-di-cadore-belluno.html",
+      "cameraId": "skyline-27a1f81da542",
+      "url": "https://embed.skylinewebcams.com/img/4801.jpg",
+      "kind": "image",
+      "providerPolicyId": "skyline-official-image-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/italia/trentino-alto-adige/trento/caderzone-terme.html",
+      "cameraId": "skyline-06c26c570867",
+      "url": "https://embed.skylinewebcams.com/img/5846.jpg",
+      "kind": "image",
+      "providerPolicyId": "skyline-official-image-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/italia/valle-daosta/aosta/courmayeur-val-ferret.html",
+      "cameraId": "skyline-7e0fcc77f09f",
+      "url": "https://embed.skylinewebcams.com/img/282.jpg",
+      "kind": "image",
+      "providerPolicyId": "skyline-official-image-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/italia/lombardia/sondrio/valdidentro.html",
+      "cameraId": "skyline-3dddad76b60c",
+      "url": "https://embed.skylinewebcams.com/img/3713.jpg",
+      "kind": "image",
+      "providerPolicyId": "skyline-official-image-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/italia/trentino-alto-adige/bolzano/san-candido-dolomiti.html",
+      "cameraId": "skyline-c8c46a50a3d1",
+      "url": "https://embed.skylinewebcams.com/img/4206.jpg",
+      "kind": "image",
+      "providerPolicyId": "skyline-official-image-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/schweiz/graubunden/st-moritz/panorama-st-moritz.html",
+      "cameraId": "skyline-ce1828c115d7",
+      "url": "https://embed.skylinewebcams.com/img/5968.jpg",
+      "kind": "image",
+      "providerPolicyId": "skyline-official-image-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/italia/piemonte/verbania/mottarone.html",
+      "cameraId": "skyline-eaf3a45f4bdc",
+      "url": "https://embed.skylinewebcams.com/img/1382.jpg",
+      "kind": "image",
+      "providerPolicyId": "skyline-official-image-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/italia/veneto/belluno/misurina-le-tre-cime-di-lavaredo.html",
+      "cameraId": "skyline-103e80e4ab37",
+      "url": "https://embed.skylinewebcams.com/img/1361.jpg",
+      "kind": "image",
+      "providerPolicyId": "skyline-official-image-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/italia/piemonte/verbania/alpi-lepontine.html",
+      "cameraId": "skyline-43b380a699da",
+      "url": "https://embed.skylinewebcams.com/img/6304.jpg",
+      "kind": "image",
+      "providerPolicyId": "skyline-official-image-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/italia/trentino-alto-adige/bolzano/dolomiti-di-sesto.html",
+      "cameraId": "skyline-830146b6a203",
+      "url": "https://embed.skylinewebcams.com/img/6223.jpg",
+      "kind": "image",
+      "providerPolicyId": "skyline-official-image-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/italia/trentino-alto-adige/trento/san-martino-di-castrozza.html",
+      "cameraId": "skyline-5aa9ee849e7e",
+      "url": "https://embed.skylinewebcams.com/img/1203.jpg",
+      "kind": "image",
+      "providerPolicyId": "skyline-official-image-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/italia/veneto/belluno/auronzo-di-cadore-lago-antorno.html",
+      "cameraId": "skyline-9aaebeb0c05f",
+      "url": "https://embed.skylinewebcams.com/img/1482.jpg",
+      "kind": "image",
+      "providerPolicyId": "skyline-official-image-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/italia/lombardia/bergamo/monte-arera.html",
+      "cameraId": "skyline-021f2f84408d",
+      "url": "https://embed.skylinewebcams.com/img/6091.jpg",
+      "kind": "image",
+      "providerPolicyId": "skyline-official-image-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/italia/trentino-alto-adige/bolzano/dolomiti-la-villa.html",
+      "cameraId": "skyline-070d527e11fa",
+      "url": "https://embed.skylinewebcams.com/img/4485.jpg",
+      "kind": "image",
+      "providerPolicyId": "skyline-official-image-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/argentina/provincia-de-mendoza/san-rafael/canon-del-atuel.html",
+      "cameraId": "skyline-d1ee6b91109c",
+      "url": "https://embed.skylinewebcams.com/img/5016.jpg",
+      "kind": "image",
+      "providerPolicyId": "skyline-official-image-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/italia/veneto/belluno/passo-campolongo-dolomiti.html",
+      "cameraId": "skyline-67ef98936ea3",
+      "url": "https://embed.skylinewebcams.com/img/4826.jpg",
+      "kind": "image",
+      "providerPolicyId": "skyline-official-image-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/ellada/crete/heraklion/gazi-mount-stroumboulas.html",
+      "cameraId": "skyline-0c06cbbecb61",
+      "url": "https://embed.skylinewebcams.com/img/6159.jpg",
+      "kind": "image",
+      "providerPolicyId": "skyline-official-image-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/italia/lazio/frosinone/stazione-sciistica-campocatino.html",
+      "cameraId": "skyline-4f368b4a8235",
+      "url": "https://embed.skylinewebcams.com/img/527.jpg",
+      "kind": "image",
+      "providerPolicyId": "skyline-official-image-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/italia/trentino-alto-adige/bolzano/alta-badia-colfosco.html",
+      "cameraId": "skyline-2e391f730d8b",
+      "url": "https://embed.skylinewebcams.com/img/3256.jpg",
+      "kind": "image",
+      "providerPolicyId": "skyline-official-image-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/chile/magallanes-region/torres-del-paine/patagonia.html",
+      "cameraId": "skyline-1b8b4b3d4a3f",
+      "url": "https://embed.skylinewebcams.com/img/1113.jpg",
+      "kind": "image",
+      "providerPolicyId": "skyline-official-image-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/italia/trentino-alto-adige/trento/predaia.html",
+      "cameraId": "skyline-69b2610d1170",
+      "url": "https://embed.skylinewebcams.com/img/4501.jpg",
+      "kind": "image",
+      "providerPolicyId": "skyline-official-image-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/italia/trentino-alto-adige/bolzano/san-martino-in-badia-dolomiti.html",
+      "cameraId": "skyline-55a3becddbaa",
+      "url": "https://embed.skylinewebcams.com/img/3031.jpg",
+      "kind": "image",
+      "providerPolicyId": "skyline-official-image-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/ellada/mount-athos/karyes/mount-athos.html",
+      "cameraId": "skyline-7d4dd92a3375",
+      "url": "https://embed.skylinewebcams.com/img/1215.jpg",
+      "kind": "image",
+      "providerPolicyId": "skyline-official-image-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/italia/trentino-alto-adige/bolzano/longiaru.html",
+      "cameraId": "skyline-30f33d647209",
+      "url": "https://embed.skylinewebcams.com/img/5578.jpg",
+      "kind": "image",
+      "providerPolicyId": "skyline-official-image-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/italia/trentino-alto-adige/bolzano/parco-naturale-fanes-sennes-braies.html",
+      "cameraId": "skyline-07e1220f8874",
+      "url": "https://embed.skylinewebcams.com/img/1437.jpg",
+      "kind": "image",
+      "providerPolicyId": "skyline-official-image-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/italia/trentino-alto-adige/bolzano/sass-de-putia-dolomiti.html",
+      "cameraId": "skyline-ca4bbdb769b9",
+      "url": "https://embed.skylinewebcams.com/img/3034.jpg",
+      "kind": "image",
+      "providerPolicyId": "skyline-official-image-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/italia/trentino-alto-adige/bolzano/dolomiti-longiaru.html",
+      "cameraId": "skyline-0e5e52564106",
+      "url": "https://embed.skylinewebcams.com/img/6050.jpg",
+      "kind": "image",
+      "providerPolicyId": "skyline-official-image-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/italia/trentino-alto-adige/trento/panorama-val-di-fiemme-brenta.html",
+      "cameraId": "skyline-e42aa5cf2f34",
+      "url": "https://embed.skylinewebcams.com/img/6156.jpg",
+      "kind": "image",
+      "providerPolicyId": "skyline-official-image-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/italia/trentino-alto-adige/bolzano/la-valle-alta-badia.html",
+      "cameraId": "skyline-52699ff318c3",
+      "url": "https://embed.skylinewebcams.com/img/2379.jpg",
+      "kind": "image",
+      "providerPolicyId": "skyline-official-image-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/iceland/western-region/grundarfjorour/kirkjufell-mountain.html",
+      "cameraId": "skyline-453f298c425c",
+      "url": "https://embed.skylinewebcams.com/img/1330.jpg",
+      "kind": "image",
+      "providerPolicyId": "skyline-official-image-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/italia/campania/avellino/altopiano-del-laceno-raiamagra.html",
+      "cameraId": "skyline-8d9bb49f07a8",
+      "url": "https://embed.skylinewebcams.com/img/4008.jpg",
+      "kind": "image",
+      "providerPolicyId": "skyline-official-image-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/italia/trentino-alto-adige/bolzano/corvara-alta-badia-dolomiti.html",
+      "cameraId": "skyline-f72c58e4bf44",
+      "url": "https://embed.skylinewebcams.com/img/1354.jpg",
+      "kind": "image",
+      "providerPolicyId": "skyline-official-image-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/italia/trentino-alto-adige/trento/panchia-val-di-fiemme.html",
+      "cameraId": "skyline-4e0d8d76df03",
+      "url": "https://embed.skylinewebcams.com/img/469.jpg",
+      "kind": "image",
+      "providerPolicyId": "skyline-official-image-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/italia/trentino-alto-adige/bolzano/san-cassiano-alta-badia.html",
+      "cameraId": "skyline-9a6e36b34e0d",
+      "url": "https://embed.skylinewebcams.com/img/4825.jpg",
+      "kind": "image",
+      "providerPolicyId": "skyline-official-image-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/italia/marche/macerata/fiastra-valle-del-fiastrone.html",
+      "cameraId": "skyline-bb32046c3eeb",
+      "url": "https://embed.skylinewebcams.com/img/4862.jpg",
+      "kind": "image",
+      "providerPolicyId": "skyline-official-image-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/ellada/crete/lasithi/patsos-peak-dafni.html",
+      "cameraId": "skyline-682d6f99e7bd",
+      "url": "https://embed.skylinewebcams.com/img/5469.jpg",
+      "kind": "image",
+      "providerPolicyId": "skyline-official-image-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/ellada/crete/rethymno/anogia.html",
+      "cameraId": "skyline-e36bace845c7",
+      "url": "https://embed.skylinewebcams.com/img/3465.jpg",
+      "kind": "image",
+      "providerPolicyId": "skyline-official-image-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/italia/marche/macerata/bolognola-monte-castelmanardo.html",
+      "cameraId": "skyline-cff42b7cfe22",
+      "url": "https://embed.skylinewebcams.com/img/1550.jpg",
+      "kind": "image",
+      "providerPolicyId": "skyline-official-image-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/italia/lombardia/bergamo/piazzatorre.html",
+      "cameraId": "skyline-c3ab01040336",
+      "url": "https://embed.skylinewebcams.com/img/166.jpg",
+      "kind": "image",
+      "providerPolicyId": "skyline-official-image-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/italia/liguria/savona/monte-beigua-varazze.html",
+      "cameraId": "skyline-1a790fd4bfea",
+      "url": "https://embed.skylinewebcams.com/img/1657.jpg",
+      "kind": "image",
+      "providerPolicyId": "skyline-official-image-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/italia/lombardia/bergamo/oltre-il-colle-pizzo-arera.html",
+      "cameraId": "skyline-65f88a24bd1a",
+      "url": "https://embed.skylinewebcams.com/img/3743.jpg",
+      "kind": "image",
+      "providerPolicyId": "skyline-official-image-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/ellada/makedonia/pieria/olympos.html",
+      "cameraId": "skyline-aed54141029a",
+      "url": "https://embed.skylinewebcams.com/img/258.jpg",
+      "kind": "image",
+      "providerPolicyId": "skyline-official-image-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/italia/lombardia/bergamo/imagna.html",
+      "cameraId": "skyline-535de8e07b7e",
+      "url": "https://embed.skylinewebcams.com/img/6048.jpg",
+      "kind": "image",
+      "providerPolicyId": "skyline-official-image-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/italia/valle-daosta/aosta/courmayeur-monte-bianco.html",
+      "cameraId": "skyline-65ae6cf88c4b",
+      "url": "https://embed.skylinewebcams.com/img/425.jpg",
+      "kind": "image",
+      "providerPolicyId": "skyline-official-image-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/italia/piemonte/cuneo/valle-stura.html",
+      "cameraId": "skyline-4c111076e3e2",
+      "url": "https://embed.skylinewebcams.com/img/5735.jpg",
+      "kind": "image",
+      "providerPolicyId": "skyline-official-image-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/italia/veneto/belluno/sottoguda-marmolada.html",
+      "cameraId": "skyline-3579c21175b9",
+      "url": "https://embed.skylinewebcams.com/img/3783.jpg",
+      "kind": "image",
+      "providerPolicyId": "skyline-official-image-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/argentina/provincia-de-mendoza/san-rafael/valle-grande-rio-atuel.html",
+      "cameraId": "skyline-8453e0ce27af",
+      "url": "https://embed.skylinewebcams.com/img/5166.jpg",
+      "kind": "image",
+      "providerPolicyId": "skyline-official-image-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/italia/campania/avellino/altopiano-laceno.html",
+      "cameraId": "skyline-7f4e5fcf2fce",
+      "url": "https://embed.skylinewebcams.com/img/3843.jpg",
+      "kind": "image",
+      "providerPolicyId": "skyline-official-image-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/italia/trentino-alto-adige/trento/predaia-val-di-non.html",
+      "cameraId": "skyline-5b8e2fe9077a",
+      "url": "https://embed.skylinewebcams.com/img/4502.jpg",
+      "kind": "image",
+      "providerPolicyId": "skyline-official-image-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/italia/campania/salerno/panorama-di-padula.html",
+      "cameraId": "skyline-af1a1c93af65",
+      "url": "https://embed.skylinewebcams.com/img/6108.jpg",
+      "kind": "image",
+      "providerPolicyId": "skyline-official-image-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/ellada/crete/rethymno/talean-mountains.html",
+      "cameraId": "skyline-6e0c917115a9",
+      "url": "https://embed.skylinewebcams.com/img/3736.jpg",
+      "kind": "image",
+      "providerPolicyId": "skyline-official-image-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/brasil/rio-grande-do-sul/cambara-do-sul/fortaleza-canyon-serra-geral-national-park.html",
+      "cameraId": "skyline-681818a0badd",
+      "url": "https://embed.skylinewebcams.com/img/6198.jpg",
+      "kind": "image",
+      "providerPolicyId": "skyline-official-image-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/italia/trentino-alto-adige/bolzano/dolomiti-san-vigilio-di-marebbe.html",
+      "cameraId": "skyline-1a15c128fa1b",
+      "url": "https://embed.skylinewebcams.com/img/4556.jpg",
+      "kind": "image",
+      "providerPolicyId": "skyline-official-image-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/italia/veneto/treviso/meteo-monte-cesen.html",
+      "cameraId": "skyline-44046ffdc8f7",
+      "url": "https://embed.skylinewebcams.com/img/5911.jpg",
+      "kind": "image",
+      "providerPolicyId": "skyline-official-image-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/canada/alberta/canmore/canmore.html",
+      "cameraId": "skyline-d1f0c3b089c9",
+      "url": "https://www.youtube-nocookie.com/embed/_0wPODlF9wU",
+      "kind": "webcam",
+      "providerPolicyId": "youtube-via-skyline-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/united-states/hawaii/pahoa/kilauea-volcano.html",
+      "cameraId": "skyline-962d891e1c17",
+      "url": "https://www.youtube-nocookie.com/embed/gXKuUyKt8mc",
+      "kind": "webcam",
+      "providerPolicyId": "youtube-via-skyline-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/canada/alberta/canmore/railway-avenue.html",
+      "cameraId": "skyline-0fff12d07efe",
+      "url": "https://www.youtube-nocookie.com/embed/-Fe7o0j58_s",
+      "kind": "webcam",
+      "providerPolicyId": "youtube-via-skyline-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/canada/british-columbia/vancouver/grouse-mountain-ski-area.html",
+      "cameraId": "skyline-48ec344c2b68",
+      "url": "https://www.youtube-nocookie.com/embed/4sQQk4GcV8E",
+      "kind": "webcam",
+      "providerPolicyId": "youtube-via-skyline-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/canada/british-columbia/whistler/whistler-olympic-plaza.html",
+      "cameraId": "skyline-952d9f68ccee",
+      "url": "https://www.youtube-nocookie.com/embed/IEhDUXECe_k",
+      "kind": "webcam",
+      "providerPolicyId": "youtube-via-skyline-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/canada/alberta/canmore/civic-center.html",
+      "cameraId": "skyline-a97154e6dd04",
+      "url": "https://www.youtube-nocookie.com/embed/RdRmXqnBZ-c",
+      "kind": "webcam",
+      "providerPolicyId": "youtube-via-skyline-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/el-salvador/san-miguel-department/san-miguel/volcan-chaparrastique.html",
+      "cameraId": "skyline-06fc8e241d43",
+      "url": "https://www.youtube-nocookie.com/embed/1wSx4q4xzFU",
+      "kind": "webcam",
+      "providerPolicyId": "youtube-via-skyline-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/united-states/vermont/fayston/fayston-mad-river-glen-birdcage.html",
+      "cameraId": "skyline-41907c8e5ca6",
+      "url": "https://www.youtube-nocookie.com/embed/JViQ_cai7aQ",
+      "kind": "webcam",
+      "providerPolicyId": "youtube-via-skyline-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/united-states/colorado/steamboat-springs/ski-area.html",
+      "cameraId": "skyline-b676ffda524f",
+      "url": "https://www.youtube-nocookie.com/embed/0GKH_DSg_v0",
+      "kind": "webcam",
+      "providerPolicyId": "youtube-via-skyline-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/united-states/colorado/steamboat-springs/square.html",
+      "cameraId": "skyline-f4be4475a623",
+      "url": "https://www.youtube-nocookie.com/embed/2UJDLWcSADk",
+      "kind": "webcam",
+      "providerPolicyId": "youtube-via-skyline-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/united-states/michigan/cadillac/caberfae-peaks.html",
+      "cameraId": "skyline-831bc5fb0f7e",
+      "url": "https://www.youtube-nocookie.com/embed/DYIAd-5x48w",
+      "kind": "webcam",
+      "providerPolicyId": "youtube-via-skyline-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/united-states/arizona/flagstaff/arizona-snowbowl-flagstaff.html",
+      "cameraId": "skyline-76b97a7be390",
+      "url": "https://www.youtube-nocookie.com/embed/Uppii4hIVQs",
+      "kind": "webcam",
+      "providerPolicyId": "youtube-via-skyline-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/united-states/michigan/charlevoix/boyne-falls.html",
+      "cameraId": "skyline-deac89a0f64f",
+      "url": "https://www.youtube-nocookie.com/embed/VyGR7BQvoUY",
+      "kind": "webcam",
+      "providerPolicyId": "youtube-via-skyline-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/united-states/wyoming/togwotee/togwotee-mountain-lodge.html",
+      "cameraId": "skyline-f6607eab68bf",
+      "url": "https://www.youtube-nocookie.com/embed/DyvzXyJ_fVg",
+      "kind": "webcam",
+      "providerPolicyId": "youtube-via-skyline-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/united-states/utah/park-city/stain-eriksen-lodge.html",
+      "cameraId": "skyline-916284c7265c",
+      "url": "https://www.youtube-nocookie.com/embed/Y2VfyLoTO0c",
+      "kind": "webcam",
+      "providerPolicyId": "youtube-via-skyline-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/united-states/maine/carrabassett-valley/sugarloaf.html",
+      "cameraId": "skyline-ee65dfd89241",
+      "url": "https://www.youtube-nocookie.com/embed/4yNO6-W-n2A",
+      "kind": "webcam",
+      "providerPolicyId": "youtube-via-skyline-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/united-states/california/wrightwood/ski-area.html",
+      "cameraId": "skyline-79b4b43b763a",
+      "url": "https://www.youtube-nocookie.com/embed/wERYKNSUFAA",
+      "kind": "webcam",
+      "providerPolicyId": "youtube-via-skyline-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/united-states/colorado/breckenridge/breckenridge-mountain.html",
+      "cameraId": "skyline-572160afb109",
+      "url": "https://www.youtube-nocookie.com/embed/mHTTPNYltZo",
+      "kind": "webcam",
+      "providerPolicyId": "youtube-via-skyline-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/united-states/idaho/albion/pomerelle-mountain-ski-resort.html",
+      "cameraId": "skyline-859435fc7361",
+      "url": "https://www.youtube-nocookie.com/embed/uM-oftYVFGA",
+      "kind": "webcam",
+      "providerPolicyId": "youtube-via-skyline-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/united-states/minnesota/bloomington/hyland-hills.html",
+      "cameraId": "skyline-390d47c2ee28",
+      "url": "https://www.youtube-nocookie.com/embed/h1oeDxnOebM",
+      "kind": "webcam",
+      "providerPolicyId": "youtube-via-skyline-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/united-states/new-hampshire/north-conway/mount-washington.html",
+      "cameraId": "skyline-c7a361e00b55",
+      "url": "https://www.youtube-nocookie.com/embed/XLP41GH-amE",
+      "kind": "webcam",
+      "providerPolicyId": "youtube-via-skyline-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/united-states/oregon/bend/mt-bachelor-ski-area.html",
+      "cameraId": "skyline-0f0065e17364",
+      "url": "https://www.youtube-nocookie.com/embed/lyN2JG7zowo",
+      "kind": "webcam",
+      "providerPolicyId": "youtube-via-skyline-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/united-states/colorado/winter-park/ski-slopes.html",
+      "cameraId": "skyline-3780cc7a0056",
+      "url": "https://www.youtube-nocookie.com/embed/Dt_WhmxV0yE",
+      "kind": "webcam",
+      "providerPolicyId": "youtube-via-skyline-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/united-states/colorado/winter-park/winter-park.html",
+      "cameraId": "skyline-78ef4b6a786a",
+      "url": "https://www.youtube-nocookie.com/embed/vyWAzJAWv4w",
+      "kind": "webcam",
+      "providerPolicyId": "youtube-via-skyline-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/united-states/montana/dupuyer/rocky-mountain-montana.html",
+      "cameraId": "skyline-b23fe1a4142b",
+      "url": "https://www.youtube-nocookie.com/embed/EVs4CG-eSto",
+      "kind": "webcam",
+      "providerPolicyId": "youtube-via-skyline-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/united-states/vermont/fayston/mad-river-glen-ski-area.html",
+      "cameraId": "skyline-61fe35e9427a",
+      "url": "https://www.youtube-nocookie.com/embed/wVOqgmbvCrY",
+      "kind": "webcam",
+      "providerPolicyId": "youtube-via-skyline-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/united-states/new-hampshire/jefferson/mount-washington-cog.html",
+      "cameraId": "skyline-e3ed3ed29576",
+      "url": "https://www.youtube-nocookie.com/embed/zOJ4lPwPeRA",
+      "kind": "webcam",
+      "providerPolicyId": "youtube-via-skyline-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/united-states/california/mammoth-lakes/mammoth-mountain.html",
+      "cameraId": "skyline-62ef751012e4",
+      "url": "https://www.youtube-nocookie.com/embed/MwHWDokyUhw",
+      "kind": "webcam",
+      "providerPolicyId": "youtube-via-skyline-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/united-states/connecticut/southington/mount-southington-ski-area.html",
+      "cameraId": "skyline-1c4d8764f4c3",
+      "url": "https://www.youtube-nocookie.com/embed/uHMnrV6j8Mg",
+      "kind": "webcam",
+      "providerPolicyId": "youtube-via-skyline-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/united-states/colorado/colorado-springs/colorado-college.html",
+      "cameraId": "skyline-ba3e12ee9da8",
+      "url": "https://www.youtube-nocookie.com/embed/3Yaho-uceGw",
+      "kind": "webcam",
+      "providerPolicyId": "youtube-via-skyline-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/united-states/colorado/winter-park/lunch-rock.html",
+      "cameraId": "skyline-e8708b933693",
+      "url": "https://www.youtube-nocookie.com/embed/HfX4H3MSwXs",
+      "kind": "webcam",
+      "providerPolicyId": "youtube-via-skyline-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/united-states/colorado/gothic/gothic.html",
+      "cameraId": "skyline-77611e2ca64c",
+      "url": "https://www.youtube-nocookie.com/embed/gsq6eUddqTE",
+      "kind": "webcam",
+      "providerPolicyId": "youtube-via-skyline-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/united-states/idaho/schweitzer/ski-area.html",
+      "cameraId": "skyline-fda5cc9c9e5a",
+      "url": "https://www.youtube-nocookie.com/embed/aanmce5KMZI",
+      "kind": "webcam",
+      "providerPolicyId": "youtube-via-skyline-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/united-states/oregon/marion-forks/mt-bachelor-mid-mountain.html",
+      "cameraId": "skyline-7de110d19330",
+      "url": "https://www.youtube-nocookie.com/embed/gAftCYziGW4",
+      "kind": "webcam",
+      "providerPolicyId": "youtube-via-skyline-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/united-states/california/mammoth-lakes/mccoy-station-mammoth-mountain.html",
+      "cameraId": "skyline-73971ef6708b",
+      "url": "https://www.youtube-nocookie.com/embed/jFK8bVYad0M",
+      "kind": "webcam",
+      "providerPolicyId": "youtube-via-skyline-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/united-states/arizona/flagstaff/grand-canyon-express-lift.html",
+      "cameraId": "skyline-987fa6103f03",
+      "url": "https://www.youtube-nocookie.com/embed/TQwlCPGw-7s",
+      "kind": "webcam",
+      "providerPolicyId": "youtube-via-skyline-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/united-states/oregon/bend/pine-mountain-observatory.html",
+      "cameraId": "skyline-0e2d5584bb4d",
+      "url": "https://www.youtube-nocookie.com/embed/A2D7j76D4Bs",
+      "kind": "webcam",
+      "providerPolicyId": "youtube-via-skyline-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/united-states/wyoming/alpine/snake-river.html",
+      "cameraId": "skyline-8706c74c80d8",
+      "url": "https://www.youtube-nocookie.com/embed/IlFpEw6xwag",
+      "kind": "webcam",
+      "providerPolicyId": "youtube-via-skyline-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/united-states/idaho/schweitzer/panorama.html",
+      "cameraId": "skyline-8779ec3c4d51",
+      "url": "https://www.youtube-nocookie.com/embed/7INfYvwClC0",
+      "kind": "webcam",
+      "providerPolicyId": "youtube-via-skyline-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/united-states/washington/spokane/spokane.html",
+      "cameraId": "skyline-9a917354d946",
+      "url": "https://www.youtube-nocookie.com/embed/r1N4CmHq0RA",
+      "kind": "webcam",
+      "providerPolicyId": "youtube-via-skyline-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/japan/yamanashi-prefecture/fujikawaguchiko/mount-fuji.html",
+      "cameraId": "skyline-bcd83168f16a",
+      "url": "https://www.youtube-nocookie.com/embed/lh-UzVVcowc",
+      "kind": "webcam",
+      "providerPolicyId": "youtube-via-skyline-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/japan/prefecture-of-hokkaido/sapporo/mount-moiwa.html",
+      "cameraId": "skyline-5e073cc0bb1a",
+      "url": "https://www.youtube-nocookie.com/embed/0W-sxbJ-6AM",
+      "kind": "webcam",
+      "providerPolicyId": "youtube-via-skyline-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/india/rajasthan/mount-abu/tower-of-peace.html",
+      "cameraId": "skyline-69be03a55cfc",
+      "url": "https://www.youtube-nocookie.com/embed/JWo4Tte6A4c",
+      "kind": "webcam",
+      "providerPolicyId": "youtube-via-skyline-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/japan/chubu/fujikawaguchiko/fujikawaguchiko.html",
+      "cameraId": "skyline-8cc92c762184",
+      "url": "https://www.youtube-nocookie.com/embed/bdUbACCWmoY",
+      "kind": "webcam",
+      "providerPolicyId": "youtube-via-skyline-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/philippines/bicol/bulusan/bulusan-volcano.html",
+      "cameraId": "skyline-a08a54a03c95",
+      "url": "https://www.youtube-nocookie.com/embed/_1SlwDyZoLE",
+      "kind": "webcam",
+      "providerPolicyId": "youtube-via-skyline-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/japan/kanto/tokyo/panorama-of-mount-fuji.html",
+      "cameraId": "skyline-ffaa3e910f6f",
+      "url": "https://www.youtube-nocookie.com/embed/Sv9hcJ3k5h4",
+      "kind": "webcam",
+      "providerPolicyId": "youtube-via-skyline-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/japan/yamanashi-prefecture/fujikawaguchiko/fuji.html",
+      "cameraId": "skyline-a57a45d56e0d",
+      "url": "https://www.youtube-nocookie.com/embed/rW5aaFv8oxs",
+      "kind": "webcam",
+      "providerPolicyId": "youtube-via-skyline-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/japan/yamanashi-prefecture/fujiyoshida/arakurayama-sengen-park.html",
+      "cameraId": "skyline-38d4817b0a20",
+      "url": "https://www.youtube-nocookie.com/embed/ZWiRpUCPH8k",
+      "kind": "webcam",
+      "providerPolicyId": "youtube-via-skyline-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/japan/yamanashi-prefecture/oshino/mount-fuji.html",
+      "cameraId": "skyline-650e47752e0a",
+      "url": "https://www.youtube-nocookie.com/embed/PxzwnWh1dKk",
+      "kind": "webcam",
+      "providerPolicyId": "youtube-via-skyline-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/japan/nagano-prefecture/kamikochi/kamikochi-kappa-bridge.html",
+      "cameraId": "skyline-0ff008002bf8",
+      "url": "https://www.youtube-nocookie.com/embed/Iv2VUE_UhRQ",
+      "kind": "webcam",
+      "providerPolicyId": "youtube-via-skyline-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/japan/gunma/katashina/marunuma-terrace.html",
+      "cameraId": "skyline-3b925ba97338",
+      "url": "https://www.youtube-nocookie.com/embed/9jCIRhmuvJc",
+      "kind": "webcam",
+      "providerPolicyId": "youtube-via-skyline-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/indonesia/east-java/putus/semeru-volcano.html",
+      "cameraId": "skyline-55b6a62c28ef",
+      "url": "https://www.youtube-nocookie.com/embed/3nAgms-Xtms",
+      "kind": "webcam",
+      "providerPolicyId": "youtube-via-skyline-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/japan/prefecture-of-toyama/tateyama/murodo.html",
+      "cameraId": "skyline-b0abbe4f8474",
+      "url": "https://www.youtube-nocookie.com/embed/rWO9PXZwahM",
+      "kind": "webcam",
+      "providerPolicyId": "youtube-via-skyline-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/japan/yamanashi-prefecture/fujikawaguchiko/lake-shoji.html",
+      "cameraId": "skyline-2943fea8f707",
+      "url": "https://www.youtube-nocookie.com/embed/so_3HK9HIdg",
+      "kind": "webcam",
+      "providerPolicyId": "youtube-via-skyline-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/japan/prefecture-of-kagoshima/tarumizu/sakurajima.html",
+      "cameraId": "skyline-efd1ebae5397",
+      "url": "https://www.youtube-nocookie.com/embed/PeElJClXtzE",
+      "kind": "webcam",
+      "providerPolicyId": "youtube-via-skyline-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/japan/chubu/nagano/sugadaira-kogen.html",
+      "cameraId": "skyline-0cd74fe8720a",
+      "url": "https://www.youtube-nocookie.com/embed/a6DK_OPbLM0",
+      "kind": "webcam",
+      "providerPolicyId": "youtube-via-skyline-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/japan/prefecture-of-toyama/tateyama/murodo-slopes.html",
+      "cameraId": "skyline-1931bf093a86",
+      "url": "https://www.youtube-nocookie.com/embed/IAdFjoGEoII",
+      "kind": "webcam",
+      "providerPolicyId": "youtube-via-skyline-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/japan/prefecture-of-kagoshima/kagoshima/volcano-sakurajima.html",
+      "cameraId": "skyline-820bc78ef431",
+      "url": "https://www.youtube-nocookie.com/embed/rXBP07YI-wk",
+      "kind": "webcam",
+      "providerPolicyId": "youtube-via-skyline-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/japan/gunma/minakami/hodaigi-ski-resort.html",
+      "cameraId": "skyline-6fa3bf1643ba",
+      "url": "https://www.youtube-nocookie.com/embed/P3bq6nGkpnE",
+      "kind": "webcam",
+      "providerPolicyId": "youtube-via-skyline-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/indonesia/special-region-of-yogyakarta/yogyakarta/volcano-merapi.html",
+      "cameraId": "skyline-294a3785fb85",
+      "url": "https://www.youtube-nocookie.com/embed/cNW2nytVkfs",
+      "kind": "webcam",
+      "providerPolicyId": "youtube-via-skyline-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/indonesia/east-java/ngadas/mount-bromo.html",
+      "cameraId": "skyline-8a555bd034ad",
+      "url": "https://www.youtube-nocookie.com/embed/sTVgOLNioPU",
+      "kind": "webcam",
+      "providerPolicyId": "youtube-via-skyline-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/japan/gunma/katashina/marunuma.html",
+      "cameraId": "skyline-55f41e72ccfb",
+      "url": "https://www.youtube-nocookie.com/embed/0Q2YZBnp7vk",
+      "kind": "webcam",
+      "providerPolicyId": "youtube-via-skyline-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/japan/yamanashi-prefecture/yamanakako/lake-yamanakako-mount-fuji.html",
+      "cameraId": "skyline-b9f8eab88853",
+      "url": "https://www.youtube-nocookie.com/embed/Gn2CJjzY068",
+      "kind": "webcam",
+      "providerPolicyId": "youtube-via-skyline-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/japan/prefecture-of-kagoshima/kagoshima/volcano.html",
+      "cameraId": "skyline-6ec96ca4e243",
+      "url": "https://www.youtube-nocookie.com/embed/9axI0U6CLBY",
+      "kind": "webcam",
+      "providerPolicyId": "youtube-via-skyline-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/japan/kanto/hakone/mount-fuji-lake-ashi.html",
+      "cameraId": "skyline-55d70c22ffb2",
+      "url": "https://www.youtube-nocookie.com/embed/maMMEh-2Bsk",
+      "kind": "webcam",
+      "providerPolicyId": "youtube-via-skyline-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/japan/prefecture-of-kagoshima/kagoshima/sakurajima.html",
+      "cameraId": "skyline-96d321695332",
+      "url": "https://www.youtube-nocookie.com/embed/Mfq8V8uE0SU",
+      "kind": "webcam",
+      "providerPolicyId": "youtube-via-skyline-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    },
+    {
+      "sourceUrl": "https://www.skylinewebcams.com/en/webcam/taiwan/taoyuan/taoyuan/lala-mount.html",
+      "cameraId": "skyline-01e3c2efb660",
+      "url": "https://www.youtube-nocookie.com/embed/YkIUZjVlhv4",
+      "kind": "webcam",
+      "providerPolicyId": "youtube-via-skyline-2026-12-11",
+      "reusedExisting": false,
+      "technicalCheck": "http-available"
+    }
+  ]
+}

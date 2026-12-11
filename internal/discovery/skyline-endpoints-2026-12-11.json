@@ -1,0 +1,3747 @@
+[
+  {
+    "finalUrl": "https://www.youtube-nocookie.com/embed/B71JeiWjnHU",
+    "csp": "base-uri 'self';object-src 'none';script-src 'report-sample' 'nonce-iMGN7tqRSrSqwMo7J_koXg' 'unsafe-inline' 'strict-dynamic' https: http: 'unsafe-eval';report-uri https://csp.withgoogle.com/csp/youtube_other/strict;require-trusted-types-for 'script'",
+    "xFrameOptions": "",
+    "oembed": {
+      "author_name": "Mt Buller",
+      "author_url": "https://www.youtube.com/@mt_buller",
+      "title": "Bourke Street Live"
+    },
+    "contentType": "text/html; charset=utf-8",
+    "status": 200,
+    "url": "https://www.youtube-nocookie.com/embed/B71JeiWjnHU",
+    "checkedAt": "2026-12-11T09:10:12.7424373Z"
+  },
+  {
+    "finalUrl": "https://www.youtube-nocookie.com/embed/m7UshzJT7DU",
+    "csp": "base-uri 'self';object-src 'none';script-src 'report-sample' 'nonce-EunYVmRZC8QhNR-fAtwIDA' 'unsafe-inline' 'strict-dynamic' https: http: 'unsafe-eval';report-uri https://csp.withgoogle.com/csp/youtube_other/strict;require-trusted-types-for 'script'",
+    "xFrameOptions": "",
+    "oembed": {
+      "author_name": "Vanilla",
+      "author_url": "https://www.youtube.com/@VanillaISP",
+      "title": "Vanilla Live Stream Table Mountain - brought to you by vanilla.co.za"
+    },
+    "contentType": "text/html; charset=utf-8",
+    "status": 200,
+    "url": "https://www.youtube-nocookie.com/embed/m7UshzJT7DU",
+    "checkedAt": "2026-12-11T09:10:12.7424987Z"
+  },
+  {
+    "finalUrl": "https://www.youtube-nocookie.com/embed/GxxT-Cv3r3g",
+    "csp": "base-uri 'self';object-src 'none';script-src 'report-sample' 'nonce-n-i9JfYvXX2INsRjjlpBFQ' 'unsafe-inline' 'strict-dynamic' https: http: 'unsafe-eval';report-uri https://csp.withgoogle.com/csp/youtube_other/strict;require-trusted-types-for 'script'",
+    "xFrameOptions": "",
+    "oembed": {
+      "author_name": "MtRuapehu",
+      "author_url": "https://www.youtube.com/@MtRuapehuCam",
+      "title": "Mt Ruapehu Live Stream from Ohakune, New Zealand"
+    },
+    "contentType": "text/html; charset=utf-8",
+    "status": 200,
+    "url": "https://www.youtube-nocookie.com/embed/GxxT-Cv3r3g",
+    "checkedAt": "2026-12-11T09:10:12.7417091Z"
+  },
+  {
+    "finalUrl": "https://www.youtube-nocookie.com/embed/yr09mo1sbq0",
+    "csp": "base-uri 'self';object-src 'none';script-src 'report-sample' 'nonce-2WkZI8BjbZDQL_3Gnpahyg' 'unsafe-inline' 'strict-dynamic' https: http: 'unsafe-eval';report-uri https://csp.withgoogle.com/csp/youtube_other/strict;require-trusted-types-for 'script'",
+    "xFrameOptions": "",
+    "oembed": {
+      "author_name": "Perisher Web Cams",
+      "author_url": "https://www.youtube.com/@perisherwebcams3100",
+      "title": "Blue Cow Live Camera"
+    },
+    "contentType": "text/html; charset=utf-8",
+    "status": 200,
+    "url": "https://www.youtube-nocookie.com/embed/yr09mo1sbq0",
+    "checkedAt": "2026-12-11T09:10:12.7485466Z"
+  },
+  {
+    "finalUrl": "https://embed.skylinewebcams.com/img/435.jpg",
+    "csp": "",
+    "xFrameOptions": "",
+    "contentType": "image/jpeg",
+    "status": 200,
+    "url": "https://embed.skylinewebcams.com/img/435.jpg",
+    "checkedAt": "2026-12-11T09:10:15.7622583Z"
+  },
+  {
+    "finalUrl": "https://www.youtube-nocookie.com/embed/o8PceocW2xQ",
+    "csp": "require-trusted-types-for 'script';base-uri 'self';object-src 'none';script-src 'report-sample' 'nonce-oOMu0ZPRrKAYQAg_nz7wyA' 'unsafe-inline' 'strict-dynamic' https: http: 'unsafe-eval';report-uri https://csp.withgoogle.com/csp/youtube_other/strict",
+    "xFrameOptions": "",
+    "oembed": {
+      "author_name": "Thredbo",
+      "author_url": "https://www.youtube.com/@ThredboResort",
+      "title": "Thredbo Alpine Coaster Live"
+    },
+    "contentType": "text/html; charset=utf-8",
+    "status": 200,
+    "url": "https://www.youtube-nocookie.com/embed/o8PceocW2xQ",
+    "checkedAt": "2026-12-11T09:10:15.7480933Z"
+  },
+  {
+    "finalUrl": "https://embed.skylinewebcams.com/img/1737.jpg",
+    "csp": "",
+    "xFrameOptions": "",
+    "contentType": "image/jpeg",
+    "status": 200,
+    "url": "https://embed.skylinewebcams.com/img/1737.jpg",
+    "checkedAt": "2026-12-11T09:10:15.7540450Z"
+  },
+  {
+    "finalUrl": "https://embed.skylinewebcams.com/img/741.jpg",
+    "csp": "",
+    "xFrameOptions": "",
+    "contentType": "image/jpeg",
+    "status": 200,
+    "url": "https://embed.skylinewebcams.com/img/741.jpg",
+    "checkedAt": "2026-12-11T09:10:15.7586092Z"
+  },
+  {
+    "finalUrl": "https://embed.skylinewebcams.com/img/585.jpg",
+    "csp": "",
+    "xFrameOptions": "",
+    "contentType": "image/jpeg",
+    "status": 200,
+    "url": "https://embed.skylinewebcams.com/img/585.jpg",
+    "checkedAt": "2026-12-11T09:10:17.9507112Z"
+  },
+  {
+    "finalUrl": "https://embed.skylinewebcams.com/img/1725.jpg",
+    "csp": "",
+    "xFrameOptions": "",
+    "contentType": "image/jpeg",
+    "status": 200,
+    "url": "https://embed.skylinewebcams.com/img/1725.jpg",
+    "checkedAt": "2026-12-11T09:10:18.3035883Z"
+  },
+  {
+    "finalUrl": "https://embed.skylinewebcams.com/img/5566.jpg",
+    "csp": "",
+    "xFrameOptions": "",
+    "contentType": "image/jpeg",
+    "status": 200,
+    "url": "https://embed.skylinewebcams.com/img/5566.jpg",
+    "checkedAt": "2026-12-11T09:10:18.2883985Z"
+  },
+  {
+    "finalUrl": "https://embed.skylinewebcams.com/img/6045.jpg",
+    "csp": "",
+    "xFrameOptions": "",
+    "contentType": "image/jpeg",
+    "status": 200,
+    "url": "https://embed.skylinewebcams.com/img/6045.jpg",
+    "checkedAt": "2026-12-11T09:10:18.3073363Z"
+  },
+  {
+    "finalUrl": "https://embed.skylinewebcams.com/img/5770.jpg",
+    "csp": "",
+    "xFrameOptions": "",
+    "contentType": "image/jpeg",
+    "status": 200,
+    "url": "https://embed.skylinewebcams.com/img/5770.jpg",
+    "checkedAt": "2026-12-11T09:10:19.1530066Z"
+  },
+  {
+    "finalUrl": "https://embed.skylinewebcams.com/img/2647.jpg",
+    "csp": "",
+    "xFrameOptions": "",
+    "contentType": "image/jpeg",
+    "status": 200,
+    "url": "https://embed.skylinewebcams.com/img/2647.jpg",
+    "checkedAt": "2026-12-11T09:10:19.5964062Z"
+  },
+  {
+    "finalUrl": "https://embed.skylinewebcams.com/img/1089.jpg",
+    "csp": "",
+    "xFrameOptions": "",
+    "contentType": "image/jpeg",
+    "status": 200,
+    "url": "https://embed.skylinewebcams.com/img/1089.jpg",
+    "checkedAt": "2026-12-11T09:10:19.6591586Z"
+  },
+  {
+    "finalUrl": "https://embed.skylinewebcams.com/img/5672.jpg",
+    "csp": "",
+    "xFrameOptions": "",
+    "contentType": "image/jpeg",
+    "status": 200,
+    "url": "https://embed.skylinewebcams.com/img/5672.jpg",
+    "checkedAt": "2026-12-11T09:10:19.6465599Z"
+  },
+  {
+    "finalUrl": "https://embed.skylinewebcams.com/img/1376.jpg",
+    "csp": "",
+    "xFrameOptions": "",
+    "contentType": "image/jpeg",
+    "status": 200,
+    "url": "https://embed.skylinewebcams.com/img/1376.jpg",
+    "checkedAt": "2026-12-11T09:10:20.3648605Z"
+  },
+  {
+    "finalUrl": "https://embed.skylinewebcams.com/img/1428.jpg",
+    "csp": "",
+    "xFrameOptions": "",
+    "contentType": "image/jpeg",
+    "status": 200,
+    "url": "https://embed.skylinewebcams.com/img/1428.jpg",
+    "checkedAt": "2026-12-11T09:10:20.9120487Z"
+  },
+  {
+    "finalUrl": "https://embed.skylinewebcams.com/img/1208.jpg",
+    "csp": "",
+    "xFrameOptions": "",
+    "contentType": "image/jpeg",
+    "status": 200,
+    "url": "https://embed.skylinewebcams.com/img/1208.jpg",
+    "checkedAt": "2026-12-11T09:10:20.8478085Z"
+  },
+  {
+    "finalUrl": "https://embed.skylinewebcams.com/img/1441.jpg",
+    "csp": "",
+    "xFrameOptions": "",
+    "contentType": "image/jpeg",
+    "status": 200,
+    "url": "https://embed.skylinewebcams.com/img/1441.jpg",
+    "checkedAt": "2026-12-11T09:10:20.8800379Z"
+  },
+  {
+    "finalUrl": "https://embed.skylinewebcams.com/img/6104.jpg",
+    "csp": "",
+    "xFrameOptions": "",
+    "contentType": "image/jpeg",
+    "status": 200,
+    "url": "https://embed.skylinewebcams.com/img/6104.jpg",
+    "checkedAt": "2026-12-11T09:10:21.6727628Z"
+  },
+  {
+    "finalUrl": "https://embed.skylinewebcams.com/img/1411.jpg",
+    "csp": "",
+    "xFrameOptions": "",
+    "contentType": "image/jpeg",
+    "status": 200,
+    "url": "https://embed.skylinewebcams.com/img/1411.jpg",
+    "checkedAt": "2026-12-11T09:10:22.1096276Z"
+  },
+  {
+    "finalUrl": "https://embed.skylinewebcams.com/img/1013.jpg",
+    "csp": "",
+    "xFrameOptions": "",
+    "contentType": "image/jpeg",
+    "status": 200,
+    "url": "https://embed.skylinewebcams.com/img/1013.jpg",
+    "checkedAt": "2026-12-11T09:10:22.1335843Z"
+  },
+  {
+    "finalUrl": "https://embed.skylinewebcams.com/img/5607.jpg",
+    "csp": "",
+    "xFrameOptions": "",
+    "contentType": "image/jpeg",
+    "status": 200,
+    "url": "https://embed.skylinewebcams.com/img/5607.jpg",
+    "checkedAt": "2026-12-11T09:10:22.1026368Z"
+  },
+  {
+    "finalUrl": "https://embed.skylinewebcams.com/img/1718.jpg",
+    "csp": "",
+    "xFrameOptions": "",
+    "contentType": "image/jpeg",
+    "status": 200,
+    "url": "https://embed.skylinewebcams.com/img/1718.jpg",
+    "checkedAt": "2026-12-11T09:10:22.7657280Z"
+  },
+  {
+    "finalUrl": "https://www.youtube-nocookie.com/embed/jQrqWYe5Cn4",
+    "csp": "require-trusted-types-for 'script';base-uri 'self';object-src 'none';script-src 'report-sample' 'nonce-foSMXKYR3JE6nvZ-nKSIbw' 'unsafe-inline' 'strict-dynamic' https: http: 'unsafe-eval';report-uri https://csp.withgoogle.com/csp/youtube_other/strict",
+    "xFrameOptions": "",
+    "oembed": {
+      "author_name": "Levi Ski Resort",
+      "author_url": "https://www.youtube.com/@LeviSkiResort",
+      "title": "Levi West tuolihissi / Chairlift | Levi Ski Resort | Finland"
+    },
+    "contentType": "text/html; charset=utf-8",
+    "status": 200,
+    "url": "https://www.youtube-nocookie.com/embed/jQrqWYe5Cn4",
+    "checkedAt": "2026-12-11T09:10:23.1680891Z"
+  },
+  {
+    "finalUrl": "https://www.youtube-nocookie.com/embed/9ljoXhTxjag",
+    "csp": "require-trusted-types-for 'script';base-uri 'self';object-src 'none';script-src 'report-sample' 'nonce-eQpj7jLaXEF45mOMy1aQKw' 'unsafe-inline' 'strict-dynamic' https: http: 'unsafe-eval';report-uri https://csp.withgoogle.com/csp/youtube_other/strict",
+    "xFrameOptions": "",
+    "oembed": {
+      "author_name": "Verbier",
+      "author_url": "https://www.youtube.com/@VerbierResorts",
+      "title": "WEBCAM LIVE VERBIER"
+    },
+    "contentType": "text/html; charset=utf-8",
+    "status": 200,
+    "url": "https://www.youtube-nocookie.com/embed/9ljoXhTxjag",
+    "checkedAt": "2026-12-11T09:10:23.2031922Z"
+  },
+  {
+    "finalUrl": "https://www.youtube-nocookie.com/embed/dmGI0CZqD_c",
+    "csp": "base-uri 'self';object-src 'none';script-src 'report-sample' 'nonce-pxG1n9LvTjYjsFEhZxWrxg' 'unsafe-inline' 'strict-dynamic' https: http: 'unsafe-eval';report-uri https://csp.withgoogle.com/csp/youtube_other/strict;require-trusted-types-for 'script'",
+    "xFrameOptions": "",
+    "oembed": {
+      "author_name": "Lapland North Destinations",
+      "author_url": "https://www.youtube.com/@laplandnorthdestinations",
+      "title": "Saariselkä Skiing Track Live stream"
+    },
+    "contentType": "text/html; charset=utf-8",
+    "status": 200,
+    "url": "https://www.youtube-nocookie.com/embed/dmGI0CZqD_c",
+    "checkedAt": "2026-12-11T09:10:23.1845800Z"
+  },
+  {
+    "finalUrl": "https://www.youtube-nocookie.com/embed/ALZU0HGq-1c",
+    "csp": "base-uri 'self';object-src 'none';script-src 'report-sample' 'nonce-NOiGggzp_lk53pu4d-CFzw' 'unsafe-inline' 'strict-dynamic' https: http: 'unsafe-eval';report-uri https://csp.withgoogle.com/csp/youtube_other/strict;require-trusted-types-for 'script'",
+    "xFrameOptions": "",
+    "oembed": {
+      "author_name": "Suvretta House",
+      "author_url": "https://www.youtube.com/@suvrettahouse",
+      "title": "Live WebCam from Hotel Suvretta House - St. Moritz, Switzerland"
+    },
+    "contentType": "text/html; charset=utf-8",
+    "status": 200,
+    "url": "https://www.youtube-nocookie.com/embed/ALZU0HGq-1c",
+    "checkedAt": "2026-12-11T09:10:23.9436251Z"
+  },
+  {
+    "finalUrl": "https://www.youtube-nocookie.com/embed/NHWYF3BfBkA",
+    "csp": "base-uri 'self';object-src 'none';script-src 'report-sample' 'nonce-gTUnexZlg-vMVUIZ_JG6-A' 'unsafe-inline' 'strict-dynamic' https: http: 'unsafe-eval';report-uri https://csp.withgoogle.com/csp/youtube_other/strict;require-trusted-types-for 'script'",
+    "xFrameOptions": "",
+    "oembed": {
+      "author_name": "afarTV",
+      "author_url": "https://www.youtube.com/@afartv",
+      "title": "🔴 Live Now: 24/7 Iceland Volcano Watch in 4K Ultra HD (Cam D)"
+    },
+    "contentType": "text/html; charset=utf-8",
+    "status": 200,
+    "url": "https://www.youtube-nocookie.com/embed/NHWYF3BfBkA",
+    "checkedAt": "2026-12-11T09:10:25.2589084Z"
+  },
+  {
+    "finalUrl": "https://www.youtube-nocookie.com/embed/_PO6nqcLZjg",
+    "csp": "base-uri 'self';object-src 'none';script-src 'report-sample' 'nonce--VHrzFRzvVKzGT5a40tSLw' 'unsafe-inline' 'strict-dynamic' https: http: 'unsafe-eval';report-uri https://csp.withgoogle.com/csp/youtube_other/strict;require-trusted-types-for 'script'",
+    "xFrameOptions": "",
+    "oembed": {
+      "author_name": "Loihde Livestream",
+      "author_url": "https://www.youtube.com/@loihdelivestream",
+      "title": "Messilä Lumikeskus - Karhu"
+    },
+    "contentType": "text/html; charset=utf-8",
+    "status": 200,
+    "url": "https://www.youtube-nocookie.com/embed/_PO6nqcLZjg",
+    "checkedAt": "2026-12-11T09:10:25.3077035Z"
+  },
+  {
+    "finalUrl": "https://www.youtube-nocookie.com/embed/LwihxyJ4V20",
+    "csp": "base-uri 'self';object-src 'none';script-src 'report-sample' 'nonce-gB4rOatRmFTuRM7nKTynGg' 'unsafe-inline' 'strict-dynamic' https: http: 'unsafe-eval';report-uri https://csp.withgoogle.com/csp/youtube_other/strict;require-trusted-types-for 'script'",
+    "xFrameOptions": "",
+    "oembed": {
+      "author_name": "Levi Ski Resort",
+      "author_url": "https://www.youtube.com/@LeviSkiResort",
+      "title": "Zero Point Levi | Levi Ski Resort | Finland"
+    },
+    "contentType": "text/html; charset=utf-8",
+    "status": 200,
+    "url": "https://www.youtube-nocookie.com/embed/LwihxyJ4V20",
+    "checkedAt": "2026-12-11T09:10:25.3046458Z"
+  },
+  {
+    "finalUrl": "https://www.youtube-nocookie.com/embed/kXD4A9uFHcg",
+    "csp": "require-trusted-types-for 'script';base-uri 'self';object-src 'none';script-src 'report-sample' 'nonce-_YuIvK0C8crBOQ1AYvqyrQ' 'unsafe-inline' 'strict-dynamic' https: http: 'unsafe-eval';report-uri https://csp.withgoogle.com/csp/youtube_other/strict",
+    "xFrameOptions": "",
+    "oembed": {
+      "author_name": "RÚV",
+      "author_url": "https://www.youtube.com/@ruvohf",
+      "title": "Grindavik - Mosaic"
+    },
+    "contentType": "text/html; charset=utf-8",
+    "status": 200,
+    "url": "https://www.youtube-nocookie.com/embed/kXD4A9uFHcg",
+    "checkedAt": "2026-12-11T09:10:26.0991595Z"
+  },
+  {
+    "finalUrl": "https://www.youtube-nocookie.com/embed/qyeyVNulaiU",
+    "csp": "require-trusted-types-for 'script';base-uri 'self';object-src 'none';script-src 'report-sample' 'nonce-a77Wh6UeKHkWTxovGbMnbw' 'unsafe-inline' 'strict-dynamic' https: http: 'unsafe-eval';report-uri https://csp.withgoogle.com/csp/youtube_other/strict",
+    "xFrameOptions": "",
+    "oembed": {
+      "author_name": "Norway Live",
+      "author_url": "https://www.youtube.com/@NorwayLive",
+      "title": "Oslo Skimore LIVE"
+    },
+    "contentType": "text/html; charset=utf-8",
+    "status": 200,
+    "url": "https://www.youtube-nocookie.com/embed/qyeyVNulaiU",
+    "checkedAt": "2026-12-11T09:10:27.7484828Z"
+  },
+  {
+    "finalUrl": "https://www.youtube-nocookie.com/embed/FtIu4-7VYMs",
+    "csp": "require-trusted-types-for 'script';base-uri 'self';object-src 'none';script-src 'report-sample' 'nonce-UeqlZDRCaufgkSN41fWuYg' 'unsafe-inline' 'strict-dynamic' https: http: 'unsafe-eval';report-uri https://csp.withgoogle.com/csp/youtube_other/strict",
+    "xFrameOptions": "",
+    "oembed": {
+      "author_name": "Norway Live",
+      "author_url": "https://www.youtube.com/@NorwayLive",
+      "title": "Beito LIVE"
+    },
+    "contentType": "text/html; charset=utf-8",
+    "status": 200,
+    "url": "https://www.youtube-nocookie.com/embed/FtIu4-7VYMs",
+    "checkedAt": "2026-12-11T09:10:28.4776056Z"
+  },
+  {
+    "finalUrl": "https://www.youtube-nocookie.com/embed/RjH0oyqIjJQ",
+    "csp": "require-trusted-types-for 'script';base-uri 'self';object-src 'none';script-src 'report-sample' 'nonce-IMsILbH4vpFuC5iCMKrKkg' 'unsafe-inline' 'strict-dynamic' https: http: 'unsafe-eval';report-uri https://csp.withgoogle.com/csp/youtube_other/strict",
+    "xFrameOptions": "",
+    "oembed": {
+      "author_name": "See Transylvania",
+      "author_url": "https://www.youtube.com/@SeeTransylvania",
+      "title": "Julius Römer Hütte - Cabana Postavarul - 🔴 Poiana Brasov Live Webcam Partia Lupului"
+    },
+    "contentType": "text/html; charset=utf-8",
+    "status": 200,
+    "url": "https://www.youtube-nocookie.com/embed/RjH0oyqIjJQ",
+    "checkedAt": "2026-12-11T09:10:27.8486023Z"
+  },
+  {
+    "finalUrl": "https://www.youtube-nocookie.com/embed/t0F4cnmUtvs",
+    "csp": "base-uri 'self';object-src 'none';script-src 'report-sample' 'nonce-g2FuKi-eC5GE91LI9Xm2eg' 'unsafe-inline' 'strict-dynamic' https: http: 'unsafe-eval';report-uri https://csp.withgoogle.com/csp/youtube_other/strict;require-trusted-types-for 'script'",
+    "xFrameOptions": "",
+    "oembed": {
+      "author_name": "Teleferic Grand Hotel",
+      "author_url": "https://www.youtube.com/@telefericgrandhotel8837",
+      "title": "Teleferic Grand Hotel Live"
+    },
+    "contentType": "text/html; charset=utf-8",
+    "status": 200,
+    "url": "https://www.youtube-nocookie.com/embed/t0F4cnmUtvs",
+    "checkedAt": "2026-12-11T09:10:27.8633682Z"
+  },
+  {
+    "finalUrl": "https://www.youtube-nocookie.com/embed/LwihxyJ4V20",
+    "csp": "base-uri 'self';object-src 'none';script-src 'report-sample' 'nonce-BH7SMDzer9GSoMfCrK0Y2g' 'unsafe-inline' 'strict-dynamic' https: http: 'unsafe-eval';report-uri https://csp.withgoogle.com/csp/youtube_other/strict;require-trusted-types-for 'script'",
+    "xFrameOptions": "",
+    "oembed": {
+      "author_name": "Levi Ski Resort",
+      "author_url": "https://www.youtube.com/@LeviSkiResort",
+      "title": "Zero Point Levi | Levi Ski Resort | Finland"
+    },
+    "contentType": "text/html; charset=utf-8",
+    "status": 200,
+    "url": "https://www.youtube-nocookie.com/embed/LwihxyJ4V20",
+    "checkedAt": "2026-12-11T09:10:31.3891467Z"
+  },
+  {
+    "finalUrl": "https://www.youtube-nocookie.com/embed/gehi4YiVYdY",
+    "csp": "require-trusted-types-for 'script';base-uri 'self';object-src 'none';script-src 'report-sample' 'nonce-Rsoc_KBs4aKoS6-u2r2XNA' 'unsafe-inline' 'strict-dynamic' https: http: 'unsafe-eval';report-uri https://csp.withgoogle.com/csp/youtube_other/strict",
+    "xFrameOptions": "",
+    "oembed": {
+      "author_name": "Levi Ski Resort",
+      "author_url": "https://www.youtube.com/@LeviSkiResort",
+      "title": "Gondoli ala-asema/Lower station | Levi Ski Resort | Finland"
+    },
+    "contentType": "text/html; charset=utf-8",
+    "status": 200,
+    "url": "https://www.youtube-nocookie.com/embed/gehi4YiVYdY",
+    "checkedAt": "2026-12-11T09:10:30.4459916Z"
+  },
+  {
+    "finalUrl": "https://www.youtube-nocookie.com/embed/577McZRl6Yw",
+    "csp": "base-uri 'self';object-src 'none';script-src 'report-sample' 'nonce-HW59q1k_hIarAmk-f8JdTA' 'unsafe-inline' 'strict-dynamic' https: http: 'unsafe-eval';report-uri https://csp.withgoogle.com/csp/youtube_other/strict;require-trusted-types-for 'script'",
+    "xFrameOptions": "",
+    "oembed": {
+      "author_name": "Webcam Anateleferic",
+      "author_url": "https://www.youtube.com/@webcamanateleferic5334",
+      "title": "Live Webcam ANATELEFERIC-vedere panoramica de la  YAGER CHALET"
+    },
+    "contentType": "text/html; charset=utf-8",
+    "status": 200,
+    "url": "https://www.youtube-nocookie.com/embed/577McZRl6Yw",
+    "checkedAt": "2026-12-11T09:10:32.8855991Z"
+  },
+  {
+    "finalUrl": "https://www.youtube-nocookie.com/embed/voFJUzWkeLc",
+    "csp": "require-trusted-types-for 'script';base-uri 'self';object-src 'none';script-src 'report-sample' 'nonce-mQ29bT0cxq9fVBPmRg62eA' 'unsafe-inline' 'strict-dynamic' https: http: 'unsafe-eval';report-uri https://csp.withgoogle.com/csp/youtube_other/strict",
+    "xFrameOptions": "",
+    "oembed": {
+      "author_name": "Loihde Livestream",
+      "author_url": "https://www.youtube.com/@loihdelivestream",
+      "title": "Messilä Lumikeskus - Kettu"
+    },
+    "contentType": "text/html; charset=utf-8",
+    "status": 200,
+    "url": "https://www.youtube-nocookie.com/embed/voFJUzWkeLc",
+    "checkedAt": "2026-12-11T09:10:32.4795689Z"
+  },
+  {
+    "finalUrl": "https://www.youtube-nocookie.com/embed/PeLTbbI2i6U",
+    "csp": "require-trusted-types-for 'script';base-uri 'self';object-src 'none';script-src 'report-sample' 'nonce-Ko7fPnyKRu42RKtGW9jSiQ' 'unsafe-inline' 'strict-dynamic' https: http: 'unsafe-eval';report-uri https://csp.withgoogle.com/csp/youtube_other/strict",
+    "xFrameOptions": "",
+    "oembed": {
+      "author_name": "Ylläs Ski Resort, Ylläsjärvi",
+      "author_url": "https://www.youtube.com/@yllasskisouth",
+      "title": "Ylläs Ski Resort | Gondolin ala-asema"
+    },
+    "contentType": "text/html; charset=utf-8",
+    "status": 200,
+    "url": "https://www.youtube-nocookie.com/embed/PeLTbbI2i6U",
+    "checkedAt": "2026-12-11T09:10:34.1216997Z"
+  },
+  {
+    "finalUrl": "https://www.youtube-nocookie.com/embed/mKr1AWBOY3U",
+    "csp": "require-trusted-types-for 'script';base-uri 'self';object-src 'none';script-src 'report-sample' 'nonce-Kqdd8yuE0Zeyh5ub2sRv2w' 'unsafe-inline' 'strict-dynamic' https: http: 'unsafe-eval';report-uri https://csp.withgoogle.com/csp/youtube_other/strict",
+    "xFrameOptions": "",
+    "oembed": {
+      "author_name": "Webcam Romania",
+      "author_url": "https://www.youtube.com/@WebcamRomaniaro",
+      "title": "🔴 LIVE | Webcam Ski Resort Transalpina cota 2000 | Starea Pârtiilor în Timp Real"
+    },
+    "contentType": "text/html; charset=utf-8",
+    "status": 200,
+    "url": "https://www.youtube-nocookie.com/embed/mKr1AWBOY3U",
+    "checkedAt": "2026-12-11T09:10:34.2565275Z"
+  },
+  {
+    "finalUrl": "https://www.youtube-nocookie.com/embed/LVlzqBs0r6g",
+    "csp": "require-trusted-types-for 'script';base-uri 'self';object-src 'none';script-src 'report-sample' 'nonce-sBAHdxLpN88sqpi1fFBrAQ' 'unsafe-inline' 'strict-dynamic' https: http: 'unsafe-eval';report-uri https://csp.withgoogle.com/csp/youtube_other/strict",
+    "xFrameOptions": "",
+    "oembed": {
+      "author_name": "Verbier 4Vallées",
+      "author_url": "https://www.youtube.com/@Verbier4Vallees",
+      "title": "Live Medran - Verbier"
+    },
+    "contentType": "text/html; charset=utf-8",
+    "status": 200,
+    "url": "https://www.youtube-nocookie.com/embed/LVlzqBs0r6g",
+    "checkedAt": "2026-12-11T09:10:35.7649515Z"
+  },
+  {
+    "finalUrl": "https://www.youtube-nocookie.com/embed/XWmQtBOaSXQ",
+    "csp": "base-uri 'self';object-src 'none';script-src 'report-sample' 'nonce-Wfjuv_I5h4C2et_G24M2mg' 'unsafe-inline' 'strict-dynamic' https: http: 'unsafe-eval';report-uri https://csp.withgoogle.com/csp/youtube_other/strict;require-trusted-types-for 'script'",
+    "xFrameOptions": "",
+    "oembed": {
+      "author_name": "Massif du Sancy",
+      "author_url": "https://www.youtube.com/@MassifduSancyAuvergne",
+      "title": "Live Superbesse - Front de neige"
+    },
+    "contentType": "text/html; charset=utf-8",
+    "status": 200,
+    "url": "https://www.youtube-nocookie.com/embed/XWmQtBOaSXQ",
+    "checkedAt": "2026-12-11T09:10:36.5844121Z"
+  },
+  {
+    "finalUrl": "https://www.youtube-nocookie.com/embed/iCxfe27HpaY",
+    "csp": "base-uri 'self';object-src 'none';script-src 'report-sample' 'nonce-dOB0z-mMiTwaMDSFwDXTxQ' 'unsafe-inline' 'strict-dynamic' https: http: 'unsafe-eval';report-uri https://csp.withgoogle.com/csp/youtube_other/strict;require-trusted-types-for 'script'",
+    "xFrameOptions": "",
+    "oembed": {
+      "author_name": "Grimentz Live",
+      "author_url": "https://www.youtube.com/@GrimentzLive",
+      "title": "Grimentz Live Cam (HD)"
+    },
+    "contentType": "text/html; charset=utf-8",
+    "status": 200,
+    "url": "https://www.youtube-nocookie.com/embed/iCxfe27HpaY",
+    "checkedAt": "2026-12-11T09:10:35.8599503Z"
+  },
+  {
+    "finalUrl": "https://www.youtube-nocookie.com/embed/l8Ma9dq3gjM",
+    "csp": "base-uri 'self';object-src 'none';script-src 'report-sample' 'nonce-Ramrt4VUttyWPWd6mjirzA' 'unsafe-inline' 'strict-dynamic' https: http: 'unsafe-eval';report-uri https://csp.withgoogle.com/csp/youtube_other/strict;require-trusted-types-for 'script'",
+    "xFrameOptions": "",
+    "oembed": {
+      "author_name": "San Isidro • NET",
+      "author_url": "https://www.youtube.com/@sanisidro",
+      "title": "Webcam Estación San Isidro, cota 1.500 m."
+    },
+    "contentType": "text/html; charset=utf-8",
+    "status": 200,
+    "url": "https://www.youtube-nocookie.com/embed/l8Ma9dq3gjM",
+    "checkedAt": "2026-12-11T09:10:36.9905933Z"
+  },
+  {
+    "finalUrl": "https://www.youtube-nocookie.com/embed/X7tdyNFpp1g",
+    "csp": "require-trusted-types-for 'script';base-uri 'self';object-src 'none';script-src 'report-sample' 'nonce-wh6TcaDmGh_vlRI3VR7qLA' 'unsafe-inline' 'strict-dynamic' https: http: 'unsafe-eval';report-uri https://csp.withgoogle.com/csp/youtube_other/strict",
+    "xFrameOptions": "",
+    "oembed": {
+      "author_name": "Levi Ski Resort",
+      "author_url": "https://www.youtube.com/@LeviSkiResort",
+      "title": "Kylänäkymä / Village view | Levi Ski Resort | Finland"
+    },
+    "contentType": "text/html; charset=utf-8",
+    "status": 200,
+    "url": "https://www.youtube-nocookie.com/embed/X7tdyNFpp1g",
+    "checkedAt": "2026-12-11T09:10:38.1034560Z"
+  },
+  {
+    "finalUrl": "https://www.youtube-nocookie.com/embed/4BYi3-l4maw",
+    "csp": "require-trusted-types-for 'script';base-uri 'self';object-src 'none';script-src 'report-sample' 'nonce-zaCvbJuOLTxdLxfVT4ZXPA' 'unsafe-inline' 'strict-dynamic' https: http: 'unsafe-eval';report-uri https://csp.withgoogle.com/csp/youtube_other/strict",
+    "xFrameOptions": "",
+    "oembed": {
+      "author_name": "Ski Karlov",
+      "author_url": "https://www.youtube.com/@skikarlov7937",
+      "title": "Ski Aréna Karlov - Express"
+    },
+    "contentType": "text/html; charset=utf-8",
+    "status": 200,
+    "url": "https://www.youtube-nocookie.com/embed/4BYi3-l4maw",
+    "checkedAt": "2026-12-11T09:10:39.3268531Z"
+  },
+  {
+    "finalUrl": "https://www.youtube-nocookie.com/embed/BSrovWF5pc4",
+    "csp": "require-trusted-types-for 'script';base-uri 'self';object-src 'none';script-src 'report-sample' 'nonce-hPJJ01jyQgUVkkRDfaZoFg' 'unsafe-inline' 'strict-dynamic' https: http: 'unsafe-eval';report-uri https://csp.withgoogle.com/csp/youtube_other/strict",
+    "xFrameOptions": "",
+    "oembed": {
+      "author_name": "Kranjska Gora",
+      "author_url": "https://www.youtube.com/@KranjskaGoraSi",
+      "title": "Planica - Live WebCam"
+    },
+    "contentType": "text/html; charset=utf-8",
+    "status": 200,
+    "url": "https://www.youtube-nocookie.com/embed/BSrovWF5pc4",
+    "checkedAt": "2026-12-11T09:10:38.9046319Z"
+  },
+  {
+    "finalUrl": "https://www.youtube-nocookie.com/embed/8AMmuoTUNRw",
+    "csp": "require-trusted-types-for 'script';base-uri 'self';object-src 'none';script-src 'report-sample' 'nonce-BdLnAq9AIOkiUtUblJ5--g' 'unsafe-inline' 'strict-dynamic' https: http: 'unsafe-eval';report-uri https://csp.withgoogle.com/csp/youtube_other/strict",
+    "xFrameOptions": "",
+    "oembed": {
+      "author_name": "Kranjska Gora",
+      "author_url": "https://www.youtube.com/@KranjskaGoraSi",
+      "title": "Ski Arena - Kranjska Gora"
+    },
+    "contentType": "text/html; charset=utf-8",
+    "status": 200,
+    "url": "https://www.youtube-nocookie.com/embed/8AMmuoTUNRw",
+    "checkedAt": "2026-12-11T09:10:38.9881512Z"
+  },
+  {
+    "finalUrl": "https://www.youtube-nocookie.com/embed/Wr9b5aYA4mI",
+    "csp": "require-trusted-types-for 'script';base-uri 'self';object-src 'none';script-src 'report-sample' 'nonce-XuTrU2D9CkRv9gmvV8tLBA' 'unsafe-inline' 'strict-dynamic' https: http: 'unsafe-eval';report-uri https://csp.withgoogle.com/csp/youtube_other/strict",
+    "xFrameOptions": "",
+    "oembed": {
+      "author_name": "Levi Ski Resort",
+      "author_url": "https://www.youtube.com/@LeviSkiResort",
+      "title": "Levi Glacier Express lift and slopes | Levi Ski Resort | Finland"
+    },
+    "contentType": "text/html; charset=utf-8",
+    "status": 200,
+    "url": "https://www.youtube-nocookie.com/embed/Wr9b5aYA4mI",
+    "checkedAt": "2026-12-11T09:10:40.3492397Z"
+  },
+  {
+    "finalUrl": "https://www.youtube-nocookie.com/embed/ogH1z3eTi2Q",
+    "csp": "require-trusted-types-for 'script';base-uri 'self';object-src 'none';script-src 'report-sample' 'nonce-_4puSH26M2WSyO_TlrcMYQ' 'unsafe-inline' 'strict-dynamic' https: http: 'unsafe-eval';report-uri https://csp.withgoogle.com/csp/youtube_other/strict",
+    "xFrameOptions": "",
+    "oembed": {
+      "author_name": "Norway Live",
+      "author_url": "https://www.youtube.com/@NorwayLive",
+      "title": "Myrkdalen LIVE"
+    },
+    "contentType": "text/html; charset=utf-8",
+    "status": 200,
+    "url": "https://www.youtube-nocookie.com/embed/ogH1z3eTi2Q",
+    "checkedAt": "2026-12-11T09:10:41.6263334Z"
+  },
+  {
+    "finalUrl": "https://www.youtube-nocookie.com/embed/ZAq6F1Sjwoc",
+    "csp": "base-uri 'self';object-src 'none';script-src 'report-sample' 'nonce-NXbGQx5ay9hskg-tSk082g' 'unsafe-inline' 'strict-dynamic' https: http: 'unsafe-eval';report-uri https://csp.withgoogle.com/csp/youtube_other/strict;require-trusted-types-for 'script'",
+    "xFrameOptions": "",
+    "oembed": {
+      "author_name": "lesgetsTV",
+      "author_url": "https://www.youtube.com/@lesgetsTV",
+      "title": "Les Gets - Plateau des Chavannes"
+    },
+    "contentType": "text/html; charset=utf-8",
+    "status": 200,
+    "url": "https://www.youtube-nocookie.com/embed/ZAq6F1Sjwoc",
+    "checkedAt": "2026-12-11T09:10:41.7488267Z"
+  },
+  {
+    "finalUrl": "https://www.youtube-nocookie.com/embed/TRNbQ-hsNws",
+    "csp": "require-trusted-types-for 'script';base-uri 'self';object-src 'none';script-src 'report-sample' 'nonce-O5SBouQbWwTmnilukRpyLQ' 'unsafe-inline' 'strict-dynamic' https: http: 'unsafe-eval';report-uri https://csp.withgoogle.com/csp/youtube_other/strict",
+    "xFrameOptions": "",
+    "oembed": {
+      "author_name": "AlpinExpert",
+      "author_url": "https://www.youtube.com/@alpinexpert",
+      "title": "Camere Live - Busteni, Domeniul Schiabil Kalinderu - Pârtia de Săniuș - AlpinExpert.ro Live Stream"
+    },
+    "contentType": "text/html; charset=utf-8",
+    "status": 200,
+    "url": "https://www.youtube-nocookie.com/embed/TRNbQ-hsNws",
+    "checkedAt": "2026-12-11T09:10:43.3472117Z"
+  },
+  {
+    "finalUrl": "https://www.youtube-nocookie.com/embed/7pscn21DgL4",
+    "csp": "base-uri 'self';object-src 'none';script-src 'report-sample' 'nonce-COcKmzVj_EuFMgUL76xU0A' 'unsafe-inline' 'strict-dynamic' https: http: 'unsafe-eval';report-uri https://csp.withgoogle.com/csp/youtube_other/strict;require-trusted-types-for 'script'",
+    "xFrameOptions": "",
+    "oembed": {
+      "author_name": "Carosello 3000 - Livigno",
+      "author_url": "https://www.youtube.com/@CAROSELLO3000",
+      "title": "Live webcam di Carosello 3000 - Livigno"
+    },
+    "contentType": "text/html; charset=utf-8",
+    "status": 200,
+    "url": "https://www.youtube-nocookie.com/embed/7pscn21DgL4",
+    "checkedAt": "2026-12-11T09:10:44.0879219Z"
+  },
+  {
+    "finalUrl": "https://www.youtube-nocookie.com/embed/6TBwCJK_RLE",
+    "csp": "require-trusted-types-for 'script';base-uri 'self';object-src 'none';script-src 'report-sample' 'nonce-DeoBksJr1ZCQSGIqKHlifQ' 'unsafe-inline' 'strict-dynamic' https: http: 'unsafe-eval';report-uri https://csp.withgoogle.com/csp/youtube_other/strict",
+    "xFrameOptions": "",
+    "oembed": {
+      "author_name": null,
+      "author_url": null,
+      "title": null,
+      "type": "video",
+      "embedConfirmed": true,
+      "attributionStatus": "not-supplied",
+      "note": "Follow-up oEmbed response contains an official iframe but no author_name, author_url or title fields. Broadcaster attribution requires source-specific review."
+    },
+    "contentType": "text/html; charset=utf-8",
+    "status": 200,
+    "url": "https://www.youtube-nocookie.com/embed/6TBwCJK_RLE",
+    "checkedAt": "2026-12-11T09:10:43.5039301Z"
+  },
+  {
+    "finalUrl": "https://www.youtube-nocookie.com/embed/59onPq0dJXw",
+    "csp": "require-trusted-types-for 'script';base-uri 'self';object-src 'none';script-src 'report-sample' 'nonce-M5cH40iRXFdJUbCrUwRXkg' 'unsafe-inline' 'strict-dynamic' https: http: 'unsafe-eval';report-uri https://csp.withgoogle.com/csp/youtube_other/strict",
+    "xFrameOptions": "",
+    "oembed": {
+      "author_name": ".. SnapMyRide ..",
+      "author_url": "https://www.youtube.com/@SnapMyRide",
+      "title": "Live La Plagne - Colorado"
+    },
+    "contentType": "text/html; charset=utf-8",
+    "status": 200,
+    "url": "https://www.youtube-nocookie.com/embed/59onPq0dJXw",
+    "checkedAt": "2026-12-11T09:10:45.1296756Z"
+  },
+  {
+    "finalUrl": "https://www.youtube-nocookie.com/embed/Lr63b0tjd9o",
+    "csp": "base-uri 'self';object-src 'none';script-src 'report-sample' 'nonce-31IO2ABNSbx8K8tjTvRydw' 'unsafe-inline' 'strict-dynamic' https: http: 'unsafe-eval';report-uri https://csp.withgoogle.com/csp/youtube_other/strict;require-trusted-types-for 'script'",
+    "xFrameOptions": "",
+    "oembed": {
+      "author_name": "Koli Ski livekamerat PKO",
+      "author_url": "https://www.youtube.com/@koliskilivekameratpko2355",
+      "title": "Ukko-Koli Rinteet - Live"
+    },
+    "contentType": "text/html; charset=utf-8",
+    "status": 200,
+    "url": "https://www.youtube-nocookie.com/embed/Lr63b0tjd9o",
+    "checkedAt": "2026-12-11T09:10:46.4454032Z"
+  },
+  {
+    "finalUrl": "https://www.youtube-nocookie.com/embed/B0vZX9GnpxI",
+    "csp": "base-uri 'self';object-src 'none';script-src 'report-sample' 'nonce-yk99iprzTOYn_PT4r66mtw' 'unsafe-inline' 'strict-dynamic' https: http: 'unsafe-eval';report-uri https://csp.withgoogle.com/csp/youtube_other/strict;require-trusted-types-for 'script'",
+    "xFrameOptions": "",
+    "oembed": {
+      "author_name": "Les Arcs",
+      "author_url": "https://www.youtube.com/@lesarcs",
+      "title": "Les Arcs - Livecam Arc 2000"
+    },
+    "contentType": "text/html; charset=utf-8",
+    "status": 200,
+    "url": "https://www.youtube-nocookie.com/embed/B0vZX9GnpxI",
+    "checkedAt": "2026-12-11T09:10:46.6576656Z"
+  },
+  {
+    "finalUrl": "https://www.youtube-nocookie.com/embed/zlSlSgwnBs8",
+    "csp": "require-trusted-types-for 'script';base-uri 'self';object-src 'none';script-src 'report-sample' 'nonce-u-NN5PLVuSNE-Q6jVos_zw' 'unsafe-inline' 'strict-dynamic' https: http: 'unsafe-eval';report-uri https://csp.withgoogle.com/csp/youtube_other/strict",
+    "xFrameOptions": "",
+    "oembed": {
+      "author_name": "Martin Wimpissinger",
+      "author_url": "https://www.youtube.com/@Platzlalm1",
+      "title": "Platzlalm Kaltenbach Hochzillertal"
+    },
+    "contentType": "text/html; charset=utf-8",
+    "status": 200,
+    "url": "https://www.youtube-nocookie.com/embed/zlSlSgwnBs8",
+    "checkedAt": "2026-12-11T09:10:47.1013428Z"
+  },
+  {
+    "finalUrl": "https://www.youtube-nocookie.com/embed/le-Sn2xkLFU",
+    "csp": "base-uri 'self';object-src 'none';script-src 'report-sample' 'nonce-ToLvQpJs6WX9WGV9ov7lvg' 'unsafe-inline' 'strict-dynamic' https: http: 'unsafe-eval';report-uri https://csp.withgoogle.com/csp/youtube_other/strict;require-trusted-types-for 'script'",
+    "xFrameOptions": "",
+    "oembed": {
+      "author_name": "I Pionieri Hotel Webcam",
+      "author_url": "https://www.youtube.com/@webcam2435",
+      "title": "Val di Luce - Abetone (PT) - Live streaming"
+    },
+    "contentType": "text/html; charset=utf-8",
+    "status": 200,
+    "url": "https://www.youtube-nocookie.com/embed/le-Sn2xkLFU",
+    "checkedAt": "2026-12-11T09:10:47.6879196Z"
+  },
+  {
+    "finalUrl": "https://www.youtube-nocookie.com/embed/SXXHa5SoAHo",
+    "csp": "require-trusted-types-for 'script';base-uri 'self';object-src 'none';script-src 'report-sample' 'nonce-u1iwh8lFNHRk4VFWOujW7Q' 'unsafe-inline' 'strict-dynamic' https: http: 'unsafe-eval';report-uri https://csp.withgoogle.com/csp/youtube_other/strict",
+    "xFrameOptions": "",
+    "oembed": {
+      "author_name": "Les Arcs",
+      "author_url": "https://www.youtube.com/@lesarcs",
+      "title": "Les Arcs - Livecam Vagère"
+    },
+    "contentType": "text/html; charset=utf-8",
+    "status": 200,
+    "url": "https://www.youtube-nocookie.com/embed/SXXHa5SoAHo",
+    "checkedAt": "2026-12-11T09:10:49.1502090Z"
+  },
+  {
+    "finalUrl": "https://www.youtube-nocookie.com/embed/Ts5QytjWWnQ",
+    "csp": "require-trusted-types-for 'script';base-uri 'self';object-src 'none';script-src 'report-sample' 'nonce-tY-CYzatni6j_eWFCwtBIQ' 'unsafe-inline' 'strict-dynamic' https: http: 'unsafe-eval';report-uri https://csp.withgoogle.com/csp/youtube_other/strict",
+    "xFrameOptions": "",
+    "oembed": {
+      "author_name": "Jurgów Ski",
+      "author_url": "https://www.youtube.com/@jurgowski1949",
+      "title": "Jurgów Ski LIVE - Widok z karczmy 1"
+    },
+    "contentType": "text/html; charset=utf-8",
+    "status": 200,
+    "url": "https://www.youtube-nocookie.com/embed/Ts5QytjWWnQ",
+    "checkedAt": "2026-12-11T09:10:49.4233944Z"
+  },
+  {
+    "finalUrl": "https://www.youtube-nocookie.com/embed/soWOVfF5eDg",
+    "csp": "require-trusted-types-for 'script';base-uri 'self';object-src 'none';script-src 'report-sample' 'nonce-IPCl5ixk8D1M2A97nMmXOA' 'unsafe-inline' 'strict-dynamic' https: http: 'unsafe-eval';report-uri https://csp.withgoogle.com/csp/youtube_other/strict",
+    "xFrameOptions": "",
+    "oembed": {
+      "author_name": "Webbkameror",
+      "author_url": "https://www.youtube.com/@Webbkameror",
+      "title": "Stöten i Sälen, World-Cup-backen – Live."
+    },
+    "contentType": "text/html; charset=utf-8",
+    "status": 200,
+    "url": "https://www.youtube-nocookie.com/embed/soWOVfF5eDg",
+    "checkedAt": "2026-12-11T09:10:49.8714288Z"
+  },
+  {
+    "finalUrl": "https://www.youtube-nocookie.com/embed/cSoHoz5hqfo",
+    "csp": "base-uri 'self';object-src 'none';script-src 'report-sample' 'nonce-7MzOuNZSzF1q7-0sWdoOWw' 'unsafe-inline' 'strict-dynamic' https: http: 'unsafe-eval';report-uri https://csp.withgoogle.com/csp/youtube_other/strict;require-trusted-types-for 'script'",
+    "xFrameOptions": "",
+    "oembed": {
+      "author_name": "Skischule St. Moritz",
+      "author_url": "https://www.youtube.com/@skischoolstmoritz",
+      "title": "Live Cam Salastrains"
+    },
+    "contentType": "text/html; charset=utf-8",
+    "status": 200,
+    "url": "https://www.youtube-nocookie.com/embed/cSoHoz5hqfo",
+    "checkedAt": "2026-12-11T09:10:50.4576279Z"
+  },
+  {
+    "finalUrl": "https://www.youtube-nocookie.com/embed/3WbpOid7g4k",
+    "csp": "base-uri 'self';object-src 'none';script-src 'report-sample' 'nonce-dABOs34tFjrL3OIz3ADo6A' 'unsafe-inline' 'strict-dynamic' https: http: 'unsafe-eval';report-uri https://csp.withgoogle.com/csp/youtube_other/strict;require-trusted-types-for 'script'",
+    "xFrameOptions": "",
+    "oembed": {
+      "author_name": "AltoSangroSkipass",
+      "author_url": "https://www.youtube.com/@altosangroskipass2974",
+      "title": "LIVE Webcam Piste Alto Sangro Roccaraso Rivisondoli | Neve, meteo e condizioni in tempo reale"
+    },
+    "contentType": "text/html; charset=utf-8",
+    "status": 200,
+    "url": "https://www.youtube-nocookie.com/embed/3WbpOid7g4k",
+    "checkedAt": "2026-12-11T09:10:51.7103034Z"
+  },
+  {
+    "finalUrl": "https://www.youtube-nocookie.com/embed/Nka_sCET2ks",
+    "csp": "base-uri 'self';object-src 'none';script-src 'report-sample' 'nonce-qWjlrOJDDChFdNG8o-itlQ' 'unsafe-inline' 'strict-dynamic' https: http: 'unsafe-eval';report-uri https://csp.withgoogle.com/csp/youtube_other/strict;require-trusted-types-for 'script'",
+    "xFrameOptions": "",
+    "oembed": {
+      "author_name": "SkiMacedonia",
+      "author_url": "https://www.youtube.com/@MKskimacedonia",
+      "title": "Bistra Mavrovo - Live Camera by 2S, Ski Macedonia, A1"
+    },
+    "contentType": "text/html; charset=utf-8",
+    "status": 200,
+    "url": "https://www.youtube-nocookie.com/embed/Nka_sCET2ks",
+    "checkedAt": "2026-12-11T09:10:52.0826789Z"
+  },
+  {
+    "finalUrl": "https://www.youtube-nocookie.com/embed/uZV_CZCAf8g",
+    "csp": "require-trusted-types-for 'script';base-uri 'self';object-src 'none';script-src 'report-sample' 'nonce-zZe71BLffIqknJDkXYakCw' 'unsafe-inline' 'strict-dynamic' https: http: 'unsafe-eval';report-uri https://csp.withgoogle.com/csp/youtube_other/strict",
+    "xFrameOptions": "",
+    "oembed": {
+      "author_name": "1. Drachenflieger- und Paragleiterclub Salzburg",
+      "author_url": "https://www.youtube.com/@1.drachenflieger-undparagl988",
+      "title": "FlyForFun Webcam Gaisberg Startplatz Nord"
+    },
+    "contentType": "text/html; charset=utf-8",
+    "status": 200,
+    "url": "https://www.youtube-nocookie.com/embed/uZV_CZCAf8g",
+    "checkedAt": "2026-12-11T09:10:52.9243018Z"
+  },
+  {
+    "finalUrl": "https://www.youtube-nocookie.com/embed/udRP34P1-so",
+    "csp": "base-uri 'self';object-src 'none';script-src 'report-sample' 'nonce-1UU_xiKuvwI9_oMDCqC4fg' 'unsafe-inline' 'strict-dynamic' https: http: 'unsafe-eval';report-uri https://csp.withgoogle.com/csp/youtube_other/strict;require-trusted-types-for 'script'",
+    "xFrameOptions": "",
+    "oembed": {
+      "author_name": "infoKOP",
+      "author_url": "https://www.youtube.com/@stevssss",
+      "title": "Kopaonik uživo | infoKOP Live Stream"
+    },
+    "contentType": "text/html; charset=utf-8",
+    "status": 200,
+    "url": "https://www.youtube-nocookie.com/embed/udRP34P1-so",
+    "checkedAt": "2026-12-11T09:10:52.9678910Z"
+  },
+  {
+    "finalUrl": "https://www.youtube-nocookie.com/embed/wEx7hPEWQkw",
+    "csp": "require-trusted-types-for 'script';base-uri 'self';object-src 'none';script-src 'report-sample' 'nonce-5LdVI19Z0aHhFAGBhIjlyg' 'unsafe-inline' 'strict-dynamic' https: http: 'unsafe-eval';report-uri https://csp.withgoogle.com/csp/youtube_other/strict",
+    "xFrameOptions": "",
+    "oembed": {
+      "author_name": "Litmanová Resort",
+      "author_url": "https://www.youtube.com/@Litmanov%C3%A1Resort",
+      "title": "LIVE - LITMANOVÁ AKTUÁLNE"
+    },
+    "contentType": "text/html; charset=utf-8",
+    "status": 200,
+    "url": "https://www.youtube-nocookie.com/embed/wEx7hPEWQkw",
+    "checkedAt": "2026-12-11T09:10:54.3477793Z"
+  },
+  {
+    "finalUrl": "https://www.youtube-nocookie.com/embed/CjG8iZY4JK4",
+    "csp": "base-uri 'self';object-src 'none';script-src 'report-sample' 'nonce-zCAZ4oCveWpZqiMciWY8fg' 'unsafe-inline' 'strict-dynamic' https: http: 'unsafe-eval';report-uri https://csp.withgoogle.com/csp/youtube_other/strict;require-trusted-types-for 'script'",
+    "xFrameOptions": "",
+    "oembed": {
+      "author_name": "TravelTrax",
+      "author_url": "https://www.youtube.com/@TravelTrax22",
+      "title": "Live Webcam Saalbach Hinterglemm - Austria"
+    },
+    "contentType": "text/html; charset=utf-8",
+    "status": 200,
+    "url": "https://www.youtube-nocookie.com/embed/CjG8iZY4JK4",
+    "checkedAt": "2026-12-11T09:10:54.7608871Z"
+  },
+  {
+    "finalUrl": "https://www.youtube-nocookie.com/embed/Npz21TdGN7w",
+    "csp": "base-uri 'self';object-src 'none';script-src 'report-sample' 'nonce-VUnPIZIS24fUQNjkVLYFiw' 'unsafe-inline' 'strict-dynamic' https: http: 'unsafe-eval';report-uri https://csp.withgoogle.com/csp/youtube_other/strict;require-trusted-types-for 'script'",
+    "xFrameOptions": "",
+    "oembed": {
+      "author_name": "kechit GmbH",
+      "author_url": "https://www.youtube.com/@kechitgmbh",
+      "title": "Webcam Semmering - Passhöhe"
+    },
+    "contentType": "text/html; charset=utf-8",
+    "status": 200,
+    "url": "https://www.youtube-nocookie.com/embed/Npz21TdGN7w",
+    "checkedAt": "2026-12-11T09:10:55.5072578Z"
+  },
+  {
+    "finalUrl": "https://www.youtube-nocookie.com/embed/bhR-dAIkEnk",
+    "csp": "base-uri 'self';object-src 'none';script-src 'report-sample' 'nonce-kfeEpiIc5vsyKso2i5l7bA' 'unsafe-inline' 'strict-dynamic' https: http: 'unsafe-eval';report-uri https://csp.withgoogle.com/csp/youtube_other/strict;require-trusted-types-for 'script'",
+    "xFrameOptions": "",
+    "oembed": {
+      "author_name": "Wellness Hotel SALAMANDRA****",
+      "author_url": "https://www.youtube.com/@wellnesshotelsalamandra7429",
+      "title": "Salamandra Lyžiarske Stredisko - Webkamera"
+    },
+    "contentType": "text/html; charset=utf-8",
+    "status": 200,
+    "url": "https://www.youtube-nocookie.com/embed/bhR-dAIkEnk",
+    "checkedAt": "2026-12-11T09:10:56.4204528Z"
+  },
+  {
+    "finalUrl": "https://www.youtube-nocookie.com/embed/-xPNd6QTolU",
+    "csp": "base-uri 'self';object-src 'none';script-src 'report-sample' 'nonce-WZjpk3WjFAmRy4-gkT71yw' 'unsafe-inline' 'strict-dynamic' https: http: 'unsafe-eval';report-uri https://csp.withgoogle.com/csp/youtube_other/strict;require-trusted-types-for 'script'",
+    "xFrameOptions": "",
+    "oembed": {
+      "author_name": "sgombro94",
+      "author_url": "https://www.youtube.com/@sgombro94",
+      "title": "Costa, San Nicolò di Comelico (LIVE WEBCAM)"
+    },
+    "contentType": "text/html; charset=utf-8",
+    "status": 200,
+    "url": "https://www.youtube-nocookie.com/embed/-xPNd6QTolU",
+    "checkedAt": "2026-12-11T09:10:57.5415392Z"
+  },
+  {
+    "finalUrl": "https://www.youtube-nocookie.com/embed/BuB981VNriE",
+    "csp": "base-uri 'self';object-src 'none';script-src 'report-sample' 'nonce-9FHHXKObPBfInBZ-HxFOZQ' 'unsafe-inline' 'strict-dynamic' https: http: 'unsafe-eval';report-uri https://csp.withgoogle.com/csp/youtube_other/strict;require-trusted-types-for 'script'",
+    "xFrameOptions": "",
+    "oembed": {
+      "author_name": "Les Arcs",
+      "author_url": "https://www.youtube.com/@lesarcs",
+      "title": "Les Arcs - Livecam Varet"
+    },
+    "contentType": "text/html; charset=utf-8",
+    "status": 200,
+    "url": "https://www.youtube-nocookie.com/embed/BuB981VNriE",
+    "checkedAt": "2026-12-11T09:10:57.7992407Z"
+  },
+  {
+    "finalUrl": "https://www.youtube-nocookie.com/embed/RmfgCxfAlmo",
+    "csp": "base-uri 'self';object-src 'none';script-src 'report-sample' 'nonce-yvpBYDQt0gd_dBgRgyg8ZQ' 'unsafe-inline' 'strict-dynamic' https: http: 'unsafe-eval';report-uri https://csp.withgoogle.com/csp/youtube_other/strict;require-trusted-types-for 'script'",
+    "xFrameOptions": "",
+    "oembed": {
+      "author_name": ".. SnapMyRide ..",
+      "author_url": "https://www.youtube.com/@SnapMyRide",
+      "title": "Live Montclar - Fun Zone"
+    },
+    "contentType": "text/html; charset=utf-8",
+    "status": 200,
+    "url": "https://www.youtube-nocookie.com/embed/RmfgCxfAlmo",
+    "checkedAt": "2026-12-11T09:10:57.7873191Z"
+  },
+  {
+    "finalUrl": "https://www.youtube-nocookie.com/embed/vkWwxEaFZ8c",
+    "csp": "require-trusted-types-for 'script';base-uri 'self';object-src 'none';script-src 'report-sample' 'nonce-Qdzos3O7Yc5RuFWQ1AW8Ww' 'unsafe-inline' 'strict-dynamic' https: http: 'unsafe-eval';report-uri https://csp.withgoogle.com/csp/youtube_other/strict",
+    "xFrameOptions": "",
+    "oembed": {
+      "author_name": "Val Fiorentina",
+      "author_url": "https://www.youtube.com/@valfiorentinalive",
+      "title": "LiveCam Val Fiorentina - Ski Civetta - Selva di Cadore - Dolomiti Italy"
+    },
+    "contentType": "text/html; charset=utf-8",
+    "status": 200,
+    "url": "https://www.youtube-nocookie.com/embed/vkWwxEaFZ8c",
+    "checkedAt": "2026-12-11T09:10:58.7430368Z"
+  },
+  {
+    "finalUrl": "https://www.youtube-nocookie.com/embed/3WbpOid7g4k",
+    "csp": "base-uri 'self';object-src 'none';script-src 'report-sample' 'nonce-FLH4LWkFnwuske8FNKoxGQ' 'unsafe-inline' 'strict-dynamic' https: http: 'unsafe-eval';report-uri https://csp.withgoogle.com/csp/youtube_other/strict;require-trusted-types-for 'script'",
+    "xFrameOptions": "",
+    "oembed": {
+      "author_name": "AltoSangroSkipass",
+      "author_url": "https://www.youtube.com/@altosangroskipass2974",
+      "title": "LIVE Webcam Piste Alto Sangro Roccaraso Rivisondoli | Neve, meteo e condizioni in tempo reale"
+    },
+    "contentType": "text/html; charset=utf-8",
+    "status": 200,
+    "url": "https://www.youtube-nocookie.com/embed/3WbpOid7g4k",
+    "checkedAt": "2026-12-11T09:10:59.8339543Z"
+  },
+  {
+    "finalUrl": "https://www.youtube-nocookie.com/embed/UfzVpuoQs6A",
+    "csp": "require-trusted-types-for 'script';base-uri 'self';object-src 'none';script-src 'report-sample' 'nonce-tQ6NCxAuMqsA8zk-aELFlg' 'unsafe-inline' 'strict-dynamic' https: http: 'unsafe-eval';report-uri https://csp.withgoogle.com/csp/youtube_other/strict",
+    "xFrameOptions": "",
+    "oembed": {
+      "author_name": "Val Fiorentina",
+      "author_url": "https://www.youtube.com/@valfiorentinalive",
+      "title": "Webcam Monte Fertazza Dolomiti - Ristoro Belvedere - Selva di Cadore - Italy"
+    },
+    "contentType": "text/html; charset=utf-8",
+    "status": 200,
+    "url": "https://www.youtube-nocookie.com/embed/UfzVpuoQs6A",
+    "checkedAt": "2026-12-11T09:11:00.1142181Z"
+  },
+  {
+    "finalUrl": "https://www.youtube-nocookie.com/embed/5e5cwBZpvfs",
+    "csp": "require-trusted-types-for 'script';base-uri 'self';object-src 'none';script-src 'report-sample' 'nonce-tzT_ojYhNvDDEvfqngTRcg' 'unsafe-inline' 'strict-dynamic' https: http: 'unsafe-eval';report-uri https://csp.withgoogle.com/csp/youtube_other/strict",
+    "xFrameOptions": "",
+    "oembed": {
+      "author_name": "ADLER MERYEM * * * * wellness hotel - Andalo",
+      "author_url": "https://www.youtube.com/@adlerhotelwellnessspa-anda6116",
+      "title": "🔴 LIVE 4K Dolomiti Cam Andalo, Trentino Alto Adige/Südtirol, Italy"
+    },
+    "contentType": "text/html; charset=utf-8",
+    "status": 200,
+    "url": "https://www.youtube-nocookie.com/embed/5e5cwBZpvfs",
+    "checkedAt": "2026-12-11T09:11:00.1005585Z"
+  },
+  {
+    "finalUrl": "https://embed.skylinewebcams.com/img/889.jpg",
+    "csp": "",
+    "xFrameOptions": "",
+    "contentType": "image/jpeg",
+    "status": 200,
+    "url": "https://embed.skylinewebcams.com/img/889.jpg",
+    "checkedAt": "2026-12-11T09:11:02.1469839Z"
+  },
+  {
+    "finalUrl": "https://www.youtube-nocookie.com/embed/CXA0U-3WSsY",
+    "csp": "require-trusted-types-for 'script';base-uri 'self';object-src 'none';script-src 'report-sample' 'nonce-VjhwV7hNLOXDai2Hh-Ibfw' 'unsafe-inline' 'strict-dynamic' https: http: 'unsafe-eval';report-uri https://csp.withgoogle.com/csp/youtube_other/strict",
+    "xFrameOptions": "",
+    "oembed": {
+      "author_name": "Apartment Anita",
+      "author_url": "https://www.youtube.com/@apartmentanita4992",
+      "title": "Westendorf Apartment Anita"
+    },
+    "contentType": "text/html; charset=utf-8",
+    "status": 200,
+    "url": "https://www.youtube-nocookie.com/embed/CXA0U-3WSsY",
+    "checkedAt": "2026-12-11T09:11:01.0695514Z"
+  },
+  {
+    "finalUrl": "https://embed.skylinewebcams.com/img/800.jpg",
+    "csp": "",
+    "xFrameOptions": "",
+    "contentType": "image/jpeg",
+    "status": 200,
+    "url": "https://embed.skylinewebcams.com/img/800.jpg",
+    "checkedAt": "2026-12-11T09:11:02.5228506Z"
+  },
+  {
+    "finalUrl": "https://embed.skylinewebcams.com/img/5409.jpg",
+    "csp": "",
+    "xFrameOptions": "",
+    "contentType": "image/jpeg",
+    "status": 200,
+    "url": "https://embed.skylinewebcams.com/img/5409.jpg",
+    "checkedAt": "2026-12-11T09:11:02.9802415Z"
+  },
+  {
+    "finalUrl": "https://embed.skylinewebcams.com/img/64.jpg",
+    "csp": "",
+    "xFrameOptions": "",
+    "contentType": "image/jpeg",
+    "status": 200,
+    "url": "https://embed.skylinewebcams.com/img/64.jpg",
+    "checkedAt": "2026-12-11T09:11:03.5326509Z"
+  },
+  {
+    "finalUrl": "https://embed.skylinewebcams.com/img/4528.jpg",
+    "csp": "",
+    "xFrameOptions": "",
+    "contentType": "image/jpeg",
+    "status": 200,
+    "url": "https://embed.skylinewebcams.com/img/4528.jpg",
+    "checkedAt": "2026-12-11T09:11:03.8891214Z"
+  },
+  {
+    "finalUrl": "https://embed.skylinewebcams.com/img/4527.jpg",
+    "csp": "",
+    "xFrameOptions": "",
+    "contentType": "image/jpeg",
+    "status": 200,
+    "url": "https://embed.skylinewebcams.com/img/4527.jpg",
+    "checkedAt": "2026-12-11T09:11:04.4776114Z"
+  },
+  {
+    "finalUrl": "https://embed.skylinewebcams.com/img/855.jpg",
+    "csp": "",
+    "xFrameOptions": "",
+    "contentType": "image/jpeg",
+    "status": 200,
+    "url": "https://embed.skylinewebcams.com/img/855.jpg",
+    "checkedAt": "2026-12-11T09:11:05.0436653Z"
+  },
+  {
+    "finalUrl": "https://embed.skylinewebcams.com/img/3717.jpg",
+    "csp": "",
+    "xFrameOptions": "",
+    "contentType": "image/jpeg",
+    "status": 200,
+    "url": "https://embed.skylinewebcams.com/img/3717.jpg",
+    "checkedAt": "2026-12-11T09:11:05.5020686Z"
+  },
+  {
+    "finalUrl": "https://embed.skylinewebcams.com/img/852.jpg",
+    "csp": "",
+    "xFrameOptions": "",
+    "contentType": "image/jpeg",
+    "status": 200,
+    "url": "https://embed.skylinewebcams.com/img/852.jpg",
+    "checkedAt": "2026-12-11T09:11:05.7893069Z"
+  },
+  {
+    "finalUrl": "https://embed.skylinewebcams.com/img/379.jpg",
+    "csp": "",
+    "xFrameOptions": "",
+    "contentType": "image/jpeg",
+    "status": 200,
+    "url": "https://embed.skylinewebcams.com/img/379.jpg",
+    "checkedAt": "2026-12-11T09:11:03.5435717Z"
+  },
+  {
+    "finalUrl": "https://embed.skylinewebcams.com/img/1084.jpg",
+    "csp": "",
+    "xFrameOptions": "",
+    "contentType": "image/jpeg",
+    "status": 200,
+    "url": "https://embed.skylinewebcams.com/img/1084.jpg",
+    "checkedAt": "2026-12-11T09:11:06.9357714Z"
+  },
+  {
+    "finalUrl": "https://embed.skylinewebcams.com/img/5378.jpg",
+    "csp": "",
+    "xFrameOptions": "",
+    "contentType": "image/jpeg",
+    "status": 200,
+    "url": "https://embed.skylinewebcams.com/img/5378.jpg",
+    "checkedAt": "2026-12-11T09:11:07.2538706Z"
+  },
+  {
+    "finalUrl": "https://embed.skylinewebcams.com/img/551.jpg",
+    "csp": "",
+    "xFrameOptions": "",
+    "contentType": "image/jpeg",
+    "status": 200,
+    "url": "https://embed.skylinewebcams.com/img/551.jpg",
+    "checkedAt": "2026-12-11T09:11:07.4832487Z"
+  },
+  {
+    "finalUrl": "https://embed.skylinewebcams.com/img/851.jpg",
+    "csp": "",
+    "xFrameOptions": "",
+    "contentType": "image/jpeg",
+    "status": 200,
+    "url": "https://embed.skylinewebcams.com/img/851.jpg",
+    "checkedAt": "2026-12-11T09:11:07.1432480Z"
+  },
+  {
+    "finalUrl": "https://embed.skylinewebcams.com/img/63.jpg",
+    "csp": "",
+    "xFrameOptions": "",
+    "contentType": "image/jpeg",
+    "status": 200,
+    "url": "https://embed.skylinewebcams.com/img/63.jpg",
+    "checkedAt": "2026-12-11T09:11:08.2510826Z"
+  },
+  {
+    "finalUrl": "https://embed.skylinewebcams.com/img/940.jpg",
+    "csp": "",
+    "xFrameOptions": "",
+    "contentType": "image/jpeg",
+    "status": 200,
+    "url": "https://embed.skylinewebcams.com/img/940.jpg",
+    "checkedAt": "2026-12-11T09:11:08.8112948Z"
+  },
+  {
+    "finalUrl": "https://embed.skylinewebcams.com/img/1338.jpg",
+    "csp": "",
+    "xFrameOptions": "",
+    "contentType": "image/jpeg",
+    "status": 200,
+    "url": "https://embed.skylinewebcams.com/img/1338.jpg",
+    "checkedAt": "2026-12-11T09:11:09.6088329Z"
+  },
+  {
+    "finalUrl": "https://embed.skylinewebcams.com/img/225.jpg",
+    "csp": "",
+    "xFrameOptions": "",
+    "contentType": "image/jpeg",
+    "status": 200,
+    "url": "https://embed.skylinewebcams.com/img/225.jpg",
+    "checkedAt": "2026-12-11T09:11:08.9359060Z"
+  },
+  {
+    "finalUrl": "https://embed.skylinewebcams.com/img/834.jpg",
+    "csp": "",
+    "xFrameOptions": "",
+    "contentType": "image/jpeg",
+    "status": 200,
+    "url": "https://embed.skylinewebcams.com/img/834.jpg",
+    "checkedAt": "2026-12-11T09:11:10.3885078Z"
+  },
+  {
+    "finalUrl": "https://embed.skylinewebcams.com/img/1098.jpg",
+    "csp": "",
+    "xFrameOptions": "",
+    "contentType": "image/jpeg",
+    "status": 200,
+    "url": "https://embed.skylinewebcams.com/img/1098.jpg",
+    "checkedAt": "2026-12-11T09:11:10.4350166Z"
+  },
+  {
+    "finalUrl": "https://embed.skylinewebcams.com/img/121.jpg",
+    "csp": "",
+    "xFrameOptions": "",
+    "contentType": "image/jpeg",
+    "status": 200,
+    "url": "https://embed.skylinewebcams.com/img/121.jpg",
+    "checkedAt": "2026-12-11T09:11:11.1326582Z"
+  },
+  {
+    "finalUrl": "https://embed.skylinewebcams.com/img/5801.jpg",
+    "csp": "",
+    "xFrameOptions": "",
+    "contentType": "image/jpeg",
+    "status": 200,
+    "url": "https://embed.skylinewebcams.com/img/5801.jpg",
+    "checkedAt": "2026-12-11T09:11:11.1587347Z"
+  },
+  {
+    "finalUrl": "https://embed.skylinewebcams.com/img/401.jpg",
+    "csp": "",
+    "xFrameOptions": "",
+    "contentType": "image/jpeg",
+    "status": 200,
+    "url": "https://embed.skylinewebcams.com/img/401.jpg",
+    "checkedAt": "2026-12-11T09:11:11.6695365Z"
+  },
+  {
+    "finalUrl": "https://embed.skylinewebcams.com/img/95.jpg",
+    "csp": "",
+    "xFrameOptions": "",
+    "contentType": "image/jpeg",
+    "status": 200,
+    "url": "https://embed.skylinewebcams.com/img/95.jpg",
+    "checkedAt": "2026-12-11T09:11:11.7143805Z"
+  },
+  {
+    "finalUrl": "https://embed.skylinewebcams.com/img/186.jpg",
+    "csp": "",
+    "xFrameOptions": "",
+    "contentType": "image/jpeg",
+    "status": 200,
+    "url": "https://embed.skylinewebcams.com/img/186.jpg",
+    "checkedAt": "2026-12-11T09:11:12.4217205Z"
+  },
+  {
+    "finalUrl": "https://embed.skylinewebcams.com/img/1181.jpg",
+    "csp": "",
+    "xFrameOptions": "",
+    "contentType": "image/jpeg",
+    "status": 200,
+    "url": "https://embed.skylinewebcams.com/img/1181.jpg",
+    "checkedAt": "2026-12-11T09:11:12.3929022Z"
+  },
+  {
+    "finalUrl": "https://embed.skylinewebcams.com/img/5344.jpg",
+    "csp": "",
+    "xFrameOptions": "",
+    "contentType": "image/jpeg",
+    "status": 200,
+    "url": "https://embed.skylinewebcams.com/img/5344.jpg",
+    "checkedAt": "2026-12-11T09:11:12.8087371Z"
+  },
+  {
+    "finalUrl": "https://embed.skylinewebcams.com/img/5339.jpg",
+    "csp": "",
+    "xFrameOptions": "",
+    "contentType": "image/jpeg",
+    "status": 200,
+    "url": "https://embed.skylinewebcams.com/img/5339.jpg",
+    "checkedAt": "2026-12-11T09:11:12.8589448Z"
+  },
+  {
+    "finalUrl": "https://embed.skylinewebcams.com/img/3608.jpg",
+    "csp": "",
+    "xFrameOptions": "",
+    "contentType": "image/jpeg",
+    "status": 200,
+    "url": "https://embed.skylinewebcams.com/img/3608.jpg",
+    "checkedAt": "2026-12-11T09:11:13.4634512Z"
+  },
+  {
+    "finalUrl": "https://embed.skylinewebcams.com/img/4538.jpg",
+    "csp": "",
+    "xFrameOptions": "",
+    "contentType": "image/jpeg",
+    "status": 200,
+    "url": "https://embed.skylinewebcams.com/img/4538.jpg",
+    "checkedAt": "2026-12-11T09:11:13.4685084Z"
+  },
+  {
+    "finalUrl": "https://embed.skylinewebcams.com/img/4544.jpg",
+    "csp": "",
+    "xFrameOptions": "",
+    "contentType": "image/jpeg",
+    "status": 200,
+    "url": "https://embed.skylinewebcams.com/img/4544.jpg",
+    "checkedAt": "2026-12-11T09:11:13.9634162Z"
+  },
+  {
+    "finalUrl": "https://embed.skylinewebcams.com/img/4539.jpg",
+    "csp": "",
+    "xFrameOptions": "",
+    "contentType": "image/jpeg",
+    "status": 200,
+    "url": "https://embed.skylinewebcams.com/img/4539.jpg",
+    "checkedAt": "2026-12-11T09:11:13.9758055Z"
+  },
+  {
+    "finalUrl": "https://embed.skylinewebcams.com/img/4543.jpg",
+    "csp": "",
+    "xFrameOptions": "",
+    "contentType": "image/jpeg",
+    "status": 200,
+    "url": "https://embed.skylinewebcams.com/img/4543.jpg",
+    "checkedAt": "2026-12-11T09:11:14.6980116Z"
+  },
+  {
+    "finalUrl": "https://embed.skylinewebcams.com/img/4577.jpg",
+    "csp": "",
+    "xFrameOptions": "",
+    "contentType": "image/jpeg",
+    "status": 200,
+    "url": "https://embed.skylinewebcams.com/img/4577.jpg",
+    "checkedAt": "2026-12-11T09:11:14.7121333Z"
+  },
+  {
+    "finalUrl": "https://embed.skylinewebcams.com/img/655.jpg",
+    "csp": "",
+    "xFrameOptions": "",
+    "contentType": "image/jpeg",
+    "status": 200,
+    "url": "https://embed.skylinewebcams.com/img/655.jpg",
+    "checkedAt": "2026-12-11T09:11:15.2442170Z"
+  },
+  {
+    "finalUrl": "https://embed.skylinewebcams.com/img/2835.jpg",
+    "csp": "",
+    "xFrameOptions": "",
+    "contentType": "image/jpeg",
+    "status": 200,
+    "url": "https://embed.skylinewebcams.com/img/2835.jpg",
+    "checkedAt": "2026-12-11T09:11:15.2862363Z"
+  },
+  {
+    "finalUrl": "https://embed.skylinewebcams.com/img/4632.jpg",
+    "csp": "",
+    "xFrameOptions": "",
+    "contentType": "image/jpeg",
+    "status": 200,
+    "url": "https://embed.skylinewebcams.com/img/4632.jpg",
+    "checkedAt": "2026-12-11T09:11:15.8251513Z"
+  },
+  {
+    "finalUrl": "https://embed.skylinewebcams.com/img/203.jpg",
+    "csp": "",
+    "xFrameOptions": "",
+    "contentType": "image/jpeg",
+    "status": 200,
+    "url": "https://embed.skylinewebcams.com/img/203.jpg",
+    "checkedAt": "2026-12-11T09:11:15.8586313Z"
+  },
+  {
+    "finalUrl": "https://embed.skylinewebcams.com/img/1287.jpg",
+    "csp": "",
+    "xFrameOptions": "",
+    "contentType": "image/jpeg",
+    "status": 200,
+    "url": "https://embed.skylinewebcams.com/img/1287.jpg",
+    "checkedAt": "2026-12-11T09:11:16.3977635Z"
+  },
+  {
+    "finalUrl": "https://embed.skylinewebcams.com/img/820.jpg",
+    "csp": "",
+    "xFrameOptions": "",
+    "contentType": "image/jpeg",
+    "status": 200,
+    "url": "https://embed.skylinewebcams.com/img/820.jpg",
+    "checkedAt": "2026-12-11T09:11:16.4799986Z"
+  },
+  {
+    "finalUrl": "https://embed.skylinewebcams.com/img/4620.jpg",
+    "csp": "",
+    "xFrameOptions": "",
+    "contentType": "image/jpeg",
+    "status": 200,
+    "url": "https://embed.skylinewebcams.com/img/4620.jpg",
+    "checkedAt": "2026-12-11T09:11:17.0351633Z"
+  },
+  {
+    "finalUrl": "https://embed.skylinewebcams.com/img/386.jpg",
+    "csp": "",
+    "xFrameOptions": "",
+    "contentType": "image/jpeg",
+    "status": 200,
+    "url": "https://embed.skylinewebcams.com/img/386.jpg",
+    "checkedAt": "2026-12-11T09:11:17.0512757Z"
+  },
+  {
+    "finalUrl": "https://embed.skylinewebcams.com/img/5347.jpg",
+    "csp": "",
+    "xFrameOptions": "",
+    "contentType": "image/jpeg",
+    "status": 200,
+    "url": "https://embed.skylinewebcams.com/img/5347.jpg",
+    "checkedAt": "2026-12-11T09:11:17.6170013Z"
+  },
+  {
+    "finalUrl": "https://embed.skylinewebcams.com/img/3565.jpg",
+    "csp": "",
+    "xFrameOptions": "",
+    "contentType": "image/jpeg",
+    "status": 200,
+    "url": "https://embed.skylinewebcams.com/img/3565.jpg",
+    "checkedAt": "2026-12-11T09:11:17.7272076Z"
+  },
+  {
+    "finalUrl": "https://embed.skylinewebcams.com/img/882.jpg",
+    "csp": "",
+    "xFrameOptions": "",
+    "contentType": "image/jpeg",
+    "status": 200,
+    "url": "https://embed.skylinewebcams.com/img/882.jpg",
+    "checkedAt": "2026-12-11T09:11:18.4577750Z"
+  },
+  {
+    "finalUrl": "https://embed.skylinewebcams.com/img/153.jpg",
+    "csp": "",
+    "xFrameOptions": "",
+    "contentType": "image/jpeg",
+    "status": 200,
+    "url": "https://embed.skylinewebcams.com/img/153.jpg",
+    "checkedAt": "2026-12-11T09:11:19.3204501Z"
+  },
+  {
+    "finalUrl": "https://embed.skylinewebcams.com/img/532.jpg",
+    "csp": "",
+    "xFrameOptions": "",
+    "contentType": "image/jpeg",
+    "status": 200,
+    "url": "https://embed.skylinewebcams.com/img/532.jpg",
+    "checkedAt": "2026-12-11T09:11:18.4435938Z"
+  },
+  {
+    "finalUrl": "https://embed.skylinewebcams.com/img/3117.jpg",
+    "csp": "",
+    "xFrameOptions": "",
+    "contentType": "image/jpeg",
+    "status": 200,
+    "url": "https://embed.skylinewebcams.com/img/3117.jpg",
+    "checkedAt": "2026-12-11T09:11:19.8620465Z"
+  },
+  {
+    "finalUrl": "https://embed.skylinewebcams.com/img/1180.jpg",
+    "csp": "",
+    "xFrameOptions": "",
+    "contentType": "image/jpeg",
+    "status": 200,
+    "url": "https://embed.skylinewebcams.com/img/1180.jpg",
+    "checkedAt": "2026-12-11T09:11:19.2464914Z"
+  },
+  {
+    "finalUrl": "https://embed.skylinewebcams.com/img/3710.jpg",
+    "csp": "",
+    "xFrameOptions": "",
+    "contentType": "image/jpeg",
+    "status": 200,
+    "url": "https://embed.skylinewebcams.com/img/3710.jpg",
+    "checkedAt": "2026-12-11T09:11:20.7098164Z"
+  },
+  {
+    "finalUrl": "https://embed.skylinewebcams.com/img/1078.jpg",
+    "csp": "",
+    "xFrameOptions": "",
+    "contentType": "image/jpeg",
+    "status": 200,
+    "url": "https://embed.skylinewebcams.com/img/1078.jpg",
+    "checkedAt": "2026-12-11T09:11:20.7287452Z"
+  },
+  {
+    "finalUrl": "https://embed.skylinewebcams.com/img/3021.jpg",
+    "csp": "",
+    "xFrameOptions": "",
+    "contentType": "image/jpeg",
+    "status": 200,
+    "url": "https://embed.skylinewebcams.com/img/3021.jpg",
+    "checkedAt": "2026-12-11T09:11:21.3000936Z"
+  },
+  {
+    "finalUrl": "https://embed.skylinewebcams.com/img/3104.jpg",
+    "csp": "",
+    "xFrameOptions": "",
+    "contentType": "image/jpeg",
+    "status": 200,
+    "url": "https://embed.skylinewebcams.com/img/3104.jpg",
+    "checkedAt": "2026-12-11T09:11:21.4980331Z"
+  },
+  {
+    "finalUrl": "https://embed.skylinewebcams.com/img/565.jpg",
+    "csp": "",
+    "xFrameOptions": "",
+    "contentType": "image/jpeg",
+    "status": 200,
+    "url": "https://embed.skylinewebcams.com/img/565.jpg",
+    "checkedAt": "2026-12-11T09:11:22.0269732Z"
+  },
+  {
+    "finalUrl": "https://embed.skylinewebcams.com/img/595.jpg",
+    "csp": "",
+    "xFrameOptions": "",
+    "contentType": "image/jpeg",
+    "status": 200,
+    "url": "https://embed.skylinewebcams.com/img/595.jpg",
+    "checkedAt": "2026-12-11T09:11:22.0564783Z"
+  },
+  {
+    "finalUrl": "https://embed.skylinewebcams.com/img/1178.jpg",
+    "csp": "",
+    "xFrameOptions": "",
+    "contentType": "image/jpeg",
+    "status": 200,
+    "url": "https://embed.skylinewebcams.com/img/1178.jpg",
+    "checkedAt": "2026-12-11T09:11:22.6102751Z"
+  },
+  {
+    "finalUrl": "https://embed.skylinewebcams.com/img/3481.jpg",
+    "csp": "",
+    "xFrameOptions": "",
+    "contentType": "image/jpeg",
+    "status": 200,
+    "url": "https://embed.skylinewebcams.com/img/3481.jpg",
+    "checkedAt": "2026-12-11T09:11:22.8429800Z"
+  },
+  {
+    "finalUrl": "https://embed.skylinewebcams.com/img/402.jpg",
+    "csp": "",
+    "xFrameOptions": "",
+    "contentType": "image/jpeg",
+    "status": 200,
+    "url": "https://embed.skylinewebcams.com/img/402.jpg",
+    "checkedAt": "2026-12-11T09:11:23.4106732Z"
+  },
+  {
+    "finalUrl": "https://embed.skylinewebcams.com/img/4511.jpg",
+    "csp": "",
+    "xFrameOptions": "",
+    "contentType": "image/jpeg",
+    "status": 200,
+    "url": "https://embed.skylinewebcams.com/img/4511.jpg",
+    "checkedAt": "2026-12-11T09:11:23.3773419Z"
+  },
+  {
+    "finalUrl": "https://embed.skylinewebcams.com/img/890.jpg",
+    "csp": "",
+    "xFrameOptions": "",
+    "contentType": "image/jpeg",
+    "status": 200,
+    "url": "https://embed.skylinewebcams.com/img/890.jpg",
+    "checkedAt": "2026-12-11T09:11:24.1261205Z"
+  },
+  {
+    "finalUrl": "https://embed.skylinewebcams.com/img/822.jpg",
+    "csp": "",
+    "xFrameOptions": "",
+    "contentType": "image/jpeg",
+    "status": 200,
+    "url": "https://embed.skylinewebcams.com/img/822.jpg",
+    "checkedAt": "2026-12-11T09:11:24.6897087Z"
+  },
+  {
+    "finalUrl": "https://embed.skylinewebcams.com/img/5421.jpg",
+    "csp": "",
+    "xFrameOptions": "",
+    "contentType": "image/jpeg",
+    "status": 200,
+    "url": "https://embed.skylinewebcams.com/img/5421.jpg",
+    "checkedAt": "2026-12-11T09:11:24.6584640Z"
+  },
+  {
+    "finalUrl": "https://embed.skylinewebcams.com/img/4660.jpg",
+    "csp": "",
+    "xFrameOptions": "",
+    "contentType": "image/jpeg",
+    "status": 200,
+    "url": "https://embed.skylinewebcams.com/img/4660.jpg",
+    "checkedAt": "2026-12-11T09:11:24.6933249Z"
+  },
+  {
+    "finalUrl": "https://embed.skylinewebcams.com/img/5420.jpg",
+    "csp": "",
+    "xFrameOptions": "",
+    "contentType": "image/jpeg",
+    "status": 200,
+    "url": "https://embed.skylinewebcams.com/img/5420.jpg",
+    "checkedAt": "2026-12-11T09:11:25.4507473Z"
+  },
+  {
+    "finalUrl": "https://embed.skylinewebcams.com/img/88.jpg",
+    "csp": "",
+    "xFrameOptions": "",
+    "contentType": "image/jpeg",
+    "status": 200,
+    "url": "https://embed.skylinewebcams.com/img/88.jpg",
+    "checkedAt": "2026-12-11T09:11:25.9726484Z"
+  },
+  {
+    "finalUrl": "https://embed.skylinewebcams.com/img/1290.jpg",
+    "csp": "",
+    "xFrameOptions": "",
+    "contentType": "image/jpeg",
+    "status": 200,
+    "url": "https://embed.skylinewebcams.com/img/1290.jpg",
+    "checkedAt": "2026-12-11T09:11:25.9853880Z"
+  },
+  {
+    "finalUrl": "https://embed.skylinewebcams.com/img/5928.jpg",
+    "csp": "",
+    "xFrameOptions": "",
+    "contentType": "image/jpeg",
+    "status": 200,
+    "url": "https://embed.skylinewebcams.com/img/5928.jpg",
+    "checkedAt": "2026-12-11T09:11:25.9801891Z"
+  },
+  {
+    "finalUrl": "https://embed.skylinewebcams.com/img/4634.jpg",
+    "csp": "",
+    "xFrameOptions": "",
+    "contentType": "image/jpeg",
+    "status": 200,
+    "url": "https://embed.skylinewebcams.com/img/4634.jpg",
+    "checkedAt": "2026-12-11T09:11:26.9930943Z"
+  },
+  {
+    "finalUrl": "https://embed.skylinewebcams.com/img/487.jpg",
+    "csp": "",
+    "xFrameOptions": "",
+    "contentType": "image/jpeg",
+    "status": 200,
+    "url": "https://embed.skylinewebcams.com/img/487.jpg",
+    "checkedAt": "2026-12-11T09:11:27.2369217Z"
+  },
+  {
+    "finalUrl": "https://embed.skylinewebcams.com/img/1069.jpg",
+    "csp": "",
+    "xFrameOptions": "",
+    "contentType": "image/jpeg",
+    "status": 200,
+    "url": "https://embed.skylinewebcams.com/img/1069.jpg",
+    "checkedAt": "2026-12-11T09:11:27.2679803Z"
+  },
+  {
+    "finalUrl": "https://embed.skylinewebcams.com/img/3708.jpg",
+    "csp": "",
+    "xFrameOptions": "",
+    "contentType": "image/jpeg",
+    "status": 200,
+    "url": "https://embed.skylinewebcams.com/img/3708.jpg",
+    "checkedAt": "2026-12-11T09:11:27.2828187Z"
+  },
+  {
+    "finalUrl": "https://embed.skylinewebcams.com/img/324.jpg",
+    "csp": "",
+    "xFrameOptions": "",
+    "contentType": "image/jpeg",
+    "status": 200,
+    "url": "https://embed.skylinewebcams.com/img/324.jpg",
+    "checkedAt": "2026-12-11T09:11:28.3251665Z"
+  },
+  {
+    "finalUrl": "https://embed.skylinewebcams.com/img/3714.jpg",
+    "csp": "",
+    "xFrameOptions": "",
+    "contentType": "image/jpeg",
+    "status": 200,
+    "url": "https://embed.skylinewebcams.com/img/3714.jpg",
+    "checkedAt": "2026-12-11T09:11:28.4615387Z"
+  },
+  {
+    "finalUrl": "https://embed.skylinewebcams.com/img/6286.jpg",
+    "csp": "",
+    "xFrameOptions": "",
+    "contentType": "image/jpeg",
+    "status": 200,
+    "url": "https://embed.skylinewebcams.com/img/6286.jpg",
+    "checkedAt": "2026-12-11T09:11:28.6526324Z"
+  },
+  {
+    "finalUrl": "https://embed.skylinewebcams.com/img/3599.jpg",
+    "csp": "",
+    "xFrameOptions": "",
+    "contentType": "image/jpeg",
+    "status": 200,
+    "url": "https://embed.skylinewebcams.com/img/3599.jpg",
+    "checkedAt": "2026-12-11T09:11:28.6447289Z"
+  },
+  {
+    "finalUrl": "https://embed.skylinewebcams.com/img/4627.jpg",
+    "csp": "",
+    "xFrameOptions": "",
+    "contentType": "image/jpeg",
+    "status": 200,
+    "url": "https://embed.skylinewebcams.com/img/4627.jpg",
+    "checkedAt": "2026-12-11T09:11:29.6948760Z"
+  },
+  {
+    "finalUrl": "https://embed.skylinewebcams.com/img/4702.jpg",
+    "csp": "",
+    "xFrameOptions": "",
+    "contentType": "image/jpeg",
+    "status": 200,
+    "url": "https://embed.skylinewebcams.com/img/4702.jpg",
+    "checkedAt": "2026-12-11T09:11:29.8820957Z"
+  },
+  {
+    "finalUrl": "https://embed.skylinewebcams.com/img/1486.jpg",
+    "csp": "",
+    "xFrameOptions": "",
+    "contentType": "image/jpeg",
+    "status": 200,
+    "url": "https://embed.skylinewebcams.com/img/1486.jpg",
+    "checkedAt": "2026-12-11T09:11:29.5880467Z"
+  },
+  {
+    "finalUrl": "https://embed.skylinewebcams.com/img/5259.jpg",
+    "csp": "",
+    "xFrameOptions": "",
+    "contentType": "image/jpeg",
+    "status": 200,
+    "url": "https://embed.skylinewebcams.com/img/5259.jpg",
+    "checkedAt": "2026-12-11T09:11:29.8885703Z"
+  },
+  {
+    "finalUrl": "https://embed.skylinewebcams.com/img/6288.jpg",
+    "csp": "",
+    "xFrameOptions": "",
+    "contentType": "image/jpeg",
+    "status": 200,
+    "url": "https://embed.skylinewebcams.com/img/6288.jpg",
+    "checkedAt": "2026-12-11T09:11:31.2841455Z"
+  },
+  {
+    "finalUrl": "https://embed.skylinewebcams.com/img/103.jpg",
+    "csp": "",
+    "xFrameOptions": "",
+    "contentType": "image/jpeg",
+    "status": 200,
+    "url": "https://embed.skylinewebcams.com/img/103.jpg",
+    "checkedAt": "2026-12-11T09:11:31.4355770Z"
+  },
+  {
+    "finalUrl": "https://embed.skylinewebcams.com/img/555.jpg",
+    "csp": "",
+    "xFrameOptions": "",
+    "contentType": "image/jpeg",
+    "status": 200,
+    "url": "https://embed.skylinewebcams.com/img/555.jpg",
+    "checkedAt": "2026-12-11T09:11:31.6664999Z"
+  },
+  {
+    "finalUrl": "https://embed.skylinewebcams.com/img/1352.jpg",
+    "csp": "",
+    "xFrameOptions": "",
+    "contentType": "image/jpeg",
+    "status": 200,
+    "url": "https://embed.skylinewebcams.com/img/1352.jpg",
+    "checkedAt": "2026-12-11T09:11:31.9126334Z"
+  },
+  {
+    "finalUrl": "https://embed.skylinewebcams.com/img/1391.jpg",
+    "csp": "",
+    "xFrameOptions": "",
+    "contentType": "image/jpeg",
+    "status": 200,
+    "url": "https://embed.skylinewebcams.com/img/1391.jpg",
+    "checkedAt": "2026-12-11T09:11:32.3905986Z"
+  },
+  {
+    "finalUrl": "https://embed.skylinewebcams.com/img/2833.jpg",
+    "csp": "",
+    "xFrameOptions": "",
+    "contentType": "image/jpeg",
+    "status": 200,
+    "url": "https://embed.skylinewebcams.com/img/2833.jpg",
+    "checkedAt": "2026-12-11T09:11:32.7950258Z"
+  },
+  {
+    "finalUrl": "https://embed.skylinewebcams.com/img/3600.jpg",
+    "csp": "",
+    "xFrameOptions": "",
+    "contentType": "image/jpeg",
+    "status": 200,
+    "url": "https://embed.skylinewebcams.com/img/3600.jpg",
+    "checkedAt": "2026-12-11T09:11:32.9942413Z"
+  },
+  {
+    "finalUrl": "https://embed.skylinewebcams.com/img/663.jpg",
+    "csp": "",
+    "xFrameOptions": "",
+    "contentType": "image/jpeg",
+    "status": 200,
+    "url": "https://embed.skylinewebcams.com/img/663.jpg",
+    "checkedAt": "2026-12-11T09:11:33.2267479Z"
+  },
+  {
+    "finalUrl": "https://embed.skylinewebcams.com/img/4578.jpg",
+    "csp": "",
+    "xFrameOptions": "",
+    "contentType": "image/jpeg",
+    "status": 200,
+    "url": "https://embed.skylinewebcams.com/img/4578.jpg",
+    "checkedAt": "2026-12-11T09:11:33.8296997Z"
+  },
+  {
+    "finalUrl": "https://embed.skylinewebcams.com/img/5045.jpg",
+    "csp": "",
+    "xFrameOptions": "",
+    "contentType": "image/jpeg",
+    "status": 200,
+    "url": "https://embed.skylinewebcams.com/img/5045.jpg",
+    "checkedAt": "2026-12-11T09:11:34.1354000Z"
+  },
+  {
+    "finalUrl": "https://embed.skylinewebcams.com/img/5835.jpg",
+    "csp": "",
+    "xFrameOptions": "",
+    "contentType": "image/jpeg",
+    "status": 200,
+    "url": "https://embed.skylinewebcams.com/img/5835.jpg",
+    "checkedAt": "2026-12-11T09:11:34.3389250Z"
+  },
+  {
+    "finalUrl": "https://embed.skylinewebcams.com/img/3404.jpg",
+    "csp": "",
+    "xFrameOptions": "",
+    "contentType": "image/jpeg",
+    "status": 200,
+    "url": "https://embed.skylinewebcams.com/img/3404.jpg",
+    "checkedAt": "2026-12-11T09:11:34.4510168Z"
+  },
+  {
+    "finalUrl": "https://embed.skylinewebcams.com/img/4516.jpg",
+    "csp": "",
+    "xFrameOptions": "",
+    "contentType": "image/jpeg",
+    "status": 200,
+    "url": "https://embed.skylinewebcams.com/img/4516.jpg",
+    "checkedAt": "2026-12-11T09:11:35.1090278Z"
+  },
+  {
+    "finalUrl": "https://embed.skylinewebcams.com/img/4619.jpg",
+    "csp": "",
+    "xFrameOptions": "",
+    "contentType": "image/jpeg",
+    "status": 200,
+    "url": "https://embed.skylinewebcams.com/img/4619.jpg",
+    "checkedAt": "2026-12-11T09:11:35.4920611Z"
+  },
+  {
+    "finalUrl": "https://embed.skylinewebcams.com/img/5053.jpg",
+    "csp": "",
+    "xFrameOptions": "",
+    "contentType": "image/jpeg",
+    "status": 200,
+    "url": "https://embed.skylinewebcams.com/img/5053.jpg",
+    "checkedAt": "2026-12-11T09:11:35.6666274Z"
+  },
+  {
+    "finalUrl": "https://embed.skylinewebcams.com/img/5000.jpg",
+    "csp": "",
+    "xFrameOptions": "",
+    "contentType": "image/jpeg",
+    "status": 200,
+    "url": "https://embed.skylinewebcams.com/img/5000.jpg",
+    "checkedAt": "2026-12-11T09:11:35.5871569Z"
+  },
+  {
+    "finalUrl": "https://embed.skylinewebcams.com/img/3645.jpg",
+    "csp": "",
+    "xFrameOptions": "",
+    "contentType": "image/jpeg",
+    "status": 200,
+    "url": "https://embed.skylinewebcams.com/img/3645.jpg",
+    "checkedAt": "2026-12-11T09:11:36.3456496Z"
+  },
+  {
+    "finalUrl": "https://embed.skylinewebcams.com/img/1962.jpg",
+    "csp": "",
+    "xFrameOptions": "",
+    "contentType": "image/jpeg",
+    "status": 200,
+    "url": "https://embed.skylinewebcams.com/img/1962.jpg",
+    "checkedAt": "2026-12-11T09:11:36.6668422Z"
+  },
+  {
+    "finalUrl": "https://embed.skylinewebcams.com/img/4530.jpg",
+    "csp": "",
+    "xFrameOptions": "",
+    "contentType": "image/jpeg",
+    "status": 200,
+    "url": "https://embed.skylinewebcams.com/img/4530.jpg",
+    "checkedAt": "2026-12-11T09:11:36.8818483Z"
+  },
+  {
+    "finalUrl": "https://embed.skylinewebcams.com/img/4624.jpg",
+    "csp": "",
+    "xFrameOptions": "",
+    "contentType": "image/jpeg",
+    "status": 200,
+    "url": "https://embed.skylinewebcams.com/img/4624.jpg",
+    "checkedAt": "2026-12-11T09:11:36.9141363Z"
+  },
+  {
+    "finalUrl": "https://embed.skylinewebcams.com/img/1431.jpg",
+    "csp": "",
+    "xFrameOptions": "",
+    "contentType": "image/jpeg",
+    "status": 200,
+    "url": "https://embed.skylinewebcams.com/img/1431.jpg",
+    "checkedAt": "2026-12-11T09:11:37.3495601Z"
+  },
+  {
+    "finalUrl": "https://embed.skylinewebcams.com/img/4529.jpg",
+    "csp": "",
+    "xFrameOptions": "",
+    "contentType": "image/jpeg",
+    "status": 200,
+    "url": "https://embed.skylinewebcams.com/img/4529.jpg",
+    "checkedAt": "2026-12-11T09:11:37.7640161Z"
+  },
+  {
+    "finalUrl": "https://embed.skylinewebcams.com/img/1790.jpg",
+    "csp": "",
+    "xFrameOptions": "",
+    "contentType": "image/jpeg",
+    "status": 200,
+    "url": "https://embed.skylinewebcams.com/img/1790.jpg",
+    "checkedAt": "2026-12-11T09:11:37.9383456Z"
+  },
+  {
+    "finalUrl": "https://embed.skylinewebcams.com/img/5837.jpg",
+    "csp": "",
+    "xFrameOptions": "",
+    "contentType": "image/jpeg",
+    "status": 200,
+    "url": "https://embed.skylinewebcams.com/img/5837.jpg",
+    "checkedAt": "2026-12-11T09:11:37.9081103Z"
+  },
+  {
+    "finalUrl": "https://embed.skylinewebcams.com/img/3075.jpg",
+    "csp": "",
+    "xFrameOptions": "",
+    "contentType": "image/jpeg",
+    "status": 200,
+    "url": "https://embed.skylinewebcams.com/img/3075.jpg",
+    "checkedAt": "2026-12-11T09:11:38.4558706Z"
+  },
+  {
+    "finalUrl": "https://embed.skylinewebcams.com/img/1398.jpg",
+    "csp": "",
+    "xFrameOptions": "",
+    "contentType": "image/jpeg",
+    "status": 200,
+    "url": "https://embed.skylinewebcams.com/img/1398.jpg",
+    "checkedAt": "2026-12-11T09:11:38.9951079Z"
+  },
+  {
+    "finalUrl": "https://embed.skylinewebcams.com/img/1477.jpg",
+    "csp": "",
+    "xFrameOptions": "",
+    "contentType": "image/jpeg",
+    "status": 200,
+    "url": "https://embed.skylinewebcams.com/img/1477.jpg",
+    "checkedAt": "2026-12-11T09:11:39.1980730Z"
+  },
+  {
+    "finalUrl": "https://embed.skylinewebcams.com/img/943.jpg",
+    "csp": "",
+    "xFrameOptions": "",
+    "contentType": "image/jpeg",
+    "status": 200,
+    "url": "https://embed.skylinewebcams.com/img/943.jpg",
+    "checkedAt": "2026-12-11T09:11:39.2006719Z"
+  },
+  {
+    "finalUrl": "https://embed.skylinewebcams.com/img/1355.jpg",
+    "csp": "",
+    "xFrameOptions": "",
+    "contentType": "image/jpeg",
+    "status": 200,
+    "url": "https://embed.skylinewebcams.com/img/1355.jpg",
+    "checkedAt": "2026-12-11T09:11:39.7375241Z"
+  },
+  {
+    "finalUrl": "https://embed.skylinewebcams.com/img/2597.jpg",
+    "csp": "",
+    "xFrameOptions": "",
+    "contentType": "image/jpeg",
+    "status": 200,
+    "url": "https://embed.skylinewebcams.com/img/2597.jpg",
+    "checkedAt": "2026-12-11T09:11:40.2549275Z"
+  },
+  {
+    "finalUrl": "https://embed.skylinewebcams.com/img/766.jpg",
+    "csp": "",
+    "xFrameOptions": "",
+    "contentType": "image/jpeg",
+    "status": 200,
+    "url": "https://embed.skylinewebcams.com/img/766.jpg",
+    "checkedAt": "2026-12-11T09:11:41.7274147Z"
+  },
+  {
+    "finalUrl": "https://embed.skylinewebcams.com/img/1427.jpg",
+    "csp": "",
+    "xFrameOptions": "",
+    "contentType": "image/jpeg",
+    "status": 200,
+    "url": "https://embed.skylinewebcams.com/img/1427.jpg",
+    "checkedAt": "2026-12-11T09:11:42.5599629Z"
+  },
+  {
+    "finalUrl": "https://embed.skylinewebcams.com/img/391.jpg",
+    "csp": "",
+    "xFrameOptions": "",
+    "contentType": "image/jpeg",
+    "status": 200,
+    "url": "https://embed.skylinewebcams.com/img/391.jpg",
+    "checkedAt": "2026-12-11T09:11:41.5339736Z"
+  },
+  {
+    "finalUrl": "https://embed.skylinewebcams.com/img/1521.jpg",
+    "csp": "",
+    "xFrameOptions": "",
+    "contentType": "image/jpeg",
+    "status": 200,
+    "url": "https://embed.skylinewebcams.com/img/1521.jpg",
+    "checkedAt": "2026-12-11T09:11:41.5496806Z"
+  },
+  {
+    "finalUrl": "https://embed.skylinewebcams.com/img/2564.jpg",
+    "csp": "",
+    "xFrameOptions": "",
+    "contentType": "image/jpeg",
+    "status": 200,
+    "url": "https://embed.skylinewebcams.com/img/2564.jpg",
+    "checkedAt": "2026-12-11T09:11:43.1055204Z"
+  },
+  {
+    "finalUrl": "https://embed.skylinewebcams.com/img/3183.jpg",
+    "csp": "",
+    "xFrameOptions": "",
+    "contentType": "image/jpeg",
+    "status": 200,
+    "url": "https://embed.skylinewebcams.com/img/3183.jpg",
+    "checkedAt": "2026-12-11T09:11:43.5936774Z"
+  },
+  {
+    "finalUrl": "https://embed.skylinewebcams.com/img/821.jpg",
+    "csp": "",
+    "xFrameOptions": "",
+    "contentType": "image/jpeg",
+    "status": 200,
+    "url": "https://embed.skylinewebcams.com/img/821.jpg",
+    "checkedAt": "2026-12-11T09:11:43.6826120Z"
+  },
+  {
+    "finalUrl": "https://embed.skylinewebcams.com/img/1511.jpg",
+    "csp": "",
+    "xFrameOptions": "",
+    "contentType": "image/jpeg",
+    "status": 200,
+    "url": "https://embed.skylinewebcams.com/img/1511.jpg",
+    "checkedAt": "2026-12-11T09:11:43.6907770Z"
+  },
+  {
+    "finalUrl": "https://embed.skylinewebcams.com/img/1520.jpg",
+    "csp": "",
+    "xFrameOptions": "",
+    "contentType": "image/jpeg",
+    "status": 200,
+    "url": "https://embed.skylinewebcams.com/img/1520.jpg",
+    "checkedAt": "2026-12-11T09:11:44.3144649Z"
+  },
+  {
+    "finalUrl": "https://embed.skylinewebcams.com/img/3203.jpg",
+    "csp": "",
+    "xFrameOptions": "",
+    "contentType": "image/jpeg",
+    "status": 200,
+    "url": "https://embed.skylinewebcams.com/img/3203.jpg",
+    "checkedAt": "2026-12-11T09:11:44.8169374Z"
+  },
+  {
+    "finalUrl": "https://embed.skylinewebcams.com/img/1445.jpg",
+    "csp": "",
+    "xFrameOptions": "",
+    "contentType": "image/jpeg",
+    "status": 200,
+    "url": "https://embed.skylinewebcams.com/img/1445.jpg",
+    "checkedAt": "2026-12-11T09:11:44.9149080Z"
+  },
+  {
+    "finalUrl": "https://embed.skylinewebcams.com/img/1510.jpg",
+    "csp": "",
+    "xFrameOptions": "",
+    "contentType": "image/jpeg",
+    "status": 200,
+    "url": "https://embed.skylinewebcams.com/img/1510.jpg",
+    "checkedAt": "2026-12-11T09:11:45.5184453Z"
+  },
+  {
+    "finalUrl": "https://embed.skylinewebcams.com/img/1586.jpg",
+    "csp": "",
+    "xFrameOptions": "",
+    "contentType": "image/jpeg",
+    "status": 200,
+    "url": "https://embed.skylinewebcams.com/img/1586.jpg",
+    "checkedAt": "2026-12-11T09:11:45.5493115Z"
+  },
+  {
+    "finalUrl": "https://embed.skylinewebcams.com/img/3235.jpg",
+    "csp": "",
+    "xFrameOptions": "",
+    "contentType": "image/jpeg",
+    "status": 200,
+    "url": "https://embed.skylinewebcams.com/img/3235.jpg",
+    "checkedAt": "2026-12-11T09:11:46.1846338Z"
+  },
+  {
+    "finalUrl": "https://embed.skylinewebcams.com/img/1606.jpg",
+    "csp": "",
+    "xFrameOptions": "",
+    "contentType": "image/jpeg",
+    "status": 200,
+    "url": "https://embed.skylinewebcams.com/img/1606.jpg",
+    "checkedAt": "2026-12-11T09:11:46.7615536Z"
+  },
+  {
+    "finalUrl": "https://embed.skylinewebcams.com/img/1396.jpg",
+    "csp": "",
+    "xFrameOptions": "",
+    "contentType": "image/jpeg",
+    "status": 200,
+    "url": "https://embed.skylinewebcams.com/img/1396.jpg",
+    "checkedAt": "2026-12-11T09:11:46.7561819Z"
+  },
+  {
+    "finalUrl": "https://embed.skylinewebcams.com/img/1639.jpg",
+    "csp": "",
+    "xFrameOptions": "",
+    "contentType": "image/jpeg",
+    "status": 200,
+    "url": "https://embed.skylinewebcams.com/img/1639.jpg",
+    "checkedAt": "2026-12-11T09:11:46.0047139Z"
+  },
+  {
+    "finalUrl": "https://embed.skylinewebcams.com/img/5338.jpg",
+    "csp": "",
+    "xFrameOptions": "",
+    "contentType": "image/jpeg",
+    "status": 200,
+    "url": "https://embed.skylinewebcams.com/img/5338.jpg",
+    "checkedAt": "2026-12-11T09:11:47.4367553Z"
+  },
+  {
+    "finalUrl": "https://embed.skylinewebcams.com/img/497.jpg",
+    "csp": "",
+    "xFrameOptions": "",
+    "contentType": "image/jpeg",
+    "status": 200,
+    "url": "https://embed.skylinewebcams.com/img/497.jpg",
+    "checkedAt": "2026-12-11T09:11:47.9339342Z"
+  },
+  {
+    "finalUrl": "https://embed.skylinewebcams.com/img/617.jpg",
+    "csp": "",
+    "xFrameOptions": "",
+    "contentType": "image/jpeg",
+    "status": 200,
+    "url": "https://embed.skylinewebcams.com/img/617.jpg",
+    "checkedAt": "2026-12-11T09:11:47.9384917Z"
+  },
+  {
+    "finalUrl": "https://embed.skylinewebcams.com/img/4241.jpg",
+    "csp": "",
+    "xFrameOptions": "",
+    "contentType": "image/jpeg",
+    "status": 200,
+    "url": "https://embed.skylinewebcams.com/img/4241.jpg",
+    "checkedAt": "2026-12-11T09:11:48.2082807Z"
+  },
+  {
+    "finalUrl": "https://embed.skylinewebcams.com/img/1085.jpg",
+    "csp": "",
+    "xFrameOptions": "",
+    "contentType": "image/jpeg",
+    "status": 200,
+    "url": "https://embed.skylinewebcams.com/img/1085.jpg",
+    "checkedAt": "2026-12-11T09:11:48.7394374Z"
+  },
+  {
+    "finalUrl": "https://embed.skylinewebcams.com/img/1353.jpg",
+    "csp": "",
+    "xFrameOptions": "",
+    "contentType": "image/jpeg",
+    "status": 200,
+    "url": "https://embed.skylinewebcams.com/img/1353.jpg",
+    "checkedAt": "2026-12-11T09:11:49.3679037Z"
+  },
+  {
+    "finalUrl": "https://embed.skylinewebcams.com/img/683.jpg",
+    "csp": "",
+    "xFrameOptions": "",
+    "contentType": "image/jpeg",
+    "status": 200,
+    "url": "https://embed.skylinewebcams.com/img/683.jpg",
+    "checkedAt": "2026-12-11T09:11:49.3790485Z"
+  },
+  {
+    "finalUrl": "https://embed.skylinewebcams.com/img/3786.jpg",
+    "csp": "",
+    "xFrameOptions": "",
+    "contentType": "image/jpeg",
+    "status": 200,
+    "url": "https://embed.skylinewebcams.com/img/3786.jpg",
+    "checkedAt": "2026-12-11T09:11:49.5982981Z"
+  },
+  {
+    "finalUrl": "https://embed.skylinewebcams.com/img/1272.jpg",
+    "csp": "",
+    "xFrameOptions": "",
+    "contentType": "image/jpeg",
+    "status": 200,
+    "url": "https://embed.skylinewebcams.com/img/1272.jpg",
+    "checkedAt": "2026-12-11T09:11:49.9434185Z"
+  },
+  {
+    "finalUrl": "https://embed.skylinewebcams.com/img/5723.jpg",
+    "csp": "",
+    "xFrameOptions": "",
+    "contentType": "image/jpeg",
+    "status": 200,
+    "url": "https://embed.skylinewebcams.com/img/5723.jpg",
+    "checkedAt": "2026-12-11T09:11:50.5575703Z"
+  },
+  {
+    "finalUrl": "https://embed.skylinewebcams.com/img/1721.jpg",
+    "csp": "",
+    "xFrameOptions": "",
+    "contentType": "image/jpeg",
+    "status": 200,
+    "url": "https://embed.skylinewebcams.com/img/1721.jpg",
+    "checkedAt": "2026-12-11T09:11:50.5869819Z"
+  },
+  {
+    "finalUrl": "https://embed.skylinewebcams.com/img/3696.jpg",
+    "csp": "",
+    "xFrameOptions": "",
+    "contentType": "image/jpeg",
+    "status": 200,
+    "url": "https://embed.skylinewebcams.com/img/3696.jpg",
+    "checkedAt": "2026-12-11T09:11:50.8537007Z"
+  },
+  {
+    "finalUrl": "https://embed.skylinewebcams.com/img/4855.jpg",
+    "csp": "",
+    "xFrameOptions": "",
+    "contentType": "image/jpeg",
+    "status": 200,
+    "url": "https://embed.skylinewebcams.com/img/4855.jpg",
+    "checkedAt": "2026-12-11T09:11:51.2807948Z"
+  },
+  {
+    "finalUrl": "https://embed.skylinewebcams.com/img/1093.jpg",
+    "csp": "",
+    "xFrameOptions": "",
+    "contentType": "image/jpeg",
+    "status": 200,
+    "url": "https://embed.skylinewebcams.com/img/1093.jpg",
+    "checkedAt": "2026-12-11T09:11:51.6836271Z"
+  },
+  {
+    "finalUrl": "https://embed.skylinewebcams.com/img/5309.jpg",
+    "csp": "",
+    "xFrameOptions": "",
+    "contentType": "image/jpeg",
+    "status": 200,
+    "url": "https://embed.skylinewebcams.com/img/5309.jpg",
+    "checkedAt": "2026-12-11T09:11:51.7334016Z"
+  },
+  {
+    "finalUrl": "https://embed.skylinewebcams.com/img/5846.jpg",
+    "csp": "",
+    "xFrameOptions": "",
+    "contentType": "image/jpeg",
+    "status": 200,
+    "url": "https://embed.skylinewebcams.com/img/5846.jpg",
+    "checkedAt": "2026-12-11T09:11:52.3501052Z"
+  },
+  {
+    "finalUrl": "https://embed.skylinewebcams.com/img/3713.jpg",
+    "csp": "",
+    "xFrameOptions": "",
+    "contentType": "image/jpeg",
+    "status": 200,
+    "url": "https://embed.skylinewebcams.com/img/3713.jpg",
+    "checkedAt": "2026-12-11T09:11:52.7728005Z"
+  },
+  {
+    "finalUrl": "https://embed.skylinewebcams.com/img/282.jpg",
+    "csp": "",
+    "xFrameOptions": "",
+    "contentType": "image/jpeg",
+    "status": 200,
+    "url": "https://embed.skylinewebcams.com/img/282.jpg",
+    "checkedAt": "2026-12-11T09:11:52.7401763Z"
+  },
+  {
+    "finalUrl": "https://embed.skylinewebcams.com/img/4801.jpg",
+    "csp": "",
+    "xFrameOptions": "",
+    "contentType": "image/jpeg",
+    "status": 200,
+    "url": "https://embed.skylinewebcams.com/img/4801.jpg",
+    "checkedAt": "2026-12-11T09:11:51.9898604Z"
+  },
+  {
+    "finalUrl": "https://embed.skylinewebcams.com/img/4206.jpg",
+    "csp": "",
+    "xFrameOptions": "",
+    "contentType": "image/jpeg",
+    "status": 200,
+    "url": "https://embed.skylinewebcams.com/img/4206.jpg",
+    "checkedAt": "2026-12-11T09:11:53.3825462Z"
+  },
+  {
+    "finalUrl": "https://embed.skylinewebcams.com/img/5968.jpg",
+    "csp": "",
+    "xFrameOptions": "",
+    "contentType": "image/jpeg",
+    "status": 200,
+    "url": "https://embed.skylinewebcams.com/img/5968.jpg",
+    "checkedAt": "2026-12-11T09:11:53.8463493Z"
+  },
+  {
+    "finalUrl": "https://embed.skylinewebcams.com/img/1382.jpg",
+    "csp": "",
+    "xFrameOptions": "",
+    "contentType": "image/jpeg",
+    "status": 200,
+    "url": "https://embed.skylinewebcams.com/img/1382.jpg",
+    "checkedAt": "2026-12-11T09:11:53.8561650Z"
+  },
+  {
+    "finalUrl": "https://embed.skylinewebcams.com/img/1361.jpg",
+    "csp": "",
+    "xFrameOptions": "",
+    "contentType": "image/jpeg",
+    "status": 200,
+    "url": "https://embed.skylinewebcams.com/img/1361.jpg",
+    "checkedAt": "2026-12-11T09:11:53.9728302Z"
+  },
+  {
+    "finalUrl": "https://embed.skylinewebcams.com/img/6304.jpg",
+    "csp": "",
+    "xFrameOptions": "",
+    "contentType": "image/jpeg",
+    "status": 200,
+    "url": "https://embed.skylinewebcams.com/img/6304.jpg",
+    "checkedAt": "2026-12-11T09:11:54.5317326Z"
+  },
+  {
+    "finalUrl": "https://embed.skylinewebcams.com/img/6223.jpg",
+    "csp": "",
+    "xFrameOptions": "",
+    "contentType": "image/jpeg",
+    "status": 200,
+    "url": "https://embed.skylinewebcams.com/img/6223.jpg",
+    "checkedAt": "2026-12-11T09:11:55.0938048Z"
+  },
+  {
+    "finalUrl": "https://embed.skylinewebcams.com/img/1203.jpg",
+    "csp": "",
+    "xFrameOptions": "",
+    "contentType": "image/jpeg",
+    "status": 200,
+    "url": "https://embed.skylinewebcams.com/img/1203.jpg",
+    "checkedAt": "2026-12-11T09:11:55.1028841Z"
+  },
+  {
+    "finalUrl": "https://embed.skylinewebcams.com/img/1482.jpg",
+    "csp": "",
+    "xFrameOptions": "",
+    "contentType": "image/jpeg",
+    "status": 200,
+    "url": "https://embed.skylinewebcams.com/img/1482.jpg",
+    "checkedAt": "2026-12-11T09:11:55.1751209Z"
+  },
+  {
+    "finalUrl": "https://embed.skylinewebcams.com/img/6091.jpg",
+    "csp": "",
+    "xFrameOptions": "",
+    "contentType": "image/jpeg",
+    "status": 200,
+    "url": "https://embed.skylinewebcams.com/img/6091.jpg",
+    "checkedAt": "2026-12-11T09:11:55.7513309Z"
+  },
+  {
+    "finalUrl": "https://embed.skylinewebcams.com/img/4485.jpg",
+    "csp": "",
+    "xFrameOptions": "",
+    "contentType": "image/jpeg",
+    "status": 200,
+    "url": "https://embed.skylinewebcams.com/img/4485.jpg",
+    "checkedAt": "2026-12-11T09:11:56.3213716Z"
+  },
+  {
+    "finalUrl": "https://embed.skylinewebcams.com/img/4826.jpg",
+    "csp": "",
+    "xFrameOptions": "",
+    "contentType": "image/jpeg",
+    "status": 200,
+    "url": "https://embed.skylinewebcams.com/img/4826.jpg",
+    "checkedAt": "2026-12-11T09:11:56.4154844Z"
+  },
+  {
+    "finalUrl": "https://embed.skylinewebcams.com/img/5016.jpg",
+    "csp": "",
+    "xFrameOptions": "",
+    "contentType": "image/jpeg",
+    "status": 200,
+    "url": "https://embed.skylinewebcams.com/img/5016.jpg",
+    "checkedAt": "2026-12-11T09:11:56.3819736Z"
+  },
+  {
+    "finalUrl": "https://embed.skylinewebcams.com/img/6159.jpg",
+    "csp": "",
+    "xFrameOptions": "",
+    "contentType": "image/jpeg",
+    "status": 200,
+    "url": "https://embed.skylinewebcams.com/img/6159.jpg",
+    "checkedAt": "2026-12-11T09:11:57.1182303Z"
+  },
+  {
+    "finalUrl": "https://embed.skylinewebcams.com/img/527.jpg",
+    "csp": "",
+    "xFrameOptions": "",
+    "contentType": "image/jpeg",
+    "status": 200,
+    "url": "https://embed.skylinewebcams.com/img/527.jpg",
+    "checkedAt": "2026-12-11T09:11:57.6098756Z"
+  },
+  {
+    "finalUrl": "https://embed.skylinewebcams.com/img/1113.jpg",
+    "csp": "",
+    "xFrameOptions": "",
+    "contentType": "image/jpeg",
+    "status": 200,
+    "url": "https://embed.skylinewebcams.com/img/1113.jpg",
+    "checkedAt": "2026-12-11T09:11:57.6596228Z"
+  },
+  {
+    "finalUrl": "https://embed.skylinewebcams.com/img/3256.jpg",
+    "csp": "",
+    "xFrameOptions": "",
+    "contentType": "image/jpeg",
+    "status": 200,
+    "url": "https://embed.skylinewebcams.com/img/3256.jpg",
+    "checkedAt": "2026-12-11T09:11:57.6422496Z"
+  },
+  {
+    "finalUrl": "https://embed.skylinewebcams.com/img/3031.jpg",
+    "csp": "",
+    "xFrameOptions": "",
+    "contentType": "image/jpeg",
+    "status": 200,
+    "url": "https://embed.skylinewebcams.com/img/3031.jpg",
+    "checkedAt": "2026-12-11T09:11:59.1479472Z"
+  },
+  {
+    "finalUrl": "https://embed.skylinewebcams.com/img/4501.jpg",
+    "csp": "",
+    "xFrameOptions": "",
+    "contentType": "image/jpeg",
+    "status": 200,
+    "url": "https://embed.skylinewebcams.com/img/4501.jpg",
+    "checkedAt": "2026-12-11T09:11:58.5763082Z"
+  },
+  {
+    "finalUrl": "https://embed.skylinewebcams.com/img/5578.jpg",
+    "csp": "",
+    "xFrameOptions": "",
+    "contentType": "image/jpeg",
+    "status": 200,
+    "url": "https://embed.skylinewebcams.com/img/5578.jpg",
+    "checkedAt": "2026-12-11T09:11:59.7128421Z"
+  },
+  {
+    "finalUrl": "https://embed.skylinewebcams.com/img/1215.jpg",
+    "csp": "",
+    "xFrameOptions": "",
+    "contentType": "image/jpeg",
+    "status": 200,
+    "url": "https://embed.skylinewebcams.com/img/1215.jpg",
+    "checkedAt": "2026-12-11T09:11:59.7076192Z"
+  },
+  {
+    "finalUrl": "https://embed.skylinewebcams.com/img/1437.jpg",
+    "csp": "",
+    "xFrameOptions": "",
+    "contentType": "image/jpeg",
+    "status": 200,
+    "url": "https://embed.skylinewebcams.com/img/1437.jpg",
+    "checkedAt": "2026-12-11T09:12:00.7411896Z"
+  },
+  {
+    "finalUrl": "https://embed.skylinewebcams.com/img/3034.jpg",
+    "csp": "",
+    "xFrameOptions": "",
+    "contentType": "image/jpeg",
+    "status": 200,
+    "url": "https://embed.skylinewebcams.com/img/3034.jpg",
+    "checkedAt": "2026-12-11T09:12:01.3623500Z"
+  },
+  {
+    "finalUrl": "https://embed.skylinewebcams.com/img/6050.jpg",
+    "csp": "",
+    "xFrameOptions": "",
+    "contentType": "image/jpeg",
+    "status": 200,
+    "url": "https://embed.skylinewebcams.com/img/6050.jpg",
+    "checkedAt": "2026-12-11T09:12:01.5658147Z"
+  },
+  {
+    "finalUrl": "https://embed.skylinewebcams.com/img/6156.jpg",
+    "csp": "",
+    "xFrameOptions": "",
+    "contentType": "image/jpeg",
+    "status": 200,
+    "url": "https://embed.skylinewebcams.com/img/6156.jpg",
+    "checkedAt": "2026-12-11T09:12:01.5748901Z"
+  },
+  {
+    "finalUrl": "https://embed.skylinewebcams.com/img/2379.jpg",
+    "csp": "",
+    "xFrameOptions": "",
+    "contentType": "image/jpeg",
+    "status": 200,
+    "url": "https://embed.skylinewebcams.com/img/2379.jpg",
+    "checkedAt": "2026-12-11T09:12:03.0622396Z"
+  },
+  {
+    "finalUrl": "https://embed.skylinewebcams.com/img/1330.jpg",
+    "csp": "",
+    "xFrameOptions": "",
+    "contentType": "image/jpeg",
+    "status": 200,
+    "url": "https://embed.skylinewebcams.com/img/1330.jpg",
+    "checkedAt": "2026-12-11T09:12:03.6486393Z"
+  },
+  {
+    "finalUrl": "https://embed.skylinewebcams.com/img/4008.jpg",
+    "csp": "",
+    "xFrameOptions": "",
+    "contentType": "image/jpeg",
+    "status": 200,
+    "url": "https://embed.skylinewebcams.com/img/4008.jpg",
+    "checkedAt": "2026-12-11T09:12:03.8272193Z"
+  },
+  {
+    "finalUrl": "https://embed.skylinewebcams.com/img/1354.jpg",
+    "csp": "",
+    "xFrameOptions": "",
+    "contentType": "image/jpeg",
+    "status": 200,
+    "url": "https://embed.skylinewebcams.com/img/1354.jpg",
+    "checkedAt": "2026-12-11T09:12:04.3565027Z"
+  },
+  {
+    "finalUrl": "https://embed.skylinewebcams.com/img/469.jpg",
+    "csp": "",
+    "xFrameOptions": "",
+    "contentType": "image/jpeg",
+    "status": 200,
+    "url": "https://embed.skylinewebcams.com/img/469.jpg",
+    "checkedAt": "2026-12-11T09:12:04.3889950Z"
+  },
+  {
+    "finalUrl": "https://embed.skylinewebcams.com/img/4825.jpg",
+    "csp": "",
+    "xFrameOptions": "",
+    "contentType": "image/jpeg",
+    "status": 200,
+    "url": "https://embed.skylinewebcams.com/img/4825.jpg",
+    "checkedAt": "2026-12-11T09:12:04.8889199Z"
+  },
+  {
+    "finalUrl": "https://embed.skylinewebcams.com/img/4862.jpg",
+    "csp": "",
+    "xFrameOptions": "",
+    "contentType": "image/jpeg",
+    "status": 200,
+    "url": "https://embed.skylinewebcams.com/img/4862.jpg",
+    "checkedAt": "2026-12-11T09:12:05.0076653Z"
+  },
+  {
+    "finalUrl": "https://embed.skylinewebcams.com/img/5469.jpg",
+    "csp": "",
+    "xFrameOptions": "",
+    "contentType": "image/jpeg",
+    "status": 200,
+    "url": "https://embed.skylinewebcams.com/img/5469.jpg",
+    "checkedAt": "2026-12-11T09:12:05.6098506Z"
+  },
+  {
+    "finalUrl": "https://embed.skylinewebcams.com/img/3465.jpg",
+    "csp": "",
+    "xFrameOptions": "",
+    "contentType": "image/jpeg",
+    "status": 200,
+    "url": "https://embed.skylinewebcams.com/img/3465.jpg",
+    "checkedAt": "2026-12-11T09:12:05.6564305Z"
+  },
+  {
+    "finalUrl": "https://embed.skylinewebcams.com/img/1550.jpg",
+    "csp": "",
+    "xFrameOptions": "",
+    "contentType": "image/jpeg",
+    "status": 200,
+    "url": "https://embed.skylinewebcams.com/img/1550.jpg",
+    "checkedAt": "2026-12-11T09:12:06.1344335Z"
+  },
+  {
+    "finalUrl": "https://embed.skylinewebcams.com/img/166.jpg",
+    "csp": "",
+    "xFrameOptions": "",
+    "contentType": "image/jpeg",
+    "status": 200,
+    "url": "https://embed.skylinewebcams.com/img/166.jpg",
+    "checkedAt": "2026-12-11T09:12:06.3092952Z"
+  },
+  {
+    "finalUrl": "https://embed.skylinewebcams.com/img/1657.jpg",
+    "csp": "",
+    "xFrameOptions": "",
+    "contentType": "image/jpeg",
+    "status": 200,
+    "url": "https://embed.skylinewebcams.com/img/1657.jpg",
+    "checkedAt": "2026-12-11T09:12:06.9088455Z"
+  },
+  {
+    "finalUrl": "https://embed.skylinewebcams.com/img/6048.jpg",
+    "csp": "",
+    "xFrameOptions": "",
+    "contentType": "image/jpeg",
+    "status": 200,
+    "url": "https://embed.skylinewebcams.com/img/6048.jpg",
+    "checkedAt": "2026-12-11T09:12:07.5637820Z"
+  },
+  {
+    "finalUrl": "https://embed.skylinewebcams.com/img/258.jpg",
+    "csp": "",
+    "xFrameOptions": "",
+    "contentType": "image/jpeg",
+    "status": 200,
+    "url": "https://embed.skylinewebcams.com/img/258.jpg",
+    "checkedAt": "2026-12-11T09:12:07.3947397Z"
+  },
+  {
+    "finalUrl": "https://embed.skylinewebcams.com/img/425.jpg",
+    "csp": "",
+    "xFrameOptions": "",
+    "contentType": "image/jpeg",
+    "status": 200,
+    "url": "https://embed.skylinewebcams.com/img/425.jpg",
+    "checkedAt": "2026-12-11T09:12:08.1878228Z"
+  },
+  {
+    "finalUrl": "https://embed.skylinewebcams.com/img/3743.jpg",
+    "csp": "",
+    "xFrameOptions": "",
+    "contentType": "image/jpeg",
+    "status": 200,
+    "url": "https://embed.skylinewebcams.com/img/3743.jpg",
+    "checkedAt": "2026-12-11T09:12:06.9159785Z"
+  },
+  {
+    "finalUrl": "https://embed.skylinewebcams.com/img/3783.jpg",
+    "csp": "",
+    "xFrameOptions": "",
+    "contentType": "image/jpeg",
+    "status": 200,
+    "url": "https://embed.skylinewebcams.com/img/3783.jpg",
+    "checkedAt": "2026-12-11T09:12:09.3521492Z"
+  },
+  {
+    "finalUrl": "https://embed.skylinewebcams.com/img/5735.jpg",
+    "csp": "",
+    "xFrameOptions": "",
+    "contentType": "image/jpeg",
+    "status": 200,
+    "url": "https://embed.skylinewebcams.com/img/5735.jpg",
+    "checkedAt": "2026-12-11T09:12:08.8877681Z"
+  },
+  {
+    "finalUrl": "https://embed.skylinewebcams.com/img/4502.jpg",
+    "csp": "",
+    "xFrameOptions": "",
+    "contentType": "image/jpeg",
+    "status": 200,
+    "url": "https://embed.skylinewebcams.com/img/4502.jpg",
+    "checkedAt": "2026-12-11T09:12:10.6676834Z"
+  },
+  {
+    "finalUrl": "https://embed.skylinewebcams.com/img/3843.jpg",
+    "csp": "",
+    "xFrameOptions": "",
+    "contentType": "image/jpeg",
+    "status": 200,
+    "url": "https://embed.skylinewebcams.com/img/3843.jpg",
+    "checkedAt": "2026-12-11T09:12:09.7673092Z"
+  },
+  {
+    "finalUrl": "https://embed.skylinewebcams.com/img/6108.jpg",
+    "csp": "",
+    "xFrameOptions": "",
+    "contentType": "image/jpeg",
+    "status": 200,
+    "url": "https://embed.skylinewebcams.com/img/6108.jpg",
+    "checkedAt": "2026-12-11T09:12:10.8296102Z"
+  },
+  {
+    "finalUrl": "https://embed.skylinewebcams.com/img/5166.jpg",
+    "csp": "",
+    "xFrameOptions": "",
+    "contentType": "image/jpeg",
+    "status": 200,
+    "url": "https://embed.skylinewebcams.com/img/5166.jpg",
+    "checkedAt": "2026-12-11T09:12:09.4202919Z"
+  },
+  {
+    "finalUrl": "https://embed.skylinewebcams.com/img/3736.jpg",
+    "csp": "",
+    "xFrameOptions": "",
+    "contentType": "image/jpeg",
+    "status": 200,
+    "url": "https://embed.skylinewebcams.com/img/3736.jpg",
+    "checkedAt": "2026-12-11T09:12:11.9860300Z"
+  },
+  {
+    "finalUrl": "https://embed.skylinewebcams.com/img/6198.jpg",
+    "csp": "",
+    "xFrameOptions": "",
+    "contentType": "image/jpeg",
+    "status": 200,
+    "url": "https://embed.skylinewebcams.com/img/6198.jpg",
+    "checkedAt": "2026-12-11T09:12:12.0347584Z"
+  },
+  {
+    "finalUrl": "https://embed.skylinewebcams.com/img/4556.jpg",
+    "csp": "",
+    "xFrameOptions": "",
+    "contentType": "image/jpeg",
+    "status": 200,
+    "url": "https://embed.skylinewebcams.com/img/4556.jpg",
+    "checkedAt": "2026-12-11T09:12:12.0987164Z"
+  },
+  {
+    "finalUrl": "https://embed.skylinewebcams.com/img/5911.jpg",
+    "csp": "",
+    "xFrameOptions": "",
+    "contentType": "image/jpeg",
+    "status": 200,
+    "url": "https://embed.skylinewebcams.com/img/5911.jpg",
+    "checkedAt": "2026-12-11T09:12:12.5892947Z"
+  },
+  {
+    "finalUrl": "https://www.youtube-nocookie.com/embed/_0wPODlF9wU",
+    "csp": "base-uri 'self';object-src 'none';script-src 'report-sample' 'nonce-EusmZqmo3La3wjfbBzfCjQ' 'unsafe-inline' 'strict-dynamic' https: http: 'unsafe-eval';report-uri https://csp.withgoogle.com/csp/youtube_other/strict;require-trusted-types-for 'script'",
+    "xFrameOptions": "",
+    "oembed": {
+      "author_name": "CanmoreAlberta.com",
+      "author_url": "https://www.youtube.com/@canmorealbertavideos",
+      "title": "Main Street Livecam, Canmore, Alberta"
+    },
+    "contentType": "text/html; charset=utf-8",
+    "status": 200,
+    "url": "https://www.youtube-nocookie.com/embed/_0wPODlF9wU",
+    "checkedAt": "2026-12-11T09:12:13.1958526Z"
+  },
+  {
+    "finalUrl": "https://www.youtube-nocookie.com/embed/gXKuUyKt8mc",
+    "csp": "base-uri 'self';object-src 'none';script-src 'report-sample' 'nonce-G8OZtrU8IQ3rKIvlMDHd9w' 'unsafe-inline' 'strict-dynamic' https: http: 'unsafe-eval';report-uri https://csp.withgoogle.com/csp/youtube_other/strict;require-trusted-types-for 'script'",
+    "xFrameOptions": "",
+    "oembed": {
+      "author_name": "USGS",
+      "author_url": "https://www.youtube.com/@usgs",
+      "title": "[V3cam] Kīlauea volcano, Hawaii (south Halemaʻumaʻu crater)"
+    },
+    "contentType": "text/html; charset=utf-8",
+    "status": 200,
+    "url": "https://www.youtube-nocookie.com/embed/gXKuUyKt8mc",
+    "checkedAt": "2026-12-11T09:12:13.2217524Z"
+  },
+  {
+    "finalUrl": "https://www.youtube-nocookie.com/embed/-Fe7o0j58_s",
+    "csp": "base-uri 'self';object-src 'none';script-src 'report-sample' 'nonce-Dn_pMH1-wkCEZU3yDMZMWw' 'unsafe-inline' 'strict-dynamic' https: http: 'unsafe-eval';report-uri https://csp.withgoogle.com/csp/youtube_other/strict;require-trusted-types-for 'script'",
+    "xFrameOptions": "",
+    "oembed": {
+      "author_name": "CanmoreAlberta.com",
+      "author_url": "https://www.youtube.com/@canmorealbertavideos",
+      "title": "Railway Avenue Livecam, Canmore, Alberta"
+    },
+    "contentType": "text/html; charset=utf-8",
+    "status": 200,
+    "url": "https://www.youtube-nocookie.com/embed/-Fe7o0j58_s",
+    "checkedAt": "2026-12-11T09:12:13.2695937Z"
+  },
+  {
+    "finalUrl": "https://www.youtube-nocookie.com/embed/4sQQk4GcV8E",
+    "csp": "base-uri 'self';object-src 'none';script-src 'report-sample' 'nonce-BMJ_M-ysfo0LXrfdoPNfVg' 'unsafe-inline' 'strict-dynamic' https: http: 'unsafe-eval';report-uri https://csp.withgoogle.com/csp/youtube_other/strict;require-trusted-types-for 'script'",
+    "xFrameOptions": "",
+    "oembed": {
+      "author_name": "Ozolio Live",
+      "author_url": "https://www.youtube.com/@ozolio_live",
+      "title": "LIVE Grouse Mountain Webcam | Ski & Snow Conditions | Vancouver, BC, Canada"
+    },
+    "contentType": "text/html; charset=utf-8",
+    "status": 200,
+    "url": "https://www.youtube-nocookie.com/embed/4sQQk4GcV8E",
+    "checkedAt": "2026-12-11T09:12:13.9534465Z"
+  },
+  {
+    "finalUrl": "https://www.youtube-nocookie.com/embed/IEhDUXECe_k",
+    "csp": "base-uri 'self';object-src 'none';script-src 'report-sample' 'nonce-nsOrmfPwhmgMmY925Qt_aw' 'unsafe-inline' 'strict-dynamic' https: http: 'unsafe-eval';report-uri https://csp.withgoogle.com/csp/youtube_other/strict;require-trusted-types-for 'script'",
+    "xFrameOptions": "",
+    "oembed": {
+      "author_name": "GoWhistler",
+      "author_url": "https://www.youtube.com/@GoWhistler",
+      "title": "Whistler Olympic Plaza"
+    },
+    "contentType": "text/html; charset=utf-8",
+    "status": 200,
+    "url": "https://www.youtube-nocookie.com/embed/IEhDUXECe_k",
+    "checkedAt": "2026-12-11T09:12:15.4551392Z"
+  },
+  {
+    "finalUrl": "https://www.youtube-nocookie.com/embed/RdRmXqnBZ-c",
+    "csp": "base-uri 'self';object-src 'none';script-src 'report-sample' 'nonce-Kd0WRXirjotEKz_RALeSPA' 'unsafe-inline' 'strict-dynamic' https: http: 'unsafe-eval';report-uri https://csp.withgoogle.com/csp/youtube_other/strict;require-trusted-types-for 'script'",
+    "xFrameOptions": "",
+    "oembed": {
+      "author_name": "CanmoreAlberta.com",
+      "author_url": "https://www.youtube.com/@canmorealbertavideos",
+      "title": "Ha Ling Peak from the Drake Pub and Inn"
+    },
+    "contentType": "text/html; charset=utf-8",
+    "status": 200,
+    "url": "https://www.youtube-nocookie.com/embed/RdRmXqnBZ-c",
+    "checkedAt": "2026-12-11T09:12:15.4623945Z"
+  },
+  {
+    "finalUrl": "https://www.youtube-nocookie.com/embed/1wSx4q4xzFU",
+    "csp": "base-uri 'self';object-src 'none';script-src 'report-sample' 'nonce-a23USojipPso9CrWpIIMbA' 'unsafe-inline' 'strict-dynamic' https: http: 'unsafe-eval';report-uri https://csp.withgoogle.com/csp/youtube_other/strict;require-trusted-types-for 'script'",
+    "xFrameOptions": "",
+    "oembed": {
+      "author_name": "Ministerio de Medio Ambiente",
+      "author_url": "https://www.youtube.com/@medioambientesv",
+      "title": "Volcán Chaparrastique"
+    },
+    "contentType": "text/html; charset=utf-8",
+    "status": 200,
+    "url": "https://www.youtube-nocookie.com/embed/1wSx4q4xzFU",
+    "checkedAt": "2026-12-11T09:12:15.5282838Z"
+  },
+  {
+    "finalUrl": "https://www.youtube-nocookie.com/embed/JViQ_cai7aQ",
+    "csp": "require-trusted-types-for 'script';base-uri 'self';object-src 'none';script-src 'report-sample' 'nonce-LJrGfxdvuoo-RXclDxYiSQ' 'unsafe-inline' 'strict-dynamic' https: http: 'unsafe-eval';report-uri https://csp.withgoogle.com/csp/youtube_other/strict",
+    "xFrameOptions": "",
+    "oembed": {
+      "author_name": "Mad River Glen Vermont",
+      "author_url": "https://www.youtube.com/@madriverglenvermont",
+      "title": "Mad River Glen Birdcage"
+    },
+    "contentType": "text/html; charset=utf-8",
+    "status": 200,
+    "url": "https://www.youtube-nocookie.com/embed/JViQ_cai7aQ",
+    "checkedAt": "2026-12-11T09:12:16.0147912Z"
+  },
+  {
+    "finalUrl": "https://www.youtube-nocookie.com/embed/0GKH_DSg_v0",
+    "csp": "base-uri 'self';object-src 'none';script-src 'report-sample' 'nonce-USD7j_BCGmem8WfXq7aPTQ' 'unsafe-inline' 'strict-dynamic' https: http: 'unsafe-eval';report-uri https://csp.withgoogle.com/csp/youtube_other/strict;require-trusted-types-for 'script'",
+    "xFrameOptions": "",
+    "oembed": {
+      "author_name": "Elevated Properties",
+      "author_url": "https://www.youtube.com/@elevatedproperties8664",
+      "title": "SteamboatElevated.com - Elevated Properties Steamboat Webcam"
+    },
+    "contentType": "text/html; charset=utf-8",
+    "status": 200,
+    "url": "https://www.youtube-nocookie.com/embed/0GKH_DSg_v0",
+    "checkedAt": "2026-12-11T09:12:17.3523544Z"
+  },
+  {
+    "finalUrl": "https://www.youtube-nocookie.com/embed/DYIAd-5x48w",
+    "csp": "require-trusted-types-for 'script';base-uri 'self';object-src 'none';script-src 'report-sample' 'nonce-EiAakRvIw01KQB13ipsaGw' 'unsafe-inline' 'strict-dynamic' https: http: 'unsafe-eval';report-uri https://csp.withgoogle.com/csp/youtube_other/strict",
+    "xFrameOptions": "",
+    "oembed": {
+      "author_name": "Caberfae Peaks",
+      "author_url": "https://www.youtube.com/@caberfaepeaks186",
+      "title": "Caberfae Peaks- East Peak Triple"
+    },
+    "contentType": "text/html; charset=utf-8",
+    "status": 200,
+    "url": "https://www.youtube-nocookie.com/embed/DYIAd-5x48w",
+    "checkedAt": "2026-12-11T09:12:17.5050327Z"
+  },
+  {
+    "finalUrl": "https://www.youtube-nocookie.com/embed/Uppii4hIVQs",
+    "csp": "require-trusted-types-for 'script';base-uri 'self';object-src 'none';script-src 'report-sample' 'nonce-675CbhsLP7S4IlXcaztOhg' 'unsafe-inline' 'strict-dynamic' https: http: 'unsafe-eval';report-uri https://csp.withgoogle.com/csp/youtube_other/strict",
+    "xFrameOptions": "",
+    "oembed": {
+      "author_name": "Arizona Snowbowl",
+      "author_url": "https://www.youtube.com/@arizonasnowbowl",
+      "title": "Arizona Snowbowl - Hart Prarie and Aspen"
+    },
+    "contentType": "text/html; charset=utf-8",
+    "status": 200,
+    "url": "https://www.youtube-nocookie.com/embed/Uppii4hIVQs",
+    "checkedAt": "2026-12-11T09:12:18.3722134Z"
+  },
+  {
+    "finalUrl": "https://www.youtube-nocookie.com/embed/2UJDLWcSADk",
+    "csp": "base-uri 'self';object-src 'none';script-src 'report-sample' 'nonce-3h2wTM1_zL7arlIbEUCCxw' 'unsafe-inline' 'strict-dynamic' https: http: 'unsafe-eval';report-uri https://csp.withgoogle.com/csp/youtube_other/strict;require-trusted-types-for 'script'",
+    "xFrameOptions": "",
+    "oembed": {
+      "author_name": "Steamboat Resort",
+      "author_url": "https://www.youtube.com/@SteamboatResort",
+      "title": "Steamboat Square Cam"
+    },
+    "contentType": "text/html; charset=utf-8",
+    "status": 200,
+    "url": "https://www.youtube-nocookie.com/embed/2UJDLWcSADk",
+    "checkedAt": "2026-12-11T09:12:17.4233823Z"
+  },
+  {
+    "finalUrl": "https://www.youtube-nocookie.com/embed/VyGR7BQvoUY",
+    "csp": "require-trusted-types-for 'script';base-uri 'self';object-src 'none';script-src 'report-sample' 'nonce-uURnu_waoTdo1sgYUHXrrw' 'unsafe-inline' 'strict-dynamic' https: http: 'unsafe-eval';report-uri https://csp.withgoogle.com/csp/youtube_other/strict",
+    "xFrameOptions": "",
+    "oembed": {
+      "author_name": "Boyne Mountain Resort",
+      "author_url": "https://www.youtube.com/@BoyneMountainResort",
+      "title": "SkyBridge at Disciples Overlook"
+    },
+    "contentType": "text/html; charset=utf-8",
+    "status": 200,
+    "url": "https://www.youtube-nocookie.com/embed/VyGR7BQvoUY",
+    "checkedAt": "2026-12-11T09:12:20.4131750Z"
+  },
+  {
+    "finalUrl": "https://www.youtube-nocookie.com/embed/DyvzXyJ_fVg",
+    "csp": "require-trusted-types-for 'script';base-uri 'self';object-src 'none';script-src 'report-sample' 'nonce-XUmg1n8b6tKzfRakZYK0jw' 'unsafe-inline' 'strict-dynamic' https: http: 'unsafe-eval';report-uri https://csp.withgoogle.com/csp/youtube_other/strict",
+    "xFrameOptions": "",
+    "oembed": {
+      "author_name": "See Jackson Hole",
+      "author_url": "https://www.youtube.com/@Seejh",
+      "title": "Togwotee Mountain Lodge - SeeJH.ai"
+    },
+    "contentType": "text/html; charset=utf-8",
+    "status": 200,
+    "url": "https://www.youtube-nocookie.com/embed/DyvzXyJ_fVg",
+    "checkedAt": "2026-12-11T09:12:20.6356955Z"
+  },
+  {
+    "finalUrl": "https://www.youtube-nocookie.com/embed/4yNO6-W-n2A",
+    "csp": "require-trusted-types-for 'script';base-uri 'self';object-src 'none';script-src 'report-sample' 'nonce-EaKhlsQvW31uyWL_CGC26w' 'unsafe-inline' 'strict-dynamic' https: http: 'unsafe-eval';report-uri https://csp.withgoogle.com/csp/youtube_other/strict",
+    "xFrameOptions": "",
+    "oembed": {
+      "author_name": "Sugarloaf",
+      "author_url": "https://www.youtube.com/@Sugarloafers",
+      "title": "Sugarloaf Webcam - Top of Skyline"
+    },
+    "contentType": "text/html; charset=utf-8",
+    "status": 200,
+    "url": "https://www.youtube-nocookie.com/embed/4yNO6-W-n2A",
+    "checkedAt": "2026-12-11T09:12:20.7922623Z"
+  },
+  {
+    "finalUrl": "https://www.youtube-nocookie.com/embed/Y2VfyLoTO0c",
+    "csp": "require-trusted-types-for 'script';base-uri 'self';object-src 'none';script-src 'report-sample' 'nonce-CkSPxzY5g4kG3LEyn1sJvQ' 'unsafe-inline' 'strict-dynamic' https: http: 'unsafe-eval';report-uri https://csp.withgoogle.com/csp/youtube_other/strict",
+    "xFrameOptions": "",
+    "oembed": {
+      "author_name": "Stein Eriksen Lodge",
+      "author_url": "https://www.youtube.com/@SteinEriksenLodge",
+      "title": "Steinlodge SkiCam"
+    },
+    "contentType": "text/html; charset=utf-8",
+    "status": 200,
+    "url": "https://www.youtube-nocookie.com/embed/Y2VfyLoTO0c",
+    "checkedAt": "2026-12-11T09:12:20.7877398Z"
+  },
+  {
+    "finalUrl": "https://www.youtube-nocookie.com/embed/wERYKNSUFAA",
+    "csp": "require-trusted-types-for 'script';base-uri 'self';object-src 'none';script-src 'report-sample' 'nonce-dZ8vgmdZKd1xt8ELbpXU0Q' 'unsafe-inline' 'strict-dynamic' https: http: 'unsafe-eval';report-uri https://csp.withgoogle.com/csp/youtube_other/strict",
+    "xFrameOptions": "",
+    "oembed": {
+      "author_name": "Mountain High",
+      "author_url": "https://www.youtube.com/@MountainHighResort",
+      "title": "Mountain High West Base Live"
+    },
+    "contentType": "text/html; charset=utf-8",
+    "status": 200,
+    "url": "https://www.youtube-nocookie.com/embed/wERYKNSUFAA",
+    "checkedAt": "2026-12-11T09:12:22.7763118Z"
+  },
+  {
+    "finalUrl": "https://www.youtube-nocookie.com/embed/mHTTPNYltZo",
+    "csp": "require-trusted-types-for 'script';base-uri 'self';object-src 'none';script-src 'report-sample' 'nonce-1jtgVdxurVZK_jr6Lg2tMQ' 'unsafe-inline' 'strict-dynamic' https: http: 'unsafe-eval';report-uri https://csp.withgoogle.com/csp/youtube_other/strict",
+    "xFrameOptions": "",
+    "oembed": {
+      "author_name": "Breckenridge Associates Real Estate",
+      "author_url": "https://www.youtube.com/@breckenridgeassociatesreal638",
+      "title": "Breckenridge Ski Area and Mountain Cam by Breckenridge Associates"
+    },
+    "contentType": "text/html; charset=utf-8",
+    "status": 200,
+    "url": "https://www.youtube-nocookie.com/embed/mHTTPNYltZo",
+    "checkedAt": "2026-12-11T09:12:22.9164813Z"
+  },
+  {
+    "finalUrl": "https://www.youtube-nocookie.com/embed/uM-oftYVFGA",
+    "csp": "base-uri 'self';object-src 'none';script-src 'report-sample' 'nonce-UgNNJiWIEhsKeA_DljJ6lg' 'unsafe-inline' 'strict-dynamic' https: http: 'unsafe-eval';report-uri https://csp.withgoogle.com/csp/youtube_other/strict;require-trusted-types-for 'script'",
+    "xFrameOptions": "",
+    "oembed": {
+      "author_name": "ATCCommunications",
+      "author_url": "https://www.youtube.com/@ATCCommunications",
+      "title": "Pomerelle Mountain Ski Resort Webcam - Hosted by ATC Communications Fiber Internet"
+    },
+    "contentType": "text/html; charset=utf-8",
+    "status": 200,
+    "url": "https://www.youtube-nocookie.com/embed/uM-oftYVFGA",
+    "checkedAt": "2026-12-11T09:12:23.0416523Z"
+  },
+  {
+    "finalUrl": "https://www.youtube-nocookie.com/embed/h1oeDxnOebM",
+    "csp": "base-uri 'self';object-src 'none';script-src 'report-sample' 'nonce-DjgZZ88gMD2llbd5Ss9efw' 'unsafe-inline' 'strict-dynamic' https: http: 'unsafe-eval';report-uri https://csp.withgoogle.com/csp/youtube_other/strict;require-trusted-types-for 'script'",
+    "xFrameOptions": "",
+    "oembed": {
+      "author_name": "Three Rivers Parks",
+      "author_url": "https://www.youtube.com/@ThreeRiversParks",
+      "title": "LIVE Snow Cam @ Hyland Hills - Bloomington, Minnesota"
+    },
+    "contentType": "text/html; charset=utf-8",
+    "status": 200,
+    "url": "https://www.youtube-nocookie.com/embed/h1oeDxnOebM",
+    "checkedAt": "2026-12-11T09:12:23.8183026Z"
+  },
+  {
+    "finalUrl": "https://www.youtube-nocookie.com/embed/XLP41GH-amE",
+    "csp": "require-trusted-types-for 'script';base-uri 'self';object-src 'none';script-src 'report-sample' 'nonce-QkhZrqMmYl6H8HLPTHgqSQ' 'unsafe-inline' 'strict-dynamic' https: http: 'unsafe-eval';report-uri https://csp.withgoogle.com/csp/youtube_other/strict",
+    "xFrameOptions": "",
+    "oembed": {
+      "author_name": "Mount Washington Observatory",
+      "author_url": "https://www.youtube.com/@MWOBS",
+      "title": "Mount Washington Observatory Observation Deck Cam"
+    },
+    "contentType": "text/html; charset=utf-8",
+    "status": 200,
+    "url": "https://www.youtube-nocookie.com/embed/XLP41GH-amE",
+    "checkedAt": "2026-12-11T09:12:24.4533800Z"
+  },
+  {
+    "finalUrl": "https://www.youtube-nocookie.com/embed/Dt_WhmxV0yE",
+    "csp": "base-uri 'self';object-src 'none';script-src 'report-sample' 'nonce-0hMciQeZ9IbS5NIF471XwA' 'unsafe-inline' 'strict-dynamic' https: http: 'unsafe-eval';report-uri https://csp.withgoogle.com/csp/youtube_other/strict;require-trusted-types-for 'script'",
+    "xFrameOptions": "",
+    "oembed": {
+      "author_name": "Winter Park Resort",
+      "author_url": "https://www.youtube.com/@WPResort",
+      "title": "Snoasis @ Winter Park Resort"
+    },
+    "contentType": "text/html; charset=utf-8",
+    "status": 200,
+    "url": "https://www.youtube-nocookie.com/embed/Dt_WhmxV0yE",
+    "checkedAt": "2026-12-11T09:12:24.9052462Z"
+  },
+  {
+    "finalUrl": "https://www.youtube-nocookie.com/embed/lyN2JG7zowo",
+    "csp": "require-trusted-types-for 'script';base-uri 'self';object-src 'none';script-src 'report-sample' 'nonce-rpkOXK3_grF7mNk0fHxHUA' 'unsafe-inline' 'strict-dynamic' https: http: 'unsafe-eval';report-uri https://csp.withgoogle.com/csp/youtube_other/strict",
+    "xFrameOptions": "",
+    "oembed": {
+      "author_name": "Mt. Bachelor",
+      "author_url": "https://www.youtube.com/@mtbachelor",
+      "title": "Mt Bachelor - Mid Mountain"
+    },
+    "contentType": "text/html; charset=utf-8",
+    "status": 200,
+    "url": "https://www.youtube-nocookie.com/embed/lyN2JG7zowo",
+    "checkedAt": "2026-12-11T09:12:24.8732364Z"
+  },
+  {
+    "finalUrl": "https://www.youtube-nocookie.com/embed/vyWAzJAWv4w",
+    "csp": "require-trusted-types-for 'script';base-uri 'self';object-src 'none';script-src 'report-sample' 'nonce-uKLks85ItFQHJIxbipNIvQ' 'unsafe-inline' 'strict-dynamic' https: http: 'unsafe-eval';report-uri https://csp.withgoogle.com/csp/youtube_other/strict",
+    "xFrameOptions": "",
+    "oembed": {
+      "author_name": "Winter Park Resort",
+      "author_url": "https://www.youtube.com/@WPResort",
+      "title": "Base Cam @ Winter Park Resort"
+    },
+    "contentType": "text/html; charset=utf-8",
+    "status": 200,
+    "url": "https://www.youtube-nocookie.com/embed/vyWAzJAWv4w",
+    "checkedAt": "2026-12-11T09:12:25.7436602Z"
+  },
+  {
+    "finalUrl": "https://www.youtube-nocookie.com/embed/wVOqgmbvCrY",
+    "csp": "require-trusted-types-for 'script';base-uri 'self';object-src 'none';script-src 'report-sample' 'nonce-s6XHGEsNTS2p18_IiHhYbw' 'unsafe-inline' 'strict-dynamic' https: http: 'unsafe-eval';report-uri https://csp.withgoogle.com/csp/youtube_other/strict",
+    "xFrameOptions": "",
+    "oembed": {
+      "author_name": "Mad River Glen Vermont",
+      "author_url": "https://www.youtube.com/@madriverglenvermont",
+      "title": "Mad River Glen Single Chair Base Area"
+    },
+    "contentType": "text/html; charset=utf-8",
+    "status": 200,
+    "url": "https://www.youtube-nocookie.com/embed/wVOqgmbvCrY",
+    "checkedAt": "2026-12-11T09:12:27.0641536Z"
+  },
+  {
+    "finalUrl": "https://www.youtube-nocookie.com/embed/zOJ4lPwPeRA",
+    "csp": "base-uri 'self';object-src 'none';script-src 'report-sample' 'nonce-9CkwCtwaqUWU0QfB6exR4g' 'unsafe-inline' 'strict-dynamic' https: http: 'unsafe-eval';report-uri https://csp.withgoogle.com/csp/youtube_other/strict;require-trusted-types-for 'script'",
+    "xFrameOptions": "",
+    "oembed": {
+      "author_name": "Mount Washington Cog Railway",
+      "author_url": "https://www.youtube.com/@MountWashingtonCogRailway",
+      "title": "Mount Washington Cog Railway Live Webcam"
+    },
+    "contentType": "text/html; charset=utf-8",
+    "status": 200,
+    "url": "https://www.youtube-nocookie.com/embed/zOJ4lPwPeRA",
+    "checkedAt": "2026-12-11T09:12:27.1930019Z"
+  },
+  {
+    "finalUrl": "https://www.youtube-nocookie.com/embed/EVs4CG-eSto",
+    "csp": "require-trusted-types-for 'script';base-uri 'self';object-src 'none';script-src 'report-sample' 'nonce-TeTWhXuGQrydLTErgSk5Jw' 'unsafe-inline' 'strict-dynamic' https: http: 'unsafe-eval';report-uri https://csp.withgoogle.com/csp/youtube_other/strict",
+    "xFrameOptions": "",
+    "oembed": {
+      "author_name": "Boone and Crockett Club",
+      "author_url": "https://www.youtube.com/@BooneCrockettClub",
+      "title": "Boone and Crockett Club's Theodore Roosevelt Memorial Ranch"
+    },
+    "contentType": "text/html; charset=utf-8",
+    "status": 200,
+    "url": "https://www.youtube-nocookie.com/embed/EVs4CG-eSto",
+    "checkedAt": "2026-12-11T09:12:26.7780328Z"
+  },
+  {
+    "finalUrl": "https://www.youtube-nocookie.com/embed/MwHWDokyUhw",
+    "csp": "base-uri 'self';object-src 'none';script-src 'report-sample' 'nonce-lYScQH7DOJ7Ta3sKd7gNDQ' 'unsafe-inline' 'strict-dynamic' https: http: 'unsafe-eval';report-uri https://csp.withgoogle.com/csp/youtube_other/strict;require-trusted-types-for 'script'",
+    "xFrameOptions": "",
+    "oembed": {
+      "author_name": "Mammoth Mountain",
+      "author_url": "https://www.youtube.com/@mammothmountain",
+      "title": "The Village"
+    },
+    "contentType": "text/html; charset=utf-8",
+    "status": 200,
+    "url": "https://www.youtube-nocookie.com/embed/MwHWDokyUhw",
+    "checkedAt": "2026-12-11T09:12:28.0314477Z"
+  },
+  {
+    "finalUrl": "https://www.youtube-nocookie.com/embed/uHMnrV6j8Mg",
+    "csp": "require-trusted-types-for 'script';base-uri 'self';object-src 'none';script-src 'report-sample' 'nonce-f2dPzuhojtgwchwiH11nyQ' 'unsafe-inline' 'strict-dynamic' https: http: 'unsafe-eval';report-uri https://csp.withgoogle.com/csp/youtube_other/strict",
+    "xFrameOptions": "",
+    "oembed": {
+      "author_name": "Mount Southington Ski Area",
+      "author_url": "https://www.youtube.com/@mountsouthingtonskiarea9062",
+      "title": "Mount Southington Ski Area Live Stream"
+    },
+    "contentType": "text/html; charset=utf-8",
+    "status": 200,
+    "url": "https://www.youtube-nocookie.com/embed/uHMnrV6j8Mg",
+    "checkedAt": "2026-12-11T09:12:29.7999777Z"
+  },
+  {
+    "finalUrl": "https://www.youtube-nocookie.com/embed/3Yaho-uceGw",
+    "csp": "base-uri 'self';object-src 'none';script-src 'report-sample' 'nonce-NNIEquWlzu1J4Nq0FKsx_w' 'unsafe-inline' 'strict-dynamic' https: http: 'unsafe-eval';report-uri https://csp.withgoogle.com/csp/youtube_other/strict;require-trusted-types-for 'script'",
+    "xFrameOptions": "",
+    "oembed": {
+      "author_name": "Colorado College",
+      "author_url": "https://www.youtube.com/@ColoradoCollegeTigers",
+      "title": "Campus Webcam Livestream"
+    },
+    "contentType": "text/html; charset=utf-8",
+    "status": 200,
+    "url": "https://www.youtube-nocookie.com/embed/3Yaho-uceGw",
+    "checkedAt": "2026-12-11T09:12:30.0438418Z"
+  },
+  {
+    "finalUrl": "https://www.youtube-nocookie.com/embed/HfX4H3MSwXs",
+    "csp": "require-trusted-types-for 'script';base-uri 'self';object-src 'none';script-src 'report-sample' 'nonce-evS39THX4DdmY5EkyaJkGA' 'unsafe-inline' 'strict-dynamic' https: http: 'unsafe-eval';report-uri https://csp.withgoogle.com/csp/youtube_other/strict",
+    "xFrameOptions": "",
+    "oembed": {
+      "author_name": "Winter Park Resort",
+      "author_url": "https://www.youtube.com/@WPResort",
+      "title": "Lunch Rock @ Winter Park Resort"
+    },
+    "contentType": "text/html; charset=utf-8",
+    "status": 200,
+    "url": "https://www.youtube-nocookie.com/embed/HfX4H3MSwXs",
+    "checkedAt": "2026-12-11T09:12:30.4336297Z"
+  },
+  {
+    "finalUrl": "https://www.youtube-nocookie.com/embed/gsq6eUddqTE",
+    "csp": "require-trusted-types-for 'script';base-uri 'self';object-src 'none';script-src 'report-sample' 'nonce-LKPXJJm_qrKh9P5bmC6s-w' 'unsafe-inline' 'strict-dynamic' https: http: 'unsafe-eval';report-uri https://csp.withgoogle.com/csp/youtube_other/strict",
+    "xFrameOptions": "",
+    "oembed": {
+      "author_name": "billy barr",
+      "author_url": "https://www.youtube.com/@avipow",
+      "title": "upper East River valley, north camera - Gothic, CO"
+    },
+    "contentType": "text/html; charset=utf-8",
+    "status": 200,
+    "url": "https://www.youtube-nocookie.com/embed/gsq6eUddqTE",
+    "checkedAt": "2026-12-11T09:12:31.0228278Z"
+  },
+  {
+    "finalUrl": "https://www.youtube-nocookie.com/embed/aanmce5KMZI",
+    "csp": "base-uri 'self';object-src 'none';script-src 'report-sample' 'nonce-B8HnXuxll2gp1DycWEWL6A' 'unsafe-inline' 'strict-dynamic' https: http: 'unsafe-eval';report-uri https://csp.withgoogle.com/csp/youtube_other/strict;require-trusted-types-for 'script'",
+    "xFrameOptions": "",
+    "oembed": {
+      "author_name": "Schweitzer",
+      "author_url": "https://www.youtube.com/@SchweitzerID",
+      "title": "Schweitzer Webcam: The Village"
+    },
+    "contentType": "text/html; charset=utf-8",
+    "status": 200,
+    "url": "https://www.youtube-nocookie.com/embed/aanmce5KMZI",
+    "checkedAt": "2026-12-11T09:12:34.2717658Z"
+  },
+  {
+    "finalUrl": "https://www.youtube-nocookie.com/embed/gAftCYziGW4",
+    "csp": "base-uri 'self';object-src 'none';script-src 'report-sample' 'nonce-SqoURs4SD1DB-BvfvxdrEQ' 'unsafe-inline' 'strict-dynamic' https: http: 'unsafe-eval';report-uri https://csp.withgoogle.com/csp/youtube_other/strict;require-trusted-types-for 'script'",
+    "xFrameOptions": "",
+    "oembed": {
+      "author_name": "Mt. Bachelor",
+      "author_url": "https://www.youtube.com/@mtbachelor",
+      "title": "Mt Bachelor - Cloudchaser"
+    },
+    "contentType": "text/html; charset=utf-8",
+    "status": 200,
+    "url": "https://www.youtube-nocookie.com/embed/gAftCYziGW4",
+    "checkedAt": "2026-12-11T09:12:34.6696361Z"
+  },
+  {
+    "finalUrl": "https://www.youtube-nocookie.com/embed/TQwlCPGw-7s",
+    "csp": "base-uri 'self';object-src 'none';script-src 'report-sample' 'nonce-epuRKICW0iKSIiso3PfJHA' 'unsafe-inline' 'strict-dynamic' https: http: 'unsafe-eval';report-uri https://csp.withgoogle.com/csp/youtube_other/strict;require-trusted-types-for 'script'",
+    "xFrameOptions": "",
+    "oembed": {
+      "author_name": "Arizona Snowbowl",
+      "author_url": "https://www.youtube.com/@arizonasnowbowl",
+      "title": "Arizona Snowbowl - Grand Canyon Express"
+    },
+    "contentType": "text/html; charset=utf-8",
+    "status": 200,
+    "url": "https://www.youtube-nocookie.com/embed/TQwlCPGw-7s",
+    "checkedAt": "2026-12-11T09:12:35.3353822Z"
+  },
+  {
+    "finalUrl": "https://www.youtube-nocookie.com/embed/A2D7j76D4Bs",
+    "csp": "require-trusted-types-for 'script';base-uri 'self';object-src 'none';script-src 'report-sample' 'nonce-thIq_9pPoZYq5rLP9qsAmg' 'unsafe-inline' 'strict-dynamic' https: http: 'unsafe-eval';report-uri https://csp.withgoogle.com/csp/youtube_other/strict",
+    "xFrameOptions": "",
+    "oembed": {
+      "author_name": "Pine Mountain Observatory",
+      "author_url": "https://www.youtube.com/@pinemountainobservatory5775",
+      "title": "PMO Live Camera"
+    },
+    "contentType": "text/html; charset=utf-8",
+    "status": 200,
+    "url": "https://www.youtube-nocookie.com/embed/A2D7j76D4Bs",
+    "checkedAt": "2026-12-11T09:12:36.7303223Z"
+  },
+  {
+    "finalUrl": "https://www.youtube-nocookie.com/embed/jFK8bVYad0M",
+    "csp": "require-trusted-types-for 'script';base-uri 'self';object-src 'none';script-src 'report-sample' 'nonce-rPVQxtJ_XSV19TI6syKIDg' 'unsafe-inline' 'strict-dynamic' https: http: 'unsafe-eval';report-uri https://csp.withgoogle.com/csp/youtube_other/strict",
+    "xFrameOptions": "",
+    "oembed": {
+      "author_name": "Mammoth Mountain",
+      "author_url": "https://www.youtube.com/@mammothmountain",
+      "title": "McCoy Station"
+    },
+    "contentType": "text/html; charset=utf-8",
+    "status": 200,
+    "url": "https://www.youtube-nocookie.com/embed/jFK8bVYad0M",
+    "checkedAt": "2026-12-11T09:12:34.6870486Z"
+  },
+  {
+    "finalUrl": "https://www.youtube-nocookie.com/embed/7INfYvwClC0",
+    "csp": "base-uri 'self';object-src 'none';script-src 'report-sample' 'nonce-NFwx1MkdurcAs0hUI6vvrQ' 'unsafe-inline' 'strict-dynamic' https: http: 'unsafe-eval';report-uri https://csp.withgoogle.com/csp/youtube_other/strict;require-trusted-types-for 'script'",
+    "xFrameOptions": "",
+    "oembed": {
+      "author_name": "Schweitzer",
+      "author_url": "https://www.youtube.com/@SchweitzerID",
+      "title": "Schweitzer Webcam: Basin Express"
+    },
+    "contentType": "text/html; charset=utf-8",
+    "status": 200,
+    "url": "https://www.youtube-nocookie.com/embed/7INfYvwClC0",
+    "checkedAt": "2026-12-11T09:12:39.1369999Z"
+  },
+  {
+    "finalUrl": "https://www.youtube-nocookie.com/embed/IlFpEw6xwag",
+    "csp": "base-uri 'self';object-src 'none';script-src 'report-sample' 'nonce-CRs-w8M6Gp5XTGP1iUxLvQ' 'unsafe-inline' 'strict-dynamic' https: http: 'unsafe-eval';report-uri https://csp.withgoogle.com/csp/youtube_other/strict;require-trusted-types-for 'script'",
+    "xFrameOptions": "",
+    "oembed": {
+      "author_name": "See Jackson Hole",
+      "author_url": "https://www.youtube.com/@Seejh",
+      "title": "Alpine, Wyoming Live Webcam - SeeJH.ai"
+    },
+    "contentType": "text/html; charset=utf-8",
+    "status": 200,
+    "url": "https://www.youtube-nocookie.com/embed/IlFpEw6xwag",
+    "checkedAt": "2026-12-11T09:12:38.8568168Z"
+  },
+  {
+    "finalUrl": "https://www.youtube-nocookie.com/embed/r1N4CmHq0RA",
+    "csp": "base-uri 'self';object-src 'none';script-src 'report-sample' 'nonce-kO0QEdvZJDDkt0QSRr1EwA' 'unsafe-inline' 'strict-dynamic' https: http: 'unsafe-eval';report-uri https://csp.withgoogle.com/csp/youtube_other/strict;require-trusted-types-for 'script'",
+    "xFrameOptions": "",
+    "oembed": {
+      "author_name": "Mt. Spokane Ski & Snowboard Park",
+      "author_url": "https://www.youtube.com/@mtspokaneskiarea",
+      "title": "Mt. Spokane Web Cam, Vista Cruiser"
+    },
+    "contentType": "text/html; charset=utf-8",
+    "status": 200,
+    "url": "https://www.youtube-nocookie.com/embed/r1N4CmHq0RA",
+    "checkedAt": "2026-12-11T09:12:40.0904285Z"
+  },
+  {
+    "finalUrl": "https://www.youtube-nocookie.com/embed/0W-sxbJ-6AM",
+    "csp": "require-trusted-types-for 'script';base-uri 'self';object-src 'none';script-src 'report-sample' 'nonce-sdMD-sRrDdSdClorR3I3WQ' 'unsafe-inline' 'strict-dynamic' https: http: 'unsafe-eval';report-uri https://csp.withgoogle.com/csp/youtube_other/strict",
+    "xFrameOptions": "",
+    "oembed": {
+      "author_name": "札幌もいわ山ロープウェイ【公式】",
+      "author_url": "https://www.youtube.com/@mt.moiwa.official",
+      "title": "【LIVE】札幌もいわ山ロープウェイ-山頂ライブカメラ/24時間リアルタイム配信／SAPPORO Mt.MOIWA ROPEWAY-Summit Live Camera"
+    },
+    "contentType": "text/html; charset=utf-8",
+    "status": 200,
+    "url": "https://www.youtube-nocookie.com/embed/0W-sxbJ-6AM",
+    "checkedAt": "2026-12-11T09:12:41.2746968Z"
+  },
+  {
+    "finalUrl": "https://www.youtube-nocookie.com/embed/lh-UzVVcowc",
+    "csp": "base-uri 'self';object-src 'none';script-src 'report-sample' 'nonce-AaU0DkODmIt9Q3cqv9Ql3w' 'unsafe-inline' 'strict-dynamic' https: http: 'unsafe-eval';report-uri https://csp.withgoogle.com/csp/youtube_other/strict;require-trusted-types-for 'script'",
+    "xFrameOptions": "",
+    "oembed": {
+      "author_name": "fuji-net",
+      "author_url": "https://www.youtube.com/@fujinetkawaguchiko",
+      "title": "富士山ライブカメラ/河口湖駅前   Live camera of Mt,Fuji"
+    },
+    "contentType": "text/html; charset=utf-8",
+    "status": 200,
+    "url": "https://www.youtube-nocookie.com/embed/lh-UzVVcowc",
+    "checkedAt": "2026-12-11T09:12:40.8249084Z"
+  },
+  {
+    "finalUrl": "https://www.youtube-nocookie.com/embed/bdUbACCWmoY",
+    "csp": "require-trusted-types-for 'script';base-uri 'self';object-src 'none';script-src 'report-sample' 'nonce-cnW1SsraVSbs8UzkY29qvQ' 'unsafe-inline' 'strict-dynamic' https: http: 'unsafe-eval';report-uri https://csp.withgoogle.com/csp/youtube_other/strict",
+    "xFrameOptions": "",
+    "oembed": {
+      "author_name": "【KTV】ケーブルテレビ河口湖",
+      "author_url": "https://www.youtube.com/@KawaguchikoTV",
+      "title": "【LIVE】河口湖大石公園からの「富士山ライブカメラ」 \"mount fuji live camera\" from Lake Kawaguchiko Oishi Park  (Japan)"
+    },
+    "contentType": "text/html; charset=utf-8",
+    "status": 200,
+    "url": "https://www.youtube-nocookie.com/embed/bdUbACCWmoY",
+    "checkedAt": "2026-12-11T09:12:43.4561682Z"
+  },
+  {
+    "finalUrl": "https://www.youtube-nocookie.com/embed/_1SlwDyZoLE",
+    "csp": "require-trusted-types-for 'script';base-uri 'self';object-src 'none';script-src 'report-sample' 'nonce-h089BIqDvHa0YXq7Rbz8tQ' 'unsafe-inline' 'strict-dynamic' https: http: 'unsafe-eval';report-uri https://csp.withgoogle.com/csp/youtube_other/strict",
+    "xFrameOptions": "",
+    "oembed": {
+      "author_name": "afarTV",
+      "author_url": "https://www.youtube.com/@afartv",
+      "title": "🔴 Live Now: 24/7 Bulusan Volcano in the Philippines in 4K Ultra HD (CAM A)"
+    },
+    "contentType": "text/html; charset=utf-8",
+    "status": 200,
+    "url": "https://www.youtube-nocookie.com/embed/_1SlwDyZoLE",
+    "checkedAt": "2026-12-11T09:12:44.1072668Z"
+  },
+  {
+    "finalUrl": "https://www.youtube-nocookie.com/embed/Sv9hcJ3k5h4",
+    "csp": "base-uri 'self';object-src 'none';script-src 'report-sample' 'nonce-QiBO5y4Cte-mS2uwzkZkVg' 'unsafe-inline' 'strict-dynamic' https: http: 'unsafe-eval';report-uri https://csp.withgoogle.com/csp/youtube_other/strict;require-trusted-types-for 'script'",
+    "xFrameOptions": "",
+    "oembed": {
+      "author_name": "フジヤマNAVI",
+      "author_url": "https://www.youtube.com/@fujiyamanavi",
+      "title": "【4K】富士山ライブカメラ / 4K Live Camera Mt.FUJI　～河口湖～富士山パノラマロープウェイ"
+    },
+    "contentType": "text/html; charset=utf-8",
+    "status": 200,
+    "url": "https://www.youtube-nocookie.com/embed/Sv9hcJ3k5h4",
+    "checkedAt": "2026-12-11T09:12:44.3594247Z"
+  },
+  {
+    "finalUrl": "https://www.youtube-nocookie.com/embed/JWo4Tte6A4c",
+    "csp": "require-trusted-types-for 'script';base-uri 'self';object-src 'none';script-src 'report-sample' 'nonce-eqd6xyXhuyA2-xvsZLFLVQ' 'unsafe-inline' 'strict-dynamic' https: http: 'unsafe-eval';report-uri https://csp.withgoogle.com/csp/youtube_other/strict",
+    "xFrameOptions": "",
+    "oembed": {
+      "author_name": "Rajyogini Dadi Gulzar",
+      "author_url": "https://www.youtube.com/@rajyoginidadigulzar",
+      "title": "मधुबन से शांतिस्तम्भ LIVE 24X7 (Tower Of Peace)"
+    },
+    "contentType": "text/html; charset=utf-8",
+    "status": 200,
+    "url": "https://www.youtube-nocookie.com/embed/JWo4Tte6A4c",
+    "checkedAt": "2026-12-11T09:12:41.3876244Z"
+  },
+  {
+    "finalUrl": "https://www.youtube-nocookie.com/embed/ZWiRpUCPH8k",
+    "csp": "require-trusted-types-for 'script';base-uri 'self';object-src 'none';script-src 'report-sample' 'nonce-rEPWtQeyNayu3gfavHk3nw' 'unsafe-inline' 'strict-dynamic' https: http: 'unsafe-eval';report-uri https://csp.withgoogle.com/csp/youtube_other/strict",
+    "xFrameOptions": "",
+    "oembed": {
+      "author_name": "【公式】ふじよしだ-観光・イベント広報",
+      "author_url": "https://www.youtube.com/@visit_fujiyoshida223",
+      "title": "【LIVE】新倉山浅間公園・忠霊塔 展望デッキ ライブカメラ (Mt.Fuji Live Camera from Arakurayama Sengen Park Chureito Pagoda)"
+    },
+    "contentType": "text/html; charset=utf-8",
+    "status": 200,
+    "url": "https://www.youtube-nocookie.com/embed/ZWiRpUCPH8k",
+    "checkedAt": "2026-12-11T09:12:46.3998214Z"
+  },
+  {
+    "finalUrl": "https://www.youtube-nocookie.com/embed/PxzwnWh1dKk",
+    "csp": "base-uri 'self';object-src 'none';script-src 'report-sample' 'nonce-Yl7Y9njLOrmD-FWlJYVsig' 'unsafe-inline' 'strict-dynamic' https: http: 'unsafe-eval';report-uri https://csp.withgoogle.com/csp/youtube_other/strict;require-trusted-types-for 'script'",
+    "xFrameOptions": "",
+    "oembed": {
+      "author_name": "FujiyamaTV - FujigokoTV",
+      "author_url": "https://www.youtube.com/@FujigokoTV",
+      "title": "世界遺産富士山ライブカメラ(忍野八海から)[4K] - [4K]Mount Fuji webcams (Oshino Hakkai) from Japan. 【world heritage】"
+    },
+    "contentType": "text/html; charset=utf-8",
+    "status": 200,
+    "url": "https://www.youtube-nocookie.com/embed/PxzwnWh1dKk",
+    "checkedAt": "2026-12-11T09:12:46.4869302Z"
+  },
+  {
+    "finalUrl": "https://www.youtube-nocookie.com/embed/Iv2VUE_UhRQ",
+    "csp": "require-trusted-types-for 'script';base-uri 'self';object-src 'none';script-src 'report-sample' 'nonce-JN6i-drXQbvnBlz7lMzyJg' 'unsafe-inline' 'strict-dynamic' https: http: 'unsafe-eval';report-uri https://csp.withgoogle.com/csp/youtube_other/strict",
+    "xFrameOptions": "",
+    "oembed": {
+      "author_name": "五千尺ホテル上高地",
+      "author_url": "https://www.youtube.com/@gosenjaku-hotel",
+      "title": "[4K] 上高地河童橋ライブカメラ KAMIKOCHI KAPPA-BASHI LIVE CAMERA"
+    },
+    "contentType": "text/html; charset=utf-8",
+    "status": 200,
+    "url": "https://www.youtube-nocookie.com/embed/Iv2VUE_UhRQ",
+    "checkedAt": "2026-12-11T09:12:49.0624783Z"
+  },
+  {
+    "finalUrl": "https://www.youtube-nocookie.com/embed/9jCIRhmuvJc",
+    "csp": "base-uri 'self';object-src 'none';script-src 'report-sample' 'nonce-GkYpdfFzsoLoB-zHI-mHhA' 'unsafe-inline' 'strict-dynamic' https: http: 'unsafe-eval';report-uri https://csp.withgoogle.com/csp/youtube_other/strict;require-trusted-types-for 'script'",
+    "xFrameOptions": "",
+    "oembed": {
+      "author_name": "MARUNUMA",
+      "author_url": "https://www.youtube.com/@marunumakogen",
+      "title": "【ライブ配信】丸沼高原　標高2000ｍ　天空テラス"
+    },
+    "contentType": "text/html; charset=utf-8",
+    "status": 200,
+    "url": "https://www.youtube-nocookie.com/embed/9jCIRhmuvJc",
+    "checkedAt": "2026-12-11T09:12:49.2423166Z"
+  },
+  {
+    "finalUrl": "https://www.youtube-nocookie.com/embed/3nAgms-Xtms",
+    "csp": "require-trusted-types-for 'script';base-uri 'self';object-src 'none';script-src 'report-sample' 'nonce-_WYvG_pmlEsMXffHf46ajQ' 'unsafe-inline' 'strict-dynamic' https: http: 'unsafe-eval';report-uri https://csp.withgoogle.com/csp/youtube_other/strict",
+    "xFrameOptions": "",
+    "oembed": {
+      "author_name": "afarTV",
+      "author_url": "https://www.youtube.com/@afartv",
+      "title": "🔴 Live Now: 24/7 Erupting Semeru Volcano in Java, Indonesia in 4K Ultra HD (CAM A)"
+    },
+    "contentType": "text/html; charset=utf-8",
+    "status": 200,
+    "url": "https://www.youtube-nocookie.com/embed/3nAgms-Xtms",
+    "checkedAt": "2026-12-11T09:12:50.1908557Z"
+  },
+  {
+    "finalUrl": "https://www.youtube-nocookie.com/embed/rW5aaFv8oxs",
+    "csp": "require-trusted-types-for 'script';base-uri 'self';object-src 'none';script-src 'report-sample' 'nonce-K1wHhVEnzZFJGIsI6bG7_Q' 'unsafe-inline' 'strict-dynamic' https: http: 'unsafe-eval';report-uri https://csp.withgoogle.com/csp/youtube_other/strict",
+    "xFrameOptions": "",
+    "oembed": {
+      "author_name": "UTYテレビ山梨公式チャンネル",
+      "author_url": "https://www.youtube.com/@UTYUTY_6ch",
+      "title": "【富士山ライブカメラ】～河口湖～富士山パノラマロープウェイ展望台　提供：UTYテレビ山梨【Mt.Fuji Live Cam in Japan】"
+    },
+    "contentType": "text/html; charset=utf-8",
+    "status": 200,
+    "url": "https://www.youtube-nocookie.com/embed/rW5aaFv8oxs",
+    "checkedAt": "2026-12-11T09:12:45.6240639Z"
+  },
+  {
+    "finalUrl": "https://www.youtube-nocookie.com/embed/rWO9PXZwahM",
+    "csp": "require-trusted-types-for 'script';base-uri 'self';object-src 'none';script-src 'report-sample' 'nonce-C0uKdlgJeOon3WDoUJHgZw' 'unsafe-inline' 'strict-dynamic' https: http: 'unsafe-eval';report-uri https://csp.withgoogle.com/csp/youtube_other/strict",
+    "xFrameOptions": "",
+    "oembed": {
+      "author_name": "チューリップテレビ",
+      "author_url": "https://www.youtube.com/@bansenTUT",
+      "title": "【ライブカメラ】北アルプス立山室堂（富山県）チューリップテレビ"
+    },
+    "contentType": "text/html; charset=utf-8",
+    "status": 200,
+    "url": "https://www.youtube-nocookie.com/embed/rWO9PXZwahM",
+    "checkedAt": "2026-12-11T09:12:51.3804378Z"
+  },
+  {
+    "finalUrl": "https://www.youtube-nocookie.com/embed/so_3HK9HIdg",
+    "csp": "require-trusted-types-for 'script';base-uri 'self';object-src 'none';script-src 'report-sample' 'nonce-DRUDgpaqzxXLvKes5hQJYw' 'unsafe-inline' 'strict-dynamic' https: http: 'unsafe-eval';report-uri https://csp.withgoogle.com/csp/youtube_other/strict",
+    "xFrameOptions": "",
+    "oembed": {
+      "author_name": "【KTV】ケーブルテレビ河口湖",
+      "author_url": "https://www.youtube.com/@KawaguchikoTV",
+      "title": "【LIVE】精進湖からの「富士山ライブカメラ」　\"mount fuji live camera\" from Lake Shojiko (Yamanashi Japan)"
+    },
+    "contentType": "text/html; charset=utf-8",
+    "status": 200,
+    "url": "https://www.youtube-nocookie.com/embed/so_3HK9HIdg",
+    "checkedAt": "2026-12-11T09:12:51.6073968Z"
+  },
+  {
+    "finalUrl": "https://www.youtube-nocookie.com/embed/PeElJClXtzE",
+    "csp": "require-trusted-types-for 'script';base-uri 'self';object-src 'none';script-src 'report-sample' 'nonce-6i1p3mkyMu2_TEYsZCovPA' 'unsafe-inline' 'strict-dynamic' https: http: 'unsafe-eval';report-uri https://csp.withgoogle.com/csp/youtube_other/strict",
+    "xFrameOptions": "",
+    "oembed": {
+      "author_name": "財宝公式チャンネル",
+      "author_url": "https://www.youtube.com/@ZAIHOCH",
+      "title": "【2K LIVE】桜島 ライブカメラB【近景】鹿児島県 垂水市 / Sakurajima, an active volcano live cam (Close-up view) JAPAN'"
+    },
+    "contentType": "text/html; charset=utf-8",
+    "status": 200,
+    "url": "https://www.youtube-nocookie.com/embed/PeElJClXtzE",
+    "checkedAt": "2026-12-11T09:12:52.2313671Z"
+  },
+  {
+    "finalUrl": "https://www.youtube-nocookie.com/embed/a6DK_OPbLM0",
+    "csp": "base-uri 'self';object-src 'none';script-src 'report-sample' 'nonce-7NendcZt_JUbcwK9ZpViiQ' 'unsafe-inline' 'strict-dynamic' https: http: 'unsafe-eval';report-uri https://csp.withgoogle.com/csp/youtube_other/strict;require-trusted-types-for 'script'",
+    "xFrameOptions": "",
+    "oembed": {
+      "author_name": "菅平サンホテル",
+      "author_url": "https://www.youtube.com/@%E8%8F%85%E5%B9%B3%E3%82%B5%E3%83%B3%E3%83%9B%E3%83%86%E3%83%AB-t3j",
+      "title": "菅平高原スノーリゾートゲレンデライブ 【裏太郎ファミリーゲレンデ】 Cam2"
+    },
+    "contentType": "text/html; charset=utf-8",
+    "status": 200,
+    "url": "https://www.youtube-nocookie.com/embed/a6DK_OPbLM0",
+    "checkedAt": "2026-12-11T09:12:52.4976542Z"
+  },
+  {
+    "finalUrl": "https://www.youtube-nocookie.com/embed/IAdFjoGEoII",
+    "csp": "require-trusted-types-for 'script';base-uri 'self';object-src 'none';script-src 'report-sample' 'nonce-dBKdwP3SVL3MoVwWtzfOgg' 'unsafe-inline' 'strict-dynamic' https: http: 'unsafe-eval';report-uri https://csp.withgoogle.com/csp/youtube_other/strict",
+    "xFrameOptions": "",
+    "oembed": {
+      "author_name": "富山テレビ放送 公式チャンネル",
+      "author_url": "https://www.youtube.com/@toyama_tv",
+      "title": "【富山テレビ】北アルプス立山室堂お天気カメラ ライブ配信"
+    },
+    "contentType": "text/html; charset=utf-8",
+    "status": 200,
+    "url": "https://www.youtube-nocookie.com/embed/IAdFjoGEoII",
+    "checkedAt": "2026-12-11T09:12:53.6637469Z"
+  },
+  {
+    "finalUrl": "https://www.youtube-nocookie.com/embed/rXBP07YI-wk",
+    "csp": "require-trusted-types-for 'script';base-uri 'self';object-src 'none';script-src 'report-sample' 'nonce-SmpbsgI8NuBtYbZqRW2-qw' 'unsafe-inline' 'strict-dynamic' https: http: 'unsafe-eval';report-uri https://csp.withgoogle.com/csp/youtube_other/strict",
+    "xFrameOptions": "",
+    "oembed": {
+      "author_name": "株式会社 上野城公式",
+      "author_url": "https://www.youtube.com/@uenojyo",
+      "title": "【LIVE】上野城ライブカメラ 桜島と鹿児島市内  /  Sakurajima and Kagoshima city in Japan.  /  Vulcão com câmera ao vivo"
+    },
+    "contentType": "text/html; charset=utf-8",
+    "status": 200,
+    "url": "https://www.youtube-nocookie.com/embed/rXBP07YI-wk",
+    "checkedAt": "2026-12-11T09:12:53.9360054Z"
+  },
+  {
+    "finalUrl": "https://www.youtube-nocookie.com/embed/P3bq6nGkpnE",
+    "csp": "require-trusted-types-for 'script';base-uri 'self';object-src 'none';script-src 'report-sample' 'nonce-XLgPynmHITexAlemY3sEgA' 'unsafe-inline' 'strict-dynamic' https: http: 'unsafe-eval';report-uri https://csp.withgoogle.com/csp/youtube_other/strict",
+    "xFrameOptions": "",
+    "oembed": {
+      "author_name": "民宿吉野屋",
+      "author_url": "https://www.youtube.com/@%E6%B0%91%E5%AE%BF%E5%90%89%E9%87%8E%E5%B1%8B-g5p",
+      "title": "ほうだいぎスキー場手前の道路お天気ライブカメラ【群馬県】"
+    },
+    "contentType": "text/html; charset=utf-8",
+    "status": 200,
+    "url": "https://www.youtube-nocookie.com/embed/P3bq6nGkpnE",
+    "checkedAt": "2026-12-11T09:12:54.5649676Z"
+  },
+  {
+    "finalUrl": "https://www.youtube-nocookie.com/embed/cNW2nytVkfs",
+    "csp": "base-uri 'self';object-src 'none';script-src 'report-sample' 'nonce-e8bcBYm_3WqCDP5B8xKmyg' 'unsafe-inline' 'strict-dynamic' https: http: 'unsafe-eval';report-uri https://csp.withgoogle.com/csp/youtube_other/strict;require-trusted-types-for 'script'",
+    "xFrameOptions": "",
+    "oembed": {
+      "author_name": "afarTV",
+      "author_url": "https://www.youtube.com/@afartv",
+      "title": "🔴 Live Now: 24/7 Fuego Volcano Eruption in 4K Ultra HD (Guatemala)"
+    },
+    "contentType": "text/html; charset=utf-8",
+    "status": 200,
+    "url": "https://www.youtube-nocookie.com/embed/cNW2nytVkfs",
+    "checkedAt": "2026-12-11T09:12:55.3161054Z"
+  },
+  {
+    "finalUrl": "https://www.youtube-nocookie.com/embed/Gn2CJjzY068",
+    "csp": "require-trusted-types-for 'script';base-uri 'self';object-src 'none';script-src 'report-sample' 'nonce-jSkav11K7m9ZPg3Rkd0u7Q' 'unsafe-inline' 'strict-dynamic' https: http: 'unsafe-eval';report-uri https://csp.withgoogle.com/csp/youtube_other/strict",
+    "xFrameOptions": "",
+    "oembed": {
+      "author_name": "フジヤマNAVI",
+      "author_url": "https://www.youtube.com/@fujiyamanavi",
+      "title": "ホテルマウント富士ライブカメラ/Live Camera Hotel Mt.fuji"
+    },
+    "contentType": "text/html; charset=utf-8",
+    "status": 200,
+    "url": "https://www.youtube-nocookie.com/embed/Gn2CJjzY068",
+    "checkedAt": "2026-12-11T09:12:56.5307914Z"
+  },
+  {
+    "finalUrl": "https://www.youtube-nocookie.com/embed/0Q2YZBnp7vk",
+    "csp": "base-uri 'self';object-src 'none';script-src 'report-sample' 'nonce-whvuIEsFZzQLYt-XefrkFg' 'unsafe-inline' 'strict-dynamic' https: http: 'unsafe-eval';report-uri https://csp.withgoogle.com/csp/youtube_other/strict;require-trusted-types-for 'script'",
+    "xFrameOptions": "",
+    "oembed": {
+      "author_name": "MARUNUMA",
+      "author_url": "https://www.youtube.com/@marunumakogen",
+      "title": "【ライブ配信】丸沼高原　関東以北最高峰日光白根山"
+    },
+    "contentType": "text/html; charset=utf-8",
+    "status": 200,
+    "url": "https://www.youtube-nocookie.com/embed/0Q2YZBnp7vk",
+    "checkedAt": "2026-12-11T09:12:56.0156594Z"
+  },
+  {
+    "finalUrl": "https://www.youtube-nocookie.com/embed/sTVgOLNioPU",
+    "csp": "require-trusted-types-for 'script';base-uri 'self';object-src 'none';script-src 'report-sample' 'nonce-dWAPXX3yVQ006ixvcb-vVQ' 'unsafe-inline' 'strict-dynamic' https: http: 'unsafe-eval';report-uri https://csp.withgoogle.com/csp/youtube_other/strict",
+    "xFrameOptions": "",
+    "oembed": {
+      "author_name": "afarTV",
+      "author_url": "https://www.youtube.com/@afartv",
+      "title": "🔴 Live Now: 24/7 Bromo and Semeru Volcano, Java, Indonesia in 4K Ultra HD"
+    },
+    "contentType": "text/html; charset=utf-8",
+    "status": 200,
+    "url": "https://www.youtube-nocookie.com/embed/sTVgOLNioPU",
+    "checkedAt": "2026-12-11T09:12:55.8879843Z"
+  },
+  {
+    "finalUrl": "https://www.youtube-nocookie.com/embed/9axI0U6CLBY",
+    "csp": "base-uri 'self';object-src 'none';script-src 'report-sample' 'nonce-1rh5Z5iOHz3JWJ5V8-WP0Q' 'unsafe-inline' 'strict-dynamic' https: http: 'unsafe-eval';report-uri https://csp.withgoogle.com/csp/youtube_other/strict;require-trusted-types-for 'script'",
+    "xFrameOptions": "",
+    "oembed": {
+      "author_name": "財宝公式チャンネル",
+      "author_url": "https://www.youtube.com/@ZAIHOCH",
+      "title": "【LIVE】桜島 ライブカメラＣ【火口】鹿児島県 垂水市 / Live Streaming Sakurajima Crater Kagoshima, JAPAN”"
+    },
+    "contentType": "text/html; charset=utf-8",
+    "status": 200,
+    "url": "https://www.youtube-nocookie.com/embed/9axI0U6CLBY",
+    "checkedAt": "2026-12-11T09:12:57.4482865Z"
+  },
+  {
+    "finalUrl": "https://www.youtube-nocookie.com/embed/maMMEh-2Bsk",
+    "csp": "require-trusted-types-for 'script';base-uri 'self';object-src 'none';script-src 'report-sample' 'nonce-Qmyjrgg4bcSNF1rsjbNfeA' 'unsafe-inline' 'strict-dynamic' https: http: 'unsafe-eval';report-uri https://csp.withgoogle.com/csp/youtube_other/strict",
+    "xFrameOptions": "",
+    "oembed": {
+      "author_name": "箱根ターンパイク株式会社 Official YouTube Channel",
+      "author_url": "https://www.youtube.com/@officialyoutubechannel7270",
+      "title": "富士山・芦ノ湖ライブカメラ　～箱根大観山・アネスト岩田ターンパイク箱根より～　/　Mt. Fuji and Lake Ashinoko Live Camera - from Hakone, Japan"
+    },
+    "contentType": "text/html; charset=utf-8",
+    "status": 200,
+    "url": "https://www.youtube-nocookie.com/embed/maMMEh-2Bsk",
+    "checkedAt": "2026-12-11T09:12:59.5444929Z"
+  },
+  {
+    "finalUrl": "https://www.youtube-nocookie.com/embed/Mfq8V8uE0SU",
+    "csp": "require-trusted-types-for 'script';base-uri 'self';object-src 'none';script-src 'report-sample' 'nonce-TNmGAWnWzdTfkbRC7eWDPw' 'unsafe-inline' 'strict-dynamic' https: http: 'unsafe-eval';report-uri https://csp.withgoogle.com/csp/youtube_other/strict",
+    "xFrameOptions": "",
+    "oembed": {
+      "author_name": "財宝公式チャンネル",
+      "author_url": "https://www.youtube.com/@ZAIHOCH",
+      "title": "【LIVE】桜島 ライブカメラＣ【火口】鹿児島県 垂水市 / Live Streaming Sakurajima Crater Kagoshima, JAPAN'"
+    },
+    "contentType": "text/html; charset=utf-8",
+    "status": 200,
+    "url": "https://www.youtube-nocookie.com/embed/Mfq8V8uE0SU",
+    "checkedAt": "2026-12-11T09:12:59.7881452Z"
+  },
+  {
+    "finalUrl": "https://www.youtube-nocookie.com/embed/YkIUZjVlhv4",
+    "csp": "require-trusted-types-for 'script';base-uri 'self';object-src 'none';script-src 'report-sample' 'nonce-0f7qjeTqiX0aF1ik-x0FPw' 'unsafe-inline' 'strict-dynamic' https: http: 'unsafe-eval';report-uri https://csp.withgoogle.com/csp/youtube_other/strict",
+    "xFrameOptions": "",
+    "oembed": {
+      "author_name": "遊桃園 Taoyuan Travel",
+      "author_url": "https://www.youtube.com/@TaoyuanTravel",
+      "title": "Lala Mountain Live Cam 拉拉山遊客中心即時影像"
+    },
+    "contentType": "text/html; charset=utf-8",
+    "status": 200,
+    "url": "https://www.youtube-nocookie.com/embed/YkIUZjVlhv4",
+    "checkedAt": "2026-12-11T09:13:00.6503588Z"
+  }
+]

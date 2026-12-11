@@ -1,11 +1,11 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-01",
+  "generatedAt": "2026-12-11",
   "scope": "Existing source censuses plus all 33 observed Skipedia Europe pages. Not an exhaustive census of mountain places.",
   "counts": {
-    "locations": 1285,
-    "withSources": 405,
-    "withoutSources": 880
+    "locations": 1419,
+    "withSources": 542,
+    "withoutSources": 877
   },
   "entries": [
     {
@@ -82,6 +82,59 @@
       ]
     },
     {
+      "id": "place-7d353540ddcca655",
+      "name": "San Rafael",
+      "country": "Argentina",
+      "region": "Province of Mendoza",
+      "aliases": [],
+      "cameraIds": [
+        "skyline-d1ee6b91109c",
+        "skyline-8453e0ce27af"
+      ],
+      "sources": [
+        {
+          "name": "Webcam source",
+          "url": "https://www.skylinewebcams.com/en/webcam/argentina/provincia-de-mendoza/san-rafael/canon-del-atuel.html"
+        },
+        {
+          "name": "Webcam source",
+          "url": "https://www.skylinewebcams.com/en/webcam/argentina/provincia-de-mendoza/san-rafael/valle-grande-rio-atuel.html"
+        }
+      ]
+    },
+    {
+      "id": "place-5cd293e7aa1e3eb4",
+      "name": "Guthega",
+      "country": "Australia",
+      "region": "New South Wales",
+      "aliases": [],
+      "cameraIds": [
+        "skyline-40f8279a60d7"
+      ],
+      "sources": [
+        {
+          "name": "Webcam source",
+          "url": "https://www.youtube.com/watch?v=yr09mo1sbq0"
+        }
+      ]
+    },
+    {
+      "id": "place-a128bf4b51c7303d",
+      "name": "Mount Buller Village",
+      "country": "Australia",
+      "region": "Victoria",
+      "aliases": [],
+      "cameraIds": [
+        "skyline-e07520d9b202"
+      ],
+      "sources": [
+        {
+          "name": "Webcam source",
+          "url": "https://www.youtube.com/watch?v=B71JeiWjnHU"
+        }
+      ]
+    },
+    {
       "id": "place-48aafb0402909447",
       "name": "Mt Buller",
       "country": "Australia",
@@ -106,6 +159,22 @@
         {
           "name": "Discovery reference",
           "url": "https://www.perisher.com.au/reports-cams/"
+        }
+      ]
+    },
+    {
+      "id": "place-4606b16ccb6b6fc9",
+      "name": "Thredbo",
+      "country": "Australia",
+      "region": "New South Wales",
+      "aliases": [],
+      "cameraIds": [
+        "skyline-9d7d60fac4b4"
+      ],
+      "sources": [
+        {
+          "name": "Webcam source",
+          "url": "https://www.youtube.com/watch?v=o8PceocW2xQ"
         }
       ]
     },
@@ -169,6 +238,22 @@
         {
           "name": "Discovery reference",
           "url": "https://en.wikipedia.org/wiki/List_of_ski_areas_and_resorts_in_Europe"
+        }
+      ]
+    },
+    {
+      "id": "place-0d33294eee088e62",
+      "name": "Altenmarkt im Pongau",
+      "country": "Austria",
+      "region": "Salzburg",
+      "aliases": [],
+      "cameraIds": [
+        "skyline-0ae97f1bb8c5"
+      ],
+      "sources": [
+        {
+          "name": "Webcam source",
+          "url": "https://www.skylinewebcams.com/en/webcam/austria/salzburg/altenmarkt-im-pongau/altenmarkt-im-pongau.html"
         }
       ]
     },
@@ -1598,6 +1683,22 @@
       ]
     },
     {
+      "id": "place-c1a30750fa83b055",
+      "name": "Kaltenbach",
+      "country": "Austria",
+      "region": "Tyrol",
+      "aliases": [],
+      "cameraIds": [
+        "skyline-a4bb6ce2d196"
+      ],
+      "sources": [
+        {
+          "name": "Webcam source",
+          "url": "https://www.youtube.com/watch?v=zlSlSgwnBs8"
+        }
+      ]
+    },
+    {
       "id": "place-b2a87071a4614564",
       "name": "Kaltenbach - Hochzillertal/Hochfügen (SKi-optimal)",
       "country": "Austria",
@@ -1909,6 +2010,22 @@
       ]
     },
     {
+      "id": "place-34436393f82e5de4",
+      "name": "Kufstein",
+      "country": "Austria",
+      "region": "Tyrol",
+      "aliases": [],
+      "cameraIds": [
+        "skyline-1e32c7a77417"
+      ],
+      "sources": [
+        {
+          "name": "Webcam source",
+          "url": "https://www.skylinewebcams.com/en/webcam/austria/tyrol/kufstein/thiersee.html"
+        }
+      ]
+    },
+    {
       "id": "place-50c4445df9ff4578",
       "name": "Kufstein / Pendling",
       "country": "Austria",
@@ -2040,6 +2157,22 @@
         {
           "name": "Webcam source",
           "url": "https://www.foto-webcam.eu/webcam/schmelzhof/"
+        }
+      ]
+    },
+    {
+      "id": "place-ea9fa89cc7916cd6",
+      "name": "Lermoos",
+      "country": "Austria",
+      "region": "Tyrol",
+      "aliases": [],
+      "cameraIds": [
+        "skyline-765755af5a65"
+      ],
+      "sources": [
+        {
+          "name": "Webcam source",
+          "url": "https://www.skylinewebcams.com/en/webcam/austria/tyrol/lermoos/skigebiet-grubigstein-zugspitz-arena.html"
         }
       ]
     },
@@ -2782,12 +2915,17 @@
       "region": "Salzburg",
       "aliases": [],
       "cameraIds": [
-        "global-austria-saalbach-hinterglemm"
+        "global-austria-saalbach-hinterglemm",
+        "skyline-e3a957660d3d"
       ],
       "sources": [
         {
           "name": "Webcam source",
           "url": "https://www.saalbach.com/en/live-info/livecams"
+        },
+        {
+          "name": "Webcam source",
+          "url": "https://www.youtube.com/watch?v=CjG8iZY4JK4"
         }
       ]
     },
@@ -2820,6 +2958,22 @@
         {
           "name": "Webcam source",
           "url": "https://www.foto-webcam.eu/webcam/asitz/"
+        }
+      ]
+    },
+    {
+      "id": "place-e8e8eae793d1224f",
+      "name": "Salzburg",
+      "country": "Austria",
+      "region": "Salzburg",
+      "aliases": [],
+      "cameraIds": [
+        "skyline-1a253648c006"
+      ],
+      "sources": [
+        {
+          "name": "Webcam source",
+          "url": "https://www.youtube.com/watch?v=uZV_CZCAf8g"
         }
       ]
     },
@@ -3051,8 +3205,14 @@
       "country": "Austria",
       "region": "Lower Austria",
       "aliases": [],
-      "cameraIds": [],
+      "cameraIds": [
+        "skyline-025c8ed33b8a"
+      ],
       "sources": [
+        {
+          "name": "Webcam source",
+          "url": "https://www.youtube.com/watch?v=Npz21TdGN7w"
+        },
         {
           "name": "Discovery reference",
           "url": "https://en.wikipedia.org/wiki/List_of_ski_areas_and_resorts_in_Europe"
@@ -3829,6 +3989,22 @@
       ]
     },
     {
+      "id": "place-03497d955670b94b",
+      "name": "Westendorf",
+      "country": "Austria",
+      "region": "Tyrol",
+      "aliases": [],
+      "cameraIds": [
+        "skyline-93fab2cba7a2"
+      ],
+      "sources": [
+        {
+          "name": "Webcam source",
+          "url": "https://www.youtube.com/watch?v=CXA0U-3WSsY"
+        }
+      ]
+    },
+    {
       "id": "place-37db810a48f08c64",
       "name": "Wildkogel - Neukirchen/Bramberg",
       "country": "Austria",
@@ -4103,6 +4279,22 @@
       ]
     },
     {
+      "id": "place-3b1e4e860768c9c1",
+      "name": "Cambará do Sul",
+      "country": "Brazil",
+      "region": "Rio Grande do Sul",
+      "aliases": [],
+      "cameraIds": [
+        "skyline-681818a0badd"
+      ],
+      "sources": [
+        {
+          "name": "Webcam source",
+          "url": "https://www.skylinewebcams.com/en/webcam/brasil/rio-grande-do-sul/cambara-do-sul/fortaleza-canyon-serra-geral-national-park.html"
+        }
+      ]
+    },
+    {
       "id": "place-95b7edba07c1d5cd",
       "name": "Bansko",
       "country": "Bulgaria",
@@ -4178,6 +4370,32 @@
       ]
     },
     {
+      "id": "place-64431701a4feb7ff",
+      "name": "Canmore",
+      "country": "Canada",
+      "region": "Alberta",
+      "aliases": [],
+      "cameraIds": [
+        "skyline-d1f0c3b089c9",
+        "skyline-0fff12d07efe",
+        "skyline-a97154e6dd04"
+      ],
+      "sources": [
+        {
+          "name": "Webcam source",
+          "url": "https://www.youtube.com/watch?v=_0wPODlF9wU"
+        },
+        {
+          "name": "Webcam source",
+          "url": "https://www.youtube.com/watch?v=-Fe7o0j58_s"
+        },
+        {
+          "name": "Webcam source",
+          "url": "https://www.youtube.com/watch?v=RdRmXqnBZ-c"
+        }
+      ]
+    },
+    {
       "id": "place-6bd6f3bed1afaed1",
       "name": "Mount Seymour",
       "country": "Canada",
@@ -4195,6 +4413,38 @@
       ]
     },
     {
+      "id": "place-ec4211bd8c71b2ec",
+      "name": "Vancouver",
+      "country": "Canada",
+      "region": "British Columbia",
+      "aliases": [],
+      "cameraIds": [
+        "skyline-48ec344c2b68"
+      ],
+      "sources": [
+        {
+          "name": "Webcam source",
+          "url": "https://www.youtube.com/watch?v=4sQQk4GcV8E"
+        }
+      ]
+    },
+    {
+      "id": "place-abc4ad5a0f3e955f",
+      "name": "Whistler",
+      "country": "Canada",
+      "region": "British Columbia",
+      "aliases": [],
+      "cameraIds": [
+        "skyline-952d9f68ccee"
+      ],
+      "sources": [
+        {
+          "name": "Webcam source",
+          "url": "https://www.youtube.com/watch?v=IEhDUXECe_k"
+        }
+      ]
+    },
+    {
       "id": "place-c3b28858b3430d8a",
       "name": "Whistler Blackcomb",
       "country": "Canada",
@@ -4205,6 +4455,22 @@
         {
           "name": "Discovery reference",
           "url": "https://www.whistlerblackcomb.com/the-mountain/mountain-conditions/mountain-cams"
+        }
+      ]
+    },
+    {
+      "id": "place-473c1a8c3f3df501",
+      "name": "Torres del Paine",
+      "country": "Chile",
+      "region": "Magallanes Region",
+      "aliases": [],
+      "cameraIds": [
+        "skyline-1b8b4b3d4a3f"
+      ],
+      "sources": [
+        {
+          "name": "Webcam source",
+          "url": "https://www.skylinewebcams.com/en/webcam/chile/magallanes-region/torres-del-paine/patagonia.html"
         }
       ]
     },
@@ -4226,6 +4492,22 @@
         {
           "name": "Webcam source",
           "url": "https://www.vallenevado.com/es/camaras/"
+        }
+      ]
+    },
+    {
+      "id": "place-e49b8e9c0114e91c",
+      "name": "Moravia Canton",
+      "country": "Costa Rica",
+      "region": "San José Province",
+      "aliases": [],
+      "cameraIds": [
+        "skyline-a8dfa1535c0a"
+      ],
+      "sources": [
+        {
+          "name": "Webcam source",
+          "url": "https://www.skylinewebcams.com/en/webcam/costa-rica/san-jose-province/moravia/irazu.html"
         }
       ]
     },
@@ -4301,6 +4583,22 @@
           "name": "Skipedia",
           "url": "https://skipedia.org/it/vucici-ogulin",
           "checkedAt": "2026-12-01T12:23:59.413753+00:00"
+        }
+      ]
+    },
+    {
+      "id": "place-1139be46dcee4aaa",
+      "name": "Malá Morávka",
+      "country": "Czech Republic",
+      "region": "Moravian-Silesian Region",
+      "aliases": [],
+      "cameraIds": [
+        "skyline-9ac39570189f"
+      ],
+      "sources": [
+        {
+          "name": "Webcam source",
+          "url": "https://www.youtube.com/watch?v=4BYi3-l4maw"
         }
       ]
     },
@@ -4410,6 +4708,22 @@
       ]
     },
     {
+      "id": "place-b2302082326466db",
+      "name": "San Miguel",
+      "country": "El Salvador",
+      "region": "San Miguel Department",
+      "aliases": [],
+      "cameraIds": [
+        "skyline-06fc8e241d43"
+      ],
+      "sources": [
+        {
+          "name": "Webcam source",
+          "url": "https://www.youtube.com/watch?v=1wSx4q4xzFU"
+        }
+      ]
+    },
+    {
       "id": "place-b096774b2aa386a9",
       "name": "Häkärinteet",
       "country": "Finland",
@@ -4440,6 +4754,27 @@
       ]
     },
     {
+      "id": "place-9a39d06810aa5f11",
+      "name": "Hollola",
+      "country": "Finland",
+      "region": "Päijät-Häme",
+      "aliases": [],
+      "cameraIds": [
+        "skyline-6bf091707e03",
+        "skyline-19cde623db8d"
+      ],
+      "sources": [
+        {
+          "name": "Webcam source",
+          "url": "https://www.youtube.com/watch?v=_PO6nqcLZjg"
+        },
+        {
+          "name": "Webcam source",
+          "url": "https://www.youtube.com/watch?v=voFJUzWkeLc"
+        }
+      ]
+    },
+    {
       "id": "place-01b6d82c4b36628b",
       "name": "Iso-Syöte - Pudasjärvi",
       "country": "Finland",
@@ -4451,6 +4786,59 @@
           "name": "Skipedia",
           "url": "https://skipedia.org/it/iso-syoete-pudasjaervi",
           "checkedAt": "2026-12-01T12:23:59.413753+00:00"
+        }
+      ]
+    },
+    {
+      "id": "place-f56ac7524c6c2260",
+      "name": "Kittilä",
+      "country": "Finland",
+      "region": "Lapland",
+      "aliases": [],
+      "cameraIds": [
+        "skyline-54bb5a1c6d34",
+        "skyline-c736f3886a64",
+        "skyline-3bcaa4a582fe",
+        "skyline-e166c556c258",
+        "skyline-15d4d4a498cb",
+        "skyline-b412a0ae4b14"
+      ],
+      "sources": [
+        {
+          "name": "Webcam source",
+          "url": "https://www.youtube.com/watch?v=jQrqWYe5Cn4"
+        },
+        {
+          "name": "Webcam source",
+          "url": "https://www.youtube.com/watch?v=LwihxyJ4V20"
+        },
+        {
+          "name": "Webcam source",
+          "url": "https://www.youtube.com/watch?v=gehi4YiVYdY"
+        },
+        {
+          "name": "Webcam source",
+          "url": "https://www.youtube.com/watch?v=X7tdyNFpp1g"
+        },
+        {
+          "name": "Webcam source",
+          "url": "https://www.youtube.com/watch?v=Wr9b5aYA4mI"
+        }
+      ]
+    },
+    {
+      "id": "place-0d061ee069578d0b",
+      "name": "Kolari",
+      "country": "Finland",
+      "region": "Lapland",
+      "aliases": [],
+      "cameraIds": [
+        "skyline-4de353fbda12"
+      ],
+      "sources": [
+        {
+          "name": "Webcam source",
+          "url": "https://www.youtube.com/watch?v=PeLTbbI2i6U"
         }
       ]
     },
@@ -4470,6 +4858,22 @@
           "name": "Skipedia",
           "url": "https://skipedia.org/it/levi",
           "checkedAt": "2026-12-01T12:23:59.413753+00:00"
+        }
+      ]
+    },
+    {
+      "id": "place-797de2687902f49d",
+      "name": "Lieksa",
+      "country": "Finland",
+      "region": "North Karelia",
+      "aliases": [],
+      "cameraIds": [
+        "skyline-acee06f3e100"
+      ],
+      "sources": [
+        {
+          "name": "Webcam source",
+          "url": "https://www.youtube.com/watch?v=Lr63b0tjd9o"
         }
       ]
     },
@@ -4597,10 +5001,16 @@
       "id": "place-abcb35c2200b9338",
       "name": "Saariselkä",
       "country": "Finland",
-      "region": "Finland",
+      "region": "Lapland",
       "aliases": [],
-      "cameraIds": [],
+      "cameraIds": [
+        "skyline-5be4a019384c"
+      ],
       "sources": [
+        {
+          "name": "Webcam source",
+          "url": "https://www.youtube.com/watch?v=dmGI0CZqD_c"
+        },
         {
           "name": "Skipedia",
           "url": "https://skipedia.org/it/saariselkae",
@@ -5046,6 +5456,22 @@
       ]
     },
     {
+      "id": "place-ec22e3e5985e0f12",
+      "name": "Besse-et-Saint-Anastaise",
+      "country": "France",
+      "region": "Auvergne-Rhône-Alpes",
+      "aliases": [],
+      "cameraIds": [
+        "skyline-da68b00b347d"
+      ],
+      "sources": [
+        {
+          "name": "Webcam source",
+          "url": "https://www.youtube.com/watch?v=XWmQtBOaSXQ"
+        }
+      ]
+    },
+    {
       "id": "place-6adca2fbdd97d41c",
       "name": "Beuil les Launes",
       "country": "France",
@@ -5088,6 +5514,48 @@
         {
           "name": "Webcam source",
           "url": "https://www.france-montagnes.com/webcams-des-alpes-du-nord/"
+        }
+      ]
+    },
+    {
+      "id": "place-228a8de32b041c63",
+      "name": "Bourg-Saint-Maurice",
+      "country": "France",
+      "region": "Auvergne-Rhône-Alpes",
+      "aliases": [],
+      "cameraIds": [
+        "skyline-1209298a1ba9",
+        "skyline-c9c5d94272f3",
+        "skyline-3f6d35185d8c"
+      ],
+      "sources": [
+        {
+          "name": "Webcam source",
+          "url": "https://www.youtube.com/watch?v=B0vZX9GnpxI"
+        },
+        {
+          "name": "Webcam source",
+          "url": "https://www.youtube.com/watch?v=SXXHa5SoAHo"
+        },
+        {
+          "name": "Webcam source",
+          "url": "https://www.youtube.com/watch?v=BuB981VNriE"
+        }
+      ]
+    },
+    {
+      "id": "place-3509227a81141062",
+      "name": "Boutx",
+      "country": "France",
+      "region": "Occitanie",
+      "aliases": [],
+      "cameraIds": [
+        "skyline-5f0fed7bc900"
+      ],
+      "sources": [
+        {
+          "name": "Webcam source",
+          "url": "https://www.skylinewebcams.com/en/webcam/france/occitanie/boutx/station-de-ski-le-mourtis.html"
         }
       ]
     },
@@ -5787,6 +6255,22 @@
       ]
     },
     {
+      "id": "place-dfca650fbb95e63e",
+      "name": "La Plagne-Tarentaise",
+      "country": "France",
+      "region": "Auvergne-Rhône-Alpes",
+      "aliases": [],
+      "cameraIds": [
+        "skyline-4bbdf4037ffc"
+      ],
+      "sources": [
+        {
+          "name": "Webcam source",
+          "url": "https://www.youtube.com/watch?v=59onPq0dJXw"
+        }
+      ]
+    },
+    {
       "id": "place-65294d41ef57d9f6",
       "name": "LA ROSIERE",
       "country": "France",
@@ -6173,6 +6657,22 @@
       ]
     },
     {
+      "id": "place-ccab1aa24c05ef81",
+      "name": "Les Gets",
+      "country": "France",
+      "region": "Auvergne-Rhône-Alpes",
+      "aliases": [],
+      "cameraIds": [
+        "skyline-85b649f08964"
+      ],
+      "sources": [
+        {
+          "name": "Webcam source",
+          "url": "https://www.youtube.com/watch?v=ZAq6F1Sjwoc"
+        }
+      ]
+    },
+    {
       "id": "place-3358d3481cdede6c",
       "name": "Les Habères",
       "country": "France",
@@ -6463,6 +6963,22 @@
       ]
     },
     {
+      "id": "place-ebb69a2e431753de",
+      "name": "Mont-Dore",
+      "country": "France",
+      "region": "Auvergne-Rhône-Alpes",
+      "aliases": [],
+      "cameraIds": [
+        "skyline-46ee949b0a89"
+      ],
+      "sources": [
+        {
+          "name": "Webcam source",
+          "url": "https://www.skylinewebcams.com/en/webcam/france/auvergne-rhone-alpes/mont-dore/le-mont-dore.html"
+        }
+      ]
+    },
+    {
       "id": "place-749df27653559ccf",
       "name": "MONTCHAVIN LA PLAGNE",
       "country": "France",
@@ -6490,14 +7006,21 @@
       "name": "MONTCLAR",
       "country": "France",
       "region": "Alpes du Sud",
-      "aliases": [],
+      "aliases": [
+        "Montclar"
+      ],
       "cameraIds": [
-        "census-france-montclar"
+        "census-france-montclar",
+        "skyline-4158023b3e95"
       ],
       "sources": [
         {
           "name": "Webcam source",
           "url": "https://www.france-montagnes.com/webcams-des-alpes-du-sud/"
+        },
+        {
+          "name": "Webcam source",
+          "url": "https://www.youtube.com/watch?v=RmfgCxfAlmo"
         }
       ]
     },
@@ -8931,6 +9454,54 @@
       ]
     },
     {
+      "id": "place-ce308ead4eb27837",
+      "name": "Heraklion",
+      "country": "Greece",
+      "region": "Crete",
+      "aliases": [],
+      "cameraIds": [
+        "skyline-0c06cbbecb61"
+      ],
+      "sources": [
+        {
+          "name": "Webcam source",
+          "url": "https://www.skylinewebcams.com/en/webcam/ellada/crete/heraklion/gazi-mount-stroumboulas.html"
+        }
+      ]
+    },
+    {
+      "id": "place-b36fa062f2a9aa35",
+      "name": "Karyes",
+      "country": "Greece",
+      "region": "Mount Athos",
+      "aliases": [],
+      "cameraIds": [
+        "skyline-7d4dd92a3375"
+      ],
+      "sources": [
+        {
+          "name": "Webcam source",
+          "url": "https://www.skylinewebcams.com/en/webcam/ellada/mount-athos/karyes/mount-athos.html"
+        }
+      ]
+    },
+    {
+      "id": "place-67f31e0bce3e9703",
+      "name": "Lasithi",
+      "country": "Greece",
+      "region": "Crete",
+      "aliases": [],
+      "cameraIds": [
+        "skyline-682d6f99e7bd"
+      ],
+      "sources": [
+        {
+          "name": "Webcam source",
+          "url": "https://www.skylinewebcams.com/en/webcam/ellada/crete/lasithi/patsos-peak-dafni.html"
+        }
+      ]
+    },
+    {
       "id": "place-1051f5cc42d068c2",
       "name": "Mount Parnassos - Fterolakka/Kellaria",
       "country": "Greece",
@@ -8942,6 +9513,59 @@
           "name": "Skipedia",
           "url": "https://skipedia.org/it/mount-parnassos-fterolakka-kellaria",
           "checkedAt": "2026-12-01T12:23:59.413753+00:00"
+        }
+      ]
+    },
+    {
+      "id": "place-cdcce2d32065d0ae",
+      "name": "Phocis",
+      "country": "Greece",
+      "region": "Central Greece",
+      "aliases": [],
+      "cameraIds": [
+        "skyline-f1f1140b9651"
+      ],
+      "sources": [
+        {
+          "name": "Webcam source",
+          "url": "https://www.skylinewebcams.com/en/webcam/ellada/central-greece/phocis/mountains.html"
+        }
+      ]
+    },
+    {
+      "id": "place-58ef70d2cacd4e9b",
+      "name": "Pieria",
+      "country": "Greece",
+      "region": "Macedonia",
+      "aliases": [],
+      "cameraIds": [
+        "skyline-aed54141029a"
+      ],
+      "sources": [
+        {
+          "name": "Webcam source",
+          "url": "https://www.skylinewebcams.com/en/webcam/ellada/makedonia/pieria/olympos.html"
+        }
+      ]
+    },
+    {
+      "id": "place-5f9952b173faa950",
+      "name": "Rethymno",
+      "country": "Greece",
+      "region": "Crete",
+      "aliases": [],
+      "cameraIds": [
+        "skyline-e36bace845c7",
+        "skyline-6e0c917115a9"
+      ],
+      "sources": [
+        {
+          "name": "Webcam source",
+          "url": "https://www.skylinewebcams.com/en/webcam/ellada/crete/rethymno/anogia.html"
+        },
+        {
+          "name": "Webcam source",
+          "url": "https://www.skylinewebcams.com/en/webcam/ellada/crete/rethymno/talean-mountains.html"
         }
       ]
     },
@@ -9036,6 +9660,43 @@
       ]
     },
     {
+      "id": "place-f9c972c3bfe5e7cb",
+      "name": "Grindavik",
+      "country": "Iceland",
+      "region": "Suðurland",
+      "aliases": [],
+      "cameraIds": [
+        "skyline-b842f8eb793c",
+        "skyline-8341a979033f"
+      ],
+      "sources": [
+        {
+          "name": "Webcam source",
+          "url": "https://www.youtube.com/watch?v=NHWYF3BfBkA"
+        },
+        {
+          "name": "Webcam source",
+          "url": "https://www.youtube.com/watch?v=kXD4A9uFHcg"
+        }
+      ]
+    },
+    {
+      "id": "place-092e98abd58d7ed1",
+      "name": "Grundarfjörður",
+      "country": "Iceland",
+      "region": "Western Region",
+      "aliases": [],
+      "cameraIds": [
+        "skyline-453f298c425c"
+      ],
+      "sources": [
+        {
+          "name": "Webcam source",
+          "url": "https://www.skylinewebcams.com/en/webcam/iceland/western-region/grundarfjorour/kirkjufell-mountain.html"
+        }
+      ]
+    },
+    {
       "id": "place-1482fa677a84b770",
       "name": "Hlíðarfjall - Akureyri",
       "country": "Iceland",
@@ -9062,6 +9723,70 @@
           "name": "Skipedia",
           "url": "https://skipedia.org/it/skalafell",
           "checkedAt": "2026-12-01T12:23:59.413753+00:00"
+        }
+      ]
+    },
+    {
+      "id": "place-ae9a9bf9d167c055",
+      "name": "Mount Abu",
+      "country": "India",
+      "region": "Rajasthan",
+      "aliases": [],
+      "cameraIds": [
+        "skyline-69be03a55cfc"
+      ],
+      "sources": [
+        {
+          "name": "Webcam source",
+          "url": "https://www.youtube.com/watch?v=JWo4Tte6A4c"
+        }
+      ]
+    },
+    {
+      "id": "place-fdb84514165f267c",
+      "name": "Ngadas",
+      "country": "Indonesia",
+      "region": "East Java",
+      "aliases": [],
+      "cameraIds": [
+        "skyline-8a555bd034ad"
+      ],
+      "sources": [
+        {
+          "name": "Webcam source",
+          "url": "https://www.youtube.com/watch?v=sTVgOLNioPU"
+        }
+      ]
+    },
+    {
+      "id": "place-cdb8413b6044ee8c",
+      "name": "Putus",
+      "country": "Indonesia",
+      "region": "East Java",
+      "aliases": [],
+      "cameraIds": [
+        "skyline-55b6a62c28ef"
+      ],
+      "sources": [
+        {
+          "name": "Webcam source",
+          "url": "https://www.youtube.com/watch?v=3nAgms-Xtms"
+        }
+      ]
+    },
+    {
+      "id": "place-5fab2a561b0313c6",
+      "name": "Yogyakarta",
+      "country": "Indonesia",
+      "region": "Special Region of Yogyakarta",
+      "aliases": [],
+      "cameraIds": [
+        "skyline-294a3785fb85"
+      ],
+      "sources": [
+        {
+          "name": "Webcam source",
+          "url": "https://www.youtube.com/watch?v=cNW2nytVkfs"
         }
       ]
     },
@@ -9467,6 +10192,42 @@
       ]
     },
     {
+      "id": "place-2fe47dc6fb774024",
+      "name": "Aosta",
+      "country": "Italy",
+      "region": "Aosta Valley",
+      "aliases": [],
+      "cameraIds": [
+        "skyline-571a5e1c1bb1",
+        "skyline-8811480fcabb",
+        "skyline-5294838ba00b",
+        "skyline-7e0fcc77f09f",
+        "skyline-65ae6cf88c4b"
+      ],
+      "sources": [
+        {
+          "name": "Webcam source",
+          "url": "https://www.skylinewebcams.com/en/webcam/italia/valle-daosta/aosta/breuil-cervinia-valtournenche.html"
+        },
+        {
+          "name": "Webcam source",
+          "url": "https://www.skylinewebcams.com/en/webcam/italia/valle-daosta/aosta/pila-monte-bianco.html"
+        },
+        {
+          "name": "Webcam source",
+          "url": "https://www.skylinewebcams.com/en/webcam/italia/valle-daosta/aosta/cogne-gran-paradiso.html"
+        },
+        {
+          "name": "Webcam source",
+          "url": "https://www.skylinewebcams.com/en/webcam/italia/valle-daosta/aosta/courmayeur-val-ferret.html"
+        },
+        {
+          "name": "Webcam source",
+          "url": "https://www.skylinewebcams.com/en/webcam/italia/valle-daosta/aosta/courmayeur-monte-bianco.html"
+        }
+      ]
+    },
+    {
       "id": "place-02b4ca510cb274ff",
       "name": "Aprica",
       "country": "Italy",
@@ -9620,6 +10381,27 @@
       ]
     },
     {
+      "id": "place-4378f25a915193ed",
+      "name": "Avellino",
+      "country": "Italy",
+      "region": "Campania",
+      "aliases": [],
+      "cameraIds": [
+        "skyline-8d9bb49f07a8",
+        "skyline-7f4e5fcf2fce"
+      ],
+      "sources": [
+        {
+          "name": "Webcam source",
+          "url": "https://www.skylinewebcams.com/en/webcam/italia/campania/avellino/altopiano-del-laceno-raiamagra.html"
+        },
+        {
+          "name": "Webcam source",
+          "url": "https://www.skylinewebcams.com/en/webcam/italia/campania/avellino/altopiano-laceno.html"
+        }
+      ]
+    },
+    {
       "id": "place-6518a6b3445286fc",
       "name": "Bardonecchia",
       "country": "Italy",
@@ -9689,6 +10471,122 @@
       ]
     },
     {
+      "id": "place-02e0ce2900b2dc74",
+      "name": "Belluno",
+      "country": "Italy",
+      "region": "Veneto",
+      "aliases": [],
+      "cameraIds": [
+        "skyline-1c0517781473",
+        "skyline-36a8f1350f65",
+        "skyline-2a8884109cd2",
+        "skyline-0737b174d26f",
+        "skyline-56ec588eb5ac",
+        "skyline-8e1fab65f788",
+        "skyline-8806efe9d926",
+        "skyline-38ec460324df",
+        "skyline-effb807fe2e1",
+        "skyline-1b895787492b",
+        "skyline-50e918d628e7",
+        "skyline-382dee86866e",
+        "skyline-fc23d86fc20c",
+        "skyline-f5795ea89aff",
+        "skyline-a96cbb25118f",
+        "skyline-11864ef07346",
+        "skyline-27a1f81da542",
+        "skyline-103e80e4ab37",
+        "skyline-9aaebeb0c05f",
+        "skyline-67ef98936ea3",
+        "skyline-3579c21175b9"
+      ],
+      "sources": [
+        {
+          "name": "Webcam source",
+          "url": "https://www.youtube.com/watch?v=-xPNd6QTolU"
+        },
+        {
+          "name": "Webcam source",
+          "url": "https://www.youtube.com/watch?v=vkWwxEaFZ8c"
+        },
+        {
+          "name": "Webcam source",
+          "url": "https://www.youtube.com/watch?v=UfzVpuoQs6A"
+        },
+        {
+          "name": "Webcam source",
+          "url": "https://www.skylinewebcams.com/en/webcam/italia/veneto/belluno/cortina-d-ampezzo.html"
+        },
+        {
+          "name": "Webcam source",
+          "url": "https://www.skylinewebcams.com/en/webcam/italia/veneto/belluno/passo-padon.html"
+        },
+        {
+          "name": "Webcam source",
+          "url": "https://www.skylinewebcams.com/en/webcam/italia/veneto/belluno/area-passo-pordoi.html"
+        },
+        {
+          "name": "Webcam source",
+          "url": "https://www.skylinewebcams.com/en/webcam/italia/veneto/belluno/arabba-dolomiti.html"
+        },
+        {
+          "name": "Webcam source",
+          "url": "https://www.skylinewebcams.com/en/webcam/italia/veneto/belluno/passo-campolongo.html"
+        },
+        {
+          "name": "Webcam source",
+          "url": "https://www.skylinewebcams.com/en/webcam/italia/veneto/belluno/col-de-varda-misurina.html"
+        },
+        {
+          "name": "Webcam source",
+          "url": "https://www.skylinewebcams.com/en/webcam/italia/veneto/belluno/cortina-d-ampezzo-dolomiti.html"
+        },
+        {
+          "name": "Webcam source",
+          "url": "https://www.skylinewebcams.com/en/webcam/italia/veneto/belluno/gares-canale-dagordo.html"
+        },
+        {
+          "name": "Webcam source",
+          "url": "https://www.skylinewebcams.com/en/webcam/italia/veneto/belluno/passo-pordoi.html"
+        },
+        {
+          "name": "Webcam source",
+          "url": "https://www.skylinewebcams.com/en/webcam/italia/veneto/belluno/averau.html"
+        },
+        {
+          "name": "Webcam source",
+          "url": "https://www.skylinewebcams.com/en/webcam/italia/veneto/belluno/alleghe.html"
+        },
+        {
+          "name": "Webcam source",
+          "url": "https://www.skylinewebcams.com/en/webcam/italia/veneto/belluno/marmolada-dolomiti.html"
+        },
+        {
+          "name": "Webcam source",
+          "url": "https://www.skylinewebcams.com/en/webcam/italia/veneto/belluno/sottoguda-dolomiti.html"
+        },
+        {
+          "name": "Webcam source",
+          "url": "https://www.skylinewebcams.com/en/webcam/italia/veneto/belluno/calalzo-di-cadore-belluno.html"
+        },
+        {
+          "name": "Webcam source",
+          "url": "https://www.skylinewebcams.com/en/webcam/italia/veneto/belluno/misurina-le-tre-cime-di-lavaredo.html"
+        },
+        {
+          "name": "Webcam source",
+          "url": "https://www.skylinewebcams.com/en/webcam/italia/veneto/belluno/auronzo-di-cadore-lago-antorno.html"
+        },
+        {
+          "name": "Webcam source",
+          "url": "https://www.skylinewebcams.com/en/webcam/italia/veneto/belluno/passo-campolongo-dolomiti.html"
+        },
+        {
+          "name": "Webcam source",
+          "url": "https://www.skylinewebcams.com/en/webcam/italia/veneto/belluno/sottoguda-marmolada.html"
+        }
+      ]
+    },
+    {
       "id": "place-76283a1482b4f49c",
       "name": "Belpiano - Malga San Valentino (Schöneben - Haideralm)",
       "country": "Italy",
@@ -9735,6 +10633,57 @@
       ]
     },
     {
+      "id": "place-2e92bcef1bfb65a6",
+      "name": "Bergamo",
+      "country": "Italy",
+      "region": "Lombardy",
+      "aliases": [],
+      "cameraIds": [
+        "skyline-14cabd457a5c",
+        "skyline-b76ad6a4f964",
+        "skyline-81df38dcbc0e",
+        "skyline-a7a00eea6919",
+        "skyline-021f2f84408d",
+        "skyline-c3ab01040336",
+        "skyline-65f88a24bd1a",
+        "skyline-535de8e07b7e"
+      ],
+      "sources": [
+        {
+          "name": "Webcam source",
+          "url": "https://www.skylinewebcams.com/en/webcam/italia/lombardia/bergamo/torcola-vaga-piste-da-sci.html"
+        },
+        {
+          "name": "Webcam source",
+          "url": "https://www.skylinewebcams.com/en/webcam/italia/lombardia/bergamo/piazzatorre-impianti-di-risalita.html"
+        },
+        {
+          "name": "Webcam source",
+          "url": "https://www.skylinewebcams.com/en/webcam/italia/lombardia/bergamo/torcola-vaga.html"
+        },
+        {
+          "name": "Webcam source",
+          "url": "https://www.skylinewebcams.com/en/webcam/italia/lombardia/bergamo/piazzatorre-snowland-camping.html"
+        },
+        {
+          "name": "Webcam source",
+          "url": "https://www.skylinewebcams.com/en/webcam/italia/lombardia/bergamo/monte-arera.html"
+        },
+        {
+          "name": "Webcam source",
+          "url": "https://www.skylinewebcams.com/en/webcam/italia/lombardia/bergamo/piazzatorre.html"
+        },
+        {
+          "name": "Webcam source",
+          "url": "https://www.skylinewebcams.com/en/webcam/italia/lombardia/bergamo/oltre-il-colle-pizzo-arera.html"
+        },
+        {
+          "name": "Webcam source",
+          "url": "https://www.skylinewebcams.com/en/webcam/italia/lombardia/bergamo/imagna.html"
+        }
+      ]
+    },
+    {
       "id": "place-c3bb807e63e734a7",
       "name": "Biancoia (Lusiana Conco)",
       "country": "Italy",
@@ -9777,6 +10726,277 @@
         {
           "name": "Webcam source",
           "url": "https://bolognolaski.it/ski/webcam-ski/"
+        }
+      ]
+    },
+    {
+      "id": "place-2028ad9f4707a611",
+      "name": "Bolzano",
+      "country": "Italy",
+      "region": "Trentino-Alto Adige",
+      "aliases": [],
+      "cameraIds": [
+        "skyline-a630d16574bf",
+        "skyline-5ea1a58ce691",
+        "skyline-cfb085ed1353",
+        "skyline-a248191a3899",
+        "skyline-264f0cd98500",
+        "skyline-fde4c8b4e129",
+        "skyline-0d9b81624767",
+        "skyline-155fbe1b8a1e",
+        "skyline-ba55851548e5",
+        "skyline-67f8d446f530",
+        "skyline-b655bba1933b",
+        "skyline-a491bf1e0027",
+        "skyline-ab4547aa5733",
+        "skyline-73a5ee648a06",
+        "skyline-6f1d4c1eac6b",
+        "skyline-e134ecbe0c54",
+        "skyline-d00c1c154552",
+        "skyline-4a23cb042a23",
+        "skyline-d06adb95a1c8",
+        "skyline-2438e26c0fbd",
+        "skyline-85297053e802",
+        "skyline-3bb60a06a1ea",
+        "skyline-69f0f8235fed",
+        "skyline-dc64a1502188",
+        "skyline-a47aa2dc7bca",
+        "skyline-2420653072f5",
+        "skyline-4a5095577e3f",
+        "skyline-ad7c9f1656f3",
+        "skyline-a7e9fcc8c6b2",
+        "skyline-20dce140376f",
+        "skyline-2a0123d100b5",
+        "skyline-5064e63a09e5",
+        "skyline-cf413c4f27b6",
+        "skyline-2e2f87d74504",
+        "skyline-48cd3abc623c",
+        "skyline-ac3ccc0bc945",
+        "skyline-816cfdfc38ff",
+        "skyline-1b5bc4bb48b6",
+        "skyline-22722ac90248",
+        "skyline-c8c46a50a3d1",
+        "skyline-830146b6a203",
+        "skyline-070d527e11fa",
+        "skyline-2e391f730d8b",
+        "skyline-55a3becddbaa",
+        "skyline-30f33d647209",
+        "skyline-07e1220f8874",
+        "skyline-ca4bbdb769b9",
+        "skyline-0e5e52564106",
+        "skyline-52699ff318c3",
+        "skyline-f72c58e4bf44",
+        "skyline-9a6e36b34e0d",
+        "skyline-1a15c128fa1b"
+      ],
+      "sources": [
+        {
+          "name": "Webcam source",
+          "url": "https://www.skylinewebcams.com/en/webcam/italia/trentino-alto-adige/bolzano/corvara-in-badia-dolomiti.html"
+        },
+        {
+          "name": "Webcam source",
+          "url": "https://www.skylinewebcams.com/en/webcam/italia/trentino-alto-adige/bolzano/moritzino-alta-badia.html"
+        },
+        {
+          "name": "Webcam source",
+          "url": "https://www.skylinewebcams.com/en/webcam/italia/trentino-alto-adige/bolzano/moritzino.html"
+        },
+        {
+          "name": "Webcam source",
+          "url": "https://www.skylinewebcams.com/en/webcam/italia/trentino-alto-adige/bolzano/valle-aurina.html"
+        },
+        {
+          "name": "Webcam source",
+          "url": "https://www.skylinewebcams.com/en/webcam/italia/trentino-alto-adige/bolzano/la-villa-val-badia.html"
+        },
+        {
+          "name": "Webcam source",
+          "url": "https://www.skylinewebcams.com/en/webcam/italia/trentino-alto-adige/bolzano/san-candido-val-pusteria.html"
+        },
+        {
+          "name": "Webcam source",
+          "url": "https://www.skylinewebcams.com/en/webcam/italia/trentino-alto-adige/bolzano/badia-rifugio-lee.html"
+        },
+        {
+          "name": "Webcam source",
+          "url": "https://www.skylinewebcams.com/en/webcam/italia/trentino-alto-adige/bolzano/alta-badia-corvara.html"
+        },
+        {
+          "name": "Webcam source",
+          "url": "https://www.skylinewebcams.com/en/webcam/italia/trentino-alto-adige/bolzano/badia-santa-croce.html"
+        },
+        {
+          "name": "Webcam source",
+          "url": "https://www.skylinewebcams.com/en/webcam/italia/trentino-alto-adige/bolzano/corvara-alto-adige.html"
+        },
+        {
+          "name": "Webcam source",
+          "url": "https://www.skylinewebcams.com/en/webcam/italia/trentino-alto-adige/bolzano/alta-badia-la-villa.html"
+        },
+        {
+          "name": "Webcam source",
+          "url": "https://www.skylinewebcams.com/en/webcam/italia/trentino-alto-adige/bolzano/san-cassiano-sciare.html"
+        },
+        {
+          "name": "Webcam source",
+          "url": "https://www.skylinewebcams.com/en/webcam/italia/trentino-alto-adige/bolzano/colfosco-dolomiti.html"
+        },
+        {
+          "name": "Webcam source",
+          "url": "https://www.skylinewebcams.com/en/webcam/italia/trentino-alto-adige/bolzano/badia-san-leonardo.html"
+        },
+        {
+          "name": "Webcam source",
+          "url": "https://www.skylinewebcams.com/en/webcam/italia/trentino-alto-adige/bolzano/corvara-sassongher.html"
+        },
+        {
+          "name": "Webcam source",
+          "url": "https://www.skylinewebcams.com/en/webcam/italia/trentino-alto-adige/bolzano/selva-di-val-gardena.html"
+        },
+        {
+          "name": "Webcam source",
+          "url": "https://www.skylinewebcams.com/en/webcam/italia/trentino-alto-adige/bolzano/sonnklar-sudtirol.html"
+        },
+        {
+          "name": "Webcam source",
+          "url": "https://www.skylinewebcams.com/en/webcam/italia/trentino-alto-adige/bolzano/colfosco-sellaronda-val-stella-alpina.html"
+        },
+        {
+          "name": "Webcam source",
+          "url": "https://www.skylinewebcams.com/en/webcam/italia/trentino-alto-adige/bolzano/dolomiti-san-martino-in-badia.html"
+        },
+        {
+          "name": "Webcam source",
+          "url": "https://www.skylinewebcams.com/en/webcam/italia/trentino-alto-adige/bolzano/val-badia-piz-la-ila.html"
+        },
+        {
+          "name": "Webcam source",
+          "url": "https://www.skylinewebcams.com/en/webcam/italia/trentino-alto-adige/bolzano/san-vigilio-di-marebbe.html"
+        },
+        {
+          "name": "Webcam source",
+          "url": "https://www.skylinewebcams.com/en/webcam/italia/trentino-alto-adige/bolzano/dolomiti-alta-badia.html"
+        },
+        {
+          "name": "Webcam source",
+          "url": "https://www.skylinewebcams.com/en/webcam/italia/trentino-alto-adige/bolzano/san-cassiano.html"
+        },
+        {
+          "name": "Webcam source",
+          "url": "https://www.skylinewebcams.com/en/webcam/italia/trentino-alto-adige/bolzano/sassongher-corvara.html"
+        },
+        {
+          "name": "Webcam source",
+          "url": "https://www.skylinewebcams.com/en/webcam/italia/trentino-alto-adige/bolzano/san-vigilio-di-marebbe-plan-de-corones.html"
+        },
+        {
+          "name": "Webcam source",
+          "url": "https://www.skylinewebcams.com/en/webcam/italia/trentino-alto-adige/bolzano/longiaru-dolomiti.html"
+        },
+        {
+          "name": "Webcam source",
+          "url": "https://www.skylinewebcams.com/en/webcam/italia/trentino-alto-adige/bolzano/colfosco-alta-badia-dolomiti.html"
+        },
+        {
+          "name": "Webcam source",
+          "url": "https://www.skylinewebcams.com/en/webcam/italia/trentino-alto-adige/bolzano/dolomiti-san-cassiano.html"
+        },
+        {
+          "name": "Webcam source",
+          "url": "https://www.skylinewebcams.com/en/webcam/italia/trentino-alto-adige/bolzano/san-cassiano-piz-sorega.html"
+        },
+        {
+          "name": "Webcam source",
+          "url": "https://www.skylinewebcams.com/en/webcam/italia/trentino-alto-adige/bolzano/san-vigilio-di-marebbe-dolomiti.html"
+        },
+        {
+          "name": "Webcam source",
+          "url": "https://www.skylinewebcams.com/en/webcam/italia/trentino-alto-adige/bolzano/san-vigilio-marebbe-val-badia.html"
+        },
+        {
+          "name": "Webcam source",
+          "url": "https://www.skylinewebcams.com/en/webcam/italia/trentino-alto-adige/bolzano/san-martino-in-badia.html"
+        },
+        {
+          "name": "Webcam source",
+          "url": "https://www.skylinewebcams.com/en/webcam/italia/trentino-alto-adige/bolzano/san-vigilio-marebbe.html"
+        },
+        {
+          "name": "Webcam source",
+          "url": "https://www.skylinewebcams.com/en/webcam/italia/trentino-alto-adige/bolzano/la-valle.html"
+        },
+        {
+          "name": "Webcam source",
+          "url": "https://www.skylinewebcams.com/en/webcam/italia/trentino-alto-adige/bolzano/cadipietra-valle-aurina.html"
+        },
+        {
+          "name": "Webcam source",
+          "url": "https://www.skylinewebcams.com/en/webcam/italia/trentino-alto-adige/bolzano/san-candido-monte-baranci.html"
+        },
+        {
+          "name": "Webcam source",
+          "url": "https://www.skylinewebcams.com/en/webcam/italia/trentino-alto-adige/bolzano/colfosco-alta-badia.html"
+        },
+        {
+          "name": "Webcam source",
+          "url": "https://www.skylinewebcams.com/en/webcam/italia/trentino-alto-adige/bolzano/selva-di-val-gardena-dolomiti.html"
+        },
+        {
+          "name": "Webcam source",
+          "url": "https://www.skylinewebcams.com/en/webcam/italia/trentino-alto-adige/bolzano/innichen-haunoldgebirge.html"
+        },
+        {
+          "name": "Webcam source",
+          "url": "https://www.skylinewebcams.com/en/webcam/italia/trentino-alto-adige/bolzano/san-candido-dolomiti.html"
+        },
+        {
+          "name": "Webcam source",
+          "url": "https://www.skylinewebcams.com/en/webcam/italia/trentino-alto-adige/bolzano/dolomiti-di-sesto.html"
+        },
+        {
+          "name": "Webcam source",
+          "url": "https://www.skylinewebcams.com/en/webcam/italia/trentino-alto-adige/bolzano/dolomiti-la-villa.html"
+        },
+        {
+          "name": "Webcam source",
+          "url": "https://www.skylinewebcams.com/en/webcam/italia/trentino-alto-adige/bolzano/alta-badia-colfosco.html"
+        },
+        {
+          "name": "Webcam source",
+          "url": "https://www.skylinewebcams.com/en/webcam/italia/trentino-alto-adige/bolzano/san-martino-in-badia-dolomiti.html"
+        },
+        {
+          "name": "Webcam source",
+          "url": "https://www.skylinewebcams.com/en/webcam/italia/trentino-alto-adige/bolzano/longiaru.html"
+        },
+        {
+          "name": "Webcam source",
+          "url": "https://www.skylinewebcams.com/en/webcam/italia/trentino-alto-adige/bolzano/parco-naturale-fanes-sennes-braies.html"
+        },
+        {
+          "name": "Webcam source",
+          "url": "https://www.skylinewebcams.com/en/webcam/italia/trentino-alto-adige/bolzano/sass-de-putia-dolomiti.html"
+        },
+        {
+          "name": "Webcam source",
+          "url": "https://www.skylinewebcams.com/en/webcam/italia/trentino-alto-adige/bolzano/dolomiti-longiaru.html"
+        },
+        {
+          "name": "Webcam source",
+          "url": "https://www.skylinewebcams.com/en/webcam/italia/trentino-alto-adige/bolzano/la-valle-alta-badia.html"
+        },
+        {
+          "name": "Webcam source",
+          "url": "https://www.skylinewebcams.com/en/webcam/italia/trentino-alto-adige/bolzano/corvara-alta-badia-dolomiti.html"
+        },
+        {
+          "name": "Webcam source",
+          "url": "https://www.skylinewebcams.com/en/webcam/italia/trentino-alto-adige/bolzano/san-cassiano-alta-badia.html"
+        },
+        {
+          "name": "Webcam source",
+          "url": "https://www.skylinewebcams.com/en/webcam/italia/trentino-alto-adige/bolzano/dolomiti-san-vigilio-di-marebbe.html"
         }
       ]
     },
@@ -9882,6 +11102,22 @@
         {
           "name": "Discovery reference",
           "url": "https://www.skiresort.info/ski-resorts/italy/"
+        }
+      ]
+    },
+    {
+      "id": "place-c32c35c44d0ad6b9",
+      "name": "Brescia",
+      "country": "Italy",
+      "region": "Lombardy",
+      "aliases": [],
+      "cameraIds": [
+        "skyline-426827f15ce9"
+      ],
+      "sources": [
+        {
+          "name": "Webcam source",
+          "url": "https://www.skylinewebcams.com/en/webcam/italia/lombardia/brescia/passo-del-tonale.html"
         }
       ]
     },
@@ -10213,6 +11449,82 @@
         {
           "name": "Webcam source",
           "url": "https://www.suedtirol.info/en/en/information/about-south-tyrol/weather-and-webcams/webcams-of-ski-resorts"
+        }
+      ]
+    },
+    {
+      "id": "place-893f7dba604159bb",
+      "name": "Catania",
+      "country": "Italy",
+      "region": "Sicily",
+      "aliases": [],
+      "cameraIds": [
+        "skyline-3dac855b0496",
+        "skyline-a7dd0662f78a",
+        "skyline-d28a3ccf276d",
+        "skyline-1f20df7bf2f7",
+        "skyline-839861b5ffb2",
+        "skyline-9b477f19818b",
+        "skyline-306612516d54",
+        "skyline-06222594aba9",
+        "skyline-2d005485d4f7",
+        "skyline-a98214faea88",
+        "skyline-acad3bce16bb",
+        "skyline-c335b9dde8fa",
+        "skyline-e3e6bbf75f47"
+      ],
+      "sources": [
+        {
+          "name": "Webcam source",
+          "url": "https://www.skylinewebcams.com/en/webcam/italia/sicilia/catania/vulcano-etna-versante-nord.html"
+        },
+        {
+          "name": "Webcam source",
+          "url": "https://www.skylinewebcams.com/en/webcam/italia/sicilia/catania/vulcano-etna.html"
+        },
+        {
+          "name": "Webcam source",
+          "url": "https://www.skylinewebcams.com/en/webcam/italia/sicilia/catania/vulcano-etna-sud.html"
+        },
+        {
+          "name": "Webcam source",
+          "url": "https://www.skylinewebcams.com/en/webcam/italia/sicilia/catania/vulcano-etna-nord.html"
+        },
+        {
+          "name": "Webcam source",
+          "url": "https://www.skylinewebcams.com/en/webcam/italia/sicilia/catania/etna-eruzioni-crateri-sud.html"
+        },
+        {
+          "name": "Webcam source",
+          "url": "https://www.skylinewebcams.com/en/webcam/italia/sicilia/catania/vulcano-etna-sud-est.html"
+        },
+        {
+          "name": "Webcam source",
+          "url": "https://www.skylinewebcams.com/en/webcam/italia/sicilia/catania/etna-versante-sud.html"
+        },
+        {
+          "name": "Webcam source",
+          "url": "https://www.skylinewebcams.com/en/webcam/italia/sicilia/catania/etna-crateri-tarderia.html"
+        },
+        {
+          "name": "Webcam source",
+          "url": "https://www.skylinewebcams.com/en/webcam/italia/sicilia/catania/vulcano-etna-lato-sud.html"
+        },
+        {
+          "name": "Webcam source",
+          "url": "https://www.skylinewebcams.com/en/webcam/italia/sicilia/catania/etna-piazzale-rifugio-sapienza.html"
+        },
+        {
+          "name": "Webcam source",
+          "url": "https://www.skylinewebcams.com/en/webcam/italia/sicilia/catania/vulcano-etna-mascalucia.html"
+        },
+        {
+          "name": "Webcam source",
+          "url": "https://www.skylinewebcams.com/en/webcam/italia/sicilia/catania/etna-lato-sud.html"
+        },
+        {
+          "name": "Webcam source",
+          "url": "https://www.skylinewebcams.com/en/webcam/italia/sicilia/catania/spiaggia-di-catania-etna.html"
         }
       ]
     },
@@ -10596,6 +11908,22 @@
       ]
     },
     {
+      "id": "place-b68f234112938d5d",
+      "name": "Cosenza",
+      "country": "Italy",
+      "region": "Calabria",
+      "aliases": [],
+      "cameraIds": [
+        "skyline-15f06d446944"
+      ],
+      "sources": [
+        {
+          "name": "Webcam source",
+          "url": "https://www.skylinewebcams.com/en/webcam/italia/calabria/cosenza/camigliatello-silano.html"
+        }
+      ]
+    },
+    {
       "id": "place-d7cd472ab87399c8",
       "name": "Courmayeur",
       "country": "Italy",
@@ -10651,6 +11979,58 @@
         {
           "name": "Discovery reference",
           "url": "https://www.skiresort.info/ski-resorts/italy/"
+        }
+      ]
+    },
+    {
+      "id": "place-a928eb1b1d1125f1",
+      "name": "Crotone",
+      "country": "Italy",
+      "region": "Calabria",
+      "aliases": [],
+      "cameraIds": [
+        "skyline-b682cfed8066",
+        "skyline-e47f1df2aac6"
+      ],
+      "sources": [
+        {
+          "name": "Webcam source",
+          "url": "https://www.skylinewebcams.com/en/webcam/italia/calabria/crotone/villaggio-palumbo.html"
+        },
+        {
+          "name": "Webcam source",
+          "url": "https://www.skylinewebcams.com/en/webcam/italia/calabria/crotone/palumbo-sila.html"
+        }
+      ]
+    },
+    {
+      "id": "place-529baf8de2daf660",
+      "name": "Cuneo",
+      "country": "Italy",
+      "region": "Piedmont",
+      "aliases": [],
+      "cameraIds": [
+        "skyline-273b168c06ba",
+        "skyline-04c55bfe05b8",
+        "skyline-08d803412c61",
+        "skyline-4c111076e3e2"
+      ],
+      "sources": [
+        {
+          "name": "Webcam source",
+          "url": "https://www.skylinewebcams.com/en/webcam/italia/piemonte/cuneo/artesina-mondole-ski.html"
+        },
+        {
+          "name": "Webcam source",
+          "url": "https://www.skylinewebcams.com/en/webcam/italia/piemonte/cuneo/artesina-ski.html"
+        },
+        {
+          "name": "Webcam source",
+          "url": "https://www.skylinewebcams.com/en/webcam/italia/piemonte/cuneo/frabosa-sottana-prato-nevoso.html"
+        },
+        {
+          "name": "Webcam source",
+          "url": "https://www.skylinewebcams.com/en/webcam/italia/piemonte/cuneo/valle-stura.html"
         }
       ]
     },
@@ -11010,6 +12390,22 @@
       ]
     },
     {
+      "id": "place-45f682af606e5e89",
+      "name": "Frosinone",
+      "country": "Italy",
+      "region": "Lazio",
+      "aliases": [],
+      "cameraIds": [
+        "skyline-4f368b4a8235"
+      ],
+      "sources": [
+        {
+          "name": "Webcam source",
+          "url": "https://www.skylinewebcams.com/en/webcam/italia/lazio/frosinone/stazione-sciistica-campocatino.html"
+        }
+      ]
+    },
+    {
       "id": "place-8f9560818712b2cd",
       "name": "Gambarie d’Aspromonte",
       "country": "Italy",
@@ -11228,6 +12624,23 @@
       ]
     },
     {
+      "id": "place-571989782dfbc30a",
+      "name": "L'Aquila",
+      "country": "Italy",
+      "region": "Abruzzo",
+      "aliases": [],
+      "cameraIds": [
+        "skyline-3954340062e7",
+        "skyline-7e98bc701dab"
+      ],
+      "sources": [
+        {
+          "name": "Webcam source",
+          "url": "https://www.youtube.com/watch?v=3WbpOid7g4k"
+        }
+      ]
+    },
+    {
       "id": "place-e27d9122669b30b1",
       "name": "La Piana di Vigezzo (Craveggia)",
       "country": "Italy",
@@ -11386,6 +12799,22 @@
         {
           "name": "Webcam source",
           "url": "https://cimone.it/webcam/"
+        }
+      ]
+    },
+    {
+      "id": "place-df2c8eae7ff6a38b",
+      "name": "Lecco",
+      "country": "Italy",
+      "region": "Lombardy",
+      "aliases": [],
+      "cameraIds": [
+        "skyline-d03ce6d940c5"
+      ],
+      "sources": [
+        {
+          "name": "Webcam source",
+          "url": "https://www.skylinewebcams.com/en/webcam/italia/lombardia/lecco/piani-di-artavaggio-moggio.html"
         }
       ]
     },
@@ -11570,6 +12999,52 @@
         {
           "name": "Webcam source",
           "url": "https://www.foto-webcam.eu/webcam/luesen/"
+        }
+      ]
+    },
+    {
+      "id": "place-e421cd3fde3e3562",
+      "name": "Macerata",
+      "country": "Italy",
+      "region": "Marche",
+      "aliases": [],
+      "cameraIds": [
+        "skyline-fc3ed27d57ba",
+        "skyline-03395e35568d",
+        "skyline-6508bcc39666",
+        "skyline-6b16406624ad",
+        "skyline-b258f64bf948",
+        "skyline-bb32046c3eeb",
+        "skyline-cff42b7cfe22"
+      ],
+      "sources": [
+        {
+          "name": "Webcam source",
+          "url": "https://www.skylinewebcams.com/en/webcam/italia/marche/macerata/skiarea-frontignano.html"
+        },
+        {
+          "name": "Webcam source",
+          "url": "https://www.skylinewebcams.com/en/webcam/italia/marche/macerata/frontignano.html"
+        },
+        {
+          "name": "Webcam source",
+          "url": "https://www.skylinewebcams.com/en/webcam/italia/marche/macerata/bolognola.html"
+        },
+        {
+          "name": "Webcam source",
+          "url": "https://www.skylinewebcams.com/en/webcam/italia/marche/macerata/skiarea-frontignano-macerata.html"
+        },
+        {
+          "name": "Webcam source",
+          "url": "https://www.skylinewebcams.com/en/webcam/italia/marche/macerata/fiastra.html"
+        },
+        {
+          "name": "Webcam source",
+          "url": "https://www.skylinewebcams.com/en/webcam/italia/marche/macerata/fiastra-valle-del-fiastrone.html"
+        },
+        {
+          "name": "Webcam source",
+          "url": "https://www.skylinewebcams.com/en/webcam/italia/marche/macerata/bolognola-monte-castelmanardo.html"
         }
       ]
     },
@@ -11801,6 +13276,32 @@
       ]
     },
     {
+      "id": "place-9ed11a4895d352e3",
+      "name": "Messina",
+      "country": "Italy",
+      "region": "Sicily",
+      "aliases": [],
+      "cameraIds": [
+        "skyline-0c3879964c6e",
+        "skyline-6f7f3838c70e",
+        "skyline-e0ab91883c83"
+      ],
+      "sources": [
+        {
+          "name": "Webcam source",
+          "url": "https://www.skylinewebcams.com/en/webcam/italia/sicilia/messina/vulcano-gran-cratere-della-fossa.html"
+        },
+        {
+          "name": "Webcam source",
+          "url": "https://www.skylinewebcams.com/en/webcam/italia/sicilia/messina/stromboli-sicilia.html"
+        },
+        {
+          "name": "Webcam source",
+          "url": "https://www.skylinewebcams.com/en/webcam/italia/sicilia/messina/vulcano.html"
+        }
+      ]
+    },
+    {
       "id": "place-fd5256c99e416beb",
       "name": "Misurina (Col de Varda)",
       "country": "Italy",
@@ -11811,6 +13312,22 @@
         {
           "name": "Discovery reference",
           "url": "https://www.skiresort.info/ski-resorts/italy/"
+        }
+      ]
+    },
+    {
+      "id": "place-ba5d054915d364b8",
+      "name": "Modena",
+      "country": "Italy",
+      "region": "Emilia-Romagna",
+      "aliases": [],
+      "cameraIds": [
+        "skyline-62f59cf04ec7"
+      ],
+      "sources": [
+        {
+          "name": "Webcam source",
+          "url": "https://www.skylinewebcams.com/en/webcam/italia/emilia-romagna/modena/monte-cimone.html"
         }
       ]
     },
@@ -12193,6 +13710,22 @@
         {
           "name": "Discovery reference",
           "url": "https://www.skiresort.info/ski-resorts/italy/"
+        }
+      ]
+    },
+    {
+      "id": "place-9b833708dbaedaaa",
+      "name": "Naples",
+      "country": "Italy",
+      "region": "Campania",
+      "aliases": [],
+      "cameraIds": [
+        "skyline-5d85769e38b1"
+      ],
+      "sources": [
+        {
+          "name": "Webcam source",
+          "url": "https://www.skylinewebcams.com/en/webcam/italia/campania/napoli/terzigno-vesuvio.html"
         }
       ]
     },
@@ -13020,6 +14553,52 @@
       ]
     },
     {
+      "id": "place-b6447594cf48d9f0",
+      "name": "Pistoia",
+      "country": "Italy",
+      "region": "Tuscany",
+      "aliases": [],
+      "cameraIds": [
+        "skyline-7909c39337a4",
+        "skyline-9f6bd993486a",
+        "skyline-a862b905e534",
+        "skyline-3c9eeff6041d",
+        "skyline-b1de7797750f",
+        "skyline-755feb52478d",
+        "skyline-1ed615f5f22b"
+      ],
+      "sources": [
+        {
+          "name": "Webcam source",
+          "url": "https://www.youtube.com/watch?v=le-Sn2xkLFU"
+        },
+        {
+          "name": "Webcam source",
+          "url": "https://www.skylinewebcams.com/en/webcam/italia/toscana/pistoia/abetone-ovovia.html"
+        },
+        {
+          "name": "Webcam source",
+          "url": "https://www.skylinewebcams.com/en/webcam/italia/toscana/pistoia/abetone-monte-gomito.html"
+        },
+        {
+          "name": "Webcam source",
+          "url": "https://www.skylinewebcams.com/en/webcam/italia/toscana/pistoia/abetone-pulicchio.html"
+        },
+        {
+          "name": "Webcam source",
+          "url": "https://www.skylinewebcams.com/en/webcam/italia/toscana/pistoia/abetone-campo-scuola.html"
+        },
+        {
+          "name": "Webcam source",
+          "url": "https://www.skylinewebcams.com/en/webcam/italia/toscana/pistoia/abetone-monte-libro-aperto.html"
+        },
+        {
+          "name": "Webcam source",
+          "url": "https://www.skylinewebcams.com/en/webcam/italia/toscana/pistoia/doganaccia-seggiovia.html"
+        }
+      ]
+    },
+    {
       "id": "place-cdb9460d9092d189",
       "name": "Pizzo Tre Signori",
       "country": "Italy",
@@ -13171,6 +14750,22 @@
         {
           "name": "Webcam source",
           "url": "https://www.pontedilegnotonale.com/it/webcam/"
+        }
+      ]
+    },
+    {
+      "id": "place-8e76688eb577ad4e",
+      "name": "Potenza",
+      "country": "Italy",
+      "region": "Basilicata",
+      "aliases": [],
+      "cameraIds": [
+        "skyline-ddc6174afcc9"
+      ],
+      "sources": [
+        {
+          "name": "Webcam source",
+          "url": "https://www.skylinewebcams.com/en/webcam/italia/basilicata/potenza/conserva-di-lauria.html"
         }
       ]
     },
@@ -13581,6 +15176,22 @@
       ]
     },
     {
+      "id": "place-411f09d5a19fdb34",
+      "name": "Salerno",
+      "country": "Italy",
+      "region": "Campania",
+      "aliases": [],
+      "cameraIds": [
+        "skyline-af1a1c93af65"
+      ],
+      "sources": [
+        {
+          "name": "Webcam source",
+          "url": "https://www.skylinewebcams.com/en/webcam/italia/campania/salerno/panorama-di-padula.html"
+        }
+      ]
+    },
+    {
       "id": "place-d995b3ca4573b2a6",
       "name": "Sampeyre",
       "country": "Italy",
@@ -13889,6 +15500,22 @@
         {
           "name": "Webcam source",
           "url": "https://www.vialattea.it/webcam/"
+        }
+      ]
+    },
+    {
+      "id": "place-c888f94568b34cd7",
+      "name": "Savona",
+      "country": "Italy",
+      "region": "Liguria",
+      "aliases": [],
+      "cameraIds": [
+        "skyline-1a790fd4bfea"
+      ],
+      "sources": [
+        {
+          "name": "Webcam source",
+          "url": "https://www.skylinewebcams.com/en/webcam/italia/liguria/savona/monte-beigua-varazze.html"
         }
       ]
     },
@@ -14306,6 +15933,107 @@
       ]
     },
     {
+      "id": "place-db3b7564d32e7f18",
+      "name": "Sondrio",
+      "country": "Italy",
+      "region": "Lombardy",
+      "aliases": [],
+      "cameraIds": [
+        "skyline-117f49a04ed9",
+        "skyline-badaac64168c",
+        "skyline-bd8bf9132ede",
+        "skyline-58ae08d88a1c",
+        "skyline-c1c16c82d453",
+        "skyline-02eb6b095f17",
+        "skyline-23646d6da41b",
+        "skyline-7b1791bb502b",
+        "skyline-e67dc12fe050",
+        "skyline-85034379ae43",
+        "skyline-3eb4bf14730b",
+        "skyline-f98ebf52529b",
+        "skyline-7260f218f69b",
+        "skyline-df1104125f9a",
+        "skyline-bc49757a23ea",
+        "skyline-1b15b61a544f",
+        "skyline-ba8dfa29c2fd",
+        "skyline-3dddad76b60c"
+      ],
+      "sources": [
+        {
+          "name": "Webcam source",
+          "url": "https://www.youtube.com/watch?v=7pscn21DgL4"
+        },
+        {
+          "name": "Webcam source",
+          "url": "https://www.skylinewebcams.com/en/webcam/italia/lombardia/sondrio/livigno-mottolino.html"
+        },
+        {
+          "name": "Webcam source",
+          "url": "https://www.skylinewebcams.com/en/webcam/italia/lombardia/sondrio/livigno-ski-area-san-rocco.html"
+        },
+        {
+          "name": "Webcam source",
+          "url": "https://www.skylinewebcams.com/en/webcam/italia/lombardia/sondrio/livigno-ski-center.html"
+        },
+        {
+          "name": "Webcam source",
+          "url": "https://www.skylinewebcams.com/en/webcam/italia/lombardia/sondrio/livigno-ski-area.html"
+        },
+        {
+          "name": "Webcam source",
+          "url": "https://www.skylinewebcams.com/en/webcam/italia/lombardia/sondrio/bormio-2000.html"
+        },
+        {
+          "name": "Webcam source",
+          "url": "https://www.skylinewebcams.com/en/webcam/italia/lombardia/sondrio/aprica-ski-area-aprica.html"
+        },
+        {
+          "name": "Webcam source",
+          "url": "https://www.skylinewebcams.com/en/webcam/italia/lombardia/sondrio/ski-area-bormio.html"
+        },
+        {
+          "name": "Webcam source",
+          "url": "https://www.skylinewebcams.com/en/webcam/italia/lombardia/sondrio/bormio-3000.html"
+        },
+        {
+          "name": "Webcam source",
+          "url": "https://www.skylinewebcams.com/en/webcam/italia/lombardia/sondrio/cima-piazzi.html"
+        },
+        {
+          "name": "Webcam source",
+          "url": "https://www.skylinewebcams.com/en/webcam/italia/lombardia/sondrio/pista-stelvio-ski-area-bormio.html"
+        },
+        {
+          "name": "Webcam source",
+          "url": "https://www.skylinewebcams.com/en/webcam/italia/lombardia/sondrio/aprica-sondrio.html"
+        },
+        {
+          "name": "Webcam source",
+          "url": "https://www.skylinewebcams.com/en/webcam/italia/lombardia/sondrio/aprica.html"
+        },
+        {
+          "name": "Webcam source",
+          "url": "https://www.skylinewebcams.com/en/webcam/italia/lombardia/sondrio/campodolcino.html"
+        },
+        {
+          "name": "Webcam source",
+          "url": "https://www.skylinewebcams.com/en/webcam/italia/lombardia/sondrio/santa-caterina-valfurva.html"
+        },
+        {
+          "name": "Webcam source",
+          "url": "https://www.skylinewebcams.com/en/webcam/italia/lombardia/sondrio/trepalle-livigno.html"
+        },
+        {
+          "name": "Webcam source",
+          "url": "https://www.skylinewebcams.com/en/webcam/italia/lombardia/sondrio/semogo-valdidentro.html"
+        },
+        {
+          "name": "Webcam source",
+          "url": "https://www.skylinewebcams.com/en/webcam/italia/lombardia/sondrio/valdidentro.html"
+        }
+      ]
+    },
+    {
       "id": "place-99c5e73d08512dc6",
       "name": "Speikboden - Skiworld Ahrntal",
       "country": "Italy",
@@ -14377,6 +16105,27 @@
         {
           "name": "Webcam source",
           "url": "https://www.turismofvg.it/it/webcam"
+        }
+      ]
+    },
+    {
+      "id": "place-c3257015f945849b",
+      "name": "Teramo",
+      "country": "Italy",
+      "region": "Abruzzo",
+      "aliases": [],
+      "cameraIds": [
+        "skyline-d95795f2909b",
+        "skyline-dcd6d47afe69"
+      ],
+      "sources": [
+        {
+          "name": "Webcam source",
+          "url": "https://www.skylinewebcams.com/en/webcam/italia/abruzzo/teramo/prati-di-tivo-gran-sasso.html"
+        },
+        {
+          "name": "Webcam source",
+          "url": "https://www.skylinewebcams.com/en/webcam/italia/abruzzo/teramo/prati-di-tivo-monti-della-laga.html"
         }
       ]
     },
@@ -14480,6 +16229,153 @@
       ]
     },
     {
+      "id": "place-2e54ae871a6fe73d",
+      "name": "Trent",
+      "country": "Italy",
+      "region": "Trentino-Alto Adige",
+      "aliases": [],
+      "cameraIds": [
+        "skyline-586dcd229085",
+        "skyline-9a2242bb4c68",
+        "skyline-e95cb7f198c1",
+        "skyline-18b97523ab04",
+        "skyline-32b62bd34d68",
+        "skyline-06a8d8fdae37",
+        "skyline-96c4ff244b34",
+        "skyline-9e137483c49d",
+        "skyline-6982b5d391f0",
+        "skyline-53663caa6cd7",
+        "skyline-bfc8ad9a4083",
+        "skyline-3b0afa3e83e1",
+        "skyline-3eb08f488a68",
+        "skyline-e8807ec56f22",
+        "skyline-b44038792fbe",
+        "skyline-52762e8cac1d",
+        "skyline-92fe73e452fb",
+        "skyline-9447ed2f491c",
+        "skyline-06c26c570867",
+        "skyline-5aa9ee849e7e",
+        "skyline-69b2610d1170",
+        "skyline-e42aa5cf2f34",
+        "skyline-4e0d8d76df03",
+        "skyline-5b8e2fe9077a"
+      ],
+      "sources": [
+        {
+          "name": "Webcam source",
+          "url": "https://www.youtube.com/watch?v=6TBwCJK_RLE"
+        },
+        {
+          "name": "Webcam source",
+          "url": "https://www.youtube.com/watch?v=5e5cwBZpvfs"
+        },
+        {
+          "name": "Webcam source",
+          "url": "https://www.skylinewebcams.com/en/webcam/italia/trentino-alto-adige/trento/madonna-di-campiglio.html"
+        },
+        {
+          "name": "Webcam source",
+          "url": "https://www.skylinewebcams.com/en/webcam/italia/trentino-alto-adige/trento/lavarone-seggiovia-tablat.html"
+        },
+        {
+          "name": "Webcam source",
+          "url": "https://www.skylinewebcams.com/en/webcam/italia/trentino-alto-adige/trento/lavarone-ski-area-tablat.html"
+        },
+        {
+          "name": "Webcam source",
+          "url": "https://www.skylinewebcams.com/en/webcam/italia/trentino-alto-adige/trento/canazei-toe-belvedere.html"
+        },
+        {
+          "name": "Webcam source",
+          "url": "https://www.skylinewebcams.com/en/webcam/italia/trentino-alto-adige/trento/folgaria-fondo-grande.html"
+        },
+        {
+          "name": "Webcam source",
+          "url": "https://www.skylinewebcams.com/en/webcam/italia/trentino-alto-adige/trento/folgaria-passo-coe.html"
+        },
+        {
+          "name": "Webcam source",
+          "url": "https://www.skylinewebcams.com/en/webcam/italia/trentino-alto-adige/trento/val-di-fassa.html"
+        },
+        {
+          "name": "Webcam source",
+          "url": "https://www.skylinewebcams.com/en/webcam/italia/trentino-alto-adige/trento/lavarone-ski-area-millegrobbe.html"
+        },
+        {
+          "name": "Webcam source",
+          "url": "https://www.skylinewebcams.com/en/webcam/italia/trentino-alto-adige/trento/vermiglio.html"
+        },
+        {
+          "name": "Webcam source",
+          "url": "https://www.skylinewebcams.com/en/webcam/italia/trentino-alto-adige/trento/moena.html"
+        },
+        {
+          "name": "Webcam source",
+          "url": "https://www.skylinewebcams.com/en/webcam/italia/trentino-alto-adige/trento/campitello-di-fassa.html"
+        },
+        {
+          "name": "Webcam source",
+          "url": "https://www.skylinewebcams.com/en/webcam/italia/trentino-alto-adige/trento/comprensorio-sciistico-folgaria.html"
+        },
+        {
+          "name": "Webcam source",
+          "url": "https://www.skylinewebcams.com/en/webcam/italia/trentino-alto-adige/trento/monte-bondone.html"
+        },
+        {
+          "name": "Webcam source",
+          "url": "https://www.skylinewebcams.com/en/webcam/italia/trentino-alto-adige/trento/trento-monte-bondone.html"
+        },
+        {
+          "name": "Webcam source",
+          "url": "https://www.skylinewebcams.com/en/webcam/italia/trentino-alto-adige/trento/ziano-di-fiemme.html"
+        },
+        {
+          "name": "Webcam source",
+          "url": "https://www.skylinewebcams.com/en/webcam/italia/trentino-alto-adige/trento/primiero-san-martino-di-castrozza.html"
+        },
+        {
+          "name": "Webcam source",
+          "url": "https://www.skylinewebcams.com/en/webcam/italia/trentino-alto-adige/trento/caderzone-terme.html"
+        },
+        {
+          "name": "Webcam source",
+          "url": "https://www.skylinewebcams.com/en/webcam/italia/trentino-alto-adige/trento/san-martino-di-castrozza.html"
+        },
+        {
+          "name": "Webcam source",
+          "url": "https://www.skylinewebcams.com/en/webcam/italia/trentino-alto-adige/trento/predaia.html"
+        },
+        {
+          "name": "Webcam source",
+          "url": "https://www.skylinewebcams.com/en/webcam/italia/trentino-alto-adige/trento/panorama-val-di-fiemme-brenta.html"
+        },
+        {
+          "name": "Webcam source",
+          "url": "https://www.skylinewebcams.com/en/webcam/italia/trentino-alto-adige/trento/panchia-val-di-fiemme.html"
+        },
+        {
+          "name": "Webcam source",
+          "url": "https://www.skylinewebcams.com/en/webcam/italia/trentino-alto-adige/trento/predaia-val-di-non.html"
+        }
+      ]
+    },
+    {
+      "id": "place-eab0b2de4466e32b",
+      "name": "Treviso",
+      "country": "Italy",
+      "region": "Veneto",
+      "aliases": [],
+      "cameraIds": [
+        "skyline-44046ffdc8f7"
+      ],
+      "sources": [
+        {
+          "name": "Webcam source",
+          "url": "https://www.skylinewebcams.com/en/webcam/italia/veneto/treviso/meteo-monte-cesen.html"
+        }
+      ]
+    },
+    {
       "id": "place-461a35fd3a11ccc3",
       "name": "Trivigno",
       "country": "Italy",
@@ -14492,6 +16388,43 @@
         {
           "name": "Webcam source",
           "url": "https://webcam.valtline.it/webcam-trivigno"
+        }
+      ]
+    },
+    {
+      "id": "place-2075fa75d532f62e",
+      "name": "Turin",
+      "country": "Italy",
+      "region": "Piedmont",
+      "aliases": [],
+      "cameraIds": [
+        "skyline-e3db83b13890",
+        "skyline-1596cec5100c"
+      ],
+      "sources": [
+        {
+          "name": "Webcam source",
+          "url": "https://www.skylinewebcams.com/en/webcam/italia/piemonte/torino/bardonecchia.html"
+        },
+        {
+          "name": "Webcam source",
+          "url": "https://www.skylinewebcams.com/en/webcam/italia/piemonte/torino/prali-capannina.html"
+        }
+      ]
+    },
+    {
+      "id": "place-85364750fec47f79",
+      "name": "Udine",
+      "country": "Italy",
+      "region": "Friuli Venezia Giulia",
+      "aliases": [],
+      "cameraIds": [
+        "skyline-20cf5d36c492"
+      ],
+      "sources": [
+        {
+          "name": "Webcam source",
+          "url": "https://www.skylinewebcams.com/en/webcam/italia/friuli-venezia-giulia/udine/tarvisio-monte-lussari.html"
         }
       ]
     },
@@ -14890,6 +16823,47 @@
       ]
     },
     {
+      "id": "place-7d51e046bcdacf8f",
+      "name": "Verbania",
+      "country": "Italy",
+      "region": "Piedmont",
+      "aliases": [],
+      "cameraIds": [
+        "skyline-c89324ddabb2",
+        "skyline-63dfb11161ca",
+        "skyline-65103ed373e3",
+        "skyline-deeb152f89c8",
+        "skyline-eaf3a45f4bdc",
+        "skyline-43b380a699da"
+      ],
+      "sources": [
+        {
+          "name": "Webcam source",
+          "url": "https://www.skylinewebcams.com/en/webcam/italia/piemonte/verbania/macugnaga-belvedere.html"
+        },
+        {
+          "name": "Webcam source",
+          "url": "https://www.skylinewebcams.com/en/webcam/italia/piemonte/verbania/partenza-seggiovia-lavancale.html"
+        },
+        {
+          "name": "Webcam source",
+          "url": "https://www.skylinewebcams.com/en/webcam/italia/piemonte/verbania/moncucco-seggiovia-casalavera.html"
+        },
+        {
+          "name": "Webcam source",
+          "url": "https://www.skylinewebcams.com/en/webcam/italia/piemonte/verbania/domodossola.html"
+        },
+        {
+          "name": "Webcam source",
+          "url": "https://www.skylinewebcams.com/en/webcam/italia/piemonte/verbania/mottarone.html"
+        },
+        {
+          "name": "Webcam source",
+          "url": "https://www.skylinewebcams.com/en/webcam/italia/piemonte/verbania/alpi-lepontine.html"
+        }
+      ]
+    },
+    {
       "id": "place-0005146fe544a9ed",
       "name": "Verena 2000",
       "country": "Italy",
@@ -14900,6 +16874,53 @@
         {
           "name": "Discovery reference",
           "url": "https://www.skiresort.info/ski-resorts/italy/"
+        }
+      ]
+    },
+    {
+      "id": "place-566b87ef98798ecb",
+      "name": "Verona",
+      "country": "Italy",
+      "region": "Veneto",
+      "aliases": [],
+      "cameraIds": [
+        "skyline-8e7d0f2176b9"
+      ],
+      "sources": [
+        {
+          "name": "Webcam source",
+          "url": "https://www.skylinewebcams.com/en/webcam/italia/veneto/verona/malga-san-giorgio-bosco-chiesanuova.html"
+        }
+      ]
+    },
+    {
+      "id": "place-6b537ad98bfb4db7",
+      "name": "Vicenza",
+      "country": "Italy",
+      "region": "Veneto",
+      "aliases": [],
+      "cameraIds": [
+        "skyline-78abd91e20c9",
+        "skyline-f7aa5d81de5b",
+        "skyline-5605ae27b974",
+        "skyline-32f57e92d59a"
+      ],
+      "sources": [
+        {
+          "name": "Webcam source",
+          "url": "https://www.skylinewebcams.com/en/webcam/italia/veneto/vicenza/monte-coston.html"
+        },
+        {
+          "name": "Webcam source",
+          "url": "https://www.skylinewebcams.com/en/webcam/italia/veneto/vicenza/asiago-gallio.html"
+        },
+        {
+          "name": "Webcam source",
+          "url": "https://www.skylinewebcams.com/en/webcam/italia/veneto/vicenza/asiago-le-melette.html"
+        },
+        {
+          "name": "Webcam source",
+          "url": "https://www.skylinewebcams.com/en/webcam/italia/veneto/vicenza/le-melette-altopiano-asiago.html"
         }
       ]
     },
@@ -15007,6 +17028,132 @@
       ]
     },
     {
+      "id": "place-a53752ce8b86c816",
+      "name": "Fujikawaguchiko",
+      "country": "Japan",
+      "region": "Yamanashi Prefecture",
+      "aliases": [],
+      "cameraIds": [
+        "skyline-bcd83168f16a",
+        "skyline-8cc92c762184",
+        "skyline-a57a45d56e0d",
+        "skyline-2943fea8f707"
+      ],
+      "sources": [
+        {
+          "name": "Webcam source",
+          "url": "https://www.youtube.com/watch?v=lh-UzVVcowc"
+        },
+        {
+          "name": "Webcam source",
+          "url": "https://www.youtube.com/watch?v=bdUbACCWmoY"
+        },
+        {
+          "name": "Webcam source",
+          "url": "https://www.youtube.com/watch?v=rW5aaFv8oxs"
+        },
+        {
+          "name": "Webcam source",
+          "url": "https://www.youtube.com/watch?v=so_3HK9HIdg"
+        }
+      ]
+    },
+    {
+      "id": "place-e37b3436ff5b0d72",
+      "name": "Fujiyoshida",
+      "country": "Japan",
+      "region": "Yamanashi Prefecture",
+      "aliases": [],
+      "cameraIds": [
+        "skyline-38d4817b0a20"
+      ],
+      "sources": [
+        {
+          "name": "Webcam source",
+          "url": "https://www.youtube.com/watch?v=ZWiRpUCPH8k"
+        }
+      ]
+    },
+    {
+      "id": "place-bbda06f8d458971b",
+      "name": "Hakone",
+      "country": "Japan",
+      "region": "Kanto",
+      "aliases": [],
+      "cameraIds": [
+        "skyline-55d70c22ffb2"
+      ],
+      "sources": [
+        {
+          "name": "Webcam source",
+          "url": "https://www.youtube.com/watch?v=maMMEh-2Bsk"
+        }
+      ]
+    },
+    {
+      "id": "place-5c3f765197c6486f",
+      "name": "Kagoshima",
+      "country": "Japan",
+      "region": "Prefecture of Kagoshima",
+      "aliases": [],
+      "cameraIds": [
+        "skyline-820bc78ef431",
+        "skyline-6ec96ca4e243",
+        "skyline-96d321695332"
+      ],
+      "sources": [
+        {
+          "name": "Webcam source",
+          "url": "https://www.youtube.com/watch?v=rXBP07YI-wk"
+        },
+        {
+          "name": "Webcam source",
+          "url": "https://www.youtube.com/watch?v=9axI0U6CLBY"
+        },
+        {
+          "name": "Webcam source",
+          "url": "https://www.youtube.com/watch?v=Mfq8V8uE0SU"
+        }
+      ]
+    },
+    {
+      "id": "place-148875ada5db7a04",
+      "name": "Kamikochi",
+      "country": "Japan",
+      "region": "Nagano Prefecture",
+      "aliases": [],
+      "cameraIds": [
+        "skyline-0ff008002bf8"
+      ],
+      "sources": [
+        {
+          "name": "Webcam source",
+          "url": "https://www.youtube.com/watch?v=Iv2VUE_UhRQ"
+        }
+      ]
+    },
+    {
+      "id": "place-0773665361f52852",
+      "name": "Katashina",
+      "country": "Japan",
+      "region": "Gunma",
+      "aliases": [],
+      "cameraIds": [
+        "skyline-3b925ba97338",
+        "skyline-55f41e72ccfb"
+      ],
+      "sources": [
+        {
+          "name": "Webcam source",
+          "url": "https://www.youtube.com/watch?v=9jCIRhmuvJc"
+        },
+        {
+          "name": "Webcam source",
+          "url": "https://www.youtube.com/watch?v=0Q2YZBnp7vk"
+        }
+      ]
+    },
+    {
       "id": "place-e6d39743b341a0ef",
       "name": "Kiroro",
       "country": "Japan",
@@ -15021,6 +17168,38 @@
       ]
     },
     {
+      "id": "place-7cef08b0431f6ace",
+      "name": "Minakami",
+      "country": "Japan",
+      "region": "Gunma",
+      "aliases": [],
+      "cameraIds": [
+        "skyline-6fa3bf1643ba"
+      ],
+      "sources": [
+        {
+          "name": "Webcam source",
+          "url": "https://www.youtube.com/watch?v=P3bq6nGkpnE"
+        }
+      ]
+    },
+    {
+      "id": "place-1202bbb3ca259f40",
+      "name": "Nagano",
+      "country": "Japan",
+      "region": "Chūbu",
+      "aliases": [],
+      "cameraIds": [
+        "skyline-0cd74fe8720a"
+      ],
+      "sources": [
+        {
+          "name": "Webcam source",
+          "url": "https://www.youtube.com/watch?v=a6DK_OPbLM0"
+        }
+      ]
+    },
+    {
       "id": "place-9d9a9d1925eb7627",
       "name": "Niseko United",
       "country": "Japan",
@@ -15031,6 +17210,107 @@
         {
           "name": "Discovery reference",
           "url": "https://www.niseko.ne.jp/en/livecamera/"
+        }
+      ]
+    },
+    {
+      "id": "place-23f568ede9d4c317",
+      "name": "Oshino",
+      "country": "Japan",
+      "region": "Yamanashi Prefecture",
+      "aliases": [],
+      "cameraIds": [
+        "skyline-650e47752e0a"
+      ],
+      "sources": [
+        {
+          "name": "Webcam source",
+          "url": "https://www.youtube.com/watch?v=PxzwnWh1dKk"
+        }
+      ]
+    },
+    {
+      "id": "place-3d72c1d29d6037a2",
+      "name": "Sapporo",
+      "country": "Japan",
+      "region": "Hokkaido",
+      "aliases": [],
+      "cameraIds": [
+        "skyline-5e073cc0bb1a"
+      ],
+      "sources": [
+        {
+          "name": "Webcam source",
+          "url": "https://www.youtube.com/watch?v=0W-sxbJ-6AM"
+        }
+      ]
+    },
+    {
+      "id": "place-6676f9176f3d7d3b",
+      "name": "Tarumizu",
+      "country": "Japan",
+      "region": "Prefecture of Kagoshima",
+      "aliases": [],
+      "cameraIds": [
+        "skyline-efd1ebae5397"
+      ],
+      "sources": [
+        {
+          "name": "Webcam source",
+          "url": "https://www.youtube.com/watch?v=PeElJClXtzE"
+        }
+      ]
+    },
+    {
+      "id": "place-bbbbdd7bb1084581",
+      "name": "Tateyama",
+      "country": "Japan",
+      "region": "Prefecture of Toyama",
+      "aliases": [],
+      "cameraIds": [
+        "skyline-b0abbe4f8474",
+        "skyline-1931bf093a86"
+      ],
+      "sources": [
+        {
+          "name": "Webcam source",
+          "url": "https://www.youtube.com/watch?v=rWO9PXZwahM"
+        },
+        {
+          "name": "Webcam source",
+          "url": "https://www.youtube.com/watch?v=IAdFjoGEoII"
+        }
+      ]
+    },
+    {
+      "id": "place-6f6956b0afd19245",
+      "name": "Tokyo",
+      "country": "Japan",
+      "region": "Kanto",
+      "aliases": [],
+      "cameraIds": [
+        "skyline-ffaa3e910f6f"
+      ],
+      "sources": [
+        {
+          "name": "Webcam source",
+          "url": "https://www.youtube.com/watch?v=Sv9hcJ3k5h4"
+        }
+      ]
+    },
+    {
+      "id": "place-7dc3b2f1083f731a",
+      "name": "Yamanakako",
+      "country": "Japan",
+      "region": "Yamanashi Prefecture",
+      "aliases": [],
+      "cameraIds": [
+        "skyline-b9f8eab88853"
+      ],
+      "sources": [
+        {
+          "name": "Webcam source",
+          "url": "https://www.youtube.com/watch?v=Gn2CJjzY068"
         }
       ]
     },
@@ -15190,6 +17470,38 @@
       ]
     },
     {
+      "id": "place-a253d9d784f5f20f",
+      "name": "Ohakune",
+      "country": "New Zealand",
+      "region": "Manawatū-Whanganui",
+      "aliases": [],
+      "cameraIds": [
+        "skyline-856ed9906006"
+      ],
+      "sources": [
+        {
+          "name": "Webcam source",
+          "url": "https://www.youtube.com/watch?v=GxxT-Cv3r3g"
+        }
+      ]
+    },
+    {
+      "id": "place-30581fed7231611f",
+      "name": "Mavrovo",
+      "country": "North Macedonia",
+      "region": "Polog",
+      "aliases": [],
+      "cameraIds": [
+        "skyline-656ac44f69c8"
+      ],
+      "sources": [
+        {
+          "name": "Webcam source",
+          "url": "https://www.youtube.com/watch?v=Nka_sCET2ks"
+        }
+      ]
+    },
+    {
       "id": "place-bc310a8cf21bce0d",
       "name": "Mavrovo - Zare Lazareski",
       "country": "North Macedonia",
@@ -15216,6 +17528,22 @@
           "name": "Skipedia",
           "url": "https://skipedia.org/it/popova-sapka",
           "checkedAt": "2026-12-01T12:23:59.413753+00:00"
+        }
+      ]
+    },
+    {
+      "id": "place-22bd8d5b201a5c08",
+      "name": "Beitostølen",
+      "country": "Norway",
+      "region": "Eastern Norway",
+      "aliases": [],
+      "cameraIds": [
+        "skyline-3d4a9605585e"
+      ],
+      "sources": [
+        {
+          "name": "Webcam source",
+          "url": "https://www.youtube.com/watch?v=FtIu4-7VYMs"
         }
       ]
     },
@@ -15295,6 +17623,32 @@
       ]
     },
     {
+      "id": "place-b87cb9c4ba91dddb",
+      "name": "Lofoten",
+      "country": "Norway",
+      "region": "Nordland",
+      "aliases": [],
+      "cameraIds": [
+        "skyline-4fcc0fa08af7",
+        "skyline-16447a6b172f",
+        "skyline-36264c330117"
+      ],
+      "sources": [
+        {
+          "name": "Webcam source",
+          "url": "https://www.skylinewebcams.com/en/webcam/norge/nordland/lofoten/reine.html"
+        },
+        {
+          "name": "Webcam source",
+          "url": "https://www.skylinewebcams.com/en/webcam/norge/nordland/lofoten/hamnoy.html"
+        },
+        {
+          "name": "Webcam source",
+          "url": "https://www.skylinewebcams.com/en/webcam/norge/nordland/lofoten/sorvagen.html"
+        }
+      ]
+    },
+    {
       "id": "place-ae7b195ae0bad2ac",
       "name": "Myrkdalen",
       "country": "Norway",
@@ -15306,6 +17660,22 @@
           "name": "Skipedia",
           "url": "https://skipedia.org/it/myrkdalen",
           "checkedAt": "2026-12-01T12:23:59.413753+00:00"
+        }
+      ]
+    },
+    {
+      "id": "place-90c313ddbe1a2c99",
+      "name": "Oslo",
+      "country": "Norway",
+      "region": "Eastern Norway",
+      "aliases": [],
+      "cameraIds": [
+        "skyline-8aae7f78c755"
+      ],
+      "sources": [
+        {
+          "name": "Webcam source",
+          "url": "https://www.youtube.com/watch?v=qyeyVNulaiU"
         }
       ]
     },
@@ -15355,6 +17725,38 @@
       ]
     },
     {
+      "id": "place-dde5265494e71a5c",
+      "name": "Voss",
+      "country": "Norway",
+      "region": "Western Norway",
+      "aliases": [],
+      "cameraIds": [
+        "skyline-93eb4573bb0c"
+      ],
+      "sources": [
+        {
+          "name": "Webcam source",
+          "url": "https://www.youtube.com/watch?v=ogH1z3eTi2Q"
+        }
+      ]
+    },
+    {
+      "id": "place-d439848a36434bfc",
+      "name": "Bulusan",
+      "country": "Philippines",
+      "region": "Bicol",
+      "aliases": [],
+      "cameraIds": [
+        "skyline-a08a54a03c95"
+      ],
+      "sources": [
+        {
+          "name": "Webcam source",
+          "url": "https://www.youtube.com/watch?v=_1SlwDyZoLE"
+        }
+      ]
+    },
+    {
       "id": "place-6a4cdcc46af33727",
       "name": "Beskidek (Szczyrk)",
       "country": "Poland",
@@ -15396,6 +17798,22 @@
           "name": "Skipedia",
           "url": "https://skipedia.org/it/czarna-gora-sienna",
           "checkedAt": "2026-12-01T12:23:59.413753+00:00"
+        }
+      ]
+    },
+    {
+      "id": "place-80e9415624aff7c4",
+      "name": "Jurgów",
+      "country": "Poland",
+      "region": "Lesser Poland Voivodeship",
+      "aliases": [],
+      "cameraIds": [
+        "skyline-291e1578c140"
+      ],
+      "sources": [
+        {
+          "name": "Webcam source",
+          "url": "https://www.youtube.com/watch?v=Ts5QytjWWnQ"
         }
       ]
     },
@@ -15444,6 +17862,22 @@
       ]
     },
     {
+      "id": "place-a0c40b16471001f6",
+      "name": "Poronin",
+      "country": "Poland",
+      "region": "Lesser Poland Voivodeship",
+      "aliases": [],
+      "cameraIds": [
+        "skyline-510cad41c861"
+      ],
+      "sources": [
+        {
+          "name": "Webcam source",
+          "url": "https://www.skylinewebcams.com/en/webcam/poland/lesser-poland-voivodeship/poronin/skisuche-stacja-narciarska.html"
+        }
+      ]
+    },
+    {
       "id": "place-53bc776dba0354af",
       "name": "Śnieżka - Karpacz",
       "country": "Poland",
@@ -15455,6 +17889,22 @@
           "name": "Skipedia",
           "url": "https://skipedia.org/it/sniezka-karpacz",
           "checkedAt": "2026-12-01T12:23:59.413753+00:00"
+        }
+      ]
+    },
+    {
+      "id": "place-15ad093a8f1fc473",
+      "name": "Spalona",
+      "country": "Poland",
+      "region": "Lower Silesian Voivodeship",
+      "aliases": [],
+      "cameraIds": [
+        "skyline-12e03e258f9d"
+      ],
+      "sources": [
+        {
+          "name": "Webcam source",
+          "url": "https://www.skylinewebcams.com/en/webcam/poland/lower-silesian-voivodeship/spalona/ski-resort-spalona.html"
         }
       ]
     },
@@ -15515,6 +17965,80 @@
           "name": "Skipedia",
           "url": "https://skipedia.org/it/azuga",
           "checkedAt": "2026-12-01T12:23:59.413753+00:00"
+        }
+      ]
+    },
+    {
+      "id": "place-0c9ca9b2116806b6",
+      "name": "Brașov",
+      "country": "Romania",
+      "region": "Transylvania",
+      "aliases": [],
+      "cameraIds": [
+        "skyline-bcc3db0af236",
+        "skyline-bad56858bcd7",
+        "skyline-9cd4244302fd"
+      ],
+      "sources": [
+        {
+          "name": "Webcam source",
+          "url": "https://www.youtube.com/watch?v=RjH0oyqIjJQ"
+        },
+        {
+          "name": "Webcam source",
+          "url": "https://www.youtube.com/watch?v=t0F4cnmUtvs"
+        },
+        {
+          "name": "Webcam source",
+          "url": "https://www.youtube.com/watch?v=577McZRl6Yw"
+        }
+      ]
+    },
+    {
+      "id": "place-fe93b9312b9e435b",
+      "name": "Bușteni",
+      "country": "Romania",
+      "region": "Muntenia",
+      "aliases": [],
+      "cameraIds": [
+        "skyline-1c6ff5a718ce"
+      ],
+      "sources": [
+        {
+          "name": "Webcam source",
+          "url": "https://www.youtube.com/watch?v=TRNbQ-hsNws"
+        }
+      ]
+    },
+    {
+      "id": "place-ed365afae64bbecf",
+      "name": "Cârțișoara",
+      "country": "Romania",
+      "region": "Transylvania",
+      "aliases": [],
+      "cameraIds": [
+        "skyline-a8d9468dc18c"
+      ],
+      "sources": [
+        {
+          "name": "Webcam source",
+          "url": "https://www.skylinewebcams.com/en/webcam/romania/transylvania/cartisoara/balea-lake-transfagarasan-road.html"
+        }
+      ]
+    },
+    {
+      "id": "place-3ce6616deb9fb25c",
+      "name": "Obârşia Lotrului",
+      "country": "Romania",
+      "region": "Muntenia",
+      "aliases": [],
+      "cameraIds": [
+        "skyline-884ab0850fed"
+      ],
+      "sources": [
+        {
+          "name": "Webcam source",
+          "url": "https://www.youtube.com/watch?v=mKr1AWBOY3U"
         }
       ]
     },
@@ -16152,10 +18676,16 @@
       "id": "place-0364aa5b4bd49691",
       "name": "Kopaonik",
       "country": "Serbia",
-      "region": "Serbia",
+      "region": "Central Serbia",
       "aliases": [],
-      "cameraIds": [],
+      "cameraIds": [
+        "skyline-eb6e6e063144"
+      ],
       "sources": [
+        {
+          "name": "Webcam source",
+          "url": "https://www.youtube.com/watch?v=udRP34P1-so"
+        },
         {
           "name": "Skipedia",
           "url": "https://skipedia.org/it/kopaonik",
@@ -16194,6 +18724,22 @@
       ]
     },
     {
+      "id": "place-5ba80713f72db5d3",
+      "name": "Hodruša-Hámre",
+      "country": "Slovakia",
+      "region": "Banská Bystrica Region",
+      "aliases": [],
+      "cameraIds": [
+        "skyline-4a475980ccdf"
+      ],
+      "sources": [
+        {
+          "name": "Webcam source",
+          "url": "https://www.youtube.com/watch?v=bhR-dAIkEnk"
+        }
+      ]
+    },
+    {
       "id": "place-407bc06dfd4d2c07",
       "name": "Jasná Nízke Tatry - Chopok",
       "country": "Slovakia",
@@ -16205,6 +18751,22 @@
           "name": "Skipedia",
           "url": "https://skipedia.org/it/jasna-nizke-tatry-chopok",
           "checkedAt": "2026-12-01T12:23:59.413753+00:00"
+        }
+      ]
+    },
+    {
+      "id": "place-9b30353a0a0b51c2",
+      "name": "Litmanová",
+      "country": "Slovakia",
+      "region": "Prešov",
+      "aliases": [],
+      "cameraIds": [
+        "skyline-b7872cf41958"
+      ],
+      "sources": [
+        {
+          "name": "Webcam source",
+          "url": "https://www.youtube.com/watch?v=wEx7hPEWQkw"
         }
       ]
     },
@@ -16384,12 +18946,22 @@
       "region": "Slovenia",
       "aliases": [],
       "cameraIds": [
-        "global-slovenia-kranjska-gora"
+        "global-slovenia-kranjska-gora",
+        "skyline-3ec155c2430d",
+        "skyline-d3d2284621ab"
       ],
       "sources": [
         {
           "name": "Webcam source",
           "url": "https://kranjska-gora.si/it/webcam"
+        },
+        {
+          "name": "Webcam source",
+          "url": "https://www.youtube.com/watch?v=BSrovWF5pc4"
+        },
+        {
+          "name": "Webcam source",
+          "url": "https://www.youtube.com/watch?v=8AMmuoTUNRw"
         }
       ]
     },
@@ -16584,6 +19156,22 @@
       ]
     },
     {
+      "id": "place-cfe665ebba2b227d",
+      "name": "Cape Town",
+      "country": "South Africa",
+      "region": "Western Cape",
+      "aliases": [],
+      "cameraIds": [
+        "skyline-b8dd47e30709"
+      ],
+      "sources": [
+        {
+          "name": "Webcam source",
+          "url": "https://www.youtube.com/watch?v=m7UshzJT7DU"
+        }
+      ]
+    },
+    {
       "id": "place-7672feee53ae32e1",
       "name": "Astún",
       "country": "Spain",
@@ -16719,6 +19307,22 @@
       ]
     },
     {
+      "id": "place-e8ee095e7d2de3e7",
+      "name": "León",
+      "country": "Spain",
+      "region": "Castile and León",
+      "aliases": [],
+      "cameraIds": [
+        "skyline-c44979a521ac"
+      ],
+      "sources": [
+        {
+          "name": "Webcam source",
+          "url": "https://www.youtube.com/watch?v=l8Ma9dq3gjM"
+        }
+      ]
+    },
+    {
       "id": "place-024bf2f02e849727",
       "name": "Panticosa",
       "country": "Spain",
@@ -16760,6 +19364,32 @@
           "name": "Skipedia",
           "url": "https://skipedia.org/it/port-del-comte",
           "checkedAt": "2026-12-01T12:23:59.413753+00:00"
+        }
+      ]
+    },
+    {
+      "id": "place-85e8bc7509d9cc62",
+      "name": "Santa Cruz de Tenerife",
+      "country": "Spain",
+      "region": "Canary Islands",
+      "aliases": [],
+      "cameraIds": [
+        "skyline-b2113abefa2b",
+        "skyline-56ab0a9f8e9d",
+        "skyline-9e9e1a7bd993"
+      ],
+      "sources": [
+        {
+          "name": "Webcam source",
+          "url": "https://www.skylinewebcams.com/en/webcam/espana/canarias/santa-cruz-de-tenerife/volcano-teide.html"
+        },
+        {
+          "name": "Webcam source",
+          "url": "https://www.skylinewebcams.com/en/webcam/espana/canarias/santa-cruz-de-tenerife/el-sauzal.html"
+        },
+        {
+          "name": "Webcam source",
+          "url": "https://www.skylinewebcams.com/en/webcam/espana/canarias/santa-cruz-de-tenerife/masca-valley-tenerife.html"
         }
       ]
     },
@@ -16869,6 +19499,22 @@
           "name": "Skipedia",
           "url": "https://skipedia.org/it/romme-alpin",
           "checkedAt": "2026-12-01T12:23:59.413753+00:00"
+        }
+      ]
+    },
+    {
+      "id": "place-4506771ed1a468a8",
+      "name": "Sälen",
+      "country": "Sweden",
+      "region": "Svealand",
+      "aliases": [],
+      "cameraIds": [
+        "skyline-7e41e0745270"
+      ],
+      "sources": [
+        {
+          "name": "Webcam source",
+          "url": "https://www.youtube.com/watch?v=soWOVfF5eDg"
         }
       ]
     },
@@ -17029,6 +19675,22 @@
       ]
     },
     {
+      "id": "place-9ffb26caa74a4d01",
+      "name": "Anniviers",
+      "country": "Switzerland",
+      "region": "Canton of Valais",
+      "aliases": [],
+      "cameraIds": [
+        "skyline-3b679ec05307"
+      ],
+      "sources": [
+        {
+          "name": "Webcam source",
+          "url": "https://www.youtube.com/watch?v=iCxfe27HpaY"
+        }
+      ]
+    },
+    {
       "id": "place-fa3415aa76a1ecb4",
       "name": "Anzère",
       "country": "Switzerland",
@@ -17139,6 +19801,27 @@
         {
           "name": "Discovery reference",
           "url": "https://en.wikipedia.org/wiki/List_of_ski_areas_and_resorts_in_Europe"
+        }
+      ]
+    },
+    {
+      "id": "place-aaa7c80fa2310728",
+      "name": "Bagnes",
+      "country": "Switzerland",
+      "region": "Canton of Valais",
+      "aliases": [],
+      "cameraIds": [
+        "skyline-00400100bc3c",
+        "skyline-f2926557d8b2"
+      ],
+      "sources": [
+        {
+          "name": "Webcam source",
+          "url": "https://www.youtube.com/watch?v=9ljoXhTxjag"
+        },
+        {
+          "name": "Webcam source",
+          "url": "https://www.youtube.com/watch?v=LVlzqBs0r6g"
         }
       ]
     },
@@ -18744,6 +21427,22 @@
       ]
     },
     {
+      "id": "place-c59e323be651a207",
+      "name": "Mesocco",
+      "country": "Switzerland",
+      "region": "Grisons",
+      "aliases": [],
+      "cameraIds": [
+        "skyline-7a0c567531a5"
+      ],
+      "sources": [
+        {
+          "name": "Webcam source",
+          "url": "https://www.skylinewebcams.com/en/webcam/schweiz/graubunden/mesocco/san-bernardino.html"
+        }
+      ]
+    },
+    {
       "id": "place-68d0883e9ab43b68",
       "name": "Minschuns - Val Müstair-Tschierv",
       "country": "Switzerland",
@@ -19188,12 +21887,17 @@
         "Saas-Fee"
       ],
       "cameraIds": [
-        "global-switzerland-saas-fee"
+        "global-switzerland-saas-fee",
+        "skyline-1b46c2b9628a"
       ],
       "sources": [
         {
           "name": "Webcam source",
           "url": "https://www.saas-fee.ch/en/webcams"
+        },
+        {
+          "name": "Webcam source",
+          "url": "https://www.skylinewebcams.com/en/webcam/schweiz/canton-of-valais/saas-fee/dom-mountain.html"
         },
         {
           "name": "Skipedia",
@@ -19579,7 +22283,10 @@
       "aliases": [],
       "cameraIds": [
         "global-switzerland-st-moritz",
-        "discovery-b4aed609b9caafae"
+        "discovery-b4aed609b9caafae",
+        "skyline-8aa56bea6e1d",
+        "skyline-e1c23f2bdbd9",
+        "skyline-ce1828c115d7"
       ],
       "sources": [
         {
@@ -19589,6 +22296,18 @@
         {
           "name": "Webcam source",
           "url": "https://webcam.valtline.it/webcam-st-moritz"
+        },
+        {
+          "name": "Webcam source",
+          "url": "https://www.youtube.com/watch?v=ALZU0HGq-1c"
+        },
+        {
+          "name": "Webcam source",
+          "url": "https://www.youtube.com/watch?v=cSoHoz5hqfo"
+        },
+        {
+          "name": "Webcam source",
+          "url": "https://www.skylinewebcams.com/en/webcam/schweiz/graubunden/st-moritz/panorama-st-moritz.html"
         }
       ]
     },
@@ -20054,6 +22773,22 @@
       ]
     },
     {
+      "id": "place-8cf98358a33c8536",
+      "name": "Taoyuan",
+      "country": "Taiwan",
+      "region": "Taoyuan",
+      "aliases": [],
+      "cameraIds": [
+        "skyline-01e3c2efb660"
+      ],
+      "sources": [
+        {
+          "name": "Webcam source",
+          "url": "https://www.youtube.com/watch?v=YkIUZjVlhv4"
+        }
+      ]
+    },
+    {
       "id": "place-52d75dcbec2b2d05",
       "name": "Bukovel",
       "country": "Ukraine",
@@ -20238,6 +22973,229 @@
       ]
     },
     {
+      "id": "place-2129bca86a55b961",
+      "name": "Albion",
+      "country": "United States",
+      "region": "Idaho",
+      "aliases": [],
+      "cameraIds": [
+        "skyline-859435fc7361"
+      ],
+      "sources": [
+        {
+          "name": "Webcam source",
+          "url": "https://www.youtube.com/watch?v=uM-oftYVFGA"
+        }
+      ]
+    },
+    {
+      "id": "place-c128fc33eeb8a2de",
+      "name": "Alpine",
+      "country": "United States",
+      "region": "Wyoming",
+      "aliases": [],
+      "cameraIds": [
+        "skyline-8706c74c80d8"
+      ],
+      "sources": [
+        {
+          "name": "Webcam source",
+          "url": "https://www.youtube.com/watch?v=IlFpEw6xwag"
+        }
+      ]
+    },
+    {
+      "id": "place-4caffef2d527741f",
+      "name": "Bend",
+      "country": "United States",
+      "region": "Oregon",
+      "aliases": [],
+      "cameraIds": [
+        "skyline-0f0065e17364",
+        "skyline-0e2d5584bb4d"
+      ],
+      "sources": [
+        {
+          "name": "Webcam source",
+          "url": "https://www.youtube.com/watch?v=lyN2JG7zowo"
+        },
+        {
+          "name": "Webcam source",
+          "url": "https://www.youtube.com/watch?v=A2D7j76D4Bs"
+        }
+      ]
+    },
+    {
+      "id": "place-79edc5517c171283",
+      "name": "Bloomington",
+      "country": "United States",
+      "region": "Minnesota",
+      "aliases": [],
+      "cameraIds": [
+        "skyline-390d47c2ee28"
+      ],
+      "sources": [
+        {
+          "name": "Webcam source",
+          "url": "https://www.youtube.com/watch?v=h1oeDxnOebM"
+        }
+      ]
+    },
+    {
+      "id": "place-ba44e198694a2f17",
+      "name": "Breckenridge",
+      "country": "United States",
+      "region": "Colorado",
+      "aliases": [],
+      "cameraIds": [
+        "skyline-572160afb109"
+      ],
+      "sources": [
+        {
+          "name": "Webcam source",
+          "url": "https://www.youtube.com/watch?v=mHTTPNYltZo"
+        }
+      ]
+    },
+    {
+      "id": "place-55977244ef8c7e3f",
+      "name": "Cadillac",
+      "country": "United States",
+      "region": "Michigan",
+      "aliases": [],
+      "cameraIds": [
+        "skyline-831bc5fb0f7e"
+      ],
+      "sources": [
+        {
+          "name": "Webcam source",
+          "url": "https://www.youtube.com/watch?v=DYIAd-5x48w"
+        }
+      ]
+    },
+    {
+      "id": "place-5d2ffb9199775b79",
+      "name": "Carrabassett Valley",
+      "country": "United States",
+      "region": "Maine",
+      "aliases": [],
+      "cameraIds": [
+        "skyline-ee65dfd89241"
+      ],
+      "sources": [
+        {
+          "name": "Webcam source",
+          "url": "https://www.youtube.com/watch?v=4yNO6-W-n2A"
+        }
+      ]
+    },
+    {
+      "id": "place-516ef64e83231ec8",
+      "name": "Charlevoix",
+      "country": "United States",
+      "region": "Michigan",
+      "aliases": [],
+      "cameraIds": [
+        "skyline-deac89a0f64f"
+      ],
+      "sources": [
+        {
+          "name": "Webcam source",
+          "url": "https://www.youtube.com/watch?v=VyGR7BQvoUY"
+        }
+      ]
+    },
+    {
+      "id": "place-0cf0c892a6486ce2",
+      "name": "Colorado Springs",
+      "country": "United States",
+      "region": "Colorado",
+      "aliases": [],
+      "cameraIds": [
+        "skyline-ba3e12ee9da8"
+      ],
+      "sources": [
+        {
+          "name": "Webcam source",
+          "url": "https://www.youtube.com/watch?v=3Yaho-uceGw"
+        }
+      ]
+    },
+    {
+      "id": "place-d7914e5b695345c5",
+      "name": "Dupuyer",
+      "country": "United States",
+      "region": "Montana",
+      "aliases": [],
+      "cameraIds": [
+        "skyline-b23fe1a4142b"
+      ],
+      "sources": [
+        {
+          "name": "Webcam source",
+          "url": "https://www.youtube.com/watch?v=EVs4CG-eSto"
+        }
+      ]
+    },
+    {
+      "id": "place-afaffecff48f5a94",
+      "name": "Fayston",
+      "country": "United States",
+      "region": "Vermont",
+      "aliases": [],
+      "cameraIds": [
+        "skyline-41907c8e5ca6",
+        "skyline-61fe35e9427a"
+      ],
+      "sources": [
+        {
+          "name": "Webcam source",
+          "url": "https://www.youtube.com/watch?v=JViQ_cai7aQ"
+        },
+        {
+          "name": "Webcam source",
+          "url": "https://www.youtube.com/watch?v=wVOqgmbvCrY"
+        }
+      ]
+    },
+    {
+      "id": "place-7f37655dfed9d6ab",
+      "name": "Flagstaff",
+      "country": "United States",
+      "region": "Arizona",
+      "aliases": [],
+      "cameraIds": [
+        "skyline-76b97a7be390",
+        "skyline-987fa6103f03"
+      ],
+      "sources": [
+        {
+          "name": "Webcam source",
+          "url": "https://www.youtube.com/watch?v=Uppii4hIVQs"
+        },
+        {
+          "name": "Webcam source",
+          "url": "https://www.youtube.com/watch?v=TQwlCPGw-7s"
+        }
+      ]
+    },
+    {
+      "id": "place-73be49897eae43aa",
+      "name": "Gothic",
+      "country": "United States",
+      "region": "Colorado",
+      "aliases": [],
+      "cameraIds": [
+        "skyline-77611e2ca64c"
+      ],
+      "sources": [
+        {
+          "name": "Webcam source",
+          "url": "https://www.youtube.com/watch?v=gsq6eUddqTE"
+        }
+      ]
+    },
+    {
       "id": "place-046cb4956b1f73c9",
       "name": "Grand Targhee",
       "country": "United States",
@@ -20248,6 +23206,43 @@
         {
           "name": "Discovery reference",
           "url": "https://www.grandtarghee.com/the-mountain/cams-conditions/webcams"
+        }
+      ]
+    },
+    {
+      "id": "place-d4e7ab5058d41ef2",
+      "name": "Jefferson",
+      "country": "United States",
+      "region": "New Hampshire",
+      "aliases": [],
+      "cameraIds": [
+        "skyline-e3ed3ed29576"
+      ],
+      "sources": [
+        {
+          "name": "Webcam source",
+          "url": "https://www.youtube.com/watch?v=zOJ4lPwPeRA"
+        }
+      ]
+    },
+    {
+      "id": "place-b689319f2690ee49",
+      "name": "Mammoth Lakes",
+      "country": "United States",
+      "region": "California",
+      "aliases": [],
+      "cameraIds": [
+        "skyline-62ef751012e4",
+        "skyline-73971ef6708b"
+      ],
+      "sources": [
+        {
+          "name": "Webcam source",
+          "url": "https://www.youtube.com/watch?v=MwHWDokyUhw"
+        },
+        {
+          "name": "Webcam source",
+          "url": "https://www.youtube.com/watch?v=jFK8bVYad0M"
         }
       ]
     },
@@ -20266,6 +23261,54 @@
       ]
     },
     {
+      "id": "place-2a3728e67963a9be",
+      "name": "Marion Forks",
+      "country": "United States",
+      "region": "Oregon",
+      "aliases": [],
+      "cameraIds": [
+        "skyline-7de110d19330"
+      ],
+      "sources": [
+        {
+          "name": "Webcam source",
+          "url": "https://www.youtube.com/watch?v=gAftCYziGW4"
+        }
+      ]
+    },
+    {
+      "id": "place-a6855a0641526245",
+      "name": "North Conway",
+      "country": "United States",
+      "region": "New Hampshire",
+      "aliases": [],
+      "cameraIds": [
+        "skyline-c7a361e00b55"
+      ],
+      "sources": [
+        {
+          "name": "Webcam source",
+          "url": "https://www.youtube.com/watch?v=XLP41GH-amE"
+        }
+      ]
+    },
+    {
+      "id": "place-3a1dd94610f627c1",
+      "name": "Pahoa",
+      "country": "United States",
+      "region": "Hawaii",
+      "aliases": [],
+      "cameraIds": [
+        "skyline-962d891e1c17"
+      ],
+      "sources": [
+        {
+          "name": "Webcam source",
+          "url": "https://www.youtube.com/watch?v=gXKuUyKt8mc"
+        }
+      ]
+    },
+    {
       "id": "place-2fd20fa9bf7630c3",
       "name": "Palisades Tahoe",
       "country": "United States",
@@ -20276,6 +23319,154 @@
         {
           "name": "Discovery reference",
           "url": "https://www.palisadestahoe.com/mountain-information/webcams"
+        }
+      ]
+    },
+    {
+      "id": "place-425539a1640c2af4",
+      "name": "Park City",
+      "country": "United States",
+      "region": "Utah",
+      "aliases": [],
+      "cameraIds": [
+        "skyline-916284c7265c"
+      ],
+      "sources": [
+        {
+          "name": "Webcam source",
+          "url": "https://www.youtube.com/watch?v=Y2VfyLoTO0c"
+        }
+      ]
+    },
+    {
+      "id": "place-4e128853829f92b3",
+      "name": "Schweitzer",
+      "country": "United States",
+      "region": "Idaho",
+      "aliases": [],
+      "cameraIds": [
+        "skyline-fda5cc9c9e5a",
+        "skyline-8779ec3c4d51"
+      ],
+      "sources": [
+        {
+          "name": "Webcam source",
+          "url": "https://www.youtube.com/watch?v=aanmce5KMZI"
+        },
+        {
+          "name": "Webcam source",
+          "url": "https://www.youtube.com/watch?v=7INfYvwClC0"
+        }
+      ]
+    },
+    {
+      "id": "place-e80857ff3ff61311",
+      "name": "Southington",
+      "country": "United States",
+      "region": "Connecticut",
+      "aliases": [],
+      "cameraIds": [
+        "skyline-1c4d8764f4c3"
+      ],
+      "sources": [
+        {
+          "name": "Webcam source",
+          "url": "https://www.youtube.com/watch?v=uHMnrV6j8Mg"
+        }
+      ]
+    },
+    {
+      "id": "place-e142b9a20fea41b1",
+      "name": "Spokane",
+      "country": "United States",
+      "region": "Washington",
+      "aliases": [],
+      "cameraIds": [
+        "skyline-9a917354d946"
+      ],
+      "sources": [
+        {
+          "name": "Webcam source",
+          "url": "https://www.youtube.com/watch?v=r1N4CmHq0RA"
+        }
+      ]
+    },
+    {
+      "id": "place-01a863ab78e05296",
+      "name": "Steamboat Springs",
+      "country": "United States",
+      "region": "Colorado",
+      "aliases": [],
+      "cameraIds": [
+        "skyline-b676ffda524f",
+        "skyline-f4be4475a623"
+      ],
+      "sources": [
+        {
+          "name": "Webcam source",
+          "url": "https://www.youtube.com/watch?v=0GKH_DSg_v0"
+        },
+        {
+          "name": "Webcam source",
+          "url": "https://www.youtube.com/watch?v=2UJDLWcSADk"
+        }
+      ]
+    },
+    {
+      "id": "place-e1280ca935f43430",
+      "name": "Togwotee",
+      "country": "United States",
+      "region": "Wyoming",
+      "aliases": [],
+      "cameraIds": [
+        "skyline-f6607eab68bf"
+      ],
+      "sources": [
+        {
+          "name": "Webcam source",
+          "url": "https://www.youtube.com/watch?v=DyvzXyJ_fVg"
+        }
+      ]
+    },
+    {
+      "id": "place-125d2b6c85cb4317",
+      "name": "Winter Park",
+      "country": "United States",
+      "region": "Colorado",
+      "aliases": [],
+      "cameraIds": [
+        "skyline-3780cc7a0056",
+        "skyline-78ef4b6a786a",
+        "skyline-e8708b933693"
+      ],
+      "sources": [
+        {
+          "name": "Webcam source",
+          "url": "https://www.youtube.com/watch?v=Dt_WhmxV0yE"
+        },
+        {
+          "name": "Webcam source",
+          "url": "https://www.youtube.com/watch?v=vyWAzJAWv4w"
+        },
+        {
+          "name": "Webcam source",
+          "url": "https://www.youtube.com/watch?v=HfX4H3MSwXs"
+        }
+      ]
+    },
+    {
+      "id": "place-d59ad1bd9608db16",
+      "name": "Wrightwood",
+      "country": "United States",
+      "region": "California",
+      "aliases": [],
+      "cameraIds": [
+        "skyline-79b4b43b763a"
+      ],
+      "sources": [
+        {
+          "name": "Webcam source",
+          "url": "https://www.youtube.com/watch?v=wERYKNSUFAA"
         }
       ]
     }

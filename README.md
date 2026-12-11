@@ -116,3 +116,5 @@ The private repository's issue tracker is accessible only to collaborators. Add 
 Run `python scripts/audit_headers.py` for provider framing reports and `node scripts/audit_privacy.mjs` for browser activation/privacy evidence. See [setup, commands, limitations and publication checklist](docs/COMPLIANCE.md). These checks do not certify legal compliance or guarantee AdSense approval.
 
 Authorization cards live in `internal/authorizations.json`; dated audit reports live in `reports/`. Both are versioned separately from the public site and never copied into `dist/`. See [review cards](internal/README.md) and [periodic audit commands](reports/README.md). Technical results never automatically grant permissions or change the demo.
+
+The [Skyline discovery report](reports/skyline-2026-12-11/README.md) documents 344 additional mountain sources, official snapshot embedding, YouTube attribution, technical evidence and unresolved commercial permissions. Offline import commands and focused browser checks are included.

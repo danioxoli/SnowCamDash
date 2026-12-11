@@ -1,6 +1,7 @@
 import { cp, mkdir, rm, readFile } from 'node:fs/promises';
 import { resolve } from 'node:path';
 import { canEmbed } from '../src/providers.js';
+import { officialImageMarkup } from '../src/official-embeds.js';
 const root = resolve(import.meta.dirname, '..');
 const dist = resolve(root, 'dist');
 if (dist !== resolve(root, 'dist')) throw new Error('Unexpected output directory');
@@ -12,6 +13,7 @@ if (new Set(assigned).size!==assigned.length || assigned.length!==catalog.length
 for (const place of places) if (!place.name || !place.country || place.sources.some(s=>!s.url.startsWith('https://'))) throw new Error(`Incomplete location: ${place.id}`);
 if (catalog.length < 6 || new Set(catalog.map(c => c.id)).size !== catalog.length) throw new Error('Invalid catalog');
 for (const cam of catalog) {
+ for(const view of cam.views||[]) if(view.officialEmbed) officialImageMarkup(view);
  if (!['green','yellow','red'].includes(cam.rights.openness)) throw new Error(`Non-public source: ${cam.id}`);
  if (cam.type === 'embed' ? !canEmbed(cam) : cam.type !== 'link' || cam.embedUrl !== null) throw new Error(`Invalid access policy: ${cam.id}`);
  if (!cam.sourceUrl.startsWith('https://') || !cam.rights.reviewedAt || !cam.credit) throw new Error(`Incomplete source: ${cam.id}`);

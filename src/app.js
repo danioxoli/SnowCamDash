@@ -1,6 +1,7 @@
 import { canEmbed, accessLabel, availableViews, cameraProviders } from './providers.js';
 import { STORAGE_KEY, normalizeState, stateFromHash, shareHash, filterCameras, cameraStatus } from './state.js';
 import { withLocations, matchesAccess, groupLocations, providerMatches } from './locations.js';
+import { officialImageMarkup } from './official-embeds.js';
 
 const $ = selector => document.querySelector(selector);
 const grid = $('#camera-grid');
@@ -72,13 +73,21 @@ function activate(index) {
   if(!cam || !canEmbed(cam)){ showInfo('unavailable');return; }
   if(active.has(index))clearTimeout(active.get(index).timer);
   const view=selectedView(cam,index);
-  const frame=document.createElement(view.kind==='image'?'img':'iframe');
+  let officialLink=null;
+  if(view.officialEmbed){
+    const template=document.createElement('template');
+    template.innerHTML=officialImageMarkup(view);
+    officialLink=template.content.firstElementChild;
+  }
+  const frame=officialLink?.querySelector('img')||document.createElement(view.kind==='image'?'img':'iframe');
+  if(!officialLink){
   if(view.kind==='image'){frame.alt=`${cam.location} — ${view.label}`;frame.className='webcam-image';}
   frame.title=`${cam.location} — ${view.label} (${view.provider||cam.provider})`;
   frame.allow='autoplay; encrypted-media; fullscreen; picture-in-picture';
   frame.allowFullscreen=true;
   frame.setAttribute('sandbox','allow-scripts allow-same-origin allow-forms allow-popups allow-presentation');
   frame.referrerPolicy='strict-origin-when-cross-origin';
+  }
   const message=element.querySelector('.provider-message');
   message.textContent='Loading…';
   const entry={id:cam.id,timer:setTimeout(()=>{message.textContent='No picture? Open the source ↗';},15000)};
@@ -86,13 +95,14 @@ function activate(index) {
   frame.addEventListener('load',()=>{
     if(active.get(index)!==entry)return;
     clearTimeout(entry.timer);
-    message.textContent='Frame requested · no picture? Open source ↗';
+    message.textContent=officialLink?'Snapshot loaded · reload for latest':'Frame requested · no picture? Open source ↗';
     // Cross-origin frames cannot tell us whether the stream is really live.
   });
   frame.addEventListener('error',()=>{if(active.get(index)!==entry)return;clearTimeout(entry.timer);message.textContent='Provider error · open source';});
-  frame.src=view.url;
+  if(!officialLink)frame.src=view.url;
   element.querySelector('.provider-name').textContent=selectedView(cam,index).provider||cam.provider;
-  if(view.kind==='image'){const link=document.createElement('a');link.href=cam.sourceUrl;link.target='_blank';link.rel='noopener noreferrer';link.className='webcam-image-link';link.append(frame);element.querySelector('.provider-area').replaceChildren(link);}else element.querySelector('.provider-area').replaceChildren(frame);
+  if(officialLink)element.querySelector('.provider-area').replaceChildren(officialLink);
+  else if(view.kind==='image'){const link=document.createElement('a');link.href=cam.sourceUrl;link.target='_blank';link.rel='noopener noreferrer';link.className='webcam-image-link';link.append(frame);element.querySelector('.provider-area').replaceChildren(link);}else element.querySelector('.provider-area').replaceChildren(frame);
   element.querySelector('.provider-tools').hidden=false;
   updateControls();
 }
