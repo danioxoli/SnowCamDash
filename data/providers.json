@@ -55,6 +55,36 @@
       ],
       "commercialUse": "Unverified",
       "repostAllowed": false
+    },
+    {
+      "provider": "Osservatorio Astronomico Sormano",
+      "sourceUrl": "https://archivio.osservatoriosormano.it/it/live/webcam+osservatorio",
+      "requirements": [
+        "Use the published north/south image endpoints and preserve Observatory attribution.",
+        "Verify source-specific reuse permission before production."
+      ],
+      "openness": "yellow",
+      "activation": "demo-technical-check",
+      "termsUrl": null,
+      "reviewedAt": "2026-12-18",
+      "commercialUse": "Unverified",
+      "repostAllowed": false
+    },
+    {
+      "provider": "WorldCam",
+      "sourceUrl": "https://it.worldcam.eu/",
+      "role": "discovery-directory",
+      "requirements": [
+        "Retain the WorldCam discovery link and the original operator credit.",
+        "Load the reviewed original operator endpoint only after activation.",
+        "Directory inclusion does not establish image ownership or reuse permission."
+      ],
+      "openness": "yellow",
+      "activation": "demo-technical-check",
+      "termsUrl": null,
+      "reviewedAt": "2026-12-18",
+      "commercialUse": "Unverified",
+      "repostAllowed": false
     }
   ],
   "demoPolicy": {

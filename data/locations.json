@@ -1,10 +1,10 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-11",
+  "generatedAt": "2026-12-18",
   "scope": "Existing source censuses plus all 33 observed Skipedia Europe pages. Not an exhaustive census of mountain places.",
   "counts": {
-    "locations": 1419,
-    "withSources": 542,
+    "locations": 1423,
+    "withSources": 546,
     "withoutSources": 877
   },
   "entries": [
@@ -12728,6 +12728,22 @@
       ]
     },
     {
+      "id": "place-412094b40bce4744",
+      "name": "Lago Nambino",
+      "country": "Italy",
+      "region": "Trentino",
+      "aliases": [],
+      "cameraIds": [
+        "worldcam-lago-nambino"
+      ],
+      "sources": [
+        {
+          "name": "Webcam source",
+          "url": "https://nambino.com/"
+        }
+      ]
+    },
+    {
       "id": "place-259b4663bb117b4d",
       "name": "Lanzo d’Intelvi",
       "country": "Italy",
@@ -14374,7 +14390,8 @@
       "aliases": [],
       "cameraIds": [
         "census-italy-piani-di-artavaggio",
-        "discovery-7ea8ac54d1f2262e"
+        "discovery-7ea8ac54d1f2262e",
+        "worldcam-artavaggio-rifugi"
       ],
       "sources": [
         {
@@ -14384,6 +14401,10 @@
         {
           "name": "Webcam source",
           "url": "https://www.lavalsassina.com/webcam_id-13.html"
+        },
+        {
+          "name": "Webcam source",
+          "url": "https://www.pianidiartavaggio.it/webcam/"
         }
       ]
     },
@@ -15397,6 +15418,22 @@
       ]
     },
     {
+      "id": "place-80430948b745d0a8",
+      "name": "Santo Stefano d'Aveto",
+      "country": "Italy",
+      "region": "Liguria",
+      "aliases": [],
+      "cameraIds": [
+        "worldcam-santo-stefano-aveto"
+      ],
+      "sources": [
+        {
+          "name": "Webcam source",
+          "url": "https://impiantivaldaveto.it/en/webc"
+        }
+      ]
+    },
+    {
       "id": "place-af16ca2a9b8f1762",
       "name": "Sappada",
       "country": "Italy",
@@ -16030,6 +16067,22 @@
         {
           "name": "Webcam source",
           "url": "https://www.skylinewebcams.com/en/webcam/italia/lombardia/sondrio/valdidentro.html"
+        }
+      ]
+    },
+    {
+      "id": "place-e21e0cf0a67c852c",
+      "name": "Sormano",
+      "country": "Italy",
+      "region": "Lombardia",
+      "aliases": [],
+      "cameraIds": [
+        "sormano-osservatorio"
+      ],
+      "sources": [
+        {
+          "name": "Webcam source",
+          "url": "https://archivio.osservatoriosormano.it/it/live/webcam+osservatorio"
         }
       ]
     },
@@ -16728,6 +16781,22 @@
         {
           "name": "Discovery reference",
           "url": "https://www.skiresort.info/ski-resorts/italy/"
+        }
+      ]
+    },
+    {
+      "id": "place-4ccf03a820098408",
+      "name": "Valle di Ledro",
+      "country": "Italy",
+      "region": "Trentino",
+      "aliases": [],
+      "cameraIds": [
+        "worldcam-valle-ledro"
+      ],
+      "sources": [
+        {
+          "name": "Webcam source",
+          "url": "https://ledro.panomax.com/"
         }
       ]
     },

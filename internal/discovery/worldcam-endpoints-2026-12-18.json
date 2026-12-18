@@ -1,0 +1,111 @@
+[
+  {
+    "url": "https://cam.osservatoriosormano.it/OAS/OAS.php",
+    "checkedAt": "2026-12-18T07:58:53.789Z",
+    "status": 200,
+    "finalUrl": "https://cam.osservatoriosormano.it/OAS/OAS.php",
+    "contentType": "image/jpeg",
+    "xFrameOptions": null,
+    "csp": null,
+    "lastModified": null,
+    "method": "GET response headers; body discarded, freshness unverified"
+  },
+  {
+    "url": "https://cam.osservatoriosormano.it/OAS/OAS-nord.php",
+    "checkedAt": "2026-12-18T07:58:53.871Z",
+    "status": 200,
+    "finalUrl": "https://cam.osservatoriosormano.it/OAS/OAS-nord.php",
+    "contentType": "image/jpeg",
+    "xFrameOptions": null,
+    "csp": null,
+    "lastModified": null,
+    "method": "GET response headers; body discarded, freshness unverified"
+  },
+  {
+    "url": "https://www.tlmservice.it/meteo/webcam-nicola.jpg",
+    "checkedAt": "2026-12-18T07:58:53.872Z",
+    "status": 200,
+    "finalUrl": "https://www.tlmservice.it/meteo/webcam-nicola.jpg",
+    "contentType": "image/jpeg",
+    "xFrameOptions": null,
+    "csp": null,
+    "lastModified": "Fri, 18 Dec 2026 07:55:11 GMT",
+    "method": "GET response headers; body discarded, freshness unverified"
+  },
+  {
+    "url": "https://www.tlmservice.it/meteo/webcam-nicola2.jpg",
+    "checkedAt": "2026-12-18T07:58:53.873Z",
+    "status": 200,
+    "finalUrl": "https://www.tlmservice.it/meteo/webcam-nicola2.jpg",
+    "contentType": "image/jpeg",
+    "xFrameOptions": null,
+    "csp": null,
+    "lastModified": "Fri, 18 Dec 2026 07:55:09 GMT",
+    "method": "GET response headers; body discarded, freshness unverified"
+  },
+  {
+    "url": "https://rifugiosassicastelli.it/webcam01-artavaggio-sassi-castelli.jpg",
+    "checkedAt": "2026-12-18T07:58:53.874Z",
+    "status": 200,
+    "finalUrl": "https://rifugiosassicastelli.it/webcam01-artavaggio-sassi-castelli.jpg",
+    "contentType": "image/jpg",
+    "xFrameOptions": null,
+    "csp": null,
+    "lastModified": null,
+    "method": "GET response headers; body discarded, freshness unverified"
+  },
+  {
+    "url": "https://www.protezionecivilemoggio.it//webcam/webcam_artavaggio_scuola_sci_west.jpg",
+    "checkedAt": "2026-12-18T07:58:53.875Z",
+    "error": "The operation was aborted due to timeout"
+  },
+  {
+    "url": "https://www.protezionecivilemoggio.it/webcam/webcam_artavaggio_scuola_sci.jpg",
+    "checkedAt": "2026-12-18T07:58:53.876Z",
+    "error": "The operation was aborted due to timeout"
+  },
+  {
+    "url": "https://retelimet.centrometeoligure.it/stazioni/meteo-cipolla/webcam/current.jpg",
+    "checkedAt": "2026-12-18T07:58:53.877Z",
+    "status": 200,
+    "finalUrl": "https://www.tripwebcam.com/webcam-live/santostefanodaveto/pratodellacipolla.jpg",
+    "contentType": "image/jpeg",
+    "xFrameOptions": null,
+    "csp": null,
+    "lastModified": "Fri, 18 Dec 2026 07:57:01 GMT",
+    "method": "GET response headers; body discarded, freshness unverified"
+  },
+  {
+    "url": "https://webcam.pc.it/webcam/montebue.jpg",
+    "checkedAt": "2026-12-18T07:58:53.878Z",
+    "status": 200,
+    "finalUrl": "https://webcam.pc.it/webcam/montebue.jpg",
+    "contentType": "image/jpeg",
+    "xFrameOptions": null,
+    "csp": null,
+    "lastModified": "Fri, 18 Dec 2026 07:58:51 GMT",
+    "method": "GET response headers; body discarded, freshness unverified"
+  },
+  {
+    "url": "https://panoramawebcam.it/live/lagonambino/",
+    "checkedAt": "2026-12-18T07:58:53.880Z",
+    "status": 200,
+    "finalUrl": "https://panoramawebcam.it/live/lagonambino/",
+    "contentType": "image/png",
+    "xFrameOptions": null,
+    "csp": null,
+    "lastModified": null,
+    "method": "GET response headers; body discarded, freshness unverified"
+  },
+  {
+    "url": "https://ledro.panomax.com/",
+    "checkedAt": "2026-12-18T07:58:53.881Z",
+    "status": 200,
+    "finalUrl": "https://ledro.panomax.com/",
+    "contentType": "text/html; charset=UTF-8",
+    "xFrameOptions": null,
+    "csp": null,
+    "lastModified": null,
+    "method": "GET response headers; body discarded, freshness unverified"
+  }
+]

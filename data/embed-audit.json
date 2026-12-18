@@ -17754,6 +17754,114 @@
       "finalUrl": "https://www.youtube-nocookie.com/embed/YkIUZjVlhv4",
       "checkedAt": "2026-12-11T09:13:00.6503588Z",
       "method": "HTTP response and frame headers; live imagery not certified"
+    },
+    {
+      "url": "https://cam.osservatoriosormano.it/OAS/OAS.php",
+      "kind": "image",
+      "status": "available",
+      "reason": null,
+      "httpStatus": 200,
+      "xFrameOptions": null,
+      "frameAncestors": null,
+      "finalUrl": "https://cam.osservatoriosormano.it/OAS/OAS.php",
+      "checkedAt": "2026-12-18T07:58:53.789Z",
+      "method": "HTTP response and frame headers; live imagery not certified"
+    },
+    {
+      "url": "https://cam.osservatoriosormano.it/OAS/OAS-nord.php",
+      "kind": "image",
+      "status": "available",
+      "reason": null,
+      "httpStatus": 200,
+      "xFrameOptions": null,
+      "frameAncestors": null,
+      "finalUrl": "https://cam.osservatoriosormano.it/OAS/OAS-nord.php",
+      "checkedAt": "2026-12-18T07:58:53.871Z",
+      "method": "HTTP response and frame headers; live imagery not certified"
+    },
+    {
+      "url": "https://www.tlmservice.it/meteo/webcam-nicola.jpg",
+      "kind": "image",
+      "status": "available",
+      "reason": null,
+      "httpStatus": 200,
+      "xFrameOptions": null,
+      "frameAncestors": null,
+      "finalUrl": "https://www.tlmservice.it/meteo/webcam-nicola.jpg",
+      "checkedAt": "2026-12-18T07:58:53.872Z",
+      "method": "HTTP response and frame headers; live imagery not certified"
+    },
+    {
+      "url": "https://www.tlmservice.it/meteo/webcam-nicola2.jpg",
+      "kind": "image",
+      "status": "available",
+      "reason": null,
+      "httpStatus": 200,
+      "xFrameOptions": null,
+      "frameAncestors": null,
+      "finalUrl": "https://www.tlmservice.it/meteo/webcam-nicola2.jpg",
+      "checkedAt": "2026-12-18T07:58:53.873Z",
+      "method": "HTTP response and frame headers; live imagery not certified"
+    },
+    {
+      "url": "https://rifugiosassicastelli.it/webcam01-artavaggio-sassi-castelli.jpg",
+      "kind": "image",
+      "status": "available",
+      "reason": null,
+      "httpStatus": 200,
+      "xFrameOptions": null,
+      "frameAncestors": null,
+      "finalUrl": "https://rifugiosassicastelli.it/webcam01-artavaggio-sassi-castelli.jpg",
+      "checkedAt": "2026-12-18T07:58:53.874Z",
+      "method": "HTTP response and frame headers; live imagery not certified"
+    },
+    {
+      "url": "https://retelimet.centrometeoligure.it/stazioni/meteo-cipolla/webcam/current.jpg",
+      "kind": "image",
+      "status": "available",
+      "reason": null,
+      "httpStatus": 200,
+      "xFrameOptions": null,
+      "frameAncestors": null,
+      "finalUrl": "https://www.tripwebcam.com/webcam-live/santostefanodaveto/pratodellacipolla.jpg",
+      "checkedAt": "2026-12-18T07:58:53.877Z",
+      "method": "HTTP response and frame headers; live imagery not certified"
+    },
+    {
+      "url": "https://webcam.pc.it/webcam/montebue.jpg",
+      "kind": "image",
+      "status": "available",
+      "reason": null,
+      "httpStatus": 200,
+      "xFrameOptions": null,
+      "frameAncestors": null,
+      "finalUrl": "https://webcam.pc.it/webcam/montebue.jpg",
+      "checkedAt": "2026-12-18T07:58:53.878Z",
+      "method": "HTTP response and frame headers; live imagery not certified"
+    },
+    {
+      "url": "https://panoramawebcam.it/live/lagonambino/",
+      "kind": "image",
+      "status": "available",
+      "reason": null,
+      "httpStatus": 200,
+      "xFrameOptions": null,
+      "frameAncestors": null,
+      "finalUrl": "https://panoramawebcam.it/live/lagonambino/",
+      "checkedAt": "2026-12-18T07:58:53.880Z",
+      "method": "HTTP response and frame headers; live imagery not certified"
+    },
+    {
+      "url": "https://ledro.panomax.com/",
+      "kind": "webcam",
+      "status": "available",
+      "reason": null,
+      "httpStatus": 200,
+      "xFrameOptions": null,
+      "frameAncestors": null,
+      "finalUrl": "https://ledro.panomax.com/",
+      "checkedAt": "2026-12-18T07:58:53.881Z",
+      "method": "HTTP response and frame headers; live imagery not certified"
     }
   ]
 }

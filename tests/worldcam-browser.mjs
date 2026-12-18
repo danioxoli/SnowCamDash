@@ -1,0 +1,41 @@
+import { createRequire } from 'node:module';
+import assert from 'node:assert/strict';
+const require = createRequire(import.meta.url);
+const { chromium } = require(process.env.PLAYWRIGHT_MODULE_PATH || 'playwright');
+const browser = await chromium.launch({channel:'chrome', headless:true});
+try {
+  const page = await browser.newPage();
+  const requests = [], errors = [];
+  page.on('pageerror', e => errors.push(e.message));
+  await page.route(/^https:\/\//, route => {
+    requests.push(route.request().url());
+    return route.fulfill({contentType:'image/svg+xml',body:'<svg xmlns="http://www.w3.org/2000/svg" width="640" height="480"><rect width="640" height="480" fill="gray"/></svg>'});
+  });
+  await page.goto('http://127.0.0.1:4173/SnowCamDash/#layout=3&cams=sormano-osservatorio,,');
+  await page.waitForSelector('[data-action="activate"]');
+  assert.equal(requests.length, 0);
+  await page.locator('[data-action="activate"]').click();
+  await page.waitForFunction(() => document.querySelector('.webcam-image')?.naturalWidth > 0);
+  assert.equal(await page.locator('.webcam-image').getAttribute('src'), 'https://cam.osservatoriosormano.it/OAS/OAS.php');
+  await page.locator('.view-select').selectOption('1');
+  assert.equal(await page.locator('.webcam-image').count(), 0);
+  assert.equal(requests.length, 1, 'Changing viewpoint must require activation again');
+  await page.locator('[data-action="activate"]').click();
+  await page.waitForFunction(() => document.querySelector('.webcam-image')?.naturalWidth > 0);
+  assert.equal(await page.locator('.webcam-image').getAttribute('src'), 'https://cam.osservatoriosormano.it/OAS/OAS-nord.php');
+  await page.locator('[data-slot="1"] [data-action="choose"]').click();
+  await page.locator('#provider-filter').selectOption('WorldCam');
+  assert.equal(await page.locator('.camera-option').count(), 4);
+  await page.locator('[data-camera="worldcam-artavaggio-rifugi"]').click();
+  const card = page.locator('[data-slot="1"]');
+  assert.equal(await card.locator('a', {hasText:'WorldCam'}).getAttribute('href'), 'https://it.worldcam.eu/webcams/europe/italy/26816-piani-di-artavaggio-rifugio-nicola');
+  assert.equal(await card.locator('.provider-name').innerText(), 'Rifugio Nicola / TLM Service');
+  assert.equal(requests.length, 2, 'Selecting a discovered source must not load it');
+  await card.locator('[data-action="activate"]').click();
+  await page.waitForFunction(() => document.querySelector('[data-slot="1"] .webcam-image')?.naturalWidth > 0);
+  assert.equal(await page.locator('.status.online').count(), 0);
+  await page.locator('#pause-all').click();
+  assert.equal(await page.locator('.webcam-image').count(), 0);
+  assert.deepEqual(errors, []);
+  console.log('PASS: WorldCam filter, operator/discovery credits, Sormano north/south, activation and stop; local image fixtures.');
+} finally { await browser.close(); }

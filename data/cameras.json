@@ -79993,5 +79993,431 @@
       "reason": null,
       "checkedAt": "2026-12-11T09:13:00.6503588Z"
     }
+  },
+  {
+    "id": "sormano-osservatorio",
+    "country": "Italy",
+    "region": "Lombardia",
+    "location": "Sormano",
+    "name": "Colma di Sormano · Observatory north and south",
+    "provider": "Osservatorio Astronomico Sormano",
+    "owner": "Osservatorio Astronomico Sormano",
+    "sourceUrl": "https://archivio.osservatoriosormano.it/it/live/webcam+osservatorio",
+    "credit": "Osservatorio Astronomico Sormano",
+    "creditUrl": "https://archivio.osservatoriosormano.it/it/live/webcam+osservatorio",
+    "type": "embed",
+    "embedUrl": "https://cam.osservatoriosormano.it/OAS/OAS.php",
+    "art": "alpine-1.svg",
+    "health": null,
+    "importVersion": 7,
+    "rights": {
+      "openness": "yellow",
+      "embedAllowed": false,
+      "activation": "demo-technical-check",
+      "basis": "Public operator source; WorldCam discovery does not grant downstream reuse rights.",
+      "termsUrl": null,
+      "reviewedAt": "2026-12-18",
+      "verification": "Workbook reuse classification retained. Demo frame availability checked separately; no additional permission implied.",
+      "commercialUse": "Not verified with the original rights holder",
+      "restrictions": "Preserve operator credits and image proportions. No recording, rehosting or bypass of provider restrictions.",
+      "repostAllowed": false,
+      "productionAllowed": false,
+      "demoOverride": true,
+      "providerOpenness": "yellow",
+      "providerTermsStatus": "Not verified for the selected demo endpoint"
+    },
+    "provenance": [
+      {
+        "url": "https://archivio.osservatoriosormano.it/it/live/webcam+osservatorio",
+        "checkedAt": "2026-12-18",
+        "method": "Operator-published image or viewer URL"
+      }
+    ],
+    "views": [
+      {
+        "url": "https://cam.osservatoriosormano.it/OAS/OAS.php",
+        "label": "South · Colma di Sormano",
+        "kind": "image",
+        "provider": "Osservatorio Astronomico Sormano",
+        "discoveredOn": "https://archivio.osservatoriosormano.it/it/live/webcam+osservatorio",
+        "technical": {
+          "status": "available",
+          "reason": null,
+          "httpStatus": 200,
+          "xFrameOptions": null,
+          "frameAncestors": null,
+          "finalUrl": "https://cam.osservatoriosormano.it/OAS/OAS.php",
+          "checkedAt": "2026-12-18T07:58:53.789Z",
+          "method": "HTTP response and frame headers; live imagery not certified"
+        }
+      },
+      {
+        "url": "https://cam.osservatoriosormano.it/OAS/OAS-nord.php",
+        "label": "North · Observatory",
+        "kind": "image",
+        "provider": "Osservatorio Astronomico Sormano",
+        "discoveredOn": "https://archivio.osservatoriosormano.it/it/live/webcam+osservatorio",
+        "technical": {
+          "status": "available",
+          "reason": null,
+          "httpStatus": 200,
+          "xFrameOptions": null,
+          "frameAncestors": null,
+          "finalUrl": "https://cam.osservatoriosormano.it/OAS/OAS-nord.php",
+          "checkedAt": "2026-12-18T07:58:53.871Z",
+          "method": "HTTP response and frame headers; live imagery not certified"
+        }
+      }
+    ],
+    "embedding": {
+      "mode": "demo",
+      "rightsEnforced": false,
+      "status": "available",
+      "reason": null,
+      "checkedAt": "2026-12-18T07:58:53.871Z"
+    }
+  },
+  {
+    "id": "worldcam-artavaggio-rifugi",
+    "country": "Italy",
+    "region": "Lombardia",
+    "location": "Piani di Artavaggio",
+    "name": "Rifugio Nicola and Rifugio Sassi Castelli",
+    "provider": "Piani di Artavaggio",
+    "owner": "Rifugio Nicola / TLM Service; Rifugio Sassi Castelli",
+    "sourceUrl": "https://www.pianidiartavaggio.it/webcam/",
+    "discoveryUrl": "https://it.worldcam.eu/webcams/europe/italy/26816-piani-di-artavaggio-rifugio-nicola",
+    "discoveryProvider": "WorldCam",
+    "credit": "Rifugio Nicola / TLM Service; Rifugio Sassi Castelli",
+    "creditUrl": "https://www.pianidiartavaggio.it/webcam/",
+    "type": "embed",
+    "embedUrl": "https://www.tlmservice.it/meteo/webcam-nicola.jpg",
+    "art": "alpine-1.svg",
+    "health": null,
+    "importVersion": 7,
+    "rights": {
+      "openness": "yellow",
+      "embedAllowed": false,
+      "activation": "demo-technical-check",
+      "basis": "Public operator source; WorldCam discovery does not grant downstream reuse rights.",
+      "termsUrl": null,
+      "reviewedAt": "2026-12-18",
+      "verification": "Workbook reuse classification retained. Demo frame availability checked separately; no additional permission implied.",
+      "commercialUse": "Not verified with the original rights holder",
+      "restrictions": "Preserve operator credits and image proportions. No recording, rehosting or bypass of provider restrictions.",
+      "repostAllowed": false,
+      "productionAllowed": false,
+      "demoOverride": true,
+      "providerOpenness": "yellow",
+      "providerTermsStatus": "Not verified for the selected demo endpoint"
+    },
+    "provenance": [
+      {
+        "url": "https://www.pianidiartavaggio.it/webcam/",
+        "checkedAt": "2026-12-18",
+        "method": "Operator-published image or viewer URL"
+      },
+      {
+        "url": "https://it.worldcam.eu/webcams/europe/italy/26816-piani-di-artavaggio-rifugio-nicola",
+        "checkedAt": "2026-12-18",
+        "method": "WorldCam source link followed to original operator"
+      }
+    ],
+    "views": [
+      {
+        "url": "https://www.tlmservice.it/meteo/webcam-nicola.jpg",
+        "label": "Rifugio Nicola · Resegone and Grigna",
+        "kind": "image",
+        "provider": "Rifugio Nicola / TLM Service",
+        "discoveredOn": "https://www.pianidiartavaggio.it/webcam/",
+        "technical": {
+          "status": "available",
+          "reason": null,
+          "httpStatus": 200,
+          "xFrameOptions": null,
+          "frameAncestors": null,
+          "finalUrl": "https://www.tlmservice.it/meteo/webcam-nicola.jpg",
+          "checkedAt": "2026-12-18T07:58:53.872Z",
+          "method": "HTTP response and frame headers; live imagery not certified"
+        }
+      },
+      {
+        "url": "https://www.tlmservice.it/meteo/webcam-nicola2.jpg",
+        "label": "Rifugio Nicola · Sodadura",
+        "kind": "image",
+        "provider": "Rifugio Nicola / TLM Service",
+        "discoveredOn": "https://www.pianidiartavaggio.it/webcam/",
+        "technical": {
+          "status": "available",
+          "reason": null,
+          "httpStatus": 200,
+          "xFrameOptions": null,
+          "frameAncestors": null,
+          "finalUrl": "https://www.tlmservice.it/meteo/webcam-nicola2.jpg",
+          "checkedAt": "2026-12-18T07:58:53.873Z",
+          "method": "HTTP response and frame headers; live imagery not certified"
+        }
+      },
+      {
+        "url": "https://rifugiosassicastelli.it/webcam01-artavaggio-sassi-castelli.jpg",
+        "label": "Rifugio Sassi Castelli · Sledding area",
+        "kind": "image",
+        "provider": "Rifugio Sassi Castelli",
+        "discoveredOn": "https://www.pianidiartavaggio.it/webcam/",
+        "technical": {
+          "status": "available",
+          "reason": null,
+          "httpStatus": 200,
+          "xFrameOptions": null,
+          "frameAncestors": null,
+          "finalUrl": "https://rifugiosassicastelli.it/webcam01-artavaggio-sassi-castelli.jpg",
+          "checkedAt": "2026-12-18T07:58:53.874Z",
+          "method": "HTTP response and frame headers; live imagery not certified"
+        }
+      }
+    ],
+    "embedding": {
+      "mode": "demo",
+      "rightsEnforced": false,
+      "status": "available",
+      "reason": null,
+      "checkedAt": "2026-12-18T07:58:53.874Z"
+    }
+  },
+  {
+    "id": "worldcam-santo-stefano-aveto",
+    "country": "Italy",
+    "region": "Liguria",
+    "location": "Santo Stefano d'Aveto",
+    "name": "Prato della Cipolla and Monte Bue",
+    "provider": "Impianti Val d'Aveto",
+    "owner": "Impianti Val d'Aveto / LIMET / TripWebcam / Webcam PC",
+    "sourceUrl": "https://impiantivaldaveto.it/en/webc",
+    "discoveryUrl": "https://it.worldcam.eu/webcams/europe/italy/34532-santo-stefano-daveto-rifugio-prato-della-cipolla",
+    "discoveryProvider": "WorldCam",
+    "credit": "Impianti Val d'Aveto / LIMET / TripWebcam / Webcam PC",
+    "creditUrl": "https://impiantivaldaveto.it/en/webc",
+    "type": "embed",
+    "embedUrl": "https://retelimet.centrometeoligure.it/stazioni/meteo-cipolla/webcam/current.jpg",
+    "art": "alpine-1.svg",
+    "health": null,
+    "importVersion": 7,
+    "rights": {
+      "openness": "yellow",
+      "embedAllowed": false,
+      "activation": "demo-technical-check",
+      "basis": "Public operator source; WorldCam discovery does not grant downstream reuse rights.",
+      "termsUrl": null,
+      "reviewedAt": "2026-12-18",
+      "verification": "Workbook reuse classification retained. Demo frame availability checked separately; no additional permission implied.",
+      "commercialUse": "Not verified with the original rights holder",
+      "restrictions": "Preserve operator credits and image proportions. No recording, rehosting or bypass of provider restrictions.",
+      "repostAllowed": false,
+      "productionAllowed": false,
+      "demoOverride": true,
+      "providerOpenness": "yellow",
+      "providerTermsStatus": "Not verified for the selected demo endpoint"
+    },
+    "provenance": [
+      {
+        "url": "https://impiantivaldaveto.it/en/webc",
+        "checkedAt": "2026-12-18",
+        "method": "Operator-published image or viewer URL"
+      },
+      {
+        "url": "https://it.worldcam.eu/webcams/europe/italy/34532-santo-stefano-daveto-rifugio-prato-della-cipolla",
+        "checkedAt": "2026-12-18",
+        "method": "WorldCam source link followed to original operator"
+      }
+    ],
+    "views": [
+      {
+        "url": "https://retelimet.centrometeoligure.it/stazioni/meteo-cipolla/webcam/current.jpg",
+        "label": "Prato della Cipolla · Monte Bue and Maggiorasca",
+        "kind": "image",
+        "provider": "LIMET / TripWebcam",
+        "discoveredOn": "https://impiantivaldaveto.it/en/webc",
+        "technical": {
+          "status": "available",
+          "reason": null,
+          "httpStatus": 200,
+          "xFrameOptions": null,
+          "frameAncestors": null,
+          "finalUrl": "https://www.tripwebcam.com/webcam-live/santostefanodaveto/pratodellacipolla.jpg",
+          "checkedAt": "2026-12-18T07:58:53.877Z",
+          "method": "HTTP response and frame headers; live imagery not certified"
+        }
+      },
+      {
+        "url": "https://webcam.pc.it/webcam/montebue.jpg",
+        "label": "Monte Bue · Piacenza side",
+        "kind": "image",
+        "provider": "Webcam PC",
+        "discoveredOn": "https://impiantivaldaveto.it/en/webc",
+        "technical": {
+          "status": "available",
+          "reason": null,
+          "httpStatus": 200,
+          "xFrameOptions": null,
+          "frameAncestors": null,
+          "finalUrl": "https://webcam.pc.it/webcam/montebue.jpg",
+          "checkedAt": "2026-12-18T07:58:53.878Z",
+          "method": "HTTP response and frame headers; live imagery not certified"
+        }
+      }
+    ],
+    "embedding": {
+      "mode": "demo",
+      "rightsEnforced": false,
+      "status": "available",
+      "reason": null,
+      "checkedAt": "2026-12-18T07:58:53.878Z"
+    }
+  },
+  {
+    "id": "worldcam-lago-nambino",
+    "country": "Italy",
+    "region": "Trentino",
+    "location": "Lago Nambino",
+    "name": "Rifugio Lago Nambino · Madonna di Campiglio",
+    "provider": "PanoramaWebcam",
+    "owner": "Rifugio Lago Nambino / PanoramaWebcam",
+    "sourceUrl": "https://nambino.com/",
+    "discoveryUrl": "https://it.worldcam.eu/webcams/europe/italy/41723-madonna-di-campiglio-rifugio-lago-nambino",
+    "discoveryProvider": "WorldCam",
+    "credit": "Rifugio Lago Nambino / PanoramaWebcam",
+    "creditUrl": "https://nambino.com/",
+    "type": "embed",
+    "embedUrl": "https://panoramawebcam.it/live/lagonambino/",
+    "art": "alpine-1.svg",
+    "health": null,
+    "importVersion": 7,
+    "rights": {
+      "openness": "yellow",
+      "embedAllowed": false,
+      "activation": "demo-technical-check",
+      "basis": "Public operator source; WorldCam discovery does not grant downstream reuse rights.",
+      "termsUrl": null,
+      "reviewedAt": "2026-12-18",
+      "verification": "Workbook reuse classification retained. Demo frame availability checked separately; no additional permission implied.",
+      "commercialUse": "Not verified with the original rights holder",
+      "restrictions": "Preserve operator credits and image proportions. No recording, rehosting or bypass of provider restrictions.",
+      "repostAllowed": false,
+      "productionAllowed": false,
+      "demoOverride": true,
+      "providerOpenness": "yellow",
+      "providerTermsStatus": "Not verified for the selected demo endpoint"
+    },
+    "provenance": [
+      {
+        "url": "https://nambino.com/",
+        "checkedAt": "2026-12-18",
+        "method": "Operator-published image or viewer URL"
+      },
+      {
+        "url": "https://it.worldcam.eu/webcams/europe/italy/41723-madonna-di-campiglio-rifugio-lago-nambino",
+        "checkedAt": "2026-12-18",
+        "method": "WorldCam source link followed to original operator"
+      }
+    ],
+    "views": [
+      {
+        "url": "https://panoramawebcam.it/live/lagonambino/",
+        "label": "Rifugio Lago Nambino",
+        "kind": "image",
+        "provider": "PanoramaWebcam",
+        "discoveredOn": "https://nambino.com/",
+        "technical": {
+          "status": "available",
+          "reason": null,
+          "httpStatus": 200,
+          "xFrameOptions": null,
+          "frameAncestors": null,
+          "finalUrl": "https://panoramawebcam.it/live/lagonambino/",
+          "checkedAt": "2026-12-18T07:58:53.880Z",
+          "method": "HTTP response and frame headers; live imagery not certified"
+        }
+      }
+    ],
+    "embedding": {
+      "mode": "demo",
+      "rightsEnforced": false,
+      "status": "available",
+      "reason": null,
+      "checkedAt": "2026-12-18T07:58:53.880Z"
+    }
+  },
+  {
+    "id": "worldcam-valle-ledro",
+    "country": "Italy",
+    "region": "Trentino",
+    "location": "Valle di Ledro",
+    "name": "Lake Ledro · 360° panorama",
+    "provider": "Panomax",
+    "owner": "Camera operator credited in the Ledro Panomax viewer",
+    "sourceUrl": "https://ledro.panomax.com/",
+    "discoveryUrl": "https://it.worldcam.eu/webcams/europe/italy/36208-lago-di-ledro-valle-di-ledro",
+    "discoveryProvider": "WorldCam",
+    "credit": "Camera operator credited in the Ledro Panomax viewer",
+    "creditUrl": "https://ledro.panomax.com/",
+    "type": "embed",
+    "embedUrl": "https://ledro.panomax.com/",
+    "art": "alpine-1.svg",
+    "health": null,
+    "importVersion": 7,
+    "rights": {
+      "openness": "yellow",
+      "embedAllowed": false,
+      "activation": "demo-technical-check",
+      "basis": "Public operator source; WorldCam discovery does not grant downstream reuse rights.",
+      "termsUrl": null,
+      "reviewedAt": "2026-12-18",
+      "verification": "Workbook reuse classification retained. Demo frame availability checked separately; no additional permission implied.",
+      "commercialUse": "Not verified with the original rights holder",
+      "restrictions": "Preserve operator credits and image proportions. No recording, rehosting or bypass of provider restrictions.",
+      "repostAllowed": false,
+      "productionAllowed": false,
+      "demoOverride": true,
+      "providerOpenness": "yellow",
+      "providerTermsStatus": "Not verified for the selected demo endpoint"
+    },
+    "provenance": [
+      {
+        "url": "https://ledro.panomax.com/",
+        "checkedAt": "2026-12-18",
+        "method": "Operator-published image or viewer URL"
+      },
+      {
+        "url": "https://it.worldcam.eu/webcams/europe/italy/36208-lago-di-ledro-valle-di-ledro",
+        "checkedAt": "2026-12-18",
+        "method": "WorldCam source link followed to original operator"
+      }
+    ],
+    "views": [
+      {
+        "url": "https://ledro.panomax.com/",
+        "label": "Lake Ledro and valley · 360°",
+        "kind": "webcam",
+        "provider": "Panomax",
+        "discoveredOn": "https://ledro.panomax.com/",
+        "technical": {
+          "status": "available",
+          "reason": null,
+          "httpStatus": 200,
+          "xFrameOptions": null,
+          "frameAncestors": null,
+          "finalUrl": "https://ledro.panomax.com/",
+          "checkedAt": "2026-12-18T07:58:53.881Z",
+          "method": "HTTP response and frame headers; live imagery not certified"
+        }
+      }
+    ],
+    "embedding": {
+      "mode": "demo",
+      "rightsEnforced": false,
+      "status": "available",
+      "reason": null,
+      "checkedAt": "2026-12-18T07:58:53.881Z"
+    }
   }
 ]

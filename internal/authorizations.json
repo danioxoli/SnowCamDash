@@ -54652,7 +54652,297 @@
           "technicalEvidence": "internal/discovery/skyline-endpoints-2026-12-11.json"
         }
       ]
+    },
+    "sormano-osservatorio": {
+      "rightsHolder": "Osservatorio Astronomico Sormano",
+      "reviewStatus": "unreviewed",
+      "embedding": "unknown",
+      "commercialUse": "unknown",
+      "imageHotlinking": "unknown",
+      "thumbnailReuse": "unknown",
+      "recording": "unknown",
+      "officialWidget": {
+        "status": "unverified",
+        "url": null,
+        "evidence": []
+      },
+      "partnership": {
+        "status": "not-documented",
+        "evidence": []
+      },
+      "permissionEvidence": [],
+      "authorizedDomains": [],
+      "requiredAttribution": "Osservatorio Astronomico Sormano",
+      "reviewedBy": null,
+      "reviewedAt": null,
+      "reviewDueAt": null,
+      "notes": "Imported metadata is a lead for review, not proof of permission. Check each endpoint and its owner separately.",
+      "inventory": {
+        "name": "Colma di Sormano · Observatory north and south",
+        "location": "Sormano",
+        "provider": "Osservatorio Astronomico Sormano",
+        "sourceUrl": "https://archivio.osservatoriosormano.it/it/live/webcam+osservatorio",
+        "legacyRights": {
+          "openness": "yellow",
+          "embedAllowed": false,
+          "activation": "demo-technical-check",
+          "basis": "Public operator source; WorldCam discovery does not grant downstream reuse rights.",
+          "termsUrl": null,
+          "reviewedAt": "2026-12-18",
+          "verification": "Workbook reuse classification retained. Demo frame availability checked separately; no additional permission implied.",
+          "commercialUse": "Not verified with the original rights holder",
+          "restrictions": "Preserve operator credits and image proportions. No recording, rehosting or bypass of provider restrictions.",
+          "repostAllowed": false,
+          "productionAllowed": false,
+          "demoOverride": true,
+          "providerOpenness": "yellow",
+          "providerTermsStatus": "Not verified for the selected demo endpoint"
+        },
+        "views": [
+          {
+            "url": "https://cam.osservatoriosormano.it/OAS/OAS.php",
+            "provider": "Osservatorio Astronomico Sormano",
+            "kind": "image"
+          },
+          {
+            "url": "https://cam.osservatoriosormano.it/OAS/OAS-nord.php",
+            "provider": "Osservatorio Astronomico Sormano",
+            "kind": "image"
+          }
+        ]
+      }
+    },
+    "worldcam-artavaggio-rifugi": {
+      "rightsHolder": "Rifugio Nicola / TLM Service; Rifugio Sassi Castelli",
+      "reviewStatus": "unreviewed",
+      "embedding": "unknown",
+      "commercialUse": "unknown",
+      "imageHotlinking": "unknown",
+      "thumbnailReuse": "unknown",
+      "recording": "unknown",
+      "officialWidget": {
+        "status": "unverified",
+        "url": null,
+        "evidence": []
+      },
+      "partnership": {
+        "status": "not-documented",
+        "evidence": []
+      },
+      "permissionEvidence": [],
+      "authorizedDomains": [],
+      "requiredAttribution": "Rifugio Nicola / TLM Service; Rifugio Sassi Castelli",
+      "reviewedBy": null,
+      "reviewedAt": null,
+      "reviewDueAt": null,
+      "notes": "Imported metadata is a lead for review, not proof of permission. Check each endpoint and its owner separately.",
+      "inventory": {
+        "name": "Rifugio Nicola and Rifugio Sassi Castelli",
+        "location": "Piani di Artavaggio",
+        "provider": "Piani di Artavaggio",
+        "sourceUrl": "https://www.pianidiartavaggio.it/webcam/",
+        "legacyRights": {
+          "openness": "yellow",
+          "embedAllowed": false,
+          "activation": "demo-technical-check",
+          "basis": "Public operator source; WorldCam discovery does not grant downstream reuse rights.",
+          "termsUrl": null,
+          "reviewedAt": "2026-12-18",
+          "verification": "Workbook reuse classification retained. Demo frame availability checked separately; no additional permission implied.",
+          "commercialUse": "Not verified with the original rights holder",
+          "restrictions": "Preserve operator credits and image proportions. No recording, rehosting or bypass of provider restrictions.",
+          "repostAllowed": false,
+          "productionAllowed": false,
+          "demoOverride": true,
+          "providerOpenness": "yellow",
+          "providerTermsStatus": "Not verified for the selected demo endpoint"
+        },
+        "views": [
+          {
+            "url": "https://www.tlmservice.it/meteo/webcam-nicola.jpg",
+            "provider": "Rifugio Nicola / TLM Service",
+            "kind": "image"
+          },
+          {
+            "url": "https://www.tlmservice.it/meteo/webcam-nicola2.jpg",
+            "provider": "Rifugio Nicola / TLM Service",
+            "kind": "image"
+          },
+          {
+            "url": "https://rifugiosassicastelli.it/webcam01-artavaggio-sassi-castelli.jpg",
+            "provider": "Rifugio Sassi Castelli",
+            "kind": "image"
+          }
+        ]
+      }
+    },
+    "worldcam-santo-stefano-aveto": {
+      "rightsHolder": "Impianti Val d'Aveto / LIMET / TripWebcam / Webcam PC",
+      "reviewStatus": "unreviewed",
+      "embedding": "unknown",
+      "commercialUse": "unknown",
+      "imageHotlinking": "unknown",
+      "thumbnailReuse": "unknown",
+      "recording": "unknown",
+      "officialWidget": {
+        "status": "unverified",
+        "url": null,
+        "evidence": []
+      },
+      "partnership": {
+        "status": "not-documented",
+        "evidence": []
+      },
+      "permissionEvidence": [],
+      "authorizedDomains": [],
+      "requiredAttribution": "Impianti Val d'Aveto / LIMET / TripWebcam / Webcam PC",
+      "reviewedBy": null,
+      "reviewedAt": null,
+      "reviewDueAt": null,
+      "notes": "Imported metadata is a lead for review, not proof of permission. Check each endpoint and its owner separately.",
+      "inventory": {
+        "name": "Prato della Cipolla and Monte Bue",
+        "location": "Santo Stefano d'Aveto",
+        "provider": "Impianti Val d'Aveto",
+        "sourceUrl": "https://impiantivaldaveto.it/en/webc",
+        "legacyRights": {
+          "openness": "yellow",
+          "embedAllowed": false,
+          "activation": "demo-technical-check",
+          "basis": "Public operator source; WorldCam discovery does not grant downstream reuse rights.",
+          "termsUrl": null,
+          "reviewedAt": "2026-12-18",
+          "verification": "Workbook reuse classification retained. Demo frame availability checked separately; no additional permission implied.",
+          "commercialUse": "Not verified with the original rights holder",
+          "restrictions": "Preserve operator credits and image proportions. No recording, rehosting or bypass of provider restrictions.",
+          "repostAllowed": false,
+          "productionAllowed": false,
+          "demoOverride": true,
+          "providerOpenness": "yellow",
+          "providerTermsStatus": "Not verified for the selected demo endpoint"
+        },
+        "views": [
+          {
+            "url": "https://retelimet.centrometeoligure.it/stazioni/meteo-cipolla/webcam/current.jpg",
+            "provider": "LIMET / TripWebcam",
+            "kind": "image"
+          },
+          {
+            "url": "https://webcam.pc.it/webcam/montebue.jpg",
+            "provider": "Webcam PC",
+            "kind": "image"
+          }
+        ]
+      }
+    },
+    "worldcam-lago-nambino": {
+      "rightsHolder": "Rifugio Lago Nambino / PanoramaWebcam",
+      "reviewStatus": "unreviewed",
+      "embedding": "unknown",
+      "commercialUse": "unknown",
+      "imageHotlinking": "unknown",
+      "thumbnailReuse": "unknown",
+      "recording": "unknown",
+      "officialWidget": {
+        "status": "unverified",
+        "url": null,
+        "evidence": []
+      },
+      "partnership": {
+        "status": "not-documented",
+        "evidence": []
+      },
+      "permissionEvidence": [],
+      "authorizedDomains": [],
+      "requiredAttribution": "Rifugio Lago Nambino / PanoramaWebcam",
+      "reviewedBy": null,
+      "reviewedAt": null,
+      "reviewDueAt": null,
+      "notes": "Imported metadata is a lead for review, not proof of permission. Check each endpoint and its owner separately.",
+      "inventory": {
+        "name": "Rifugio Lago Nambino · Madonna di Campiglio",
+        "location": "Lago Nambino",
+        "provider": "PanoramaWebcam",
+        "sourceUrl": "https://nambino.com/",
+        "legacyRights": {
+          "openness": "yellow",
+          "embedAllowed": false,
+          "activation": "demo-technical-check",
+          "basis": "Public operator source; WorldCam discovery does not grant downstream reuse rights.",
+          "termsUrl": null,
+          "reviewedAt": "2026-12-18",
+          "verification": "Workbook reuse classification retained. Demo frame availability checked separately; no additional permission implied.",
+          "commercialUse": "Not verified with the original rights holder",
+          "restrictions": "Preserve operator credits and image proportions. No recording, rehosting or bypass of provider restrictions.",
+          "repostAllowed": false,
+          "productionAllowed": false,
+          "demoOverride": true,
+          "providerOpenness": "yellow",
+          "providerTermsStatus": "Not verified for the selected demo endpoint"
+        },
+        "views": [
+          {
+            "url": "https://panoramawebcam.it/live/lagonambino/",
+            "provider": "PanoramaWebcam",
+            "kind": "image"
+          }
+        ]
+      }
+    },
+    "worldcam-valle-ledro": {
+      "rightsHolder": "Camera operator credited in the Ledro Panomax viewer",
+      "reviewStatus": "unreviewed",
+      "embedding": "unknown",
+      "commercialUse": "unknown",
+      "imageHotlinking": "unknown",
+      "thumbnailReuse": "unknown",
+      "recording": "unknown",
+      "officialWidget": {
+        "status": "unverified",
+        "url": null,
+        "evidence": []
+      },
+      "partnership": {
+        "status": "not-documented",
+        "evidence": []
+      },
+      "permissionEvidence": [],
+      "authorizedDomains": [],
+      "requiredAttribution": "Camera operator credited in the Ledro Panomax viewer",
+      "reviewedBy": null,
+      "reviewedAt": null,
+      "reviewDueAt": null,
+      "notes": "Imported metadata is a lead for review, not proof of permission. Check each endpoint and its owner separately.",
+      "inventory": {
+        "name": "Lake Ledro · 360° panorama",
+        "location": "Valle di Ledro",
+        "provider": "Panomax",
+        "sourceUrl": "https://ledro.panomax.com/",
+        "legacyRights": {
+          "openness": "yellow",
+          "embedAllowed": false,
+          "activation": "demo-technical-check",
+          "basis": "Public operator source; WorldCam discovery does not grant downstream reuse rights.",
+          "termsUrl": null,
+          "reviewedAt": "2026-12-18",
+          "verification": "Workbook reuse classification retained. Demo frame availability checked separately; no additional permission implied.",
+          "commercialUse": "Not verified with the original rights holder",
+          "restrictions": "Preserve operator credits and image proportions. No recording, rehosting or bypass of provider restrictions.",
+          "repostAllowed": false,
+          "productionAllowed": false,
+          "demoOverride": true,
+          "providerOpenness": "yellow",
+          "providerTermsStatus": "Not verified for the selected demo endpoint"
+        },
+        "views": [
+          {
+            "url": "https://ledro.panomax.com/",
+            "provider": "Panomax",
+            "kind": "webcam"
+          }
+        ]
+      }
     }
   },
-  "inventoryUpdatedAt": "2026-12-11T14:28:06.278800+00:00"
+  "inventoryUpdatedAt": "2026-12-18T08:01:21.096982+00:00"
 }

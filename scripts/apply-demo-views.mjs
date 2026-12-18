@@ -17,7 +17,7 @@ function technical(url,kind){
 function provider(url){const host=new URL(url).hostname;return /feratel/.test(host)?'feratel':/panomax/.test(host)?'Panomax':/skaping/.test(host)?'Skaping':/roundshot/.test(host)?'Roundshot':/youtube/.test(host)?'YouTube':/skyline/.test(host)?'SkylineWebcams':/webcam-hd/.test(host)?'Webcam HD':host.replace(/^www\./,'');}
 for(const cam of cameras){
  if(!assignments[cam.id])continue;
- cam.views=assignments[cam.id].map(v=>({...v,provider:provider(v.url),technical:technical(v.url,v.kind)})).sort((a,b)=>(a.kind==='source-page')-(b.kind==='source-page'));
+ cam.views=assignments[cam.id].map(v=>({...v,provider:v.provider||provider(v.url),technical:technical(v.url,v.kind)})).sort((a,b)=>(a.kind==='source-page')-(b.kind==='source-page'));
  const available=cam.views.filter(v=>v.technical.status==='available');
  const preferred=available.find(v=>v.kind!=='source-page')||available[0];
  cam.embedding={mode:'demo',rightsEnforced:false,status:preferred?'available':'unavailable',reason:preferred?null:cam.views.at(-1)?.technical.reason,checkedAt:cam.views.map(v=>v.technical.checkedAt).sort().at(-1)||date};

@@ -34,7 +34,7 @@ for (const row of registry.entries) {
 }
 for (const place of europe.entries) add(place.name,place.country,null,{name:'Skipedia',url:place.url,checkedAt:europe.checkedAt});
 const entries = [...groups.values()].sort((a,b)=>a.country.localeCompare(b.country,'en')||a.name.localeCompare(b.name,'en'));
-const result = {version:1, generatedAt:'2026-12-11',
+const result = {version:1, generatedAt:'2026-12-18',
   scope:'Existing source censuses plus all 33 observed Skipedia Europe pages. Not an exhaustive census of mountain places.',
   counts:{locations:entries.length,withSources:entries.filter(e=>e.cameraIds.length).length,withoutSources:entries.filter(e=>!e.cameraIds.length).length},entries};
 fs.writeFileSync('data/locations.json',JSON.stringify(result,null,2)+'\n');

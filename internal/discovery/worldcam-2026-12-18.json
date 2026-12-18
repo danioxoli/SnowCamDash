@@ -1,0 +1,85 @@
+{
+  "checkedAt": "2026-12-18",
+  "scope": "User-supplied Sormano source and a bounded WorldCam search for Italian mountain viewpoints; not an exhaustive directory import.",
+  "entries": [
+    {
+      "id": "sormano-osservatorio",
+      "country": "Italy",
+      "region": "Lombardia",
+      "location": "Sormano",
+      "name": "Colma di Sormano · Observatory north and south",
+      "provider": "Osservatorio Astronomico Sormano",
+      "owner": "Osservatorio Astronomico Sormano",
+      "sourceUrl": "https://archivio.osservatoriosormano.it/it/live/webcam+osservatorio",
+      "views": [
+        {"url": "https://cam.osservatoriosormano.it/OAS/OAS.php", "label": "South · Colma di Sormano", "kind": "image", "provider": "Osservatorio Astronomico Sormano"},
+        {"url": "https://cam.osservatoriosormano.it/OAS/OAS-nord.php", "label": "North · Observatory", "kind": "image", "provider": "Osservatorio Astronomico Sormano"}
+      ]
+    },
+    {
+      "id": "worldcam-artavaggio-rifugi",
+      "country": "Italy",
+      "region": "Lombardia",
+      "location": "Piani di Artavaggio",
+      "name": "Rifugio Nicola and Rifugio Sassi Castelli",
+      "provider": "Piani di Artavaggio",
+      "owner": "Rifugio Nicola / TLM Service; Rifugio Sassi Castelli",
+      "sourceUrl": "https://www.pianidiartavaggio.it/webcam/",
+      "discoveryUrl": "https://it.worldcam.eu/webcams/europe/italy/26816-piani-di-artavaggio-rifugio-nicola",
+      "views": [
+        {"url": "https://www.tlmservice.it/meteo/webcam-nicola.jpg", "label": "Rifugio Nicola · Resegone and Grigna", "kind": "image", "provider": "Rifugio Nicola / TLM Service"},
+        {"url": "https://www.tlmservice.it/meteo/webcam-nicola2.jpg", "label": "Rifugio Nicola · Sodadura", "kind": "image", "provider": "Rifugio Nicola / TLM Service"},
+        {"url": "https://rifugiosassicastelli.it/webcam01-artavaggio-sassi-castelli.jpg", "label": "Rifugio Sassi Castelli · Sledding area", "kind": "image", "provider": "Rifugio Sassi Castelli"}
+      ]
+    },
+    {
+      "id": "worldcam-santo-stefano-aveto",
+      "country": "Italy",
+      "region": "Liguria",
+      "location": "Santo Stefano d'Aveto",
+      "name": "Prato della Cipolla and Monte Bue",
+      "provider": "Impianti Val d'Aveto",
+      "owner": "Impianti Val d'Aveto / LIMET / TripWebcam / Webcam PC",
+      "sourceUrl": "https://impiantivaldaveto.it/en/webc",
+      "discoveryUrl": "https://it.worldcam.eu/webcams/europe/italy/34532-santo-stefano-daveto-rifugio-prato-della-cipolla",
+      "views": [
+        {"url": "https://retelimet.centrometeoligure.it/stazioni/meteo-cipolla/webcam/current.jpg", "label": "Prato della Cipolla · Monte Bue and Maggiorasca", "kind": "image", "provider": "LIMET / TripWebcam"},
+        {"url": "https://webcam.pc.it/webcam/montebue.jpg", "label": "Monte Bue · Piacenza side", "kind": "image", "provider": "Webcam PC"}
+      ]
+    },
+    {
+      "id": "worldcam-lago-nambino",
+      "country": "Italy",
+      "region": "Trentino",
+      "location": "Lago Nambino",
+      "name": "Rifugio Lago Nambino · Madonna di Campiglio",
+      "provider": "PanoramaWebcam",
+      "owner": "Rifugio Lago Nambino / PanoramaWebcam",
+      "sourceUrl": "https://nambino.com/",
+      "discoveryUrl": "https://it.worldcam.eu/webcams/europe/italy/41723-madonna-di-campiglio-rifugio-lago-nambino",
+      "views": [
+        {"url": "https://panoramawebcam.it/live/lagonambino/", "label": "Rifugio Lago Nambino", "kind": "image", "provider": "PanoramaWebcam"}
+      ]
+    },
+    {
+      "id": "worldcam-valle-ledro",
+      "country": "Italy",
+      "region": "Trentino",
+      "location": "Valle di Ledro",
+      "name": "Lake Ledro · 360° panorama",
+      "provider": "Panomax",
+      "owner": "Camera operator credited in the Ledro Panomax viewer",
+      "sourceUrl": "https://ledro.panomax.com/",
+      "discoveryUrl": "https://it.worldcam.eu/webcams/europe/italy/36208-lago-di-ledro-valle-di-ledro",
+      "views": [
+        {"url": "https://ledro.panomax.com/", "label": "Lake Ledro and valley · 360°", "kind": "webcam", "provider": "Panomax"}
+      ]
+    }
+  ],
+  "excluded": [
+    {"url": "https://www.protezionecivilemoggio.it//webcam/webcam_artavaggio_scuola_sci_west.jpg", "reason": "HTTP check timed out"},
+    {"url": "https://www.protezionecivilemoggio.it/webcam/webcam_artavaggio_scuola_sci.jpg", "reason": "HTTP check timed out"},
+    {"url": "https://it.worldcam.eu/webcams/europe/italy/6403-monte-tomba-rifugio-primaneve", "reason": "Current operator page uses a Twitch embed configured for its own parent domain; not integrated in this pass"},
+    {"url": "https://it.worldcam.eu/webcams/europe/italy/40225-rocca-di-cambio-campo-felice", "reason": "Campo Felice already has integrated feratel views"}
+  ]
+}

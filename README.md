@@ -34,6 +34,8 @@ Serve over HTTP: opening index.html directly with file:// is not supported becau
 
 ## Webcam sources and camera status
 
+**18 December 2026 update:** added the Sormano Observatory's north/south images and seven mountain views discovered through WorldCam (Artavaggio, Santo Stefano d'Aveto, Lago Nambino and Valle di Ledro). Sormano and WorldCam are included in the provider filters, with original operator credits retained. The catalog now has **813 sources and 1,423 locations**. See the [Sormano and WorldCam report](reports/worldcam-2026-12-18/README.md) for checked endpoints, exclusions and offline import commands. The following December 1 figures describe the earlier discovery batch.
+
 As of 1 December 2026, the dashboard lists **1,285 locations across 38 countries**: 405 have integrated sources and 880 are labelled as locations without an integrated webcam. The list combines the existing censuses and 651 unique places observed across all 33 Skipedia Europe pages. It is not an exhaustive inventory of mountain places; differently named areas may overlap.
 
 There are **464 selectable webcam sources**. The technical demo enables 434 in-page entries: 378 offer camera views or photographs and 56 show a source website. The remaining 30 retain external links. Each endpoint has its own check date; these totals do not mean every existing source was rechecked on 1 December. The latest discovery added 103 sources (100 in-page, three failed endpoints), plus three direct photographs for the existing Colere entry. See the [discovery report](reports/discovery-2026-12-01/README.md).

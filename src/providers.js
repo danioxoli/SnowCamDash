@@ -16,4 +16,4 @@ export function accessLabel(camera){
  return camera.embedding?.reason || 'Source link · iframe unavailable';
 }
 
-export function cameraProviders(camera){return [...new Set([camera.provider,...availableViews(camera).map(v=>v.provider)].filter(Boolean))];}
+export function cameraProviders(camera){return [...new Set([camera.provider,camera.discoveryProvider,...availableViews(camera).map(v=>v.provider)].filter(Boolean))];}
